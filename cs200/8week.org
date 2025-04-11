@@ -1,6 +1,8 @@
 # -*- mode: org -*-
 
 #+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
 #+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
 #+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 
@@ -11,7 +13,7 @@
 
 # Have video lectures embedded in the HTML pages as well?
 
-*Course contents:*
+* Course contents
 
 #+ATTR_HTML: :class navigation
 - [[file:unit-welcome_and_setup.html][Unit 1: Welcome and setup]]
