@@ -1,0 +1,25 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+[[file:8week.html][🔙 Back to all units]]
+
+* Recursion - Breaking a problem down into pieces
+
+** Step 1: Learning new material
+
+- 🆕 Intro: Recursion
+- 🎥 Lecture: ASDFASDF
+
+** Step 2: Practice with labs
+- 💾 Lab: Recursion
+
+** Step 3: Status update
+- 🙆 Status update (Week 5/8)
+
+
+

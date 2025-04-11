@@ -1,0 +1,26 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+[[file:8week.html][🔙 Back to all units]]
+
+* Pointers and memory - Indirectly accessing items
+
+** Step 1: Learning new material
+
+- INTRO: DEBUGGING???
+- 🆕 Intro: Pointers and memory
+- 🎥 Lecture: ASDFASDF
+
+** Step 2: Practice with labs
+- 💾 Lab: Pointers
+
+** Step 3: Status update
+- 🙆 Status update (Week 3/8)
+
+
+

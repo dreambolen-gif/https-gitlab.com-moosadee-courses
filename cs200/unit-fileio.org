@@ -1,0 +1,32 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+[[file:8week.html][🔙 Back to all units]]
+
+* File I/O and strings - Saving and loading text files
+
+** Step 1: Learning new material
+
+*Strings*
+- 🆕 Intro: Strings
+- 🎥 Lecture: ASDFASDF
+
+*Console I/O*
+- 🆕 Intro: cin - Console input
+- 🎥 Lecture: ASDFASDF
+
+*File I/O*
+- 🆕 Intro: ofstream - Saving to text files with ofstream
+- 🆕 Intro: ifstream - Loading text from files
+- 🎥 Lecture: ASDFASDF
+
+** Step 2: Practice with labs
+- 💾 Lab: Strings and File I/O
+
+
+

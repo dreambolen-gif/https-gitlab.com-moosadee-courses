@@ -6,7 +6,7 @@
 #+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
 #+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 
-[[file:8week.html][🔙 Back to all]]
+[[file:8week.html][🔙 Back to all units]]
 
 * Welcome and Setup
 

@@ -1,0 +1,24 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+[[file:8week.html][🔙 Back to all units]]
+
+* Classes - Welcome to Object Oriented Programming
+
+** Step 1: Learning new material
+
+- 🆕 Intro: Object Oriented Programming
+- 🆕 Intro: Classes
+- 🆕 Intro: More class features
+- 🎥 Lecture: ASDFASDF
+
+** Step 2: Practice with labs
+- 💾 Lab: Classes
+
+
+

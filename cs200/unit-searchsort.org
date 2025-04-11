@@ -6,14 +6,18 @@
 #+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
 #+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 
-* STRUCTS
+[[file:8week.html][🔙 Back to all units]]
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-Nulla arcu magna, congue nec rutrum at, imperdiet vel massa.
+* Searching and sorting - Where's my data?
 
-** Introduction
-#+INCLUDE: "intro/example.org"
+** Step 1: Learning new material
 
-** Lab
-#+INCLUDE: "labs/example.org"
+- 🆕 Intro: Searching algorithms
+- 🆕 Intro: Sorting algorithms
+- 🎥 Lecture: ASDFASDF
+
+** Step 2: Practice with labs
+- 💾 Lab: Searching and sorting
+
+
 
