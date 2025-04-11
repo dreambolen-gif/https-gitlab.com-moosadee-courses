@@ -1,0 +1,16 @@
+- *When are assignments due?*
+  - Assignments are given a *due date*, which you should aim to have
+    the assignment in by.
+
+- *Can I turn in work after the due-date?*
+  - You can, but a late penalty is applied, -1% per day to the
+    maximum possible score.
+  - For example: If you are two days late, your maximum grade
+    for the assignment is 98% instead of 100%.
+
+- *Can I resubmit my work for an improved grade?*
+  - Yes after I give feedback on your work you can fix up your
+    lab assignment and turn it back in for no additional late
+    penalty, provided that your initial submission was a
+    /good-faith/ effort (not just turning in nonsense to make the
+    due-date).

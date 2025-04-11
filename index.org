@@ -1,0 +1,108 @@
+# -*- mode: org -*-
+
+#+TITLE: Courses - Rachel Wil aka "R.W." aka "Moose 🫎" 🏳️‍⚧️
+#+AUTHOR: Rachel Wil Sha Singh
+#+OPTIONS: toc:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="assets/styles/purple-style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+* Email
+Email R.W. at: rsingh13 (at) jccc (dot) edu
+
+* Canvas
+Access our Canvas course here: https://canvas.jccc.edu/
+
+* Courses
+
+** (CS 200) Course 2: Core C++ Concepts
+
+- *🌸 Spring 2025, CURRENT: [[https://moosadee.gitlab.io/courses/current/book_course2_corecpp.pdf][PDF]] | [[https://gitlab.com/moosadee/courses/-/tree/main/current/cs200?ref_type=heads][Web view]]
+
+
+Previous semesters:
+
+|      | Spring         | Summer        | Fall         |
+|------+----------------+---------------+--------------|
+| 2024 | [[file:archive/202401_CS200.pdf][🌸 Spring 2024]] | [[file:archive/202406_CS200.pdf][☀️ Summer 2024]] | [[file:202408_Fall/book_corecpp.pdf][🍂 Fall 2024]] |
+| 2023 | [[file:archive/202301_CS200_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202306_CS200_TOC.pdf][☀️ Summer 2023]] | [[file:archive/202308_CS200_TOC.pdf][🍂 Fall 2023]] |
+| 2022 | [[file:archive/202201_CS200_TOC.pdf][🌸 Spring 2022]] | [[file:archive/202206_CS200_TOC.pdf][☀️ Summer 2022]] | [[file:archive/202208_CS200_TOC.pdf][🍂 Fall 2022]] |
+| 2021 |                |               | [[file:archive/202108_CS200_TOC.pdf][🍂 Fall 2021]] |
+
+Other years: 2018, 2017, 2016
+
+
+
+** (CS 235) Course 3: Object Oriented Programming with C++
+
+- *🌸 Spring 2025, CURRENT: [[https://moosadee.gitlab.io/courses/current/book_course3_oop.pdf][PDF]]
+
+
+| [[https://gitlab.com/moosadee/courses/-/tree/main/current/cs235?ref_type=heads][Web view]]
+
+Previous semesters:
+
+|      | Spring         | Fall         |
+|------+----------------+--------------|
+| 2024 | [[file:archive/202401_CS235.pdf][🌸 Spring 2024]] | [[file:202408_Fall/book_oopcpp.pdf][🍂 Fall 2024]] |
+| 2023 | [[file:archive/202301_CS235_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202308_CS235_TOC.pdf][🍂 Fall 2023]] |
+| 2022 | [[file:archive/202201_CS235_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
+| 2021 | 🌸 Spring 2021 | [[file:archive/202108_CS235_TOC.pdf][🍂 Fall 2021]] |
+
+Other years: 2018, 2017
+
+
+
+
+** (CS 250) Course 4: Data Structures with C++
+
+- *🌸 Spring 2025, CURRENT: [[https://moosadee.gitlab.io/courses/current/book_course4_datastructures.pdf][PDF]] | [[https://gitlab.com/moosadee/courses/-/tree/main/current/cs250?ref_type=heads][Web view]]
+
+Previous semesters:
+
+
+|      | Spring         | Fall         |
+|------+----------------+--------------|
+| 2024 | [[file:archive/202401_CS250.pdf][🌸 Spring 2024]] | [[file:202408_Fall/book_datastructurescpp.pdf][🍂 Fall 2024]] |
+| 2023 | [[file:archive/202301_CS250_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202308_CS250_TOC.pdf][🍂 Fall 2023]] |
+| 2022 | [[file:archive/202201_CS250_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
+| 2021 | 🌸 Spring 2021 | [[file:archive/202108_CS250_TOC.pdf][🍂 Fall 2021]] |
+
+Other years: 2018, 2017
+
+
+** OLDER COURSE SECTIONS
+
+- CS 134: [[file:archive/202308_CS134_TOC.pdf][🍂 Fall 2023]] | [[file:archive/202306_CS134_TOC.pdf][☀️ Summer 2023]] |  [[file:archive/202206_CS134_TOC.pdf][☀️ Summer 2022]] | 2018 | 2017 | 2016
+- CS 210: [[file:archive/202201_CS210_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017 | 2016
+- CS 211: [[file:archive/202201_CS211_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017
+
+* Small lessons / stuff for events
+
+- *Intro to Game Development for Teens (grades 7 - 9)*:
+  Includes lesson plan for teacher and printable instructions
+  for students.
+  - [[file:kids/intro-gamedev-for-teens/teacher-guide.pdf][Teacher's guide]]
+  - [[file:kids/intro-gamedev-for-teens/student-instructions.pdf][Student's instructions]]
+  - [[file:kids/intro-gamedev-for-teens/quick-reference.pdf][Quick reference page]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/kids/intro-gamedev-for-teens/README.org?ref_type=heads][Links navigation page]]
+
+# - [[file:kids/index.html][CompSci for Kids and Beginners]]
+
+
+* Links
+** My teaching links
+- [[https://www.youtube.com/@professorrwssingh960/playlists][Course videos]] - I upload video lectures and example coding videos to this YouTube channel
+- [[https://gitlab.com/rachels-courses?sort=name_asc][Course repositories]] - I host a lot of my course stuff on GitLab
+- [[https://gitlab.com/rachels-courses/example-code][Example code]] - An archive of example code for most topics from CS 200 / CS 235
+- [[http://rwsingh.likespizza.com/][R.W. Singh's Teaching Portfolio Page]] - Teaching related blog and information
+- [[file:toc/index.html][Table of Contents]] - Utility to help highlight topic, for referencing back recorded lectures.
+
+** My project/resource links
+- [[https://gitlab.com/rachels-courses/canvas-helper][Canvas API Helper]] - Example API calls to automate Canvas setup :)
+- [[https://gitlab.com/RachelWilShaSingh/cutest][cuTEST unit test framework]] - The unit test framework I created and use in my C++ classes
+- [[https://gitlab.com/RachelWilShaSingh/cpp-utilities][C++ utilities]] - A repository of handy functionality I use a lot in C++
+- [[http://edu2.moosader.com/visualizations/][Discrete Math visualizations (from years ago)]]
+- [[https://moosadee.itch.io/][My games and zines]]
+
+------------------------------------------------------
