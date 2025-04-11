@@ -13,10 +13,13 @@
 
 # Have video lectures embedded in the HTML pages as well?
 
-* Course contents
+* CS 200: Concepts of Programming using C++
+
+** Course contents
 
 #+ATTR_HTML: :class navigation
-- [[file:unit-welcome_and_setup.html][Unit 1: Welcome and setup]]
+- 📘 Textbook (PDF)
+- [[file:unit-welcome_and_setup.html][Unit 1: Welcome and setup]] ⬅️ Start here!
 - [[file:unit-programs_and_variables.html][Unit 2: Programs and variables]]
 - [[file:unit-control_flow.html][Unit 3: Control flow]]
 - [[file:unit-structs.html][Unit 4: Structs]]
@@ -29,3 +32,14 @@
 - [[file:unit-classes.html][Unit 11: Classes]]
 - [[file:unit-inheritance.html][Unit 12: Inheritance]]
 - [[file:unit-project.html][Unit 13: Semester project]]
+
+** Additional resources
+
+- Syllabus
+- Common errors
+- Reference pages
+  | The Command Line |                          |
+  | IDEs             | VS Code / emacs          |
+  | Source control   | Git     / GitLab website |
+  | Operating system | Windows / Mac            |
+  | Debuggers        | GDB     / LLDB           |
