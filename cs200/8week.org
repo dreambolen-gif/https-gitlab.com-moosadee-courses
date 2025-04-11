@@ -1,7 +1,17 @@
 # -*- mode: org -*-
 
+#+OPTIONS: html-postamble:nil
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+# This page will be iframe'd into a Canvas LMS page, so should be
+# simple. Clicking on a unit will move that frame to a subpage.
+# Meanwhile, I can also compile the single PDF document for the
+# entire class using the same org files.
+
 *Course contents:*
 
+#+ATTR_HTML: :class navigation
 - [[file:unit_example.html][Unit 1]]
 - [[file:unit_example.html][Unit 2]]
 - [[file:unit_example.html][Unit 3]]

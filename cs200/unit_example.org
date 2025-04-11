@@ -1,5 +1,10 @@
 # -*- mode: org -*-
 
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
 * STRUCTS
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
