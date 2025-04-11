@@ -1,0 +1,24 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+* Programs and variables
+
+** Step 1: Learning new material
+
+- 🎥 Lecture: ASDFASDF
+- 🆕 Intro: main() - Structure of a C++ program
+- 🆕 Intro: Variables and data types
+- 🆕 Intro: cout - Console output
+- 🆕 Intro: Program arguments
+
+** Step 2: Practice with labs
+- 💾 Lab: Variables and output
+
+** Step 3: Status update
+- 🙆 Status update (Week 1/8)
+

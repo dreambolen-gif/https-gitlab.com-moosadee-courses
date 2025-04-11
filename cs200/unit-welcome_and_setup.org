@@ -1,0 +1,38 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+* Welcome and Setup
+
+** Welcome!
+
+| [[file:../images/rw/greet-px2.png]]                                |
+| Welcome to my course!                                          |
+| In this unit we're going to look at course policies,           |
+| tools we'll be setting up, and a bit of information about 'em! |
+| If you get stuck at any step of the way, let me know so we can |
+| figure it out together and get you ready to start!             |
+
+- 🆕 Intro: Welcome to my class!
+- 🧑‍🎓 Ethics and Academic Honesty
+- 👋 Introductions!
+
+** Setting up tools
+
+- 🆕 Intro: Development tools
+- 🆕 Intro: Source Control and git
+
+*Source control (GitLab) account:*
+- 🛠️ All Setup - GitLab account
+
+*Desktop tools setup*
+- 🛠️ Setup - Desktop tools setup
+- Instructions:
+  - Windows setup
+  - Mac setup
+  - Linux setup
+
