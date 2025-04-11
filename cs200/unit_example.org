@@ -1,0 +1,13 @@
+# -*- mode: org -*-
+
+* STRUCTS
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Nulla arcu magna, congue nec rutrum at, imperdiet vel massa.
+
+** Introduction
+#+INCLUDE: "intro/example.org"
+
+** Lab
+#+INCLUDE: "labs/example.org"
+
