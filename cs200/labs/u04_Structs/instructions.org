@@ -1,0 +1,232 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: toc:2
+#+HTML_HEAD: <link rel="stylesheet" href="../../../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Included files
+
+#+BEGIN_SRC
+wk05_Structs
+├── graded_program
+│   └── pet.cpp
+├── instructions.html
+├── instructions.org
+├── practice1_struct
+│   └── bus.cpp
+└── practice2_struct2
+    └── recipe.cpp
+#+END_SRC
+
+* Practice programs
+
+** Practice 1 - Bus Stop struct
+
+With this program the =BusStop= struct has already been declared above =main()=.
+
+Beneath the =// TODO: Create BusStop variables= note, create 3 variables
+whose data types are =BusStop=. Set up each of the variables as follows:
+
+| Variable |     id | name                            |       lat |        lon |
+|----------+--------+---------------------------------+-----------+------------|
+| stop1    | 510192 | KU LAWRENCE - BECKER DRIVE #375 | 38.945608 | -95.262773 |
+| stop2    |  25053 | ON TROOST AT 61ST SOUTHBOUND    | 39.016731 | -94.574434 |
+| stop3    |  23515 | ON 35TH AT CLEVELAND WESTBOUND  | 39.062246 | -94.539234 |
+
+(Or you can customize the data if you want!)
+
+Further down, I've coded the header of a table:
+
+#+BEGIN_SRC cpp
+    cout << left
+         << setw( 10 ) << "ID"
+         << setw( 15 ) << "LATITUDE"
+         << setw( 15 ) << "LONGITUDE"
+         << setw( 50 ) << "STOP NAME"
+         << endl << string( 80, '-' ) << endl;
+#+END_SRC
+
+When the program is run, it will look like this:
+
+#+BEGIN_SRC terminal
+ID        LATITUDE       LONGITUDE      STOP NAME
+--------------------------------------------------------------------------------
+#+END_SRC
+
+The =setw= function sets the column width of each field, and =left= sets it
+to left align (the default is right aligned). Below this section of code,
+follow the same cout statement style but instead of writing string literals
+like ="ID"=, ="LATITUDE"=, etc, write each BusStop variable's data, like
+=stop1.id=, =stop1.lat=, and so on.
+
+*** Reference
+
+Declaration of a struct:
+
+#+BEGIN_SRC form
+  struct STRUCTNAME
+  {
+      // Member variables
+      string STRVAR;
+      float FLOATVAR;
+      int INTVAR;
+  }; // semicolon reqiured!
+#+END_SRC
+
+Declaring a variable whose type is that struct:
+
+#+BEGIN_SRC form
+  STRUCTNAME VARIABLENAME;
+#+END_SRC
+
+Accessing members of the struct via the variable:
+
+#+BEGIN_SRC form
+  VARIABLENAME.STRVAR = "string";
+  cout << VARIABLENAME.FLOATVAR << endl;
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+-- BUS STOP PROGRAM --
+ID        LATITUDE       LONGITUDE      STOP NAME
+--------------------------------------------------------------------------------
+510192    38.95          -95.26         KU LAWRENCE - BECKER DRIVE #375
+25053     39.02          -94.57         ON TROOST AT 61ST SOUTHBOUND
+23515     39.06          -94.54         ON 35TH AT CLEVELAND WESTBOUND
+
+-- GOODBYE! --
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 2 - Recipe and Ingredient structs
+
+In this program two structs are declared at the top. The =Ingredient= struct
+contains the following members:
+
+- =string name= - the name of the ingredient (e.g., Peanut Butter)
+- =float amount= - the amount of the ingredient to use (e.g., 1)
+- =string unit= - the name of the measurement unit (e.g., "cups")
+
+Beneath it is the =Recipe= struct. It has its own =name=, as well as 3
+=Ingredient= variables /inside/ of it. The Recipe /contains/ three Ingredients.
+
+Within =main()=, declare a =Recipe= variable and set up its name and its
+Ingredient data. If you want, you can use this example recipe:
+
+Recipe name: Peanut butter cookies
+
+| Ingredient | Name          | Amount | Unit  |
+|------------+---------------+--------+-------|
+| ing1       | peanut butter |      1 | cups  |
+| ing2       | sugar         |    0.5 | cups  |
+| ing3       | egg           |      1 | total |
+
+After setting up all of the data, display the recipe and its ingredients
+to the screen. See the example output below.
+
+*** Reference
+
+Accessing a normal member variable of a struct-object:
+
+#+BEGIN_SRC form
+  MYSTRUCT.MYVAR = 100;
+#+END_SRC
+
+Accessing a variable inside a struct-object inside a struct-object:
+
+#+BEGIN_SRC form
+  MYSTRUCT.SUBSTRUCT.MYVAR = "Hello";
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+./recipe.exe 3
+
+-- COOKIE PROGRAM --
+RECIPE: Peanut butter cookies
+
+INGREDIENTS (3.00 batches)
+1. 3.00 cups of peanut butter
+2. 1.50 cups of sugar
+3. 3.00 total of egg
+
+-- GOODBYE! --
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Graded programs
+
+** Graded program: Virtual pet
+
+With this program you'll code a simple virtual pet, like a Tamagatchi.
+
+*** Reference
+
+Create a random integer between 0 and 9:
+
+#+BEGIN_SRC form
+  int VAR = rand() % 10
+#+END_SRC
+
+Create a random integer between 1 and 10:
+
+#+BEGIN_SRC form
+  int VAR = rand() % 10 + 1
+#+END_SRC
+
+*** Instructions
+
+You can customize the pet data if you'd like.
+
+- Within the game loop (=while ( running )=), first display the pet's
+  name and their current stats (health, happiness, hunger).
+
+Next the user will select an action from a numbered menu.
+
+- *Within choice 1:* Add the =random= value to the pet's =happiness= variable.
+  Also display a message like "You play with [NAME]! +[RAND] happiness!".
+
+- *Within choice 2:* Subtract the =random= value from the pet's =hunger=
+  variable. Also display a message like "You feed [NAME]! -[RAND] hunger!".
+
+- *Within choice 3:* Add the =random= value to the pet's =health= variable.
+  Also display a message like "You gave [NAME] medicine! +[RAND] health!".
+
+Further down in the while loop the pet's hunger will go up a little each cycle,
+and its health will go down a little each cycle. After the stat update,
+make sure to display warning messages to the player if the pet's stats
+are in a bad range:
+
+- *If pet health is less than 50* display a warning ("WARNING! Low health!")
+  and also subtract a random amount from the pet's =happiness=.
+- *If pet hunger is greater than 50* display a warning ("WARNING! High hunger!")
+  and also subtract a random amount from the pet's =health= and =happiness=.
+
+*** Example output
+
+#+BEGIN_SRC terminal
+--------------------------------------------------------------------------------
+PET: Petty McPetFace
+Health: 47%     Happiness: 100%         Hunger: 52%
+
+OPTIONS:
+1. Play
+2. Feed
+3. Medicine
+
+CHOICE: 1
+You play with Petty McPetFace
++3 happiness!
+WARNING! Low health!
+WARNING! High hunger!
+#+END_SRC

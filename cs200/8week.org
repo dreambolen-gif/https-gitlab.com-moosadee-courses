@@ -36,10 +36,15 @@
 ** Additional resources
 
 - Syllabus
+  - Policies
 - Common errors
 - Reference pages
-  | The Command Line |                          |
-  | IDEs             | VS Code / emacs          |
-  | Source control   | Git     / GitLab website |
-  | Operating system | Windows / Mac            |
-  | Debuggers        | GDB     / LLDB           |
+  - How tos
+  - Quick reference
+    | The Command Line |                          |
+    | IDEs             | VS Code / emacs          |
+    | Source control   | Git     / GitLab website |
+    | Operating system | Windows / Mac            |
+    | Debuggers        | GDB     / LLDB           |
+- Links
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]
