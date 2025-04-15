@@ -1,0 +1,50 @@
+# -*- mode: org -*-
+#+OPTIONS: num:2 # Lab documentation
+#+OPTIONS: toc:1 # Lab documentation
+
+#+HTML_HEAD: <link rel="stylesheet" href="../../../css/style.css">
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+[[file:unit-inheritance.html][🔙 Back to unit] |
+🔴 Link to Canvas assignment |
+🔗 Direct link to this page
+
+# ------------------------------------------------------------------ Practice 1
+* Practice 1 - ABCDEFG
+
+** Reference
+
+#+BEGIN_SRC form
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+#+END_SRC
+
+** Instructions
+
+# ------------------------------------------------------------------ Practice 2
+* Practice 2 - ABCDEFG
+
+** Reference
+
+#+BEGIN_SRC form
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+#+END_SRC
+
+** Instructions
+
+# ------------------------------------------------------------------ Graded 1
+* Graded - HIJKLMNOP
+
+** Example output
+
+#+BEGIN_SRC terminal
+#+END_SRC
+
+** Instructions

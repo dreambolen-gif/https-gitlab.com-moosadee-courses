@@ -11,17 +11,18 @@
 * Inheritance - Creating a family of classes
 
 ** Step 1: Learning new material
-- 🆕 Intro: Composition and inheritance with classes
-  ([[https://canvas.jccc.edu/][🔴 Canvas assignment]])
 - 🎥 Lecture: ASDFASDF
+- 🆕 Intro: Composition and inheritance with classes
+  - [[https://canvas.jccc.edu/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Composition and inheritance with classes
-  ([[https://canvas.jccc.edu/][🔴 Canvas assignment]] | [[file:unit-inheritance.html][📜 Instructions]])
+  - [[file:labs/u12_CompositionInheritance/instructions.html][📜 Instructions]]
+  - [[https://canvas.jccc.edu/][🔴 Canvas assignment]]
 
 ** Step 3: Status update
 - 🙆 Status update (Week 6/8)
-  ([[https://canvas.jccc.edu/][🔴 Canvas assignment]])
+  - [[https://canvas.jccc.edu/][🔴 Canvas assignment]]
 
 
 
