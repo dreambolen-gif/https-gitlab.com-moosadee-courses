@@ -13,14 +13,18 @@
 ** Step 1: Learning new material
 
 - INTRO: DEBUGGING???
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: Pointers and memory
-- 🎥 Lecture: ASDFASDF
+  - [[file:../share/intros/PointerBasics.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968391/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Pointers
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968418][🔴 Canvas assignment]]
 
 ** Step 3: Status update
-- 🙆 Status update (Week 3/8)
+- [[https://canvas.jccc.edu/courses/77797/assignments/1968435][🙆 Status update (Week 3/8)]]
 
 
 

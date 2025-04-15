@@ -13,20 +13,23 @@
 ** Step 1: Learning new material
 
 *Strings*
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: Strings
-- 🎥 Lecture: ASDFASDF
-
-*Console I/O*
-- 🆕 Intro: cin - Console input
-- 🎥 Lecture: ASDFASDF
+  - [[file:intros/Strings.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968398/][🔴 Canvas assignment]]
 
 *File I/O*
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: ofstream - Saving to text files with ofstream
+  - [[file:intros/FileIO.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968409/][🔴 Canvas assignment]]
 - 🆕 Intro: ifstream - Loading text from files
-- 🎥 Lecture: ASDFASDF
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968407/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Strings and File I/O
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968421][🔴 Canvas assignment]]
 
 
 

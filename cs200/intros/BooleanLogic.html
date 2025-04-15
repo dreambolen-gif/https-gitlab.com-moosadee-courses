@@ -1,0 +1,1093 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-15 Tue 16:20 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" href="../../css/style.css">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org8b4ee4c">Intro: Boolean Logic</a>
+<ul>
+<li><a href="#org3418344">Introduction</a></li>
+<li><a href="#org8ec8da7">True/false questions in programming</a></li>
+<li><a href="#orgddafa86">Compound operations with logic oerators</a></li>
+<li><a href="#orgddb401f">Boolean variables and relational operations</a></li>
+<li><a href="#orgf9428a1">Truth tables</a>
+<ul>
+<li><a href="#orgf595591">Truth table for NOT:</a></li>
+<li><a href="#org4a49eaa">Truth table for AND:</a></li>
+<li><a href="#orgd5407f1">Truth table for OR:</a></li>
+<li><a href="#org67e3e0c">Example - AND:</a></li>
+<li><a href="#org6a485d1">Example - OR:</a></li>
+</ul>
+</li>
+<li><a href="#org9f1c3c0">DeMorgan's Laws</a>
+<ul>
+<li><a href="#org1ca6917">Opposite of <code>a &amp;&amp; b</code></a></li>
+<li><a href="#orgada1718">Opposite of <code>a ‖ b</code>:</a></li>
+</ul>
+</li>
+<li><a href="#org334311f">Summary</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org8b4ee4c" class="outline-2">
+<h2 id="org8b4ee4c">Intro: Boolean Logic</h2>
+<div class="outline-text-2" id="text-org8b4ee4c">
+</div>
+<div id="outline-container-org3418344" class="outline-3">
+<h3 id="org3418344">Introduction</h3>
+<div class="outline-text-3" id="text-org3418344">
+<p>
+Computers are all about <b>binary</b> - 1's and 0's, on and off, true and
+false. A large part of writing logic with our programs is all about
+asking "yes/no" questions. If "criteria" is true, then execute this
+code&#x2026; if it's false, execute that code. In order to better
+understand how branching works in our programs, it's important to
+learn about <b>boolean logic</b>.
+</p>
+
+<p>
+"Boolean" refers to something that is either <b>true</b> or <b>false</b>. This
+can be the values "true" and "false" itself, or it can be an
+expression that evaluates to true or false. For example:
+</p>
+
+<ul class="org-ul">
+<li>if the user clicked "save", then&#x2026;</li>
+<li>if the account balance is less than 0, then&#x2026;</li>
+<li>if the "done" variable is set to true, then&#x2026;</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org8ec8da7" class="outline-3">
+<h3 id="org8ec8da7">True/false questions in programming</h3>
+<div class="outline-text-3" id="text-org8ec8da7">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Question</b></th>
+<th scope="col" class="org-left"><b>Represented as C++ code</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Is <i>x</i> equal to <i>y</i>?</td>
+<td class="org-left">x == y</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> not equal to <i>y</i>?</td>
+<td class="org-left">x != y</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> greater than <i>y</i>?</td>
+<td class="org-left">x &gt; y</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> greater than or equal to <i>y</i>?</td>
+<td class="org-left">x &gt;= y</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> less than <i>y</i>?</td>
+<td class="org-left">x &lt; y</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> less than or equal to <i>y</i>?</td>
+<td class="org-left">x &lt;= y</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> true?</td>
+<td class="org-left">x</td>
+</tr>
+
+<tr>
+<td class="org-left">Is <i>x</i> false?</td>
+<td class="org-left">!x</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b>x</b> and <b>y</b> can be swapped out with different types of data. We can
+check if two strings of text are equal, or if two numbers are equal.
+With the bottom two examples, "is x?" and "is not x?" applies for if
+<b>x</b> is a <b>boolean variable</b> - a variable that is storing a value of
+either true or false.
+</p>
+
+
+<div id="orgd8658b9" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<div id="orgd42cd48" class="figure">
+<p><img src="images/reading_u03_CPPBasics_cat.png" alt="reading_u03_CPPBasics_cat.png" />
+</p>
+</div>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">i_have_not_been_fed</span> &amp;&amp; <span style="color: #FF0779; font-weight: bold;">it_is_6_am</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span>
+  MakeLotsOfNoise<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgddafa86" class="outline-3">
+<h3 id="orgddafa86">Compound operations with logic oerators</h3>
+<div class="outline-text-3" id="text-orgddafa86">
+<p>
+We can also create <b>compound boolean expressions</b> from separate
+boolean expressions using <b>logic operators</b>. Logic operators are
+AND (<code>&amp;&amp;</code>), OR (<code>||</code>), and NOT (<code>!</code>).
+</p>
+
+<ul class="org-ul">
+<li>Is <i>x == y</i> and <i>x == z</i>?
+<ul class="org-ul">
+<li>In C++ code: <code>x =</code> y &amp;&amp; x <code>= z</code></li>
+<li>True if both sub-expressions are true (x==y and x==z).</li>
+<li>False if one or both sub-expressions are false.</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">wantsBeer</span> &amp;&amp; <span style="color: #FF0779; font-weight: bold;">isAtLeast21</span> &amp;&amp; likesBeer <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span>
+    GiveBeer<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div id="org8cbf2f5" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li>Is <i>x == y</i> or <i>x == z</i>?
+<ul class="org-ul">
+<li>In C++ code: <code>x =</code> y || x <code>= z</code></li>
+<li>True if at least one sub-expression is true.</li>
+<li>False if both sub-expressions are false.</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> isBaby || isSenior || isVet <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    GiveDiscount<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div id="org0cf2a0e" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li>Is <i>x</i> false?
+<ul class="org-ul">
+<li>In C++ code: <code>!x</code></li>
+<li>True if the sub-expression is false.</li>
+<li>False is the sub-expression is true.</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Just checking documentSaved is true</span>
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> documentSaved <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span>
+    Quit<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Checking if documentSaved is false</span>
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> <span style="color: #fa8072;">!</span>documentSaved <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span>
+    Save<span style="color: #93a8c6;">()</span>;
+    Quit<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgddb401f" class="outline-3">
+<h3 id="orgddb401f">Boolean variables and relational operations</h3>
+<div class="outline-text-3" id="text-orgddb401f">
+<p>
+We can have <b>boolean variables</b> that store <b>true</b> or <b>false</b>, and we
+can then do tests on those values&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #FF0779; font-weight: bold;">quit</span> = <span style="color: #6a5acd;">false</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">( pretend there's more code here )</span>
+
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> quit <span style="color: #8c8c8c;">)</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">If quit is true</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">exit</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+But we can also create <b>boolean expressions</b> by utilizing those
+<b>relational operators</b> to compare two values together.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">balance</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"Enter your bank balance: "</span>;
+cin &gt;&gt; balance;
+
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> balance &lt; <span style="color: #6a5acd;">0</span> <span style="color: #8c8c8c;">)</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">balance &lt; 0 will return true or false</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"OVERDRAWN!"</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+These <b>relational operators</b> can also work on <b>strings</b>, where <code>&lt;</code>
+and <code>&gt;</code> will check alphabetical order (sort of).
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">student1</span>, <span style="color: #FF0779; font-weight: bold;">student2</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter student 1 name: "</span>;
+getline<span style="color: #8c8c8c;">(</span> cin, student1 <span style="color: #8c8c8c;">)</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter student 2 name: "</span>;
+getline<span style="color: #8c8c8c;">(</span> cin, student2 <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> student1 &lt; student2 <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Student 1 goes first"</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Student 2 goes first"</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Note that when using <code>&lt;</code> and <code>&gt;</code> with strings or chars, it
+will compare them based on alphabetical order - <i>if</i> they're both
+the same case (both uppercase or both lowercase). The code 65
+represents <code>'A'</code>, but the code 97 represents <code>'a'</code>, so items will be
+"sorted" based on these codes.
+</p>
+</div>
+</div>
+<div id="outline-container-orgf9428a1" class="outline-3">
+<h3 id="orgf9428a1">Truth tables</h3>
+<div class="outline-text-3" id="text-orgf9428a1">
+<p>
+We can use <b>truth tables</b> to help us visualize the logic that we're
+working with, and to validate if our assumptions are true. Truth
+tables are for when we have an expression with more than one variable
+(usually) and want to see the result of using ANDs, ORs, and NOTs
+to combine them.
+</p>
+</div>
+<div id="outline-container-orgf595591" class="outline-4">
+<h4 id="orgf595591">Truth table for NOT:</h4>
+<div class="outline-text-4" id="text-orgf595591">
+<p>
+On the top-left of the truth table we will have the boolean
+variables or expressions written out, and we will write down all its
+possible states. With just one variable <code>p</code>, we will only have two
+states: when it's true, or when it's false.
+</p>
+
+
+<p>
+On the right-hand side (I put after the double lines) will be the
+result of the expression - in this case, "not-p" \(!p\). The not
+operation simply takes the value and flips it to the opposite:
+true \(\to\) false, and false \(\to\) true.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>p</code></th>
+<th scope="col" class="org-left"><code>!p</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgb638217">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org4a49eaa" class="outline-4">
+<h4 id="org4a49eaa">Truth table for AND:</h4>
+<div class="outline-text-4" id="text-org4a49eaa">
+<p>
+For a truth table that deals with two variables, <code>p</code> and <code>q</code>, the
+total amount of states will be 4:
+</p>
+
+<ol class="org-ol">
+<li><code>p</code> is true and <code>q</code> is true.</li>
+<li><code>p</code> is true and <code>q</code> is false.</li>
+<li><code>p</code> is false and <code>q</code> is true.</li>
+<li><code>p</code> is false and <code>q</code> is false.</li>
+</ol>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>p</code></th>
+<th scope="col" class="org-left"><code>q</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-left"><code>p &amp;&amp; q</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">F</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+This is just a generic truth table. We can replace
+the values with boolean expressions in C++ to check our logic.
+</p>
+</div>
+</div>
+<div id="outline-container-orgd5407f1" class="outline-4">
+<h4 id="orgd5407f1">Truth table for OR:</h4>
+<div class="outline-text-4" id="text-orgd5407f1">
+<p>
+This also deals with 2 variables, \(p\) and \(q\), so 4 total states.
+If <i>at least one</i> of the two variables are <b>true</b>, then the entire
+expression is <b>true</b>. An expression with an "or" is only <b>false</b> when
+<b>all sub-expressions are false</b>.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>p</code></th>
+<th scope="col" class="org-left"><code>q</code></th>
+<th scope="col" class="org-left"><code>p ‖ q</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="outline-container-org67e3e0c" class="outline-4">
+<h4 id="org67e3e0c">Example - AND:</h4>
+<div class="outline-text-4" id="text-org67e3e0c">
+<p>
+We will only quit the program if the game is saved and the user
+wants to quit:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>game_saved</code></th>
+<th scope="col" class="org-left"><code>want_to_quit</code></th>
+<th scope="col" class="org-left"><code>game_saved &amp;&amp; want_to_quit</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The states are:
+</p>
+
+<ol class="org-ol">
+<li><b>T:</b> <b><code>gameSaved</code> is true and <code>wantToQuit</code> is true:</b> Quit the game.</li>
+<li><b>F:</b> <b><code>gameSaved</code> is true and <code>wantToQuit</code> is false:</b> The user doesn't
+want to quit; don't quit.</li>
+<li><b>F:</b> <b><code>gameSaved</code> is false and <code>wantToQuit</code> is true:</b> The user wants to
+quit but we haven't saved yet; don't quit.</li>
+<li><b>F:</b> <b><code>gameSaved</code> is false and <code>wantToQuit</code> is false:</b> The user doesn't
+want to quit and the game hasn't been saved; don't quit.</li>
+</ol>
+</div>
+</div>
+<div id="outline-container-org6a485d1" class="outline-4">
+<h4 id="org6a485d1">Example - OR:</h4>
+<div class="outline-text-4" id="text-org6a485d1">
+<p>
+If the store has cakes OR ice cream, then suggest it to the user
+that wants dessert.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>hasCake</code></th>
+<th scope="col" class="org-left"><code>hasIcecream</code></th>
+<th scope="col" class="org-left"><code>hasCake</code> ‖ <code>hasIceCream</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The states are:
+</p>
+
+<ol class="org-ol">
+<li><b>T:</b> <b><code>hasCake</code> is true and <code>hasIcecream</code></b> is true: The store has desserts;
+suggest it to the user.</li>
+<li><b>T:</b> <b><code>hasCake</code> is true and <code>hasIcecream</code></b> is false: The store has cake but
+no ice cream; suggest it to the user.</li>
+<li><b>T:</b> <b><code>hasCake</code> is false and <code>hasIcecream</code></b> is true: The store has no cake
+but it has ice cream; suggest it to the user.</li>
+<li><b>F:</b> <b><code>hasCake</code> is false and <code>hasIcecream</code></b> is false: The store doesn't
+have cake and it doesn't have ice cream; don't suggest it to the user.</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="outline-container-org9f1c3c0" class="outline-3">
+<h3 id="org9f1c3c0">DeMorgan's Laws</h3>
+<div class="outline-text-3" id="text-org9f1c3c0">
+<p>
+Finally, we need to cover DeMorgan's Laws, which tell us what the <i>opposite</i>
+of an expression means.
+</p>
+
+<p>
+For example, if we ask the program <b>"is a \(>\) 20?"</b> and the result is <b>false</b>,
+then what does this imply? If \(a > 20\) is false, then \(a \leq 20\) is true&#x2026;
+notice that the opposite of "greater than" is "less than OR equal to"!
+</p>
+</div>
+<div id="outline-container-org1ca6917" class="outline-4">
+<h4 id="org1ca6917">Opposite of <code>a &amp;&amp; b</code></h4>
+<div class="outline-text-4" id="text-org1ca6917">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>a</code></th>
+<th scope="col" class="org-left"><code>b</code></th>
+<th scope="col" class="org-left"><code>a &amp;&amp; b</code></th>
+<th scope="col" class="org-left"><code>!( a &amp;&amp; b )</code></th>
+<th scope="col" class="org-left"><code>!a ‖ !b</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+If we're asking "is <code>a</code> true and is <code>b</code> true?" together, and the result is
+<b>false</b>, that means either:
+</p>
+
+<ol class="org-ol">
+<li><code>a</code> is false and <code>b</code> is true, or</li>
+<li><code>a</code> is true and <code>b</code> is false, or</li>
+<li><code>a</code> is false and <code>b</code> is false.</li>
+</ol>
+
+
+<div id="orgf0a6d28" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+These are the states where the result of <code>a &amp;&amp; b</code> is false in the
+truth table.
+</p>
+
+
+<div id="org1b8031a" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+In other words,
+</p>
+
+<div class="org-center">
+<p>
+<code>!( a &amp;&amp; b )</code> \(\equiv\) <code>!a ‖ !b</code>
+</p>
+</div>
+
+<p>
+If \(a\) is false, or \(b\) is false, or both are false, then the
+result of <code>a &amp;&amp; b</code> is false.
+</p>
+</div>
+</div>
+<div id="outline-container-orgada1718" class="outline-4">
+<h4 id="orgada1718">Opposite of <code>a ‖ b</code>:</h4>
+<div class="outline-text-4" id="text-orgada1718">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>a</code></th>
+<th scope="col" class="org-left"><code>b</code></th>
+<th scope="col" class="org-left"><code>a ‖ b</code></th>
+<th scope="col" class="org-left"><code>!( a ‖ b )</code></th>
+<th scope="col" class="org-left"><code>!a &amp;&amp; !b</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+</tr>
+
+<tr>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">F</td>
+<td class="org-left">T</td>
+<td class="org-left">T</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+If we're asking "is \(a\) true or \(b\) true?", if the result of that
+is <b>false</b> that means only one thing:
+</p>
+
+<ol class="org-ol">
+<li>Both <code>a</code> and <code>b</code> were false.</li>
+</ol>
+
+<p>
+This is the only state where the result of <code>a || b</code> is false.
+</p>
+
+
+<div id="org0c530b7" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+In other words,
+</p>
+
+<div class="org-center">
+<p>
+<code>!( a ‖ b )</code> \(\equiv\) <code>!a &amp;&amp; !b</code>
+</p>
+</div>
+
+<p>
+<code>a ‖ b</code> is false only if <code>a</code> is false AND <code>b</code> is false.
+</p>
+
+
+<div id="org8b3bf5e" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org334311f" class="outline-3">
+<h3 id="org334311f">Summary</h3>
+<div class="outline-text-3" id="text-org334311f">
+<p>
+In order to be able to write <b>if statements</b> or <b>while loops</b>, you
+need to understand how these boolean expressions work. If you're not
+familiar with these concepts, they can lead to you writing
+<b>logic errors</b> in your programs, leading to behavior that you
+didn't want.
+</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,1375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-15 Tue 16:30 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" href="../../css/style.css">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org0873141">Intro: Classes</a>
+<ul>
+<li><a href="#org3075196">Structs vs. Classes</a>
+<ul>
+<li><a href="#orgf68fd9b">Declaring a struct</a></li>
+<li><a href="#org3d8c7fb">Declaring object variables</a></li>
+</ul>
+</li>
+<li><a href="#org50e46a0">Classes</a>
+<ul>
+<li><a href="#org0782707">Accessibility</a></li>
+<li><a href="#orgf782e5b">Header and Source files</a></li>
+<li><a href="#org6c45650">Additional context with classes</a></li>
+<li><a href="#org3d20aec">Getters and Setters</a></li>
+<li><a href="#org649cb81">Constructors and Destructors</a></li>
+</ul>
+</li>
+<li><a href="#orgff15876">Additional class concepts</a>
+<ul>
+<li><a href="#org6e3712a">Const member methods</a></li>
+<li><a href="#org96329cc">this</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orgb02e87b">Review questions</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org0873141" class="outline-2">
+<h2 id="org0873141">Intro: Classes</h2>
+<div class="outline-text-2" id="text-org0873141">
+</div>
+<div id="outline-container-org3075196" class="outline-3">
+<h3 id="org3075196">Structs vs. Classes</h3>
+<div class="outline-text-3" id="text-org3075196">
+<p>
+Structs in C++ have all the same functionality of a Class, but are
+generally used design-wise to group a few variables together, maybe
+some functions, into a simple structure. A class, on the other hand,
+is usually used for much bigger and more complex objects.
+</p>
+
+<p>
+In C++, the only difference between Structs and Classes are default
+accessibility - if you don't specify the accessibility of your
+variables/functions within a struct, they are <code>public</code> by default.
+This means that anything in the program can access those
+variables/functions. For Classes, everything is <code>private</code> by
+default - only that Class itself can use the variables/functions.
+</p>
+</div>
+<div id="outline-container-orgf68fd9b" class="outline-4">
+<h4 id="orgf68fd9b">Declaring a struct</h4>
+<div class="outline-text-4" id="text-orgf68fd9b">
+<p>
+Struct declarations go in <b>header (.h)</b> files. Usually the file name
+should reflect the name of the struct itself, and the file guard
+labels should also match.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _STRUCTNAME
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_STRUCTNAME</span>
+
+<span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">STRUCTNAME</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">var</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Func</span><span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+<p>
+Design-wise, structs should only contain a <i>small amount of data</i>.
+While structs <i>can</i> contain functions, it is generally better to
+create a class if you find yourself needing functions.
+</p>
+
+<p>
+An example of a small struct would be grouping <code>x</code> and <code>y</code>
+coordinates together in a Coordinate Pair&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">CoordinatePair</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">x</span>, <span style="color: #FF0779; font-weight: bold;">y</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+Sometimes we need to group some basic variables together. Structs
+are great for this.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Rectangle</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">left</span>, <span style="color: #FF0779; font-weight: bold;">right</span>, <span style="color: #FF0779; font-weight: bold;">top</span>, <span style="color: #FF0779; font-weight: bold;">bottom</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org3d8c7fb" class="outline-4">
+<h4 id="org3d8c7fb">Declaring object variables</h4>
+<div class="outline-text-4" id="text-org3d8c7fb">
+<p>
+Once a struct has been declared in a program, you can then create a
+variable with that data type. To access the internal variables of the
+struct, you use the variable's name followed by the dot operator <code>.</code>
+and then the name of the member variable.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declare two variables</span>
+<span style="color: #ba2f59; font-weight: bold;">CoordinatePair</span> <span style="color: #FF0779; font-weight: bold;">point1</span>, <span style="color: #FF0779; font-weight: bold;">point2</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter the x y coordinates for the first point: "</span>;
+cin &gt;&gt; point1.x &gt;&gt; point1.y;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter the x y coordinates for the second point: "</span>;
+cin &gt;&gt; point2.x &gt;&gt; point2.y;
+
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">slope</span> = <span style="color: #8c8c8c;">(</span> point2.y - point1.y <span style="color: #8c8c8c;">)</span> / <span style="color: #8c8c8c;">(</span> point2.x - point1.x <span style="color: #8c8c8c;">)</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"The slope is: "</span> &lt;&lt; slope &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+We will have more examples during the section on Classes, since
+that's mostly what we will be using. Again, structs are useful for
+combining a small amount of member variables together under one name,
+usually used for structures for math (coordinates, rectangles, etc.)
+but more sophisticated objects ought to be created with a <b>class</b>.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org50e46a0" class="outline-3">
+<h3 id="org50e46a0">Classes</h3>
+<div class="outline-text-3" id="text-org50e46a0">
+<p>
+Traditionally, a <b>struct</b> is used to create small objects that join
+a few variables together. Classes are much more heavily used in C++
+and is the back-bone of Object Oriented Programming. There is a lot
+we can do with classes, but for now we are just going to look at the
+basics.
+</p>
+
+<p>
+A class declaration looks just like a struct declaration except that
+we use the keyword <code>class</code>. Take note that with a struct and class
+declaration, we must end the closing curly brace with a semi-colon.
+</p>
+
+<p>
+<b>Example:</b> Declaring a Player class
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Player</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetPosition</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newY</span> <span style="color: #93a8c6;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Move</span><span style="color: #93a8c6;">()</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">x</span>, <span style="color: #FF0779; font-weight: bold;">y</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+</div>
+<div id="outline-container-org0782707" class="outline-4">
+<h4 id="org0782707">Accessibility</h4>
+<div class="outline-text-4" id="text-org0782707">
+<p>
+We can define our member variables and functions with three different
+levels of accessibility, dictating where these members can be
+accessed throughout the program:
+</p>
+
+<dl class="org-dl">
+<dt>public:</dt><dd>Any part of the program can access these members. This
+is usually used for the member functions of a class.</dd>
+
+<dt>private:</dt><dd>These members can <span class="underline">only</span> be accessed by the class
+itself, from within its functions.</dd>
+
+<dt>protected:</dt><dd>Similar to private except that classes that <i>inherit</i>
+from the   class we're defining will also have access to protected
+ members. More on this when we cover <b>inheritance</b>.</dd>
+</dl>
+</div>
+</div>
+<div id="outline-container-orgf782e5b" class="outline-4">
+<h4 id="orgf782e5b">Header and Source files</h4>
+<div class="outline-text-4" id="text-orgf782e5b">
+<p>
+When we are creating a class, we generally will put the class
+<b>declaration</b> within its own header file. Header files end with .h
+or .hpp - I tend to use .hpp since we're using C++ and I like to
+explicitly state this is a "C++ header"; the .h extension was also
+used in C. However, the C++ Core Guidelines document says to:
+</p>
+
+<blockquote>
+<p>
+
+</p>
+
+<p>
+NL.27: Use a .cpp suffix for code files and .h for interface files
+</p>
+
+<p>
+Reason
+</p>
+
+<p>
+It's a longstanding convention. But consistency is more important, so if your
+project uses something else, follow that.
+</p>
+
+<p>
+(From <a href="https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#reason-451">https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#reason-451</a>)
+</p>
+</blockquote>
+
+
+<div id="orgc700a1c" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+<b>Example:</b> Rectangle.h - Class declaration
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _RECTANGLE_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_RECTANGLE_H</span>
+
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Rectangle</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetPosition</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newY</span> <span style="color: #93a8c6;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetDimensions</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newWidth</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newHeight</span> <span style="color: #93a8c6;">)</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">x</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">y</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">width</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">height</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+<p>
+<b>Example:</b> Rectangle.cpp - Class' function definitions
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #ff6347;">"Rectangle.h"</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">SetPosition</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newY</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  x = newX;
+  y = newY;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">SetDimensions</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newWidth</span>,
+                            <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newHeight</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  width = newWidth;
+  height = newHeight;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+In our source file (.cpp), we need to make sure to include the
+header that goes with our class so it knows about the class
+declaration. Then, we can <b>define</b> the member functions here.
+</p>
+
+<p>
+Note that when we're defining the functions outside of the class
+declaration, we <span class="underline">must</span> prefix the function name with the class name,
+followed by the <b>scope resolution operator <code>::</code></b>&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">SetPosition</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newY</span> <span style="color: #8c8c8c;">)</span>
+</pre>
+</div>
+
+<p>
+This is the standard way C++ files are organized - for each class
+we create, we create a <b>header</b> and a <b>source</b> file for it.
+</p>
+
+<div class="LATEX" id="org323de02">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org6c45650" class="outline-4">
+<h4 id="org6c45650">Additional context with classes</h4>
+<div class="outline-text-4" id="text-org6c45650">
+<ul class="org-ul">
+<li><b>What is <code>#ifndef</code>?</b>
+<ul class="org-ul">
+<li>In C++, when we <code>#include "Rectangle.h"</code> in a different source
+file, the     compiler essentially <i>copy-pastes</i> the code from
+the included file into the     include file. Because of this,
+if multiple files are     <code>#include "Rectangle.h"</code>-ing (or any
+ other header), the same code in     that header gets
+ <i>copied multiple times,</i> making the compiler think you've
+ declared the same class over and over.</li>
+<li><code>#ifndef</code>, <code>#define</code>, and <code>#endif</code> are preprocessor commands used
+by the     compiler. We are essentially saying
+"if-not-defined <code>_RECTANGLE_H</code>, define
+<code>_RECTANGLE_H</code>, &#x2026; &#x2026; end-if.", preventing the compiler from
+ copying the same file twice.</li>
+</ul></li>
+
+<li><b>Defining member functions <i>inside</i> the class declaration</b>
+<ul class="org-ul">
+<li>It <i>is</i> completely possible to define our member functions
+<i>inside</i> the class declaration, getting rid of the need for
+the .cpp file. <b>However</b>, this does end up being treated
+differently by the compiler - writing our class this way makes
+the functions <b>inline</b>&#x2026; Basically, instead of having a
+separate function that the compiler will mark as "call this",
+it will copy the contents of the inlined function
+<i>to the function call</i>, basically replacing the call with the
+contents of the function. I haven't written much about how the
+compiler works since that's a more specialized topic and we
+don't need to worry about it at this stage of learning C++. This
+ is just here for your own info.</li>
+</ul></li>
+
+<li><b>Should you define functions in the .h or the .cpp?</b>
+<ul class="org-ul">
+<li>It is standard to put <b>class declarations and function</b>
+<b>declarations</b> in .h files, and the <b>function/method definitions</b>
+in the .cpp files. You should follow this best practice.</li>
+</ul></li>
+
+<li><b>What is a Function vs. Method?</b>
+<ul class="org-ul">
+<li>A <b>method</b> is a word that means "member function". In Java and
+C#, the term method is used instead of function, since you
+physically cannot have functions defined <i>outside</i> of a class in
+ those languages.</li>
+
+<li>I tend to stick with the term "member function", but if I write
+"method", it means that, whereas a "function" would be a
+standalone function elseware in the program.</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org3d20aec" class="outline-4">
+<h4 id="org3d20aec">Getters and Setters</h4>
+<div class="outline-text-4" id="text-org3d20aec">
+<p>
+In Object Oriented Programming, we generally want to hide the
+inner-workings of a class from the outside world (other functions and
+other classes). If everything were exposed, then other parts of the
+program could make changes to our class and it could be difficult to
+track down all those modifying locations (this, in particular, is a
+nightmare at a job with a large codebase).
+</p>
+
+<p>
+We generally write all our member variables as <b>private</b> - accessible
+<i>only</i> to the class' member functions themselves - and use <b>public</b>
+member functions to interface with those variables as needed.
+</p>
+
+<p>
+For example, in our Rectangle class, we might have a function to set
+up the entire Rectangle all at once&#x2026;
+</p>
+
+<p>
+<b>Example:</b> Rectangle.cpp - Defining Rectangle's Setup function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">Setup</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newY</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newWidth</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newHeight</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  x = newX;
+  y = newY;
+  width = newWidth;
+  height = newHeight;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+&#x2026; or just a couple things at a time &#x2026;
+</p>
+
+<p>
+<b>Example:</b> Rectangle.cpp - Defining Rectangle's SetPosition function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">SetPosition</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newY</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  x = newX;
+  y = newY;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<dl class="org-dl">
+<dt>Setters:</dt><dd>Or, we might want to just set one member variable's
+value. In this case, we write a member function called a <b>setter</b>
+(aka <b>mutator</b>) that is responsible for setting a member variable's
+ value:</dd>
+</dl>
+
+<p>
+<b>Example:</b> Rectangle.cpp - Defining Rectangle's SetX function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">SetX</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  x = newX;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+The good thing about having setters instead of directly updating
+the <code>x</code> variable is that we can add error checks in our setter. Say,
+perhaps, that we don't want <code>x</code> to be negative, so we validate the
+input before changing it&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">SetX</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newX</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> newX &gt;= <span style="color: #6a5acd;">0</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    x = newX;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+If somewhere else in the program tries to set a negative value for
+the <code>x</code> variable, it will just ignore that command. (We could also
+throw an exception or display an error message or set a default
+value - it's up to your design.)
+</p>
+
+<dl class="org-dl">
+<dt>Getters:</dt><dd>Likewise, sometimes we want to access those member
+variables to see what values they store. In this case, we write
+ <b>Getter</b> member functions that are responsible for returning a
+ copy of the data (or, in some cases, a reference to it - but
+ that's a design decision).</dd>
+</dl>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6a5acd;">Rectangle</span>::<span style="color: #ff00ff; font-weight: bold;">GetX</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> x;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Getters are also handy for <b>formatting output</b> prior to returning it,
+or doing some other operation before returning something. Let's say
+we have a member function for a <code>Student</code> class, and a <code>GetName</code>
+function is going to combine their names and return it together:
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6a5acd;">Student</span>::<span style="color: #ff00ff; font-weight: bold;">GetFullName</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> lastName + <span style="color: #ff6347;">", "</span> + firstName;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+To summarize&#x2026;
+</p>
+
+<ul class="org-ul">
+<li><b>Setters:</b> Sets the value of a member variable. Generally, return
+ type is <code>void</code> and there is one parameter for the new value.
+<code>void SetThing( int newValue );</code></li>
+
+<li><b>Getters:</b> Returns the value of a member variable. Generally,
+return type matches that variable, and there are no parameters.
+ <code>int GetThing();</code></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org649cb81" class="outline-4">
+<h4 id="org649cb81">Constructors and Destructors</h4>
+<div class="outline-text-4" id="text-org649cb81">
+<p>
+Constructors and Destructors are special types of member functions
+in a class.
+</p>
+
+<ul class="org-ul">
+<li><b>Constructor:</b>
+<ul class="org-ul">
+<li>Runs automatically as soon as a new object is declared.</li>
+<li>Can declare more than one constructor.</li>
+<li>No return type</li>
+<li>Constructor name <b>must</b> match name of the class.</li>
+</ul></li>
+</ul>
+
+
+<ul class="org-ul">
+<li><b>Destructor:</b>
+<ul class="org-ul">
+<li>Runs automatically as soon as a new object is destroyed.</li>
+<li>Can only have one destructor.</li>
+<li>No return type</li>
+<li>Destructor name \underline=must= match name of the class,
+prefixed with a tilde <code>\~</code>.</li>
+</ul></li>
+</ul>
+
+
+<div id="org47ee1ee" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+<b>Example: Text file wrapper</b>
+</p>
+
+<p>
+Let's say we're writing a class that works with a text file.
+</p>
+
+<p>
+When the object is <b>created</b>, the constructor will open the file and
+get it ready to write to. With various member functions we can write
+to that text file as the program is running. Then, when the program
+ends and the object is <b>destroyed</b>, it will automatically close the
+text file for us.
+</p>
+
+
+
+<div id="org84febae" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Class declaration:</b>
+</p>
+
+<p>
+<b>Example:</b> Logger.h - Logger class declaration
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Logger</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">constructors</span>
+    <span style="color: #ff00ff; font-weight: bold;">Logger</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">filename</span> <span style="color: #93a8c6;">)</span>;
+    <span style="color: #ff00ff; font-weight: bold;">Logger</span><span style="color: #93a8c6;">()</span>;
+
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">destructor</span>
+    ~<span style="color: #ff00ff; font-weight: bold;">Logger</span><span style="color: #93a8c6;">()</span>;
+
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">other method</span>
+    <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Write</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">text</span> <span style="color: #93a8c6;">)</span>;
+
+    <span style="color: #3a81c3; font-weight: bold;">private</span>:
+    <span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">m_output</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+
+<div id="org5c0988a" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+We have <b>two constructors:</b> one where we pass in a filename for a
+file to open, and one where we don't. In the second case, we can use
+a default file name.
+</p>
+
+<p>
+<b>Context:</b> Why "<code>m_</code>" with the variable?
+</p>
+
+<p>
+In some places, it is standard to prefix private member variables
+with an underscore  (<code>_output</code>) or (<code>m_output</code>). I tend to use the
+latter when writing private member variables of a class. The "m"
+stands for "member".
+</p>
+
+
+<div id="orgcc60129" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+The constructor definitions could look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">Logger</span>::<span style="color: #ff00ff; font-weight: bold;">Logger</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">filename</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    m_output.open<span style="color: #93a8c6;">(</span> filename <span style="color: #93a8c6;">)</span>;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #6a5acd;">Logger</span>::<span style="color: #ff00ff; font-weight: bold;">Logger</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    m_output.open<span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"log.txt"</span> <span style="color: #93a8c6;">)</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div id="orgbac6e71" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+The <code>Write</code> function could be used to write information to that
+text file, and could be implemented like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Logger</span>::<span style="color: #ff00ff; font-weight: bold;">Write</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">text</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    m_output &lt;&lt; text &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div id="orgf342913" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+And then the destructor would be used to close up the file at the
+end:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">Logger</span>::~<span style="color: #ff00ff; font-weight: bold;">Logger</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    m_output.close<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div id="orge50ee14" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+Now, we don't have to manually deal with file operations since this
+class <b>wraps</b> that functionality and deals with it for us.
+</p>
+
+<p>
+To use the program, we just declare the object variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #ff6347;">"Logger.h"</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">This one calls the default constructor</span>
+    <span style="color: #ba2f59; font-weight: bold;">Logger</span> <span style="color: #FF0779; font-weight: bold;">logDefault</span>;
+
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">This one calls the parameterized constructor</span>
+    <span style="color: #ba2f59; font-weight: bold;">Logger</span> <span style="color: #FF0779; font-weight: bold;">log</span><span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"logfile.txt"</span> <span style="color: #93a8c6;">)</span>;
+
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Writing to the text file</span>
+    log.Write<span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"Hello!"</span> <span style="color: #93a8c6;">)</span>;
+    log.Write<span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"How are you?"</span> <span style="color: #93a8c6;">)</span>;
+
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Program ends here. The destructor</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">is called automatically when the log variable</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">goes out of scope and is destroyed.</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+It can often be handy to overload our constructors so that we can
+initialize our objects in several different ways.
+</p>
+</div>
+<ul class="org-ul">
+<li><a id="orga09526a"></a>Types of constructors<br />
+<div class="outline-text-5" id="text-orga09526a">
+<p>
+<b>Default Constructors</b>
+</p>
+
+<p>
+A default constructor is a constructor with no parameters in it. This
+will be called when a variable of this class type is declared with no
+constructor explicitly called.
+</p>
+
+<p>
+Usually, a default constructor would be used to initialize variables
+to default values, and if your class contains pointers, this
+constructor should initialize those pointers to point to <code>nullptr</code>.
+</p>
+
+<p>
+<b>Example:</b> Declaring a class with a default constructor
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+<span style="color: #ff00ff; font-weight: bold;">MyClass</span><span style="color: #93a8c6;">()</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Default constructor</span>
+<span style="color: #93a8c6;">{</span>
+  m_value = <span style="color: #6a5acd;">0</span>;
+<span style="color: #93a8c6;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">m_value</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+When we create a new object of this type like this, the default
+constructor will be called:
+</p>
+
+<p>
+<b>Example:</b> Instantiating a MyClass object variable, which will
+automatically call the default constructor
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">MyClass</span> <span style="color: #FF0779; font-weight: bold;">classVar</span>;
+</pre>
+</div>
+
+
+<div id="org3ea57ea" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+
+<p>
+<b>Parameterized Constructors</b>
+</p>
+
+<p>
+Parameterized Constructors take in one or more parameters to help
+initialize the member variables of the object. We can have 0, one,
+or multiple parameterized constructors for our class.
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ff00ff; font-weight: bold;">MyClass</span><span style="color: #93a8c6;">()</span> <span style="color: #93a8c6;">{</span>             <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Default</span>
+    m_value = <span style="color: #6a5acd;">0</span>;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #ff00ff; font-weight: bold;">MyClass</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">value</span> <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span>  <span style="color: #b25de4; font-style: italic;">//  </span><span style="color: #b25de4; font-style: italic;">Parameterized</span>
+    m_value = value;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">etc</span>
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+When we instantiate our object, we can pass in argument(s) in order
+to call the parameterized version of the constructor:
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">MyClass</span> <span style="color: #FF0779; font-weight: bold;">classVar</span><span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">100</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+If you declare a parameterized constructor but <i>not</i> a default
+constructor, then the C++ compiler will assume that you don't want
+an object to be declared with the default constructor. This means,
+you would only be able to declare the variable <i>with</i> an explicit
+call to the constructor and with arguments.
+</p>
+
+<p>
+If this isn't the desired design, make sure to include a default
+constructor, even if you just leave it blank.
+</p>
+
+
+<div id="org7d56939" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Copy Constructors</b>
+</p>
+
+<p>
+A copy constructor takes in another object of the same type as its
+parameter and uses this to <i>copy over</i> members from the parameter
+to the new object.
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ff00ff; font-weight: bold;">MyClass</span><span style="color: #93a8c6;">()</span>         <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Default</span>
+  <span style="color: #93a8c6;">{</span>
+    m_value = <span style="color: #6a5acd;">0</span>;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #ff00ff; font-weight: bold;">MyClass</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">value</span> <span style="color: #93a8c6;">)</span>  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Parameterized</span>
+  <span style="color: #93a8c6;">{</span>
+    m_value = value;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #ff00ff; font-weight: bold;">MyClass</span><span style="color: #93a8c6;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>&amp; <span style="color: #FF0779; font-weight: bold;">other</span> <span style="color: #93a8c6;">)</span>   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Copy</span>
+  <span style="color: #93a8c6;">{</span>
+    m_value = other.m_value;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">m_value</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+
+<div id="orgfde1e2f" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+In this case, we might already have an object of this type available,
+and when we are creating a new object, we want to make a <i>copy</i> of
+the old object:
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">MyClass</span> <span style="color: #FF0779; font-weight: bold;">classVar</span><span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">100</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">MyClass</span> <span style="color: #ff00ff; font-weight: bold;">anotherOne</span><span style="color: #8c8c8c;">(</span> classVar <span style="color: #8c8c8c;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Copy</span>
+</pre>
+</div>
+
+<ul class="org-ul">
+<li><b>Design:</b>
+When a class has multiple member variables, it is up to us to
+ decide which   variables get copied over during this operation.
+  There could be some design   cases where all information is
+  copied over except certain fields (maybe a   unique customerID
+   or a name).</li>
+
+<li><b>Default copy constructor:</b>
+If you don't explicitly declare a copy constructor, the C++
+compiler will   provide one for the class behind-the-scenes.
+This implicit copy constructor will only do shallow copies.</li>
+</ul>
+
+
+<div id="org58a229a" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Ways to copy:</b>
+</p>
+
+<ul class="org-ul">
+<li>A <b>Shallow Copy</b> is where <b>values</b> of   variables are copied over.
+This is generally fine for any sort of non-pointer-based variables.
+If the class   contains a pointer that is pointing to some address,
+the shallow-copy of the pointer will point to the same address.</li>
+
+<li>A <b>Deep Copy</b> is where values are copied over like with a shallow
+copy, but also will allocate new memory for a dynamic array (if the
+class has one)  in order to copy over values of the element of
+the array to the new class copy.</li>
+</ul>
+
+
+<div id="orgadf1529" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example of a shallow copy:</b>
+</p>
+
+
+<div id="orgb70e141" class="figure">
+<p><img src="images/reading_u11_Classes_ShallowCopy.png" alt="reading_u11_Classes_ShallowCopy.png" />
+</p>
+</div>
+
+<p>
+With the implicit copy constructor, any pointers in the copied
+version will be pointing to the same address as in the original. If
+the class contains a dynamic array, both the copy and the original
+will end up pointing to the same address of the array in memory.
+</p>
+
+
+<div id="org58c570c" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example of a deep copy:</b>
+</p>
+
+
+<div id="org313724d" class="figure">
+<p><img src="images/reading_u11_Classes_DeepCopy.png" alt="reading_u11_Classes_DeepCopy.png" />
+</p>
+</div>
+
+
+<p>
+A new block of memory has been allocated for the <code>int * numArr</code>. The
+values from InstanceA's <code>numArr</code> would be copied to InstanceB's
+<code>numArr</code> via a for loop during construction.
+</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgff15876" class="outline-3">
+<h3 id="orgff15876">Additional class concepts</h3>
+<div class="outline-text-3" id="text-orgff15876">
+</div>
+<div id="outline-container-org6e3712a" class="outline-4">
+<h4 id="org6e3712a">Const member methods</h4>
+<div class="outline-text-4" id="text-org6e3712a">
+<p>
+When we declare a class' member function as <b>const</b>, we are saying
+that this function <i>should not ever</i> change any values of any member
+variables of this class. This can be handy for methods like a
+<b>Display()</b> where we just want to output member variables but should
+never change them.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Coordinates</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">GetX</span><span style="color: #93a8c6;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Can't change m_x or m_y</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">GetY</span><span style="color: #93a8c6;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Can't change m_x or m_y</span>
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetX</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">val</span> <span style="color: #93a8c6;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetY</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">val</span> <span style="color: #93a8c6;">)</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #93a8c6;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Can't change m_x or m_y</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">m_x</span>, <span style="color: #FF0779; font-weight: bold;">m_y</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+The function definition will also need to have this <b>const</b> marked
+at the end of the function header as well.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6a5acd;">Coordinates</span>::<span style="color: #ff00ff; font-weight: bold;">GetX</span><span style="color: #8c8c8c;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> m_x;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Coordinates</span>::<span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #8c8c8c;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"("</span> &lt;&lt; m_x &lt;&lt; <span style="color: #ff6347;">", "</span> &lt;&lt; m_y &lt;&lt; <span style="color: #ff6347;">")"</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org96329cc" class="outline-4">
+<h4 id="org96329cc">this</h4>
+<div class="outline-text-4" id="text-org96329cc">
+<p>
+Within our class methods, we can explicitly refer to the object we
+are currently working with as <code>this</code>. <code>this</code> is a pointer, so it is
+pointing to a memory address. Any member of the class can also be
+accessed via the <code>this</code> pointer:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetVar</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">var</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+      <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Set member var to parameter var</span>
+      <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;var = var;
+  <span style="color: #93a8c6;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">var</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+In this example, the SetVar function takes in a parameter <code>var</code>, but
+the class also has a member variable named <code>var</code>. In order to deal
+with the ambiguity, we use <code>this-&gt;var</code> to explicitly mark that we
+want "this" object's member variable version on the left-hand side
+of our assignment statement.
+</p>
+
+<p>
+Usually I get around this ambiguity by naming my parameters with
+something more unique, like&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">SetVar</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newVar</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Set member var to parameter var</span>
+    var = newVar;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgb02e87b" class="outline-2">
+<h2 id="orgb02e87b">Review questions</h2>
+<div class="outline-text-2" id="text-orgb02e87b">
+<ol class="org-ol">
+<li>True or false: A class can have member variables and functions (methods).</li>
+<li>Class declarations go in what kind of file?</li>
+<li>Class function (method) definitions go in what kind of file?</li>
+<li>A class' public members can be accessed by&#x2026;</li>
+<li>A class' protected members can be accessed by&#x2026;</li>
+<li>A class' private members can be accessed by&#x2026;</li>
+<li>When defining a function that is a member of a class, the function name
+needs to be prefixed with&#x2026;</li>
+<li>What does a <i>getter</i> (accessor) function do?</li>
+<li>What does a <i>setter</i> (mutator) function do?</li>
+<li>When does a constructor function run?</li>
+<li>When does a destructor function run?</li>
+<li>The constructor and destructor name must match what?</li>
+</ol>
+</div>
+</div>
+</div>
+</body>
+</html>

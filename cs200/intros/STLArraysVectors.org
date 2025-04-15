@@ -1,0 +1,150 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+
+*  Intro: C++ Standard Template Library: Arrays and vectors
+
+** std::array
+
+C++ provides various handy functionality in it's standard library (abbreviated,
+unfortunately, as "std"). This includes a smarter array, as well as another
+structure we'll look at in a moment.
+
+The documentation for the std::array (aka array object) is available
+here: [[https://www.cplusplus.com/reference/array/array/]]
+
+Just like our standard array, we still need to know its size at compile time,
+but it keeps track of its own size so we don't need to declare a named constant
+like const int =ARRAY_SIZE = 10;=
+
+If we put =#include <array>= at the top of our file, we can use an =array=
+object instead of a traditional array to store data. They are basically
+interchangable, ecxept the =array= object gives us access to the =.size()=
+function, making our job slightly easier. However, the =array= still can't
+be resized.
+
+- *Creating an STL array:*
+
+#+BEGIN_SRC cpp :class cpp
+array<string, 5> products;
+#+END_SRC
+
+- *Setting elements of the array:*
+
+#+BEGIN_SRC cpp :class cpp
+products[0] = "Pencil";
+products[1] = "Eraser";
+products[2] = "Pencil case";
+products[3] = "Pencil sharpener";
+products[4] = "Ruler";
+#+END_SRC
+
+- *Iterating over the array:*
+
+#+BEGIN_SRC cpp :class cpp
+for ( unsigned int i = 0; i < products.size(); i++ )
+{
+    cout << i << ". "; // Display index
+    cout << products[i] << endl; // Display element at that index
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** std::vector
+
+Documentation: https://cplusplus.com/reference/vector/vector/
+
+The C++ Standard Template Library contains a special structure called a
+*vector*. A vector is a *class* (something we'll learn about later) and it
+is implemented on top of a *dynamic array* (which we will learn about later
+with pointers). Basically, it's a resizable array and it has functionality to
+make managing data a bit more manageable.
+
+Generally, in Computer Science curriculum, we teach you how to build
+*data structures* (structures that store data) like vectors, lists, and other
+items because it's important to know how they work (thus why we're covering
+arrays), but for your own projects and in the real world, you would probably
+use a vector over an array.
+
+- *Declaring a vector:*
+
+  Vectors are a type of *templated* object, meaning it can store any data
+  type - you just have to specify what kind of type the vector stores. The
+  format of a vector declaration looks like this:
+
+#+BEGIN_SRC cpp :class cpp
+// Declaring vectors
+vector<string> students;
+vector<float>  prices;
+#+END_SRC
+
+- *Adding data:*
+
+  You can add data to a vector by using its =push_back= function, passing the
+  data to add as the argument:
+
+#+BEGIN_SRC cpp :class cpp
+vector<string> students;
+students.push_back( "Rai" );
+#+END_SRC
+
+- *Getting the size of the vector:*
+
+  The =size= function will return the amount of elements currently stored in
+  the vector.
+
+#+BEGIN_SRC cpp :class cpp
+cout << "There are " << students.size() << " students" << endl;
+#+END_SRC
+
+- *Clearing the vector:*
+
+  You can erase all the data in a vector with the =clear= function:
+
+#+BEGIN_SRC cpp :class cpp
+students.clear();
+#+END_SRC
+
+- *Accessing elements by index:*
+
+  Accessing an element at some index looks just like it does with an array:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Student: " << students[0] << endl;
+#+END_SRC
+
+- *Iterating over a vector:*
+
+  You can use a for loop to iterate over all the elements of a vector, similar
+  to an array:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Students:" << endl;
+
+for ( int i = 0; i < students.size(); i++ )
+{
+    cout << i << "\t" << students[i] << endl;
+}
+#+END_SRC
+
+  You can also use C++11 style *range-based for loop* if you don't need the
+  index. It allows you to iterate over all the elements of =students=, using an
+  alias of  =student= for each element.
+
+  #+BEGIN_SRC
+for ( auto & student : students )
+{
+    cout << student << endl;
+}
+#+END_SRC
+
+* Review questions
+
+1. How do you declare an STL =array= object?
+2. How do you declare an STL =vector= object?
+3. How do you add new items to a =vector= object?

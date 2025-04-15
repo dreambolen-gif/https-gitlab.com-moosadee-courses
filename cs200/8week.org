@@ -30,7 +30,7 @@
 - [[file:unit-searchsort.html][Unit 9: Searching and sorting]] ⚠️ TO UPDATE
 - [[file:unit-recursion.html][Unit 10: Recursion]] ⚠️ TO UPDATE
 - [[file:unit-classes.html][Unit 11: Classes]] ⚠️ TO UPDATE
-- [[file:unit-inheritance.html][Unit 12: Inheritance]]
+- [[file:unit-inheritance.html][Unit 12: Inheritance]] ⚠️ LECTURE VIDEO
 - [[file:unit-project.html][Unit 13: Semester project]] ⚠️ TO UPDATE
 
 ** Additional resources

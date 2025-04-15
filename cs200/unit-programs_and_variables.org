@@ -11,16 +11,28 @@
 * Programs and variables
 
 ** Step 1: Learning new material
-
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: main() - Structure of a C++ program
+  - [[file:intros/CPPBasics_1_main.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968408/][🔴 Canvas assignment]]
 - 🆕 Intro: Variables and data types
-- 🆕 Intro: cout - Console output
+  - [[file:intros/CPPBasics_2_Variables.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968401/][🔴 Canvas assignment]]
+- 🆕 Intro: cout - Character output
+  - [[file:intros/CPPBasics_3_cout.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968406/][🔴 Canvas assignment]]
+- 🆕 Intro: cin - Character input
+  - [[file:intros/CPPBasics_3_cin.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968405/][🔴 Canvas assignment]]
 - 🆕 Intro: Program arguments
-- 🎥 Lecture: ASDFASDF
+  - [[file:intros/ProgramArguments.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968392/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Variables and output
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968423][🔴 Canvas assignment]]
 
 ** Step 3: Status update
-- 🙆 Status update (Week 1/8)
+- [[https://canvas.jccc.edu/courses/77797/assignments/1968433][🙆 Status update (Week 1/8)]]
 

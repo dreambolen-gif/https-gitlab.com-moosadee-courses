@@ -1,0 +1,10 @@
+- [ ] Reformatting /intro/ reading material:
+  - [ ] Add Level 1 header as document name (Intro: Inheritance)
+  - [ ] Remove bold headings, just use defaults.
+  - [ ] Remove \newpage LaTeX things?
+  - [ ] Replace \vspace with the spacer image.
+  - [ ] Fix image file / Make smaller kb images.
+- [ ] Reformat /lab/ documentation:
+  - Remove duplicate "preamble".
+  - First level heading should be each practice/graded program.
+  - Update CSS includes, remove hard-coded CSS stuff.

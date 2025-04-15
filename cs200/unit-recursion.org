@@ -11,15 +11,19 @@
 * Recursion - Breaking a problem down into pieces
 
 ** Step 1: Learning new material
-
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: Recursion
-- 🎥 Lecture: ASDFASDF
+  - [[file:../share/intros/RecursionBasics.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968393/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Recursion
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968419][🔴 Canvas assignment]]
 
 ** Step 3: Status update
 - 🙆 Status update (Week 5/8)
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968437][🔴 Canvas assignment]]
 
 
 

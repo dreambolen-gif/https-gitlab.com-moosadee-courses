@@ -12,13 +12,20 @@
 
 ** Step 1: Learning new material
 
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: Object Oriented Programming
-- 🆕 Intro: Classes
+  - [[file:intros/OOPandUML.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968390/][🔴 Canvas assignment]]
+- 🆕 Intro: Class basics
+  - [[file:intros/Classes.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968378/][🔴 Canvas assignment]]
 - 🆕 Intro: More class features
-- 🎥 Lecture: ASDFASDF
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968389/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Classes
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968413][🔴 Canvas assignment]]
 
 
 

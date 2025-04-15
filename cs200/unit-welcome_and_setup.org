@@ -26,7 +26,11 @@
 ** Setting up tools
 
 - 🆕 Intro: Development tools
+  - 📘 Textbook reading
+  - 🔴 Canvas assignment
 - 🆕 Intro: Source Control and git
+  - 📘 Textbook reading
+  - 🔴 Canvas assignment
 
 *Source control (GitLab) account:*
 - 🛠️ All Setup - GitLab account

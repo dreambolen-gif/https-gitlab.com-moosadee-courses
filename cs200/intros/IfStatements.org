@@ -1,0 +1,296 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+
+* Intro: If statements
+
+** Branching - this way or that?
+
+#+ATTR_LATEX: :width 0.5\textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/c2_u01_branching.png]]
+
+Branching is one of the core forms of *controlling the flow of the*
+*program*. We ask a question, and based on the result we perhaps do
+/this code over here/ or maybe /that code over there/ - the program
+results change based on variables and data accessible to it. We will
+mostly be using *if / else if / else statements*, though *switch*
+statements have their own use as well. Make sure to get a good
+understanding of how each type of branching mechanism "flows".
+
+** Yes or no? - If/Else statements
+
+The computer only understands "yes/no" questions - questions that
+either result in *true* or *false*. Based on these outcomes, we can
+choose to execute one set of code or another.
+
+*Form of an if/else statement:*
+
+#+BEGIN_SRC form
+// Do things 1
+
+if ( CONDITION )
+{
+  // Do things 2-a
+}
+else
+{
+  // Do things 2-b
+}
+
+// Do things 3
+#+END_SRC
+
+The *else* block is executed when the *if* check fails. If the
+CONDITION is false, we can use *DeMorgan's Laws* to figure out what
+the program's state is during the *else*.
+
+*NOTE:* The else statement NEVER has a CONDITION.
+
+*** Example
+*Example C++ source:* Displaying "can't vote" if age is less than
+18, or "can vote" otherwise
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Enter your age: ";
+cin >> age;
+
+if ( age < 18 )
+{
+  result = "can't vote";
+}
+else
+{
+  result = "can vote";
+}
+
+cout << "Result: " << result << endl;
+#+END_SRC
+
+If the =age= is less than 18, it will set the =result= variable to
+"can't vote". If that boolean expression is *false*, that means
+=age= is $\geq$ 18, and then it will set the =result= to "can vote".
+Finally, either way, it will display "Result: " with the value of
+the =result= variable.
+
+** Standalone If statement
+For a basic *if statement*, we use the syntax:
+
+#+BEGIN_SRC form
+// Do things 1
+
+if ( CONDITION )
+{
+  // Do things 2-a
+}
+
+// Do things 3
+#+END_SRC
+
+The CONDITION will be some *boolean expression*. If the boolean
+expression result is *true*, then any code within this if statement's
+*code block* (what's between ={= and =}=) will get executed. If the
+result of the expression is *false*, then the entire if statement's
+code block is skipped and the program continues.
+
+*** Example
+*Example: C++ source:* Displaying "(OVERDRAWN!)" only if the bank
+balance is less than 0
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Bank balance: " << balance;
+
+if ( balance < 0 )
+{
+  cout << " (OVERDRAWN!)";
+}
+
+cout << " in account #" << accountNumber << endl;
+#+END_SRC
+
+*Program output:* Output with =balance = -50=
+
+#+BEGIN_SRC terminal
+  Bank balance: -50 (OVERDRAWN!) in account #1234
+#+END_SRC
+
+*Program output:* Output with =balance = 100=
+
+#+BEGIN_SRC terminal
+  Bank balance: 100 in account #1234
+#+END_SRC
+
+- The special message "OVERDRAWN!" only gets displayed when the
+  balance is less than 0.
+- The following =cout= that gives the account number is displayed
+   in all cases.
+
+** If/Else if/Else statements
+
+In some cases, there will be multiple scenarios we want to search for,
+each with their own logic. We can add as many *else if* statements as
+we want - there must be a starting *if* statement, and each *else if*
+statement will have a condition as well.
+
+We can also end with a final *else* statement as a catch-all: if none
+of the previous if / else if statements are true, then *else* gets
+executed instead. However, the else is not required.
+
+*Form of an if/else if/else statement*
+
+#+BEGIN_SRCform
+// Do things 1
+if ( CONDITION1 )
+{
+  // Do things 2-a
+}
+else if ( CONDITION2 )
+{
+  // Do things 2-b
+}
+else if ( CONDITION3 )
+{
+  // Do things 2-c
+}
+else
+{
+  // Do things 2-d
+}
+// Do things 3
+#+END_SRC
+
+*** Example
+*Example:* Displays a letter grade based on range, 90 and above is
+an 'A', and so on...
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Enter grade: ";
+cin >> grade;
+
+if      ( grade >= 90 )	{ letterGrade = 'A'; }
+else if ( grade >= 80 ) { letterGrade = 'B'; }
+else if ( grade >= 70 ) { letterGrade = 'C'; }
+else if ( grade >= 60 ) { letterGrade = 'D'; }
+else                    { letterGrade = 'F'; }
+
+cout << "Grade: " << letterGrade << endl;
+#+END_SRC
+
+1. I'm first checking if the grade is 90 or above. If it is, then
+   I know the letter grade is ='A'=.
+2. However, if it's false, it will go on and check the next *else if*
+   statement. At this point, I know that since */grade >= 90/ was FALSE*
+3. that means: */grade < 90/ is TRUE.*
+4. Since the next statement checks if */grade >= 80/*
+5. if this one is TRUE, I know that: */grade < 90/ AND /grade >= 80/*
+
+** Nesting if statements
+
+If statements, While loops, and For loops all have code blocks:
+They contain internal code, denoted by the opening and closing curly
+braces ={ }=. Within any block of code you can continue adding code.
+You can add if statements in if statements in if statements, or loops
+in loops in loops.
+
+Nesting an if statement within another if statement basically gives
+you a boolean expression with an AND.
+
+*** Example
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Example:*
+
+#+BEGIN_SRC cpp :class cpp
+if ( wantsToVote )
+{
+  if ( age >= 18 )
+  {
+    AllowToVote();
+  }
+}
+#+END_SRC
+
+*Equivalent logic:*
+
+#+BEGIN_SRC cpp :class cpp
+if ( wantsToVote && age >= 18 )
+{
+  AllowToVote();
+}
+#+END_SRC
+
+Whether you implement some logic with nested if statements, or with
+if / else if statements using AND operations is a matter of design
+preference- in some cases, one might be cleaner than the other,
+but not always.
+
+*If you have a statement like this:*
+
+#+BEGIN_SRC form
+if ( conditionA )
+{
+  if ( conditionB )
+  {
+    Operation1();
+  }
+  else
+  {
+    Operation2();
+  }
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*It could be equivalently described like this:*
+
+#+BEGIN_SRC form
+if ( conditionA && conditionB )
+{
+  Operation1();
+}
+else if ( conditionA && !conditionB )
+{
+  Operation2();
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** Logic operators with if statements
+
+We can also combine multiple conditions together using our
+logic operators:
+
+- AND: =&&=
+- OR: =||=
+- NOT: =!=
+
+*If we have an if statement with two conditions combined with an AND*,
+*then the if statement is only executed if all sub-conditions are true:*
+
+#+BEGIN_SRCform
+  if ( CONDITION1 && CONDITION2 )
+      DoThingOne(); /* All conditions were true */
+  else
+      DoThingTwo(); /* One or more conditions were false */
+#+END_SRC
+
+*If we have an if statement with two conditions combined with an OR,*
+*then the if statement is executed if at least one sub-condition is true:*
+
+#+BEGIN_SRCform
+  if ( CONDITION1 || CONDITION2 )
+      DoThingOne(); /* One or more conditions were true */
+  else
+      DoThingTwo();/* All conditions were false */
+#+END_SRC

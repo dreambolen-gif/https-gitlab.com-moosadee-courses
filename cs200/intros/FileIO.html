@@ -1,0 +1,1150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-15 Tue 16:57 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" href="../../css/style.css">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgf9ccc3f">Intro: File Input and Output</a>
+<ul>
+<li><a href="#org04c4835">Output streams</a>
+<ul>
+<li><a href="#org190dbfd">Writing output to files</a></li>
+<li><a href="#orgee90d5a">The path of the output file</a></li>
+<li><a href="#org40b1433">Outputting different file types</a></li>
+<li><a href="#org5792c7c">Reading documentation</a></li>
+</ul>
+</li>
+<li><a href="#org800917e">Input streams</a>
+<ul>
+<li><a href="#org85ab736">Reading input</a></li>
+<li><a href="#orgab4f2d4">What if the file isn't found?</a></li>
+<li><a href="#orgc223aa2">Reading an entire file</a></li>
+<li><a href="#org2b0835f">Parsing plaintext files</a></li>
+</ul>
+</li>
+<li><a href="#orga9b2a8c">Saving and loading data</a>
+<ul>
+<li><a href="#orgffff5aa">Parsing files</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org3d832cb">Review questions</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgf9ccc3f" class="outline-2">
+<h2 id="orgf9ccc3f">Intro: File Input and Output</h2>
+<div class="outline-text-2" id="text-orgf9ccc3f">
+
+<div id="orgb9c9513" class="figure">
+<p><img src="images/reading_u08_FileIO_image.png" alt="reading_u08_FileIO_image.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-org04c4835" class="outline-3">
+<h3 id="org04c4835">Output streams</h3>
+<div class="outline-text-3" id="text-org04c4835">
+<p>
+Saving data from our program and out to an external file is an
+important part of software. While we'll mostly be working with very
+simple data types like .txt, .csv, or maybe .html, tons of software
+everywhere extracts its data into all sorts of formats.
+</p>
+
+<p>
+Saving out data can also be useful because the program can load that
+data in later on, so that each time you run the program all the data
+and changes made are saved.
+</p>
+
+<p>
+In C++ we've been using <code>cout</code> to stream information to the console
+window in our programs. Using <code>cout</code> requires including the <code>iostream</code>
+library.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Hello, "</span> &lt;&lt; location &lt;&lt; <span style="color: #ff6347;">"!"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+Writing out to a text file works in a very similar way. We will need
+to include the <code>fstream</code> library in order to get access to the
+<code>ofstream</code> (output-file-stream) object. Streaming out to a file works
+in the same way as with <code>cout</code>, except that we need to declare a
+<code>ofstream</code> variable and use it t open a text file.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>             <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Console streams</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">fstream</span><span style="color: #8c8c8c;">&gt;</span>              <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">File streams</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Console output</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Hello, world!"</span> &lt;&lt; endl;
+
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">File output</span>
+  <span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">outputFile</span><span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"file.txt"</span> <span style="color: #93a8c6;">)</span>;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"Hello, world!"</span> &lt;&lt; endl;
+  outputFile.close<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+You can use the output stream operator <code>&lt;&lt;</code> to continue chaining
+together different items - <code>endl</code>, string literals in double quotes,
+variable values, etc. just like with your <code>cout</code> statements.
+</p>
+
+<p>
+Once the file is closed, you will see the file on your computer,
+usually the same directory as your <b>.cpp</b> files.
+</p>
+</div>
+<div id="outline-container-org190dbfd" class="outline-4">
+<h4 id="org190dbfd">Writing output to files</h4>
+<div class="outline-text-4" id="text-org190dbfd">
+<p>
+To write information to the screen first we need to include the file stream library:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">fstream</span><span style="color: #8c8c8c;">&gt;</span>
+</pre>
+</div>
+
+<p>
+Then, we declare a variable of type ofstream (output-file-stream). ofstream is the data type, and you can give it whatever variable name:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">outputFile</span>;
+</pre>
+</div>
+
+<p>
+Sometimes, your program might read multiple files at once, so then you'd declare more than 1 ofstream variable. But for here, we're just working with the one.
+</p>
+
+<p>
+We can then open a file name that we will be writing out to:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">outputFile.open<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"save.txt"</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Now we can output text to our file in the same way we use cout, except replacing cout with the outputFile variable&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">outputFile &lt;&lt; <span style="color: #ff6347;">"Name: "</span> &lt;&lt; name &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+If you want to close the file manually, use the .close() function:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">outputFile.close<span style="color: #8c8c8c;">()</span>;
+</pre>
+</div>
+
+<p>
+Otherwise, the ofstream object will close automatically when the program closes or when the function it's declared within exits.
+</p>
+
+<div class="LATEX" id="org471655c">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgee90d5a" class="outline-4">
+<h4 id="orgee90d5a">The path of the output file</h4>
+<div class="outline-text-4" id="text-orgee90d5a">
+
+<div id="org453eeb4" class="figure">
+<p><img src="../../../reference/images/textfile.png" alt="textfile.png" />
+</p>
+</div>
+
+<p>
+When you're saving a file with ofstream the default output path on
+your hard drive will be wherever your project file is, at least with
+Visual Studio and Code::Blocks. If you're building from the command
+line (with <code>g++</code>, for example), then the default base directory will
+be wherever your executable file is (e.g., <code>a.out</code>, <code>a.exe</code>).
+</p>
+
+
+<div id="orgf3f6604" class="figure">
+<p><img src="../../../reference/images/textfileB.png" alt="textfileB.png" />
+</p>
+</div>
+
+<p>
+You can open the text file output with a text editor like <b>notepad</b>
+or a code editor like VS Code. It's just plaintext!
+</p>
+</div>
+</div>
+<div id="outline-container-org40b1433" class="outline-4">
+<h4 id="org40b1433">Outputting different file types</h4>
+<div class="outline-text-4" id="text-org40b1433">
+<p>
+Many file formats are just plain text files if you open them in Notepad.
+You can save your program's output to more than just .txt files as
+well - you could use .csv (comma separated value) files, or .html
+files, or other file types as well.
+</p>
+
+<p>
+Just name your file a .csv or .html file when using the open function:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">output.open<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"data.html"</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+And then output text that is formatted as the correct file type:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">output &lt;&lt; <span style="color: #ff6347;">"&lt;h1&gt;Q1 Data&lt;/h1&gt;"</span> &lt;&lt; endl;
+output &lt;&lt; <span style="color: #ff6347;">"&lt;p&gt;This year we found that &lt;strong&gt;potatoes&lt;/strong&gt;"</span> &lt;&lt; endl;
+output &lt;&lt; <span style="color: #ff6347;">"solid well, outselling tomatoes.&lt;/p&gt;"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+Any file type that is a plaintext file can be built as well - .html
+files, .csv files, heck, even .cpp files. However, <i>generally</i> if you
+wanted to write a program to output a different file type, you'd use
+a library to properly convert the data.
+</p>
+
+<p>
+<b>Example:</b> Outputting HTML data:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">fstream</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">outputFile</span><span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"page.html"</span> <span style="color: #93a8c6;">)</span>;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"&lt;body&gt;"</span> &lt;&lt; endl;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"&lt;h1&gt;This is a webpage&lt;/h1&gt;"</span> &lt;&lt; endl;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"&lt;p&gt;Hello, world!&lt;/p&gt;"</span> &lt;&lt; endl;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"&lt;/body&gt;"</span> &lt;&lt; endl;
+  outputFile.close<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div id="orgf4d3768" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example:</b> Outputting CSV data:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">fstream</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">outputFile</span><span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"spreadsheet.csv"</span> <span style="color: #93a8c6;">)</span>;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"COLUMN1,COLUMN2,COLUMN3"</span> &lt;&lt; endl;
+  outputFile &lt;&lt; <span style="color: #ff6347;">"cell1,cell2,cell3"</span> &lt;&lt; endl; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">row 1</span>
+  outputFile &lt;&lt; <span style="color: #ff6347;">"cell1,cell2,cell3"</span> &lt;&lt; endl; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">row 2</span>
+  outputFile &lt;&lt; <span style="color: #ff6347;">"cell1,cell2,cell3"</span> &lt;&lt; endl; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">row 3</span>
+  outputFile.close<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org5792c7c" class="outline-4">
+<h4 id="org5792c7c">Reading documentation</h4>
+<div class="outline-text-4" id="text-org5792c7c">
+
+<div id="org7ca9398" class="figure">
+<p><img src="../../../images/coding-strategy.png" alt="coding-strategy.png" />
+</p>
+</div>
+
+<p>
+Documentation is an important part of software development. People
+who write code that's used by others need to provide documentation
+so that others can know how to use the functionality without having
+to read the source code.
+</p>
+
+<p>
+The C++ ofstream library docs are here:
+</p>
+
+<p>
+<a href="https://www.cplusplus.com/reference/fstream/ofstream/">https://www.cplusplus.com/reference/fstream/ofstream/</a>
+</p>
+
+<p>
+Under the "Public member functions" header is a list of functions
+that ofstream provides, and clicking on a function will give you
+some example code and more information.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org800917e" class="outline-3">
+<h3 id="org800917e">Input streams</h3>
+<div class="outline-text-3" id="text-org800917e">
+
+<div id="org2822f2d" class="figure">
+<p><img src="../../../reference/images/fileinput.png" alt="fileinput.png" />
+</p>
+</div>
+
+<p>
+We can use the <b>ofstream</b> library to write text and data out to text
+files. In the same family of tools, the <b>ifstream</b> library ("input
+file stream") allows us to read in files for use in our programs.
+</p>
+
+<p>
+We could save/load save data files, such as in a video game, so you
+don't lose your process. You could also load in a document to
+"process" in some way.
+</p>
+
+<p>
+Writing code to read in text is a little harder than just writing
+something out, because we have to tell our program how to read.
+<b>Ifstream</b> will bring in words or lines of text for us, but we have
+to tell our program how to make sense of what it's loaded in. This
+process is known as parsing.
+</p>
+
+<p>
+File input streams work just line console input streams. You will
+need to create a <code>ifstream</code> (input-file-stream) object and open a
+file, and then you can read in the contents of that file. Files to
+be read should generally be placed in the same path as your .cpp
+file, though the working directory on your system may vary.
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">fstream</span><span style="color: #8c8c8c;">&gt;</span>              <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">File streams</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>               <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Strings</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">data1</span>, <span style="color: #FF0779; font-weight: bold;">data2</span>;
+
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">File input</span>
+  <span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">inputFile</span><span style="color: #93a8c6;">(</span> <span style="color: #ff6347;">"file.txt"</span> <span style="color: #93a8c6;">)</span>;
+  inputFile &gt;&gt; data1;             <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Read one word</span>
+  inputFile.ignore<span style="color: #93a8c6;">()</span>;             <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Clear buffer</span>
+  getline<span style="color: #93a8c6;">(</span> inputFile, data2 <span style="color: #93a8c6;">)</span>;    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Read one line</span>
+  inputFile.close<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Just like with using <code>cin</code>, you can use the input stream operator
+<code>(&gt;&gt;)</code> and the <code>getline()</code> function with the file streams to get text.
+You will also need one or more variable to store the text read in.
+</p>
+</div>
+<div id="outline-container-org85ab736" class="outline-4">
+<h4 id="org85ab736">Reading input</h4>
+<div class="outline-text-4" id="text-org85ab736">
+<p>
+We will use the same library to get access to both ofstream and ifstream.
+Remember "File Stream" is what "fstream" stands for.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">fstream</span><span style="color: #8c8c8c;">&gt;</span>
+</pre>
+</div>
+
+<p>
+Remember that ofstream was the data type of the variable we'd create
+to open a text file and write data out. For input, we use ifstream,
+but we still can open a file in the same way:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">inputFile</span>;
+inputFile.open<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"save.txt"</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+We can read contents from our input file stream similarly to how we
+would work with cin for the keyboard input. Reading in one word or
+piece of data at a time will use the input stream operator <code>&gt;&gt;</code>:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Read from text file, save to playerExperience variable.</span>
+inputFile &gt;&gt; playerExperience;
+</pre>
+</div>
+
+<p>
+And reading a whole line of text at a time will use getline:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">getline<span style="color: #8c8c8c;">(</span> inputFile, playerName <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+We still need to use the ignore() function when moving from a <code>&gt;&gt;</code>
+statement to a getline statement:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">inputFile &gt;&gt; playerHp;
+inputFile.ignore<span style="color: #8c8c8c;">()</span>;
+getline<span style="color: #8c8c8c;">(</span> inputFile, playerName <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+And, we can close the file manually if we'd like:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">inputFile.close<span style="color: #8c8c8c;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgab4f2d4" class="outline-4">
+<h4 id="orgab4f2d4">What if the file isn't found?</h4>
+<div class="outline-text-4" id="text-orgab4f2d4">
+<p>
+When we're saving an file with ofstream we don't really have to
+worry about if the file already exists or not - if it doesn't exist,
+a new one will be created.
+</p>
+
+<p>
+For reading a file with ifstream, however, if no file exists to read,
+then what? Well, we should check to see if opening the file failed,
+and if it did, perhaps we use some default values instead, or give
+an error and exit the program.
+</p>
+
+<p>
+To check if the open process failed, we use an if statement:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span>;
+input.open<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"userdata.txt"</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> input.fail<span style="color: #93a8c6;">()</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"ERROR: Could not find file!"</span> &lt;&lt; endl;
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">2</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgc223aa2" class="outline-4">
+<h4 id="orgc223aa2">Reading an entire file</h4>
+<div class="outline-text-4" id="text-orgc223aa2">
+<dl class="org-dl">
+<dt>Reading chunks of data:</dt><dd>Let's say you have a file full of data to read in. For this example,
+the file will be a list of numbers that we want to add together.
+The file might look something like&#x2026;.</dd>
+</dl>
+
+<p>
+<b>File:</b> Data.txt
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">9 15 16 0 10 13 5 16 1 9 2 17 3 3 8
+</pre>
+</div>
+
+<p>
+In our program, we want to read all the numbers, but to do this, we need to use a <b>loop</b> and read in <b>one number at a time</b>. We can keep a running total variable to keep adding data to the sum as we go. We can use a loop to continue reading while it is successful, using this as the condition:  <code>input &gt;&gt; readNumber</code>. This will stop the loop once there's nothing else to read, and it updates the <code>readNumber</code> variable with the input each cycle.
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span><span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"data.txt"</span> <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">sum</span> = <span style="color: #6a5acd;">0</span>;    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Sum variable</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">readNumber</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Buffer to store what we read in</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Keep reading while it's possible</span>
+<span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #8c8c8c;">(</span> input &gt;&gt; readNumber <span style="color: #8c8c8c;">)</span>
+  <span style="color: #8c8c8c;">{</span>
+    sum += readNumber;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Add on to the sum</span>
+
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Output what we did</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Read number "</span> &lt;&lt; readNumber
+         &lt;&lt; <span style="color: #ff6347;">",\t sum is now "</span> &lt;&lt; sum &lt;&lt; endl;
+  <span style="color: #8c8c8c;">}</span>
+
+cout &lt;&lt; <span style="color: #ff6347;">"FINAL SUM: "</span> &lt;&lt; sum &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>File output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">Read number 9,   sum is now 9
+Read number 15,  sum is now 24
+(... etc ...)
+Read number 3,   sum is now 119
+Read number 8,   sum is now 127
+FINAL SUM: 127
+</pre>
+</div>
+
+<p>
+<b>Reading lines of data:</b>
+</p>
+
+<p>
+In other cases, maybe you're reading in text data from a file
+and want to read in a full line at a time. We can use   a while
+loop with the <code>getline()</code> function as well to make sure we read
+each line of a text file:
+</p>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span><span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"story.txt"</span> <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">line</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #8c8c8c;">(</span> getline<span style="color: #93a8c6;">(</span> input, line <span style="color: #93a8c6;">)</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; line &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+<b>File output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">CHAPTER I.
+Down the Rabbit-Hole
+
+
+Alice was beginning to get very tired of sitting by her
+sister on the bank, and of having nothing to do: once or
+twice she had peeped into the book her sister was
+reading, but it had no pictures or conversations in it,
+"and what is the use of a book," thought Alice "without
+pictures or conversations?"
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org2b0835f" class="outline-4">
+<h4 id="org2b0835f">Parsing plaintext files</h4>
+<div class="outline-text-4" id="text-org2b0835f">
+<p>
+There are different ways you can design a text file's save format so
+that you can more easily read it in later on. Let's go over some
+common techniques. You might also want to take note of these for use
+in our class projects.
+</p>
+
+<p>
+A plaintext file is a file that just contains text, which can be
+opened in a program like notepad.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-orga9b2a8c" class="outline-3">
+<h3 id="orga9b2a8c">Saving and loading data</h3>
+<div class="outline-text-3" id="text-orga9b2a8c">
+
+<div id="org0bf9ec4" class="figure">
+<p><img src="../../../reference/images/parse1.png" alt="parse1.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-orgffff5aa" class="outline-4">
+<h4 id="orgffff5aa">Parsing files</h4>
+<div class="outline-text-4" id="text-orgffff5aa">
+<p>
+Reading in data from a file is one thing, but making sense of what
+was read in is another. Are you storing saved data from the last
+session of the program? Are you trying to parse data to crunch? How
+do you read that data in logically?
+</p>
+
+<p>
+First, if your program is going to be <i>saving output</i> that will need
+to be read in and made sense of later on, how do you organize the
+data that's output? It's up to you to make sure to structure the
+output save data in a consistent and readable way.
+</p>
+
+<p>
+Let's say two developers come up with different formats to store a
+video game save file:
+</p>
+
+<p>
+<b>File:</b> Output save game file (FORMAT 1)
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">RachelsGame
+5
+1000
+RegnierCenter
+</pre>
+</div>
+
+<p>
+<b>File:</b> Output save game file (FORMAT 2)
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">SAVEGAME        RachelsGame
+LEVEL           5
+GOLD            1000
+LOCATION        RegnierCenter
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>For <b>FORMAT 1</b>, we would have to make sure to write our program so
+that it always saves and loads in the specific order: GAME-NAME,
+LEVEL, GOLD, LOCATION.</li>
+<li>For <b>FORMAT 2</b>, since labels are added, we could read in a label,
+then decide whether the next thing to load in is the GAME-NAME,
+ LEVEL, GOLD, or LOCATION. However, the extra information
+ ("SAVEGAME", "LEVEL", "GOLD", "LOCATION") adds extra storage
+ space to savegame file, and that information is mostly just
+  useful to the humans reading it.</li>
+</ul>
+
+<p>
+If every save file from the program is formatted in the same way
+(<b>FORMAT 1</b>), then when reading the file we can make assumptions&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>First word: Save game name - store in <code>gameFileName</code>.</li>
+<li>Second word: Player's level - store in <code>level</code>.</li>
+<li>Third word: Player's gold - store in <code>gold</code>.</li>
+<li>Fourth word: Player's location - store in <code>location</code>.</li>
+</ul>
+
+
+<p>
+&#x2026;And so on. This could work, but we could also take advantage of
+those human-readable labels that were added into the file (<b>FORMAT 2</b>):
+</p>
+
+<ul class="org-ul">
+<li>Read <code>firstWord</code>.</li>
+<li>If <code>firstWord</code> is "SAVEGAME", then read the next word into <code>gameFileName</code>.
+<ul class="org-ul">
+<li>Else if <code>firstWord</code> is "LEVEL", then read the next word into <code>level</code>.</li>
+<li>Else if <code>firstWord</code> is "GOLD", then read the next word into <code>gold</code>.</li>
+<li>Else if <code>firstWord</code> is "LOCATION", then read the next word into <code>location</code>.</li>
+</ul></li>
+</ul>
+
+
+<div id="orgafd0d17" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+So, let's say we have our four variables for a save game:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Name</th>
+<th scope="col" class="org-left">Data type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><code>gameFileName</code></td>
+<td class="org-left"><code>string</code></td>
+</tr>
+
+<tr>
+<td class="org-left"><code>level</code></td>
+<td class="org-left"><code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left"><code>gold</code></td>
+<td class="org-left"><code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left"><code>location</code></td>
+<td class="org-left"><code>string</code></td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+When we go to save our game file, here is what both formats' save
+process would look like:
+</p>
+
+
+<div id="org775189a" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example: Saving for FORMAT 1</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Save the game</span>
+<span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">output</span><span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"save.txt"</span> <span style="color: #8c8c8c;">)</span>;
+output &lt;&lt; gameFileName &lt;&lt; endl;
+output &lt;&lt; level &lt;&lt; endl;
+output &lt;&lt; gold &lt;&lt; endl;
+output &lt;&lt; location &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>File output:</b> Saved game file:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">SAVEGAME MyGame
+LEVEL    1
+GOLD     10
+LOCATION OCB
+</pre>
+</div>
+
+
+<div id="orgcb55bcd" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example: Saving for FORMAT 2</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Save the game</span>
+<span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">output</span><span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"save.txt"</span> <span style="color: #8c8c8c;">)</span>;
+output &lt;&lt; <span style="color: #ff6347;">"SAVEGAME "</span> &lt;&lt; gameFileName &lt;&lt; endl;
+output &lt;&lt; <span style="color: #ff6347;">"LEVEL    "</span> &lt;&lt; level &lt;&lt; endl;
+output &lt;&lt; <span style="color: #ff6347;">"GOLD     "</span> &lt;&lt; gold &lt;&lt; endl;
+output &lt;&lt; <span style="color: #ff6347;">"LOCATION "</span> &lt;&lt; location &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>File output:</b> Saved game file:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-file">SAVEGAME MyGame
+LEVEL    1
+GOLD     10
+LOCATION OCB
+</pre>
+</div>
+
+
+<div id="org4358656" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+Now, to load in each format, we would have to take a couple of
+different approaches.
+</p>
+
+
+<div id="org24752bc" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example: Loading for FORMAT 1</b>
+</p>
+
+<p>
+For this format, the savegame data would have to always be in the
+same order, so we know we also load the data in the same order.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Load the game</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">buffer</span>;
+<span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span><span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"save.txt"</span> <span style="color: #8c8c8c;">)</span>;
+input &gt;&gt; gameFileName;
+input &gt;&gt; level;
+input &gt;&gt; gold;
+input &gt;&gt; location;
+</pre>
+</div>
+
+
+<div id="org45ab3dd" class="figure">
+<p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
+</p>
+</div>
+
+<p>
+<b>Example: Loading for FORMAT 2</b>
+</p>
+
+<p>
+This one has the helper labels so we read in the first word,
+investigate what it says, and based on that decide which variable
+we're loading into next.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">buffer</span>;
+<span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span><span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"save.txt"</span> <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #8c8c8c;">(</span> input &gt;&gt; buffer <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> buffer == <span style="color: #ff6347;">"SAVEGAME"</span> <span style="color: #93a8c6;">)</span>
+    input &gt;&gt; gameFileName;
+
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> buffer == <span style="color: #ff6347;">"LEVEL"</span> <span style="color: #93a8c6;">)</span>
+    input &gt;&gt; level;
+
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> buffer == <span style="color: #ff6347;">"GOLD"</span> <span style="color: #93a8c6;">)</span>
+    input &gt;&gt; gold;
+
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> buffer == <span style="color: #ff6347;">"LOCATION"</span> <span style="color: #93a8c6;">)</span>
+    input &gt;&gt; location;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+If we stepped through this, <code>buffer</code> is always going to store one of
+the data labels, because after buffer is read, we immediately read
+the second item in the line of text. Once the second item is read,
+the next thing to be read will be the next label.
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org3d832cb" class="outline-2">
+<h2 id="org3d832cb">Review questions</h2>
+<div class="outline-text-2" id="text-org3d832cb">
+<ol class="org-ol">
+<li>What library is required in order to use file I/O in C++?</li>
+<li>What data type is used to create a file that <b>inputs</b> (reads in) text from
+an outside file?</li>
+<li>What data type is used to create a file that <b>outputs</b> (writes out) text to
+an outside file?</li>
+<li>How do you write out the string literal "Hello world" to an output file?</li>
+<li>How do you write out the value of a variable to an output file?</li>
+<li>How do you read in <b>one word</b> from an input file?</li>
+<li>How do you read in <b>one line</b> from an input file?</li>
+</ol>
+</div>
+</div>
+</div>
+</body>
+</html>

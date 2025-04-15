@@ -1,0 +1,601 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+
+* Intro: File Input and Output
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/reading_u08_FileIO_image.png]]
+
+** Output streams
+
+Saving data from our program and out to an external file is an
+important part of software. While we'll mostly be working with very
+simple data types like .txt, .csv, or maybe .html, tons of software
+everywhere extracts its data into all sorts of formats.
+
+Saving out data can also be useful because the program can load that
+data in later on, so that each time you run the program all the data
+and changes made are saved.
+
+In C++ we've been using =cout= to stream information to the console
+window in our programs. Using =cout= requires including the =iostream=
+library.
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello, " << location << "!" << endl;
+#+END_SRC
+
+Writing out to a text file works in a very similar way. We will need
+to include the =fstream= library in order to get access to the
+=ofstream= (output-file-stream) object. Streaming out to a file works
+in the same way as with =cout=, except that we need to declare a
+=ofstream= variable and use it t open a text file.
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>             // Console streams
+#include <fstream>              // File streams
+using namespace std;
+
+int main()
+{
+  // Console output
+  cout << "Hello, world!" << endl;
+
+  // File output
+  ofstream outputFile( "file.txt" );
+  outputFile << "Hello, world!" << endl;
+  outputFile.close();
+}
+#+END_SRC
+
+You can use the output stream operator =<<= to continue chaining
+together different items - =endl=, string literals in double quotes,
+variable values, etc. just like with your =cout= statements.
+
+Once the file is closed, you will see the file on your computer,
+usually the same directory as your *.cpp* files.
+
+*** Writing output to files
+
+To write information to the screen first we need to include the file stream library:
+
+#+BEGIN_SRC cpp :class cpp
+#include <fstream>
+#+END_SRC
+
+Then, we declare a variable of type ofstream (output-file-stream). ofstream is the data type, and you can give it whatever variable name:
+
+#+BEGIN_SRC cpp :class cpp
+ofstream outputFile;
+#+END_SRC
+
+Sometimes, your program might read multiple files at once, so then you'd declare more than 1 ofstream variable. But for here, we're just working with the one.
+
+We can then open a file name that we will be writing out to:
+
+#+BEGIN_SRC cpp :class cpp
+outputFile.open( "save.txt" );
+#+END_SRC
+
+Now we can output text to our file in the same way we use cout, except replacing cout with the outputFile variable...
+
+#+BEGIN_SRC cpp :class cpp
+outputFile << "Name: " << name << endl;
+#+END_SRC
+
+If you want to close the file manually, use the .close() function:
+
+#+BEGIN_SRC cpp :class cpp
+outputFile.close();
+#+END_SRC
+
+Otherwise, the ofstream object will close automatically when the program closes or when the function it's declared within exits.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** The path of the output file
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../reference/images/textfile.png]]
+
+# ------------------------------------------------------------------ TODO: CHANGE IDE HERE!
+When you're saving a file with ofstream the default output path on
+your hard drive will be wherever your project file is, at least with
+Visual Studio and Code::Blocks. If you're building from the command
+line (with =g++=, for example), then the default base directory will
+be wherever your executable file is (e.g., =a.out=, =a.exe=).
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../reference/images/textfileB.png]]
+
+You can open the text file output with a text editor like *notepad*
+or a code editor like VS Code. It's just plaintext!
+
+*** Outputting different file types
+
+Many file formats are just plain text files if you open them in Notepad.
+You can save your program's output to more than just .txt files as
+well - you could use .csv (comma separated value) files, or .html
+files, or other file types as well.
+
+Just name your file a .csv or .html file when using the open function:
+
+#+BEGIN_SRC cpp :class cpp
+output.open( "data.html" );
+#+END_SRC
+
+And then output text that is formatted as the correct file type:
+
+#+BEGIN_SRC cpp :class cpp
+output << "<h1>Q1 Data</h1>" << endl;
+output << "<p>This year we found that <strong>potatoes</strong>" << endl;
+output << "solid well, outselling tomatoes.</p>" << endl;
+#+END_SRC
+
+Any file type that is a plaintext file can be built as well - .html
+files, .csv files, heck, even .cpp files. However, /generally/ if you
+wanted to write a program to output a different file type, you'd use
+a library to properly convert the data.
+
+*Example:* Outputting HTML data:
+
+#+BEGIN_SRC cpp :class cpp
+#include <fstream>
+using namespace std;
+
+int main()
+{
+  ofstream outputFile( "page.html" );
+  outputFile << "<body>" << endl;
+  outputFile << "<h1>This is a webpage</h1>" << endl;
+  outputFile << "<p>Hello, world!</p>" << endl;
+  outputFile << "</body>" << endl;
+  outputFile.close();
+}
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*Example:* Outputting CSV data:
+
+#+BEGIN_SRC cpp :class cpp
+#include <fstream>
+using namespace std;
+
+int main()
+{
+  ofstream outputFile( "spreadsheet.csv" );
+  outputFile << "COLUMN1,COLUMN2,COLUMN3" << endl;
+  outputFile << "cell1,cell2,cell3" << endl; // row 1
+  outputFile << "cell1,cell2,cell3" << endl; // row 2
+  outputFile << "cell1,cell2,cell3" << endl; // row 3
+  outputFile.close();
+}
+#+END_SRC
+
+*** Reading documentation
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/coding-strategy.png]]
+
+Documentation is an important part of software development. People
+who write code that's used by others need to provide documentation
+so that others can know how to use the functionality without having
+to read the source code.
+
+The C++ ofstream library docs are here:
+
+[[https://www.cplusplus.com/reference/fstream/ofstream/]]
+
+Under the "Public member functions" header is a list of functions
+that ofstream provides, and clicking on a function will give you
+some example code and more information.
+
+** Input streams
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../reference/images/fileinput.png]]
+
+We can use the *ofstream* library to write text and data out to text
+files. In the same family of tools, the *ifstream* library ("input
+file stream") allows us to read in files for use in our programs.
+
+We could save/load save data files, such as in a video game, so you
+don't lose your process. You could also load in a document to
+"process" in some way.
+
+Writing code to read in text is a little harder than just writing
+something out, because we have to tell our program how to read.
+*Ifstream* will bring in words or lines of text for us, but we have
+to tell our program how to make sense of what it's loaded in. This
+process is known as parsing.
+
+File input streams work just line console input streams. You will
+need to create a =ifstream= (input-file-stream) object and open a
+file, and then you can read in the contents of that file. Files to
+be read should generally be placed in the same path as your .cpp
+file, though the working directory on your system may vary.
+
+*Example:*
+
+#+BEGIN_SRC cpp :class cpp
+#include <fstream>              // File streams
+#include <string>               // Strings
+using namespace std;
+
+int main()
+{
+  string data1, data2;
+
+  // File input
+  ifstream inputFile( "file.txt" );
+  inputFile >> data1;             // Read one word
+  inputFile.ignore();             // Clear buffer
+  getline( inputFile, data2 );    // Read one line
+  inputFile.close();
+}
+#+END_SRC
+
+Just like with using =cin=, you can use the input stream operator
+=(>>)= and the =getline()= function with the file streams to get text.
+You will also need one or more variable to store the text read in.
+
+*** Reading input
+
+We will use the same library to get access to both ofstream and ifstream.
+Remember "File Stream" is what "fstream" stands for.
+
+#+BEGIN_SRC cpp :class cpp
+#include <fstream>
+#+END_SRC
+
+Remember that ofstream was the data type of the variable we'd create
+to open a text file and write data out. For input, we use ifstream,
+but we still can open a file in the same way:
+
+#+BEGIN_SRC cpp :class cpp
+ifstream inputFile;
+inputFile.open( "save.txt" );
+#+END_SRC
+
+We can read contents from our input file stream similarly to how we
+would work with cin for the keyboard input. Reading in one word or
+piece of data at a time will use the input stream operator =>>=:
+
+#+BEGIN_SRC cpp :class cpp
+// Read from text file, save to playerExperience variable.
+inputFile >> playerExperience;
+#+END_SRC
+
+And reading a whole line of text at a time will use getline:
+
+#+BEGIN_SRC cpp :class cpp
+getline( inputFile, playerName );
+#+END_SRC
+
+We still need to use the ignore() function when moving from a =>>=
+statement to a getline statement:
+
+#+BEGIN_SRC cpp :class cpp
+inputFile >> playerHp;
+inputFile.ignore();
+getline( inputFile, playerName );
+#+END_SRC
+
+And, we can close the file manually if we'd like:
+
+#+BEGIN_SRC cpp :class cpp
+inputFile.close();
+#+END_SRC
+
+*** What if the file isn't found?
+
+When we're saving an file with ofstream we don't really have to
+worry about if the file already exists or not - if it doesn't exist,
+a new one will be created.
+
+For reading a file with ifstream, however, if no file exists to read,
+then what? Well, we should check to see if opening the file failed,
+and if it did, perhaps we use some default values instead, or give
+an error and exit the program.
+
+To check if the open process failed, we use an if statement:
+
+#+BEGIN_SRC cpp :class cpp
+ifstream input;
+input.open( "userdata.txt" );
+if ( input.fail() )
+{
+  cout << "ERROR: Could not find file!" << endl;
+  return 2;
+}
+#+END_SRC
+
+*** Reading an entire file
+
+- Reading chunks of data: ::
+  Let's say you have a file full of data to read in. For this example,
+  the file will be a list of numbers that we want to add together.
+  The file might look something like....
+
+*File:* Data.txt
+
+#+BEGIN_SRC file
+9 15 16 0 10 13 5 16 1 9 2 17 3 3 8
+#+END_SRC
+
+In our program, we want to read all the numbers, but to do this, we need to use a *loop* and read in *one number at a time*. We can keep a running total variable to keep adding data to the sum as we go. We can use a loop to continue reading while it is successful, using this as the condition:  =input >> readNumber=. This will stop the loop once there's nothing else to read, and it updates the =readNumber= variable with the input each cycle.
+
+*Example:*
+
+#+BEGIN_SRC cpp :class cpp
+ifstream input( "data.txt" );
+
+int sum = 0;    // Sum variable
+int readNumber; // Buffer to store what we read in
+
+// Keep reading while it's possible
+while ( input >> readNumber )
+  {
+    sum += readNumber;  // Add on to the sum
+
+    // Output what we did
+    cout << "Read number " << readNumber
+         << ",\t sum is now " << sum << endl;
+  }
+
+cout << "FINAL SUM: " << sum << endl;
+#+END_SRC
+
+*File output:*
+
+#+BEGIN_SRC file
+Read number 9,   sum is now 9
+Read number 15,  sum is now 24
+(... etc ...)
+Read number 3,   sum is now 119
+Read number 8,   sum is now 127
+FINAL SUM: 127
+#+END_SRC
+
+*Reading lines of data:*
+
+In other cases, maybe you're reading in text data from a file
+and want to read in a full line at a time. We can use   a while
+loop with the =getline()= function as well to make sure we read
+each line of a text file:
+
+*Example:*
+
+#+BEGIN_SRC cpp :class cpp
+ifstream input( "story.txt" );
+
+string line;
+
+while ( getline( input, line ) )
+{
+  cout << line << endl;
+}
+#+END_SRC
+
+*File output:*
+
+#+BEGIN_SRC file
+CHAPTER I.
+Down the Rabbit-Hole
+
+
+Alice was beginning to get very tired of sitting by her
+sister on the bank, and of having nothing to do: once or
+twice she had peeped into the book her sister was
+reading, but it had no pictures or conversations in it,
+"and what is the use of a book," thought Alice "without
+pictures or conversations?"
+#+END_SRC
+
+*** Parsing plaintext files
+
+There are different ways you can design a text file's save format so
+that you can more easily read it in later on. Let's go over some
+common techniques. You might also want to take note of these for use
+in our class projects.
+
+A plaintext file is a file that just contains text, which can be
+opened in a program like notepad.
+
+** Saving and loading data
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../reference/images/parse1.png]]
+
+*** Parsing files
+Reading in data from a file is one thing, but making sense of what
+was read in is another. Are you storing saved data from the last
+session of the program? Are you trying to parse data to crunch? How
+do you read that data in logically?
+
+First, if your program is going to be /saving output/ that will need
+to be read in and made sense of later on, how do you organize the
+data that's output? It's up to you to make sure to structure the
+output save data in a consistent and readable way.
+
+Let's say two developers come up with different formats to store a
+video game save file:
+
+*File:* Output save game file (FORMAT 1)
+
+#+BEGIN_SRC file
+RachelsGame
+5
+1000
+RegnierCenter
+#+END_SRC
+
+*File:* Output save game file (FORMAT 2)
+
+#+BEGIN_SRC file
+SAVEGAME        RachelsGame
+LEVEL           5
+GOLD            1000
+LOCATION        RegnierCenter
+#+END_SRC
+
+- For *FORMAT 1*, we would have to make sure to write our program so
+   that it always saves and loads in the specific order: GAME-NAME,
+   LEVEL, GOLD, LOCATION.
+- For *FORMAT 2*, since labels are added, we could read in a label,
+   then decide whether the next thing to load in is the GAME-NAME,
+    LEVEL, GOLD, or LOCATION. However, the extra information
+    ("SAVEGAME", "LEVEL", "GOLD", "LOCATION") adds extra storage
+    space to savegame file, and that information is mostly just
+     useful to the humans reading it.
+
+If every save file from the program is formatted in the same way
+(*FORMAT 1*), then when reading the file we can make assumptions...
+
+- First word: Save game name - store in =gameFileName=.
+- Second word: Player's level - store in =level=.
+- Third word: Player's gold - store in =gold=.
+- Fourth word: Player's location - store in =location=.
+
+
+...And so on. This could work, but we could also take advantage of
+those human-readable labels that were added into the file (*FORMAT 2*):
+
+- Read =firstWord=.
+- If =firstWord= is "SAVEGAME", then read the next word into =gameFileName=.
+  - Else if =firstWord= is "LEVEL", then read the next word into =level=.
+  - Else if =firstWord= is "GOLD", then read the next word into =gold=.
+  - Else if =firstWord= is "LOCATION", then read the next word into =location=.
+
+[[file:../../images/formatting/spacing.png]]
+
+So, let's say we have our four variables for a save game:
+
+| Name           | Data type |
+|----------------+-----------|
+| =gameFileName= | =string=  |
+| =level=        | =int=     |
+| =gold=         | =int=     |
+| =location=     | =string=  |
+
+
+When we go to save our game file, here is what both formats' save
+process would look like:
+
+[[file:../../images/formatting/spacing.png]]
+
+*Example: Saving for FORMAT 1*
+
+#+BEGIN_SRC cpp :class cpp
+// Save the game
+ofstream output( "save.txt" );
+output << gameFileName << endl;
+output << level << endl;
+output << gold << endl;
+output << location << endl;
+#+END_SRC
+
+*File output:* Saved game file:
+
+#+BEGIN_SRC file
+SAVEGAME MyGame
+LEVEL    1
+GOLD     10
+LOCATION OCB
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*Example: Saving for FORMAT 2*
+
+#+BEGIN_SRC cpp :class cpp
+// Save the game
+ofstream output( "save.txt" );
+output << "SAVEGAME " << gameFileName << endl;
+output << "LEVEL    " << level << endl;
+output << "GOLD     " << gold << endl;
+output << "LOCATION " << location << endl;
+#+END_SRC
+
+*File output:* Saved game file:
+
+#+BEGIN_SRC file
+SAVEGAME MyGame
+LEVEL    1
+GOLD     10
+LOCATION OCB
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+Now, to load in each format, we would have to take a couple of
+different approaches.
+
+[[file:../../images/formatting/spacing.png]]
+
+*Example: Loading for FORMAT 1*
+
+For this format, the savegame data would have to always be in the
+same order, so we know we also load the data in the same order.
+
+#+BEGIN_SRC cpp :class cpp
+// Load the game
+string buffer;
+ifstream input( "save.txt" );
+input >> gameFileName;
+input >> level;
+input >> gold;
+input >> location;
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*Example: Loading for FORMAT 2*
+
+This one has the helper labels so we read in the first word,
+investigate what it says, and based on that decide which variable
+we're loading into next.
+
+#+BEGIN_SRC cpp :class cpp
+string buffer;
+ifstream input( "save.txt" );
+
+while ( input >> buffer )
+{
+  if ( buffer == "SAVEGAME" )
+    input >> gameFileName;
+
+  else if ( buffer == "LEVEL" )
+    input >> level;
+
+  else if ( buffer == "GOLD" )
+    input >> gold;
+
+  else if ( buffer == "LOCATION" )
+    input >> location;
+}
+#+END_SRC
+
+If we stepped through this, =buffer= is always going to store one of
+the data labels, because after buffer is read, we immediately read
+the second item in the line of text. Once the second item is read,
+the next thing to be read will be the next label.
+
+* Review questions
+
+#+NAME: content
+1. What library is required in order to use file I/O in C++?
+2. What data type is used to create a file that *inputs* (reads in) text from
+   an outside file?
+3. What data type is used to create a file that *outputs* (writes out) text to
+   an outside file?
+4. How do you write out the string literal "Hello world" to an output file?
+5. How do you write out the value of a variable to an output file?
+6. How do you read in *one word* from an input file?
+7. How do you read in *one line* from an input file?

@@ -1,0 +1,362 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+
+* Intro: cout - Character Output
+
+** The =iostream= library
+
+#+ATTR_LATEX: :width 0.2\textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/cuties/terminal-hi.png]]
+
+A *library* is a set of prewritten code that we can use in our
+programs. C++ has a set of libraries that come with it, and third
+parties can also create libraries. But anyway, in order to be able
+to display output to the screen we will need to include one of the
+built-in C++ libraries - =iostream=.
+
+At the top of our source code file, we will have to add an =#include=
+statement to add this library to our program:
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>
+#+END_SRC
+
+This will allow us to use the =cout= and =endl= commands from the =std=
+(STandarD) library:
+
+#+BEGIN_SRC cpp :class cpp
+std::cout << "HI!" << std::endl;
+#+END_SRC
+
+But we can also simplify our code by adding in =using namespace std;=
+beneath our library includes, so that we don't have to prefix =std::=
+on all of our iostream commands:
+
+#+BEGIN_SRC cpp :class cpp
+  #include <iostream>
+  using namespace std;
+  int main()
+  {
+      cout << "HI!" << endl;
+      return 0;
+  }
+#+END_SRC
+
+** Outputting Information with =cout=
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../../images/console-output.png]]
+
+The =cout= command (pronounced as /"c-out"/ for "character-out") is
+used to write information to the screen. This can include outputting
+a string literal:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello, world!" << endl;
+#+END_SRC
+
+or a variable's value:
+
+#+BEGIN_SRC cpp :class cpp
+cout << yourName << endl;
+#+END_SRC
+
+or stringing multiple things together:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello, " << yourName << "!" << endl;
+#+END_SRC
+
+In C++, we use the *output stream operator* =<<= to string together
+multiple items for our output.
+
+*** Newlines with endl
+
+The =endl= command stands for /"end-line"/ and ensures there is a vertical
+space between that =cout= statement and the next one. For example, if we write
+two =cout= statements without endl like this:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello";
+cout << "World";
+#+END_SRC
+
+*Program output:*
+
+#+BEGIN_SRC terminal
+HelloWorld
+#+END_SRC
+
+If we want to separate them on two different lines, we can write:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello" << endl;
+cout << "World";
+#+END_SRC
+
+*Program output:*
+
+#+BEGIN_SRC terminal
+Hello
+World
+#+END_SRC
+
+Remember that in C++, a statement ends with a semicolon ;, so you
+can split your =cout= statement across multiple lines, as long as
+you're chaining items together with =<<= and only adding a =;= on
+the last line:
+
+*C++ source:* Displaying several string literals and variable values
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Name:   " << name
+     << "Age:    " << age
+     << "State:  " << state << endl;
+#+END_SRC
+
+~
+
+*** Good user interfaces
+
+#+ATTR_LATEX: :width 0.4\textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/bad-output.png]]
+
+One of the important parts of writing software is making sure users
+know how to navigate and use your program. While writing your programs,
+assume that the person running it knows nothing about this program.
+Make sure everything they need to know about the program is given to
+them as instructions, and make sure menus are easy to read.
+
+*** Drawing a line of characters across the screen
+
+We can use the =string= library to create a line of characters with
+some width, without having to type out all those characters ourselves.
+Its form looks like this:
+
+#+BEGIN_SRC form
+cout << string( AMOUNT, CHAR ) << endl;
+#+END_SRC
+
+An example of it being used is:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "MAIN MENU" << endl << string( 20, '-' ) << endl;
+#+END_SRC
+
+*Program output:*
+
+#+BEGIN_SRC terminal
+MAIN MENU
+--------------------
+#+END_SRC
+
+*** Escape Sequences
+
+There are special characters, called escape sequences, that you can
+use in your =cout= statements:
+
+| Character | Description                    |
+|-----------+--------------------------------|
+| =\n=      | newline (equivalent to =endl=) |
+| =\t=      | tab                            |
+| =\"=      | double quote                   |
+
+#+BEGIN_SRC cpp :class cpp
+cout << "\"hello\nworld\"" << endl;
+#+END_SRC
+
+*Program output:*
+
+#+BEGIN_SRC terminal
+"hello
+world"
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*C++ source:* Using the tab character in outputs
+
+#+BEGIN_SRC cpp :class cpp
+cout << "A\tB\tC" << endl;
+cout << "1\t2\t3" << endl;
+#+END_SRC
+
+*Program output:*
+
+#+BEGIN_SRC terminal
+A       B       C
+1       2       3
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*C++ source:* Displaying text with double quotes in it
+
+#+BEGIN_SRC cpp :class cpp
+cout << "He said \"Hi!\" to me!" << endl;
+#+END_SRC
+
+*Program output:*
+
+#+BEGIN_SRC terminal
+He said "Hi!" to me!
+#+END_SRC
+
+*** Formatting currency
+
+By default, the following code:
+
+#+BEGIN_SRC cpp :class cpp
+float price = 10.90;
+cout << "Price: $" << price << endl;
+#+END_SRC
+
+Will give us output like this:
+
+#+BEGIN_SRC terminal
+Price: $10.9
+#+END_SRC
+
+To get our program to always display two numbers to the right of the
+decimal place,  we need to include the iomanip (input/output
+manipulation) library:
+
+#+BEGIN_SRC cpp :class cpp
+#include <iomanip>
+#+END_SRC
+
+And then add this command to our program somewhere:
+
+#+BEGIN_SRC cpp :class cpp
+cout << fixed << setprecision( 2 );
+#+END_SRC
+
+Then, our program's output will look like this:
+
+#+BEGIN_SRC
+Price: $10.90
+#+END_SRC
+
+*** Tables and columns
+
+#+ATTR_LATEX: :width 0.4\textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/nice-output.png]]
+
+If we want to make a table in our program, we need to use columns
+with fixed widths. We will need to #include <iomanip> again.
+
+We can specify the width of a column for the following item being
+displayed with the setw command, like this:
+
+#+BEGIN_SRC cpp :class cpp
+cout << setw( 5 ) << "ID";
+#+END_SRC
+
+This will give the following column a width of 5. The text "ID" takes
+up 2 spaces, so then there are 3 empty spaces left over. cout
+statements afterwards will start at the end of this column.
+
+For a table header, I usually write it like this:
+
+#+BEGIN_SRC cpp :class cpp
+  cout << left
+    << setw( 5 ) << "ID"
+    << setw( 20 ) << "STUDENT"
+    << setw( 6 ) << "GPA"
+    << endl << string( 40, '-' ) << endl;
+#+END_SRC
+
+This sets the text alignment to left-aligned (default is right-aligned),
+then creates three columns: ID, Student, and GPA.
+
+Then, further down in the table, I can use the same setw values for
+the data:
+
+#+BEGIN_SRC cpp :class cpp
+cout
+  << setw( 5 ) << "2"
+  << setw( 20 ) << "Usagi Tsukino"
+  << setw( 6 ) << "2.8"
+  << endl;
+#+END_SRC
+
+This will create a nice table that is easy for the user to read.
+
+** Inputting Information with =cin=
+
+When we want the user to enter a value for a variable using the
+keyboard, we use the =cin= command (pronounced as "c-in" or
+"character-in").
+
+For variables like int and float, you will use this format to store
+data from the keyboard into the variable:
+
+*** Using =cin >>= for variables
+
+#+BEGIN_SRC form
+cin >> VARIABLENAME;
+#+END_SRC
+
+You can also chain cin statements together to read multiple values
+for multiple variables:
+
+*C++ source:* Inputting data into multiple variables at once
+(separated by spaces)
+
+#+BEGIN_SRC form
+cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
+#+END_SRC
+
+*** Strings and =cin >>=
+
+When using =cin >>= with a string variable, keep in mind that it
+will only read until the first whitespace character, meaning it can't
+capture spaces or tabs. For example:
+
+#+BEGIN_SRC cpp :class cpp
+string name;
+cin >> name;
+#+END_SRC
+
+If you enter "Rachel Singh", name will contain "Rachel". To capture
+spaces, you need to use a different function.
+
+*** Using =getline(cin, var);= for Strings
+
+You can use the getline function to capture an entire line of text
+as a string. This is useful when you want to capture spaces and
+multiple words. For example:
+
+#+BEGIN_SRC cpp :class cpp
+string name;
+getline(cin, name);
+#+END_SRC
+
+*** Mixing =cin >> var;= and =getline(cin, var);=
+
+If you mix =cin >> var;= and =getline(cin, var);=, you might encounter
+issues with the input buffer. To avoid this, use =cin.ignore();= before
+=getline(cin, var);= if you used =cin >> var;= before it.
+
+#+BEGIN_SRC cpp :class cpp
+int number;
+string text;
+
+cin >> number;
+cin.ignore();
+getline( cin, text );
+#+END_SRC
+
+* Review questions
+
+1. What is a "console" (aka "terminal")?
+2. What does "=cout=" stand for?
+3. The "=endl=" command is used for...
+4. The =\t= command is used for...
+5. The =\n= command is used for...

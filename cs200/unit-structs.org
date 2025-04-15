@@ -12,15 +12,17 @@
 
 ** Step 1: Learning new material
 - INTRO, TESTING AND TEST CASES
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: Structs
-  ([[https://canvas.jccc.edu/][🔴 Canvas assignment]])
-- 🎥 Lecture: ASDFASDF
+  - [[file:intros/Structs.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968399/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Structs
-  ([[https://canvas.jccc.edu/][🔴 Canvas assignment]] | [[file:labs/u04_Structs/instructions.html][📜 Instructions]])
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968422][🔴 Canvas assignment]]
 
 ** Step 3: Status update
 - 🙆 Status update (Week 2/8)
-  ([[https://canvas.jccc.edu/][🔴 Canvas assignment]])
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968434][🔴 Canvas assignment]]
 

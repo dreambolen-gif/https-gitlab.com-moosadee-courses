@@ -1,0 +1,520 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+
+* Intro: Variables
+
+#+ATTR_LATEX: :width \textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/c2_u01_variables.png]]
+
+*Variables* are named locations where we can store information.
+
+We use variables in programming as places to temporarily store data
+so that we can manipulate that data. We can have the user write to it
+via the keyboard, we can use files to write data to variables, we can
+do math operations or modify these variables, and we can print* them
+back out to the screen or a text file.
+(*Printing here meaning "display on the screen"; not to a printer.)
+
+When we're writing programs in C++, we need to tell our program what
+the *data type* of each variable is, and give each variable a
+*variable name* (aka identifier). When a variable is *declared*, a
+space in RAM is allocated to that variable and it can store its data
+there. That data can be manipulated or overwritten later as needed
+in the program.
+
+[[file:../../images/formatting/spacing.png]]
+
+*Some examples of things we might store as variables:*
+
+- A student's information:
+  - =string studentName=, the name of a student
+  - =float studentGpa=, the GPA of that student
+  - =int creditHoursCompleted=, the total amount of credit hours the
+    student has completed
+  - =bool activeStudent=, whether the student is an active student
+    or not (e.g., graduated?)
+- A store website's item listing:
+  - =string name=, the name of the product
+  - =float price=, the price of the product
+  - =int quantity=, how much of this product is in stock
+
+** Data types
+
+In C++, when we want to create a variable we need to tell the
+*compiler* what the *data type* of the variable is. Data types
+specify *what* is stored in the variable (whole numbers? numbers
+with decimal values? text? true/false values?). Each data type takes
+up a different amount of space in memory.
+
+Some of the common data types we'll use are:
+
+#+ATTR_LATEX: :mode table :align  p{0.1\textwidth} p{0.3\textwidth} p{0.1\textwidth} p{0.5\textwidth}
+| *Data type* | *Values*                                    | *Size*  | *Example code*                   |
+|             |                                             |         |                                  |
+| char        | single symbols - letters, numbers, anything | 1 byte  | =char currency = '$';=           |
+|             |                                             |         |                                  |
+| boolean     | =true= or =false=                           | 1 byte  | =bool savedGame = false;=        |
+|             |                                             |         |                                  |
+| integer     | whole numbers                               | 4 bytes | =int age = 100;=                 |
+|             |                                             |         |                                  |
+| float       | numbers w/ decimals                         | 4 bytes | =float price = 9.95;=            |
+|             |                                             |         |                                  |
+| double      | numbers w/ decimals                         | 8 bytes | =double price = 1.95;=           |
+|             |                                             |         |                                  |
+| string      | any text, numbers, symbols, any length      | 4 bytes | =string password = "123secure";= |
+
+- *Floats* and *doubles* both store numbers with fractional (decimal)
+   parts, but a double takes up *double the memory in RAM*, allowing
+   to store more accurate fractional amounts. A *float* has 6 to 9
+   digits of precision and a *double* has 15 to 18 digits of precision.
+   (From https://www.learncpp.com/cpp-tutorial/floating-point-numbers/)
+- *Boolean* data types store *true* and *false* values, but will also
+   accept integer values when assigned. It will convert a value of *0*
+    to *false* and any other number to *true*.
+- *String* variables' values must be written within double quotes
+  ="Hello!"=
+- *Character* variables' values must be written within single quotes
+   ='Z'=
+
+*Additional information: Unsigned data types*
+
+Sometimes it doesn't make sense to store negative values in a
+variable - such as /speed/ (which isn't directional, like velocity),
+the /size/ of a list (can't have negative items), or /measurement/
+(can't have negative width). You can mark a variable as =unsigned=
+to essentially double its range (by getting rid of the negative side
+of values). For instance, a normal int can store values from
+-2,147,483,648 to 2,147,483,647, but if you mark it as unsigned,
+then your range is 0 to 4,294,967,295.
+
+** Declaring variables and assigning values to variables
+
+*** Variable declaration
+
+When we're **declaring** a variable, it needs to follow one of
+these formats:
+
+*Declaration forms*
+
+- =DATATYPE VARIABLENAME;=
+- =DATATYPE VARIABLENAME = VALUE;=
+- =DATATYPE VAR1, VAR2, VAR3;=
+- =DATATYPE VAR1 = VALUE1, VAR2 = VALUE2;=
+- =DATATYPE VARIABLENAME{VALUE};= - Newer versions of C++
+
+The *data type* goes first, then the *variable name/identifier*, and
+if you'd like, you can also *assign a value* during the same step
+(though this is not required). Once a variable has been *declared*,
+you don't need to declare it again. This means you don't need to
+re-specify its data type when you're using it. Just address the
+variable by its name, and that's all.
+
+*C++ source:* Code that uses integers to figure out how many candies
+each kid should get:
+
+#+BEGIN_SRC cpp :class cpp
+// Declaring variables and assigning values
+int totalCandies{10};
+int totalKids{5};
+int candiesPerKid{totalCandies / totalKids};
+
+// Reusing the same variables later on
+totalCandies = 100;
+totalKids = 10;
+candiesPerKid = totalCandies / totalKids;
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*C++ source:* Code to display the price plus tax to the user
+
+#+BEGIN_SRC cpp :class cpp
+float price = 9.99;
+float tax = 0.11;
+// Text output to the screen. Can do math within!
+cout << "Please pay " << (price + price * tax);
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*Additional information: Modern C++: =auto=*
+
+In C++11 (from 2011) and later, you can use the keyword =auto= as the "data
+type" in your variable declaration that includes an assignment statement. When
+you use =auto=, it uses the assigned value to automatically figure out the
+variable's data type, so you don't have to explicitly define it:
+
+*C++ source:* Usage of =auto= keyword in modern C++
+
+#+BEGIN_SRC cpp :class cpp
+auto price = 9.99;      // it's a double!
+auto price2 = 2.95f;    // it's a float!
+auto player = '@';      // it's a char!
+auto amount = 20;       // it's an int!
+#+END_SRC
+
+*** Variable assignment
+
+*Assignment forms*
+
+- Stores the LITERAL value in VARIABLENAME:
+
+   =VARIABLENAME = LITERAL;=
+
+- Copies the value from VARIABLENAME2 to VARIABLENAME1.:
+
+   =VARIABLENAME1 = VARIABLENAME2;=
+
+When assigning a *value* to a *variable*, the variable being
+assigned to always goes on the left-hand side ("LHS") of the equal
+sign =. The = sign is known here as the *assignment operator*.
+
+The item on the right-hand side ("RHS") will be the value stored in
+the variable specified on the LHS. This can be a *literal*
+(a hard-coded value) or it can be a different variable of the same data
+type, whose value you want to copy over.
+
+[[file:../../images/formatting/spacing.png]]
+
+*C++ source:* Assigning literal values to variables
+
+#+BEGIN_SRC cpp :class cpp
+price = 9.99;       // 9.99 is a float literal
+state = "Kansas";   // "Kansas" is a string literal
+operation = '+';    // '+' is a char literal
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+*C++ source:* Copying student3's value to the bestStudent variable
+
+#+BEGIN_SRC cpp :class cpp
+// Declare and initialize our variables
+string student1 = "Hikaru";
+string student2 = "Umi";
+string student3 = "Fuu";
+string bestStudent;
+
+// Assignment statement
+bestStudent = student3;
+#+END_SRC
+
+#+ATTR_LATEX: :width 0.8\textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/c2_u01_assignment1.png]]
+
+*** Variable copying
+
+If you use two variables in an assignment statement, like this:
+
+#+BEGIN_SRC cpp :class cpp
+bestStudent = myName;
+#+END_SRC
+
+This will copy the value in =myName= and store that copy
+in =bestStudent=.
+
+*** Variable initialization
+
+When we *declare a variable and give it a value in the same line*
+*of code*, that is called /initialization/. The equal sign /can/ be
+used in this regard:
+
+#+BEGIN_SRC cpp :class cpp
+string productName = "Candybar";
+float productPrice = 3.25;
+#+END_SRC
+
+But with more modern C++, it's recommended that we use
+/braced initialization/:
+
+#+BEGIN_SRC cpp :class cpp
+string productName{ "Candybar" };
+float productPrice{ 3.25 };
+#+END_SRC
+
+You might see both of these ways used to initialize variables
+in *starter code*.
+
+*** Additional information: Garbage!
+If a variable is not /initialized/ with some value, it will have
+some *garbage value* assigned to it - whatever was left over in the
+memory space where it was created. This data isn't useful to us, and
+usually shows up as random large numbers (12734827), so it's good to
+make sure to *initialize* your variables!
+
+*** Named constants
+
+#+ATTR_LATEX: :width 0.5\textwidth
+#+ATTR_HTML: :width 500px
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/topics/const.png]]
+
+Whenever you find yourself using a literal value in your assignment
+statements, you may want to think about whether you should replace it
+with a *named constant* instead.
+
+#+BEGIN_SRC form
+const CONSTNAME = LITERAL;
+#+END_SRC
+
+A named constant looks like a variable when you declare it, but it
+also has the keyword const - meaning that the value can't change after
+its declaration.
+
+[[file:../../images/formatting/spacing.png]]
+
+Let's say you wrote a program and hard-coded the tax rate:
+
+#+BEGIN_SRC cpp :class cpp
+// Somewhere in the code...
+totalPrice = cartTotal + ( cartTotal * 0.0948 );
+
+// Somewhere else in the code...
+cout << 0.0948 << " sales tax" << endl;
+#+END_SRC
+
+Then the tax rate changes later on. You would have to go into your
+program and search for "0.0948" and update all those places! Instead,
+it would have been easier to assign the tax rate ONCE to a named
+constant and referred to that instead:
+
+#+BEGIN_SRC cpp :class cpp
+// Beginning of program somewhere...
+const SALES_TAX = 0.0948;
+
+// Somewhere in the code...
+totalPrice = cartTotal + (cartTotal * SALES_TAX);
+
+// Somewhere else in the code...
+cout << SALES_TAX << " sales tax" << endl;
+#+END_SRC
+
+If you ever find yourself using the same literal multiple times in
+your program, then perhaps consider replacing it with a named constant.
+
+*** Naming conventions
+
+#+ATTR_LATEX: :width 0.5\textwidth
+#+ATTR_HTML: :width 500px
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/variable-naming.png]]
+
+While you can /generally/ name a variable whatever you'd like, you
+still need to adhere to the syntax rules of the C++ language.
+In particular:
+
+- Names can only contain *letters (upper- and lower-case)*,
+  *numbers*, and *underscores*.
+- *Spaces are not allowed in a variable name!*
+- Names cannot start with a number.
+- A name cannot be a *keyword* in C++, a name reserved for something
+  else in the language, such as =void=, =if=, =int=, etc.
+
+There are also *naming conventions* used so that variables (and later
+on functions and structs/classes) have a consistent naming scheme:
+
+- Variables:
+  - One common style is =lowerFirstLetterThenUpperCase= for variable
+    names - this is called *Camel Case*.
+  - Another style you might see in C++ code is =all_lower_with_underscores=.
+  - You might see both of these styles in my starter code or examples,
+    but I try to stick to /one style/ for a program.
+    You should also choose one and stay consistent in each program.
+- Named constants:
+  - It is customary to give your named constants names in ALL CAPS,
+    using underscores (=_=) to separate words.
+    For example: =TOTAL_STUDENTS=, =OP_TAX_RATE=, etc.
+
+Everything in C++ is *case sensitive*, which means if you name a
+variable =username=, it will be a different variable from one named
+=userName= (or if you type "userName" when the variable is called
+"username," the compiler will complain at you because it doesn't know
+what you mean).
+
+** Basic operations on variables
+
+Now that you have variables available in your program to play with, what can
+you even do with them?
+
+*** Outputting variable values
+
+Using the =cout= (character-out) statement, you can display text to
+the screen with string literals:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello, world!" << endl;
+#+END_SRC
+
+But you can also display the values stored within variables, simply
+by using the variable's name:
+
+#+BEGIN_SRC cpp :class cpp
+cout << myUsername << endl;
+#+END_SRC
+
+You can also chain as many literals, variables, and commands together
+as long as they have the output stream operator =<<= in-between.
+
+*C++ source:* Displaying multiple string literals and variable values
+in one =cout= statement
+
+#+BEGIN_SRC cpp :class cpp
+  cout << "Student: " << name
+       << endl << "GPA: " << gpa
+       << endl << "Year: " << year << endl << endl;
+#+END_SRC
+
+~
+
+*** Inputting variable values
+
+We can use the =cin= (character-in) statement to get the user to
+enter something on the keyboard and store that data into a variable:
+
+#+BEGIN_SRC cpp :class cpp
+float gpa;
+cin >> gpa;
+#+END_SRC
+
+=cin >>= can be used on strings, but it will not read anything after
+a space. Instead, we use the =getline= function to read whole lines
+of text into =string= variables:
+
+#+BEGIN_SRC cpp :class cpp
+string oneLine;
+getline( cin, oneLine );
+
+string oneWord;
+cin >> oneWord;
+#+END_SRC
+
+There will be more information on input and output in a later section.
+
+*** Math operations
+
+#+ATTR_LATEX: :width 0.2\textwidth
+#+ATTR_HTML: :width 200px
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../images/math-operators.png]]
+
+With variables with numeric data types (ints, floats, doubles), we
+can do arithmetic with the +, -, *, and / operators.
+
+#+ATTR_LATEX: :align c l
+| Symbol | Description    |
+|--------+----------------|
+| =+=    | Addition       |
+| =-=    | Subtraction    |
+| =*=    | Multiplication |
+| =/=    | Division       |
+
+*Make sure to put the result somewhere!*
+When you do a math operation and you want to use the result elsewhere
+in the program, make sure you're storing the result in a variable via
+an assignment statement! If you just do this, nothing will happen:
+
+#+BEGIN_SRC cpp :class cpp
+totalCats + 1;
+#+END_SRC
+
+You can use an assignment statement to store the result in a new variable:
+
+#+BEGIN_SRC cpp :class cpp
+newCatTotal = totalCats + 1;
+#+END_SRC
+
+Or overwrite the variable you're working with:
+
+#+BEGIN_SRC cpp :class cpp
+totalCats = totalCats + 1;
+#+END_SRC
+
+#+ATTR_LATEX: :width 0.2\textwidth
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/c2_u01_cats.png]]
+
+~
+
+*** Compound operations:
+There are also shortcut operations you can use to quickly do some
+math and overwrite the original variable. This works with each of the
+arithmetic operations:
+
+#+BEGIN_SRC cpp :class cpp
+// Long way:
+totalCats = totalCats + 5;
+
+// Compound operation:
+totalCats += 5;
+#+END_SRC
+
+*Other shorthand:*
+
+| Description | Long version | Short 1 | Short 2      |
+|-------------+--------------+---------+--------------|
+| Increment   | x = x + 1;   | x += 1; | x++; OR ++x; |
+| Increment   | x = x + 2;   | x += 2; |              |
+|-------------+--------------+---------+--------------|
+| Decrement   | x = x - 1;   | x -= 1; | x--; OR --x; |
+| Decrement   | x = x - 2;   | x -= 2; |              |
+|-------------+--------------+---------+--------------|
+| Multiply    | x = x * 2;   | x *= 2; |              |
+|-------------+--------------+---------+--------------|
+| Divide      | x = x / 2;   | x /= 2; |              |
+
+
+~
+
+*** String operations
+
+Strings have some special operations you can do on them. You can
+also see a list of functions supported by strings here: C++ String
+Reference (We will cover more with strings in a later part).
+
+*Concatenating strings*
+
+You can use the =+= symbol to combine strings together. When used
+in this context, the + sign is called the concatenation operator.
+
+#+BEGIN_SRC cpp :class cpp
+string type = "pepperoni";
+string food = "pizza";
+
+// Creates the string "pepperoni pizza"
+string order = type + " " + food;
+#+END_SRC
+
+*Letter-of-the-string*
+
+You can also use the subscript operator =[ ]= (more on this when we
+cover arrays) to access a letter at some position in the string.
+Note that in C++, the position starts at 0, not 1.
+
+#+BEGIN_SRC cpp :class cpp
+string food = "pizza";
+
+char letter1 = food[0];  // Stores 'p'
+char letter2 = food[1];  // Stores 'i'
+char letter3 = food[2];  // Stores 'z'
+char letter4 = food[3];  // Stores 'z'
+char letter5 = food[4];  // Stores 'a'
+#+END_SRC
+
+* Review questions
+
+1. Before a variable can be used, it must be...
+2. "LHS" stands for...
+3. "RHS" stands for...
+4. The "assignment operator" is...
+5. A "literal" is...
+6. How do you write a *variable declaration*?
+7. How do you write a *variable initialization*?
+8. How do you write a *variable assignment*?
+9. What does the =auto= keyword do?
+10. What does marking a variable =unsigned= mean?
+11. What does *case sensitive* mean?

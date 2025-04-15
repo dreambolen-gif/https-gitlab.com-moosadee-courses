@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-15 Tue 17:04 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9a0b0e1">Intro: OOP and UML</a>
+<ul>
+<li><a href="#orgcf52dd1">Programming paradigms</a></li>
+<li><a href="#org1a6d1f6">Introduction to Object Oriented Programming</a>
+<ul>
+<li><a href="#org78734ff">Design ideals</a></li>
+<li><a href="#org9243faf">Inheritance and composition</a></li>
+<li><a href="#orgfc6f475">Accessibility levels</a></li>
+</ul>
+</li>
+<li><a href="#org482ad86">Modeling C++ classes using UML</a>
+<ul>
+<li><a href="#org4c847a1">Describing a single object</a></li>
+<li><a href="#orgc1d4fc6">Describing relationships between objects</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org9a0b0e1" class="outline-2">
+<h2 id="org9a0b0e1">Intro: OOP and UML</h2>
+<div class="outline-text-2" id="text-org9a0b0e1">
+
+<div id="org8b0e667" class="figure">
+<p><img src="images/reading_u11_Classes_titleimage.png" alt="reading_u11_Classes_titleimage.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-orgcf52dd1" class="outline-3">
+<h3 id="orgcf52dd1">Programming paradigms</h3>
+<div class="outline-text-3" id="text-orgcf52dd1">
+<p>
+Programming paradigms (pronounced "pair-uh-dimes") are ways we can classify
+different programming languages based on features they have available or the
+style programs are written. Different paradigms have popped up over the life of
+computers as programming languages grow and evolve.
+</p>
+
+<ul class="org-ul">
+<li><b>Machine code:</b>
+At the beginning, computers were programmed with <b>machine code</b>, where you
+work directly with instructions supported by the hardware - for example,
+<code>add</code>, <code>sub</code>, storing data in registers, and other relatively
+simple commands.</li>
+
+<li><b>Procedural Languages:</b>
+Eventually, those commands were abstracted into higher-level languages,
+where one command in, say, C, could "translate" to several machine-code
+instructions. Languages like C, Fortran, Algol, BASIC, and C are known as
+<b>Procedural Languages</b>, where these programs would describe a procedure to
+follow and instructions are executed one-at-a-time in a specific order
+(top-to-bottom, or calling a function and returning).</li>
+
+<li><b>Object Oriented Programming:</b>
+Languages like C supported our basic control flow and using functions, but
+did not include <b>classes</b> - a way to make more sophisticated data types. A
+<b>class</b> is a structure that can store its own <b>member variables and member
+functions</b>. A variable whose data type is from some defined class is known
+as an <b>object</b>.</li>
+</ul>
+
+<p>
+There are other programming paradigms, but we are going to focus on Object
+Oriented Programming (OOP) now since it's a large part of using C++ and other
+languages like Java, C#, and Python.
+</p>
+</div>
+</div>
+<div id="outline-container-org1a6d1f6" class="outline-3">
+<h3 id="org1a6d1f6">Introduction to Object Oriented Programming</h3>
+<div class="outline-text-3" id="text-org1a6d1f6">
+
+<div id="org23868c8" class="figure">
+<p><img src="images/reading_UMLandOOP_relationships.png" alt="reading_UMLandOOP_relationships.png" />
+</p>
+</div>
+
+<p>
+Object Oriented Programming (or "OOP") is probably one of the most popular ways
+to design and implement software these days. In programming, an <b>object</b> is some
+sort of structure that stores its own <b>data (variables)</b> and
+<b>functionality (functions)</b>. We try to design our programs as a collection of
+objects that interact with each other to get some job done.
+</p>
+
+<p>
+In C++ and many other languages functions always end with parentheses ( ),
+which is how you can quickly identify them. Sometimes, there is data in the
+parentheses - these are <i>input parameters</i>. Functions can also <i>return data</i>
+as well, so each interaction between objects can pass inputs between objects,
+and return data between objects.
+</p>
+</div>
+<div id="outline-container-org78734ff" class="outline-4">
+<h4 id="org78734ff">Design ideals</h4>
+<div class="outline-text-4" id="text-org78734ff">
+<p>
+Designing programs in an OOP style helps us pursue certain design goals:
+</p>
+
+<ul class="org-ul">
+<li><b>Abstraction:</b> Hiding complexity in the design, creating an "interface" for
+the user, generalizing functionality to a more "digestible" form. Think of a
+button on any device: If you open up the device, there's a lot actually going
+on, but we just see the simple button and don't have to worry about the rest.
+<ul class="org-ul">
+<li>Certain functions are made <b>public</b> that other programmers can use to
+interface with the object.</li>
+<li>The other programmers don't need to worry about the inner-workings of the
+object in order to use it.</li>
+<li>The developer of the class can modify <i>how</i> the internals work without
+breaking the public interface.</li>
+<li>Helps protect the data within the class from being accessed or modified by
+things it shouldn't.</li>
+</ul></li>
+
+<li><b>Encapsulation:</b> Also goes along with creating an "interface", though in this
+regard we are <i>encapsulating</i> related pieces together. We can store data
+(variables) with the functions that operate on that data (functions) all
+within a class object.</li>
+
+<li><b>Loose coupling:</b> Ideally, different objects in a program   shouldn't have
+their functionality tied to other objects too closely; we want to reduce
+inter-dependence between objects. When objects are more independent from each
+other, they are <i>loosely coupled</i>.</li>
+
+<li><b>High cohesion:</b> When we design our objects, we shouldn't just throw
+everything and the kitchen sink into one object. To design an object with
+<i>high cohesion</i> means that everything inside the object <i>belongs</i> in that
+object. Reduce the clutter.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org9243faf" class="outline-4">
+<h4 id="org9243faf">Inheritance and composition</h4>
+<div class="outline-text-4" id="text-org9243faf">
+
+<div id="orga259ed9" class="figure">
+<p><img src="images/reading_u11_Classes_Game.png" alt="reading_u11_Classes_Game.png" />
+</p>
+</div>
+
+<p>
+Sometimes we have multiple objects that are <i>similar</i> but still have different
+sets of data (member variables) - think of a File, how we might have an Image
+File, Sound File, Video File&#x2026; Each file has a name, file extension, and size,
+but the actual file contents are different.
+</p>
+
+<p>
+And sometimes we have an object that is best represented by being "inside"
+another object - think of a House with an array of Room objects.
+</p>
+
+<p>
+These are the two ideas between <b>inheritance</b>, an "is-a" relationship, and
+<b>composition</b>, a "has-a" relationship.
+</p>
+
+<p>
+<b>With inheritance:</b>
+</p>
+
+<ul class="org-ul">
+<li>Variables and functions from a class can be <i>inherited</i> by child classes.
+This means that the child class will have these same variables and functions,
+<i>without</i> having to re-write it all.</li>
+<li>We use this to create <i>specialized versions</i> of some generic object, like a
+GameObject, PlayerObject, and NPCObject, or a Shape, Square, and Circle.</li>
+</ul>
+
+<p>
+<b>With composition:</b>
+</p>
+
+<ul class="org-ul">
+<li>One class is a <i>member variable</i> of another class, and is generally a
+<i>private</i> member.</li>
+<li>Often this means that the internal class <i>can't</i> be accessed by outside
+functions, and the "containing" class needs to have some kind of interface
+layer to allow interactions with that internal item.</li>
+<li>Some people argue that you should prefer using composition over inheritance
+because the act of composing another class keeps it "modularized"; that
+class' features are encapsulated within a variable, and not more
+inherited variables added onto the pile-o-variables a class has.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgfc6f475" class="outline-4">
+<h4 id="orgfc6f475">Accessibility levels</h4>
+<div class="outline-text-4" id="text-orgfc6f475">
+<p>
+When we're designing our objects we don't want to give unrestricted access to
+every part of the program. We generally create a class and it is responsible
+for certain things, including modifying its own data. This helps us protect
+the integrity of the data. Each member variable and function belonging to a
+class can be marked as one of these three accessibility levels:
+</p>
+
+<dl class="org-dl">
+<dt>public:</dt><dd>Any part of the program can access these members. This is usually
+used for the member functions of a class.</dd>
+
+<dt>private:</dt><dd>These members can <span class="underline">only</span> be accessed by the class itself, from
+within its functions.</dd>
+
+<dt>protected:</dt><dd>Similar to private except that classes that <i>inherit</i> from the
+class we're defining will also have access to protected members. More on this
+when we cover <b>inheritance</b>.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div id="outline-container-org482ad86" class="outline-3">
+<h3 id="org482ad86">Modeling C++ classes using UML</h3>
+<div class="outline-text-3" id="text-org482ad86">
+<p>
+UML (Unified Modeling Language) is a way to diagram classes, their member
+variables and functions (methods), and relationships between those classes. It
+is meant as a language-agnostic way to describe your codebase or how something
+should be designed.
+</p>
+</div>
+<div id="outline-container-org4c847a1" class="outline-4">
+<h4 id="org4c847a1">Describing a single object</h4>
+<div class="outline-text-4" id="text-org4c847a1">
+<p>
+A UML diagram for a single class looks like this:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Player</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>x</code> : int</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>y</code> : int</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>image</code> : Texture</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>Setup()</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Move(velX: float, velY: float)</code>: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>BeginJump()</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>BeginAttack()</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Draw(screen:Window)</code> : void</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Here's how to read it:
+</p>
+<ul class="org-ul">
+<li>The TOP region is the name of the class.</li>
+<li>The MIDDLE region is its member variables.</li>
+<li>The BOTTOM region is its member methods/functions.</li>
+<li>The <code>-</code> minus sign signifies <code>private</code> accessibility level,
+which means these members can <b>only</b> be accessed by this class' functions.</li>
+<li>The <code>+</code> plus sign signifies <code>public</code> accessibility level,
+which means these members can be accessed by this class' functions or any
+functions external to it (like belonging to another class, or in <code>main()</code>).</li>
+<li>A <code>#</code> pound sign signifies <code>protected</code> accessibility level (used with
+inheritance, which we will cover more later).</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgc1d4fc6" class="outline-4">
+<h4 id="orgc1d4fc6">Describing relationships between objects</h4>
+<div class="outline-text-4" id="text-orgc1d4fc6">
+<p>
+UML diagrams are also used to show the <b>relationship</b> between classes.
+</p>
+
+
+<div id="orgc0a8885" class="figure">
+<p><img src="images/reading_UMLandOOP_diagram.png" alt="reading_UMLandOOP_diagram.png" />
+</p>
+</div>
+
+<p>
+In a diagram that shows a relationship between objects you will see arrows
+going between classes.
+</p>
+
+<ul class="org-ul">
+<li>A line coming FROM a class and ending in a <b>triangle arrow</b> to another class
+shows an <b>inheritance</b> relationship, with the former <b>inheriting from</b>
+the latter.</li>
+<li>A line coming FROM a class and ending in a <b>diamond shape</b> to another class
+shows a <b>composition</b> relationship, with the former <b>being contained within</b>
+the latter.</li>
+</ul>
+
+<p>
+Using UML diagrams can be (relatively) quick to write out and to read, compared
+to just giving someone a .h header file or all the code itself. Often, companies
+will have some kind of global UML diagram of all of the components in their
+codebase and how they interact - developers are expected to update this diagram
+as they add/remove classes or members of classes.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

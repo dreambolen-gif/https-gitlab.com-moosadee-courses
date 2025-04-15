@@ -1,0 +1,671 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-15 Tue 17:04 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" href="../../css/style.css">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org6c225b0">Intro: If statements</a>
+<ul>
+<li><a href="#org3901923">Branching - this way or that?</a></li>
+<li><a href="#org7a0add4">Yes or no? - If/Else statements</a>
+<ul>
+<li><a href="#org34e4a78">Example</a></li>
+</ul>
+</li>
+<li><a href="#org55d9222">Standalone If statement</a>
+<ul>
+<li><a href="#org8a1bb24">Example</a></li>
+</ul>
+</li>
+<li><a href="#org9c59739">If/Else if/Else statements</a>
+<ul>
+<li><a href="#org66a1b0f">Example</a></li>
+</ul>
+</li>
+<li><a href="#orga0f8c37">Nesting if statements</a>
+<ul>
+<li><a href="#orgb54733f">Example</a></li>
+</ul>
+</li>
+<li><a href="#org9938dbe">Logic operators with if statements</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org6c225b0" class="outline-2">
+<h2 id="org6c225b0">Intro: If statements</h2>
+<div class="outline-text-2" id="text-org6c225b0">
+</div>
+<div id="outline-container-org3901923" class="outline-3">
+<h3 id="org3901923">Branching - this way or that?</h3>
+<div class="outline-text-3" id="text-org3901923">
+
+<div id="org19b44f7" class="figure">
+<p><img src="images/c2_u01_branching.png" alt="c2_u01_branching.png" />
+</p>
+</div>
+
+<p>
+Branching is one of the core forms of <b>controlling the flow of the</b>
+<b>program</b>. We ask a question, and based on the result we perhaps do
+<i>this code over here</i> or maybe <i>that code over there</i> - the program
+results change based on variables and data accessible to it. We will
+mostly be using <b>if / else if / else statements</b>, though <b>switch</b>
+statements have their own use as well. Make sure to get a good
+understanding of how each type of branching mechanism "flows".
+</p>
+</div>
+</div>
+<div id="outline-container-org7a0add4" class="outline-3">
+<h3 id="org7a0add4">Yes or no? - If/Else statements</h3>
+<div class="outline-text-3" id="text-org7a0add4">
+<p>
+The computer only understands "yes/no" questions - questions that
+either result in <b>true</b> or <b>false</b>. Based on these outcomes, we can
+choose to execute one set of code or another.
+</p>
+
+<p>
+<b>Form of an if/else statement:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">// Do things 1
+
+if ( CONDITION )
+{
+  // Do things 2-a
+}
+else
+{
+  // Do things 2-b
+}
+
+// Do things 3
+</pre>
+</div>
+
+<p>
+The <b>else</b> block is executed when the <b>if</b> check fails. If the
+CONDITION is false, we can use <b>DeMorgan's Laws</b> to figure out what
+the program's state is during the <b>else</b>.
+</p>
+
+<p>
+<b>NOTE:</b> The else statement NEVER has a CONDITION.
+</p>
+</div>
+<div id="outline-container-org34e4a78" class="outline-4">
+<h4 id="org34e4a78">Example</h4>
+<div class="outline-text-4" id="text-org34e4a78">
+<p>
+<b>Example C++ source:</b> Displaying "can't vote" if age is less than
+18, or "can vote" otherwise
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Enter your age: "</span>;
+cin &gt;&gt; age;
+
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> age &lt; <span style="color: #6a5acd;">18</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  result = <span style="color: #ff6347;">"can't vote"</span>;
+<span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span>
+<span style="color: #8c8c8c;">{</span>
+  result = <span style="color: #ff6347;">"can vote"</span>;
+<span style="color: #8c8c8c;">}</span>
+
+cout &lt;&lt; <span style="color: #ff6347;">"Result: "</span> &lt;&lt; result &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+If the <code>age</code> is less than 18, it will set the <code>result</code> variable to
+"can't vote". If that boolean expression is <b>false</b>, that means
+<code>age</code> is \(\geq\) 18, and then it will set the <code>result</code> to "can vote".
+Finally, either way, it will display "Result: " with the value of
+the <code>result</code> variable.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org55d9222" class="outline-3">
+<h3 id="org55d9222">Standalone If statement</h3>
+<div class="outline-text-3" id="text-org55d9222">
+<p>
+For a basic <b>if statement</b>, we use the syntax:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">// Do things 1
+
+if ( CONDITION )
+{
+  // Do things 2-a
+}
+
+// Do things 3
+</pre>
+</div>
+
+<p>
+The CONDITION will be some <b>boolean expression</b>. If the boolean
+expression result is <b>true</b>, then any code within this if statement's
+<b>code block</b> (what's between <code>{</code> and <code>}</code>) will get executed. If the
+result of the expression is <b>false</b>, then the entire if statement's
+code block is skipped and the program continues.
+</p>
+</div>
+<div id="outline-container-org8a1bb24" class="outline-4">
+<h4 id="org8a1bb24">Example</h4>
+<div class="outline-text-4" id="text-org8a1bb24">
+<p>
+<b>Example: C++ source:</b> Displaying "(OVERDRAWN!)" only if the bank
+balance is less than 0
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Bank balance: "</span> &lt;&lt; balance;
+
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> balance &lt; <span style="color: #6a5acd;">0</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">" (OVERDRAWN!)"</span>;
+<span style="color: #8c8c8c;">}</span>
+
+cout &lt;&lt; <span style="color: #ff6347;">" in account #"</span> &lt;&lt; accountNumber &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b> Output with <code>balance = -50</code>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">Bank balance: -50 (OVERDRAWN!) in account #1234
+</pre>
+</div>
+
+<p>
+<b>Program output:</b> Output with <code>balance = 100</code>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">Bank balance: 100 in account #1234
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>The special message "OVERDRAWN!" only gets displayed when the
+balance is less than 0.</li>
+<li>The following <code>cout</code> that gives the account number is displayed
+in all cases.</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-org9c59739" class="outline-3">
+<h3 id="org9c59739">If/Else if/Else statements</h3>
+<div class="outline-text-3" id="text-org9c59739">
+<p>
+In some cases, there will be multiple scenarios we want to search for,
+each with their own logic. We can add as many <b>else if</b> statements as
+we want - there must be a starting <b>if</b> statement, and each <b>else if</b>
+statement will have a condition as well.
+</p>
+
+<p>
+We can also end with a final <b>else</b> statement as a catch-all: if none
+of the previous if / else if statements are true, then <b>else</b> gets
+executed instead. However, the else is not required.
+</p>
+
+<p>
+<b>Form of an if/else if/else statement</b>
+</p>
+
+<p>
+#+BEGIN<sub>SRCform</sub>
+<i>/ Do things 1
+if ( CONDITION1 )
+{
+  /</i> Do things 2-a
+}
+else if ( CONDITION2 )
+{
+  <i>/ Do things 2-b
+}
+else if ( CONDITION3 )
+{
+  /</i> Do things 2-c
+}
+else
+{
+  <i>/ Do things 2-d
+}
+/</i> Do things 3
+#+END<sub>SRC</sub>
+</p>
+</div>
+<div id="outline-container-org66a1b0f" class="outline-4">
+<h4 id="org66a1b0f">Example</h4>
+<div class="outline-text-4" id="text-org66a1b0f">
+<p>
+<b>Example:</b> Displays a letter grade based on range, 90 and above is
+an 'A', and so on&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Enter grade: "</span>;
+cin &gt;&gt; grade;
+
+<span style="color: #3a81c3; font-weight: bold;">if</span>      <span style="color: #8c8c8c;">(</span> grade &gt;= <span style="color: #6a5acd;">90</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span> letterGrade = <span style="color: #ff6347;">'A'</span>; <span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> grade &gt;= <span style="color: #6a5acd;">80</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span> letterGrade = <span style="color: #ff6347;">'B'</span>; <span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> grade &gt;= <span style="color: #6a5acd;">70</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span> letterGrade = <span style="color: #ff6347;">'C'</span>; <span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> grade &gt;= <span style="color: #6a5acd;">60</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span> letterGrade = <span style="color: #ff6347;">'D'</span>; <span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span>                    <span style="color: #8c8c8c;">{</span> letterGrade = <span style="color: #ff6347;">'F'</span>; <span style="color: #8c8c8c;">}</span>
+
+cout &lt;&lt; <span style="color: #ff6347;">"Grade: "</span> &lt;&lt; letterGrade &lt;&lt; endl;
+</pre>
+</div>
+
+<ol class="org-ol">
+<li>I'm first checking if the grade is 90 or above. If it is, then
+I know the letter grade is <code>'A'</code>.</li>
+<li>However, if it's false, it will go on and check the next <b>else if</b>
+statement. At this point, I know that since <b><i>grade &gt;= 90</i> was FALSE</b></li>
+<li>that means: <b><i>grade &lt; 90</i> is TRUE.</b></li>
+<li>Since the next statement checks if <b><i>grade &gt;= 80</i></b></li>
+<li>if this one is TRUE, I know that: <b><i>grade &lt; 90</i> AND <i>grade &gt;= 80</i></b></li>
+</ol>
+</div>
+</div>
+</div>
+<div id="outline-container-orga0f8c37" class="outline-3">
+<h3 id="orga0f8c37">Nesting if statements</h3>
+<div class="outline-text-3" id="text-orga0f8c37">
+<p>
+If statements, While loops, and For loops all have code blocks:
+They contain internal code, denoted by the opening and closing curly
+braces <code>{ }</code>. Within any block of code you can continue adding code.
+You can add if statements in if statements in if statements, or loops
+in loops in loops.
+</p>
+
+<p>
+Nesting an if statement within another if statement basically gives
+you a boolean expression with an AND.
+</p>
+</div>
+<div id="outline-container-orgb54733f" class="outline-4">
+<h4 id="orgb54733f">Example</h4>
+<div class="outline-text-4" id="text-orgb54733f">
+<div class="LATEX" id="org6f36952">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> wantsToVote <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> age &gt;= <span style="color: #6a5acd;">18</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    AllowToVote<span style="color: #b0b1a3;">()</span>;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Equivalent logic:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">wantsToVote</span> &amp;&amp; <span style="color: #FF0779; font-weight: bold;">age</span> &gt;= <span style="color: #6a5acd;">18</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  AllowToVote<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Whether you implement some logic with nested if statements, or with
+if / else if statements using AND operations is a matter of design
+preference- in some cases, one might be cleaner than the other,
+but not always.
+</p>
+
+<p>
+<b>If you have a statement like this:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">if ( conditionA )
+{
+  if ( conditionB )
+  {
+    Operation1();
+  }
+  else
+  {
+    Operation2();
+  }
+}
+</pre>
+</div>
+
+<div class="LATEX" id="org6d2c340">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>It could be equivalently described like this:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">if ( conditionA &amp;&amp; conditionB )
+{
+  Operation1();
+}
+else if ( conditionA &amp;&amp; !conditionB )
+{
+  Operation2();
+}
+</pre>
+</div>
+
+<div class="LATEX" id="org666d1b4">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org9938dbe" class="outline-3">
+<h3 id="org9938dbe">Logic operators with if statements</h3>
+<div class="outline-text-3" id="text-org9938dbe">
+<p>
+We can also combine multiple conditions together using our
+logic operators:
+</p>
+
+<ul class="org-ul">
+<li>AND: <code>&amp;&amp;</code></li>
+<li>OR: <code>||</code></li>
+<li>NOT: <code>!</code></li>
+</ul>
+
+<p>
+<b>If we have an if statement with two conditions combined with an AND</b>,
+<b>then the if statement is only executed if all sub-conditions are true:</b>
+</p>
+
+<p>
+#+BEGIN<sub>SRCform</sub>
+  if ( CONDITION1 &amp;&amp; CONDITION2 )
+      DoThingOne(); <i>* All conditions were true *</i>
+  else
+      DoThingTwo(); <i>* One or more conditions were false *</i>
+#+END<sub>SRC</sub>
+</p>
+
+<p>
+<b>If we have an if statement with two conditions combined with an OR,</b>
+<b>then the if statement is executed if at least one sub-condition is true:</b>
+</p>
+
+<p>
+#+BEGIN<sub>SRCform</sub>
+  if ( CONDITION1 || CONDITION2 )
+      DoThingOne(); <i>* One or more conditions were true *</i>
+  else
+      DoThingTwo();/* All conditions were false */
+#+END<sub>SRC</sub>
+</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

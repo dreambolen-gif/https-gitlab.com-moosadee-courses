@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-04-15 Tue 15:12 -->
+<!-- 2025-04-15 Tue 16:16 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -197,15 +197,41 @@
 </head>
 <body>
 <div id="content" class="content">
-<div id="outline-container-org843bb93" class="outline-2">
-<h2 id="org843bb93">Intro: Inheritance</h2>
-<div class="outline-text-2" id="text-org843bb93">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org4ab352b">Intro: Inheritance</a>
+<ul>
+<li><a href="#org5e1369d">What is inheritance?</a></li>
+<li><a href="#org97d1d7c">Reusing functionality</a></li>
+<li><a href="#orgc5fc1ae">Example: The iostream and fstream family</a></li>
+<li><a href="#orga4c07f0">Inheritance (Is-A) vs. Composition (Has-A)</a></li>
+<li><a href="#orgf2015b6">Example: Game objects</a></li>
+<li><a href="#orgc43b95e">Implementing inheritance</a>
+<ul>
+<li><a href="#orgab034ee">Inheriting from one parent</a></li>
+<li><a href="#org7ebb023">Inheriting from multiple parents</a></li>
+</ul>
+</li>
+<li><a href="#org480a595">Accessibility - Private, Public, and Protected</a></li>
+<li><a href="#org10a04b4">Function overriding</a></li>
+<li><a href="#org5f12c56">Calling the parents' version of a method</a></li>
+<li><a href="#org897794a">Constructors and Destructors in the family</a></li>
+</ul>
+</li>
+</ul>
 </div>
-<div id="outline-container-org2e21231" class="outline-3">
-<h3 id="org2e21231">What is inheritance?</h3>
-<div class="outline-text-3" id="text-org2e21231">
+</div>
+<div id="outline-container-org4ab352b" class="outline-2">
+<h2 id="org4ab352b">Intro: Inheritance</h2>
+<div class="outline-text-2" id="text-org4ab352b">
+</div>
+<div id="outline-container-org5e1369d" class="outline-3">
+<h3 id="org5e1369d">What is inheritance?</h3>
+<div class="outline-text-3" id="text-org5e1369d">
 
-<div id="org38298c8" class="figure">
+<div id="org435d70d" class="figure">
 <p><img src="../../images/bytopic/inheritance/inherit-filetypes.png" alt="inherit-filetypes.png" width="200px" />
 </p>
 </div>
@@ -219,9 +245,9 @@ parent class.
 </p>
 </div>
 </div>
-<div id="outline-container-org61f18f3" class="outline-3">
-<h3 id="org61f18f3">Reusing functionality</h3>
-<div class="outline-text-3" id="text-org61f18f3">
+<div id="outline-container-org97d1d7c" class="outline-3">
+<h3 id="org97d1d7c">Reusing functionality</h3>
+<div class="outline-text-3" id="text-org97d1d7c">
 <p>
 Let's say we're designing an operating system that will store files.
 We can think about what <b>all files</b> have in common, and we can
@@ -307,11 +333,11 @@ specifically to its own specialization.
 </ul>
 </div>
 </div>
-<div id="outline-container-org77cfea4" class="outline-3">
-<h3 id="org77cfea4">Example: The iostream and fstream family</h3>
-<div class="outline-text-3" id="text-org77cfea4">
+<div id="outline-container-orgc5fc1ae" class="outline-3">
+<h3 id="orgc5fc1ae">Example: The iostream and fstream family</h3>
+<div class="outline-text-3" id="text-orgc5fc1ae">
 
-<div id="orgc72fe76" class="figure">
+<div id="org1f17917" class="figure">
 <p><img src="../../images/bytopic/inheritance/iosfam.png" alt="iosfam.png" />
 </p>
 </div>
@@ -337,9 +363,9 @@ in that family tree.
 </p>
 </div>
 </div>
-<div id="outline-container-orgd81d81a" class="outline-3">
-<h3 id="orgd81d81a">Inheritance (Is-A) vs. Composition (Has-A)</h3>
-<div class="outline-text-3" id="text-orgd81d81a">
+<div id="outline-container-orga4c07f0" class="outline-3">
+<h3 id="orga4c07f0">Inheritance (Is-A) vs. Composition (Has-A)</h3>
+<div class="outline-text-3" id="text-orga4c07f0">
 <p>
 Another way we think about inheritance is that one class "is-a"
 type of other class.
@@ -383,9 +409,9 @@ about each one.
 </p>
 </div>
 </div>
-<div id="outline-container-orgf2d8544" class="outline-3">
-<h3 id="orgf2d8544">Example: Game objects</h3>
-<div class="outline-text-3" id="text-orgf2d8544">
+<div id="outline-container-orgf2015b6" class="outline-3">
+<h3 id="orgf2015b6">Example: Game objects</h3>
+<div class="outline-text-3" id="text-orgf2015b6">
 <p>
 For example, when writing a game, I find <i>inheritance</i> handy for
 creating game objects. A <b>BaseObject</b> can contain everything that's
@@ -394,7 +420,7 @@ objects (characters, items, tiles, etc.), such as:
 </p>
 
 
-<div id="org0b018ff" class="figure">
+<div id="org229bccf" class="figure">
 <p><img src="../../images/bytopic/inheritance/gameobj-baseobj.png" alt="gameobj-baseobj.png" width="360px" />
 </p>
 </div>
@@ -471,13 +497,13 @@ could then <i>inherit</i> from the BaseObject&#x2026;
 </p>
 
 
-<div id="org2f152c3" class="figure">
+<div id="org304bf55" class="figure">
 <p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
 </p>
 </div>
 
 
-<div id="org4a82167" class="figure">
+<div id="org610e7ee" class="figure">
 <p><img src="../../images/bytopic/inheritance/gameobj-tile.png" alt="gameobj-tile.png" width="480px" />
 </p>
 </div>
@@ -573,13 +599,13 @@ from <b>Character</b>.
 </table>
 
 
-<div id="org62cc8c2" class="figure">
+<div id="org084985b" class="figure">
 <p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
 </p>
 </div>
 
 
-<div id="org3dce660" class="figure">
+<div id="org1688c37" class="figure">
 <p><img src="../../images/bytopic/inheritance/gameobj-player.png" alt="gameobj-player.png" width="296px" />
 </p>
 </div>
@@ -635,13 +661,13 @@ as a score or a level.
 </p>
 
 
-<div id="org0b7afc5" class="figure">
+<div id="org3aa721a" class="figure">
 <p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
 </p>
 </div>
 
 
-<div id="org40d23af" class="figure">
+<div id="orgebbfee6" class="figure">
 <p><img src="../../images/bytopic/inheritance/gameobj-npc.png" alt="gameobj-npc.png" width="302px" />
 </p>
 </div>
@@ -692,7 +718,7 @@ of AI to help the NPC decide how to behave.
 </p>
 
 
-<div id="org07edebb" class="figure">
+<div id="orgba418d1" class="figure">
 <p><img src="../../images/formatting/spacing.png" alt="spacing.png" />
 </p>
 </div>
@@ -702,7 +728,7 @@ Game object family:
 </p>
 
 
-<div id="org5667a89" class="figure">
+<div id="org605f5e8" class="figure">
 <p><img src="../../images/bytopic/inheritance/gameobj-famtree.png" alt="gameobj-famtree.png" />
 </p>
 </div>
@@ -714,15 +740,15 @@ collision between items, because they all have a common parent.
 </p>
 
 
-<div id="org9fb3b36" class="figure">
+<div id="org549bea7" class="figure">
 <p><img src="../../images/bytopic/inheritance/gameobj-screenshot.png" alt="gameobj-screenshot.png" />
 </p>
 </div>
 </div>
 </div>
-<div id="outline-container-org028719b" class="outline-3">
-<h3 id="org028719b">Implementing inheritance</h3>
-<div class="outline-text-3" id="text-org028719b">
+<div id="outline-container-orgc43b95e" class="outline-3">
+<h3 id="orgc43b95e">Implementing inheritance</h3>
+<div class="outline-text-3" id="text-orgc43b95e">
 <p>
 In C++ a class can inherit from one or more other classes. Note that
 Java and C# do not support multiple inheritance directly, if you end
@@ -731,9 +757,9 @@ messy to inherit from more than one parent and as an alternative,
 you might find a <i>composition (has-a)</i> approach a better design.
 </p>
 </div>
-<div id="outline-container-orga6b64a0" class="outline-4">
-<h4 id="orga6b64a0">Inheriting from one parent</h4>
-<div class="outline-text-4" id="text-orga6b64a0">
+<div id="outline-container-orgab034ee" class="outline-4">
+<h4 id="orgab034ee">Inheriting from one parent</h4>
+<div class="outline-text-4" id="text-orgab034ee">
 <p>
 To inherit from one other class in C++, all you need to do is add
 "<code>: public OTHERCLASS</code>" after the "<code>class CLASSNAME</code>" at the
@@ -773,9 +799,9 @@ from the Java perspective.
 </p>
 </div>
 </div>
-<div id="outline-container-orgf5d5fad" class="outline-4">
-<h4 id="orgf5d5fad">Inheriting from multiple parents</h4>
-<div class="outline-text-4" id="text-orgf5d5fad">
+<div id="outline-container-org7ebb023" class="outline-4">
+<h4 id="org7ebb023">Inheriting from multiple parents</h4>
+<div class="outline-text-4" id="text-org7ebb023">
 <p>
 You can also have a class inherit from multiple parents, bringing in
 public/protected members from all parent classes, but again this can muddle
@@ -818,9 +844,9 @@ your program's design somewhat and is generally pretty uncommon.
 </div>
 </div>
 </div>
-<div id="outline-container-org89c9005" class="outline-3">
-<h3 id="org89c9005">Accessibility - Private, Public, and Protected</h3>
-<div class="outline-text-3" id="text-org89c9005">
+<div id="outline-container-org480a595" class="outline-3">
+<h3 id="org480a595">Accessibility - Private, Public, and Protected</h3>
+<div class="outline-text-3" id="text-org480a595">
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Child</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Parent</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">A public inheritance</span>
 <span style="color: #8c8c8c;">{</span>
@@ -907,9 +933,9 @@ access to those members as well.
 </p>
 </div>
 </div>
-<div id="outline-container-org4a1e3f3" class="outline-3">
-<h3 id="org4a1e3f3">Function overriding</h3>
-<div class="outline-text-3" id="text-org4a1e3f3">
+<div id="outline-container-org10a04b4" class="outline-3">
+<h3 id="org10a04b4">Function overriding</h3>
+<div class="outline-text-3" id="text-org10a04b4">
 <p>
 When a child class inherits from a parent class, the parent class'
 public and protected methods are passed down to the child and these
@@ -981,9 +1007,9 @@ the blank question could store <code>string correctAnswer</code>, and so on.
 </p>
 </div>
 </div>
-<div id="outline-container-orgc0927c7" class="outline-3">
-<h3 id="orgc0927c7">Calling the parents' version of a method</h3>
-<div class="outline-text-3" id="text-orgc0927c7">
+<div id="outline-container-org5f12c56" class="outline-3">
+<h3 id="org5f12c56">Calling the parents' version of a method</h3>
+<div class="outline-text-3" id="text-org5f12c56">
 <p>
 In some cases, perhaps the parent version of a method has some common
 functionality we will need no matter what version in the family we're
@@ -1026,9 +1052,9 @@ method directly with <code>Lion::Activities();</code>.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb653248" class="outline-3">
-<h3 id="orgb653248">Constructors and Destructors in the family</h3>
-<div class="outline-text-3" id="text-orgb653248">
+<div id="outline-container-org897794a" class="outline-3">
+<h3 id="org897794a">Constructors and Destructors in the family</h3>
+<div class="outline-text-3" id="text-org897794a">
 <p>
 We often use constructors to initialize member variables for a class,
 and when a child is inheriting its parents' member variables, we

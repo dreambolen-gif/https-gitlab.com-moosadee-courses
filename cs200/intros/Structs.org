@@ -1,8 +1,15 @@
 # -*- mode: org -*-
 
-* Introduction to objects
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
 
-# [[file:images/reading_u05_Structs_menuitems.png]]
+* Intro: Structs
+
+** Introduction to objects
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/reading_u05_Structs_menuitems.png]]
 
 Programming paradigms (pronounced "pair-uh-dimes") are ways we can classify
 different programming styles. Some programming languages support multiple
@@ -12,11 +19,7 @@ decades different paradigms have been developed and evolved over time.
 these days, and is a big part of how C++, C#, and Java-based programs are
 designed.
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-** What are "Objects"?
+*** What are "Objects"?
 
 Defining *classes* and *structs* in our programs are a way that we can create
 our own *data types* for our variables. When we define our own structures, we
@@ -28,11 +31,7 @@ Design-wise, the idea is to take real-world objects and find a way to
 /represent them/ in a computer program as an *object* that has *attributes*
 (variables) and *functionality* (functions).
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-** OOP design ideals
+*** OOP design ideals
 
 The concept of *Object Oriented Programming* is creating a design that is easy
 to maintain over time. In particular, there are some core design goals behind
@@ -59,11 +58,7 @@ OOP, including:
   means that everything inside the object /belongs/ to that object - reduce
   the clutter.
 
-#+BEGIN_LATEX
-\vspace{2cm}
-#+END_LATEX
-
-* Separate variables to one struct
+** Making our own data type with =struct=
 
 *Structs* are a way we can group related information together into one data type.
 
@@ -78,10 +73,6 @@ int food1_calories;
 bool food1_is_veggie;
 #+END_SRC
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
 But there isn't really anything in the program that says these variables are
 related, except that we as humans have given these variables similar prefixes
 in their names.
@@ -91,6 +82,8 @@ similar), and the MenuItem will contain these four variables within it. We're
 basically making a variable data type that can contain multiple variables!
 
 First we create the struct, which should go in its own .h file:
+
+[[file:../../images/formatting/spacing.png]]
 
 *Example:* MenuItem.h
 
@@ -107,6 +100,8 @@ struct MenuItem
 #+BEGIN_LATEX
 \vspace{0.5cm}
 #+END_LATEX
+
+[[file:../../images/formatting/spacing.png]]
 
 And then we can declare variables of this type in our program:
 
@@ -128,18 +123,15 @@ food2.isVeggie = false;
 \vspace{2cm}
 #+END_LATEX
 
-* Multiple files in C++ programs
+*** Best practices: Multiple files in C++ programs
 
-# [[file:images/reading_u05_Structs_structfiles.png]]
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:images/reading_u05_Structs_structfiles.png]]
 
 When creating a struct, we should create a new source code file in our project.
 Usually the name of the file will be the same name as the struct, with a .h at
 the end. This is a header file and declarations for structs (and functions
 and classes later) will go in these types of files.
-
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
 
 Something you need to require in your .h files that isn't needed for your .cpp
 files are file guards. These prevent the compiler from reading the file more
@@ -158,11 +150,7 @@ things over and over again. Your .h files should always look like this:
 Where the "=_MYFILE_H=" should be changed to something unique in each file -
 usually, the name of your file.
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-* Creating our own structs
+*** Creating our own structs
 
 A basic struct declaration is of the form...
 
@@ -194,11 +182,7 @@ they are members of that struct.
 Any new variables you declare whose data type is this struct will have its
 own copy of each of these variables.
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-** Declaring object variables
+*** Declaring object variables
 
 A object is a type of variable whose data type is a struct (or class). To
 declare a variable whose data type is a struct, it looks like any
@@ -208,11 +192,7 @@ normal variable declaration:
 DATATYPE VARIABLE;
 #+END_SRC
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-** Accessing member variables
+*** Accessing member variables
 
 Our *struct object variables* each have their own *member variables*, which
 we access via the dot operator =.=. We can assign values to it, our read its
@@ -228,11 +208,7 @@ VARIABLE.MEMBER3 = 2.99;
 cout << VARIABLE.MEMBER1 << endl;
 #+END_SRC
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-** Example: Fraction struct
+*** Example: Fraction struct
 
 First we would declare our Fraction struct within *Fraction.h:*
 
@@ -280,11 +256,7 @@ int main()
 }
 #+END_SRC
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-* Structs with other Structs as member objects
+** Composition: Structs with other Structs as member objects
 
 In addition to creating structs with normal variables, we can also
 create struct-object-variables as members of another struct.
@@ -332,15 +304,7 @@ struct Course
 #endif
 #+END_SRC
 
-
-
-#+BEGIN_LATEX
-\vspace{1cm}
-#+END_LATEX
-
---------------------------------------------------------------------------------
-
-* Review questions:
+* Review questions
 
 1. File guards are needed because...
 2. What kind of data would be good to represent with a struct?

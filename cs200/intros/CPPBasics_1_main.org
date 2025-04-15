@@ -1,0 +1,180 @@
+# -*- mode: org -*-
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+
+* Intro: main()
+
+** C++ source code files
+
+Our computer's *CPU* only understand commands given to it as
+*binary codes* - strings of 1's and 0's, like this: Early programmers
+had to write their software using this machine code, though over time
+programming languages evolved.
+
+When we write *source code* these days, we write in a human-made,
+somewhat human-readable text, with specific grammars and rules to it.
+These source code files are *plaintext* - they're just simple text
+that can be opened in a text editor. We will be using VS Code as the
+editor where we will write our C++ source code.
+
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../reference/images/vscode-simpleprogram.png]]
+
+Files on a computer use an *extention* to identify what /kind/ of
+file it is, such as a =.jpg= for jpeg format images, =.mp3= for audio
+files, =.html= for website layouts.
+
+At minimum, a C++ program requires one file - a =.cpp= source file.
+Usually programs are bigger and contain multiple files, like .h
+header files as well as other .cpp source files. The file that
+contains the program starting point is usually named =main.cpp=,
+though this name is not required.
+
+** Contents of a starter C++ program
+
+The bare-minimum C++ program looks like this:
+
+#+BEGIN_SRC cpp :class cpp
+int main()
+{
+
+  return 0;
+}
+#+END_SRC
+
+Every C++ program begins at a =main()= function.
+
+For now you can take this code for granted but you will understand
+it more as the class continues. But, some basic info:
+
+- The =int main()= is the function that starts our program.
+- The contents of the program must be between the opening curly
+  brace ={= and
+  the closing curly brace =}=. This region is known as main()'s
+  *codeblock*.
+  We will see more codeblocks (with { }) later in the class.
+- The =return 0;= is where the program ends. 0 is returned for
+  0 errors.
+- Code we add will go after the ={= and before the return 0;.
+
+Additionally, C++ is case sensitive, so capitalization matters. Make
+sure you write main() in all lower case - Main() and MAIN() won't work!
+
+** Creating a program: Building source code into a program
+
+Remember that your computer *expects to read binary 1010101010*, and
+does not understand English or other human languages. When we're ready
+to run our C++ program, we need to run it through a program called a
+*compiler*.
+
+A *compiler* goes through your source code, generating binary code
+based on what you wrote. The end result is an *executable file*, also
+known as a *binary file*. This is the type of program where, if you
+double-click it on your computer, it will /run/.
+
+The compiler program we are using in class is called =g++= (or
+=MinGW=, which is a Windows port of g++). When we're ready to test
+out our code, we can open up a *terminal* in VS Code and enter the
+command:
+
+#+BEGIN_SRC terminal
+  g++ main.cpp
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+We're telling the =g++= compiler program to convert our =main.cpp=
+source code file into an executable. By default, it will either
+generate =a.exe= (on Windows) or =a.out= (on Linux/Mac), but we can
+always rename our program, or we can tell g++ what to name our
+program in the same step:
+
+#+BEGIN_SRC terminal
+  g++ main.cpp -o MyProgram.exe
+#+END_SRC
+
+[[file:../../images/formatting/spacing.png]]
+
+Once we're ready to run our program, we would then launch it from
+the terminal like this:
+
+#+BEGIN_SRC terminal
+  ./MyProgram.exe
+#+END_SRC
+
+Though at the moment, this program does nothing except exit! :)
+
+** Displaying text to the screen
+
+In order to display text to the screen with our program, we need to
+include a library. A library is a set of pre-written code that can be
+used across multiple programs. C++ contains a standard library of
+pre-written code we can use. To gain access to the cout
+([[https://www.stroustrup.com/bs_faq2.html#cout][character-output]]) statement, we need to add this at the top of our
+C++ program file:
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>
+#+END_SRC
+
+After that, we can use the cout command to display text like this:
+
+#+BEGIN_SRC cpp :class cpp
+std::cout << "Hello!";
+#+END_SRC
+
+The =std::= prefix stands for "STandarD", as in the C++ standard
+library. This command will display "Hello!" to the screen when the
+program is built and run.
+
+You can also add empty lines to the program using the endl (end-line)
+command:
+
+#+BEGIN_SRC cpp :class cpp
+std::cout << std::endl;
+#+END_SRC
+
+And these commands can be chained together:
+
+#+BEGIN_SRC cpp :class cpp
+std::cout << "Hello!" << std::endl << "World!" << std::endl;
+#+END_SRC
+
+The =<<= sign is known as the *output stream operator.*
+
+* Programs with arguments
+
+#+ATTR_LATEX: :width \textwidth
+#+ATTR_HTML: :width 100%
+# ------------------------------------------------------------------ TODO: FIX IMAGE!
+[[file:../../../reference/images/vscode-simpleargs.png]]
+
+Traditional command line programs may also take in program arguments
+as additional data to work with. We can also add program arguments to
+our programs. To do that, we need to add some additional information
+within main()'s parentheses - the parameter list:
+
+#+BEGIN_SRC cpp :class cpp
+int main( int argCount, char* arguments[] )
+#+END_SRC
+
+(Note: We can change the name of =argCount= and arguments to anything,
+so many programs use "=argc=" to stand for argument count and "=argv="
+for the actual list of arguments.)
+
+For the time being, don't worry about "int", "char*", or "[ ]", but
+we will learn about these later. The arguments item is essentially a
+list of input items passed to the program. argCount will also contain
+the amount of arguments passed in. So, if a program is run like this:
+
+#+BEGIN_SRC terminal
+./program ONE two THREE
+#+END_SRC
+
+Then it would have 4 total arguments (the program name counts as one),
+with "ONE" being argument #1, "two" being argument #2, and "THREE"
+being argument #3.
+
+We'll look at this more a little later after we cover variables.

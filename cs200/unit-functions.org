@@ -12,13 +12,19 @@
 
 ** Step 1: Learning new material
 
+- 🎥 Lecture: ASDFASDF ⚠️ TO UPDATE
 - 🆕 Intro: Functions
+  - [[file:intros/Functions.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968386/][🔴 Canvas assignment]]
 - 🆕 Intro: Additional info - Functions with structs
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968375/][🔴 Canvas assignment]]
 - 🆕 Intro: Additional info - Functions with arrays
-- 🎥 Lecture: ASDFASDF
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968374/][🔴 Canvas assignment]]
 
 ** Step 2: Practice with labs
 - 💾 Lab: Functions
+  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[https://canvas.jccc.edu/courses/77797/assignments/1968415][🔴 Canvas assignment]]
 
 ** Step 3: Status update
-- 🙆 Status update (Week 4/8)
+- [[https://canvas.jccc.edu/courses/77797/assignments/1968436][🙆 Status update (Week 4/8)]]
