@@ -13,16 +13,17 @@
 ** Step 1: Learning new material
 - 🎥 Lecture: ASDFASDF
 - 🆕 Intro: Composition and inheritance with classes
-  - [[https://canvas.jccc.edu/][🔴 Canvas assignment]]
+  - [[file:intros/Inheritance.html][📘 Textbook reading]]
+  - [[https://canvas.jccc.edu/][🔴 Canvas assignment] ⚠️ TO UPDATE
 
 ** Step 2: Practice with labs
 - 💾 Lab: Composition and inheritance with classes
   - [[file:labs/u12_CompositionInheritance/instructions.html][📜 Instructions]]
-  - [[https://canvas.jccc.edu/][🔴 Canvas assignment]]
+  - [[https://canvas.jccc.edu/][🔴 Canvas assignment] ⚠️ TO UPDATE
 
 ** Step 3: Status update
 - 🙆 Status update (Week 6/8)
-  - [[https://canvas.jccc.edu/][🔴 Canvas assignment]]
+  - [[https://canvas.jccc.edu/][🔴 Canvas assignment] ⚠️ TO UPDATE
 
 
 

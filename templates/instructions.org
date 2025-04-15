@@ -5,9 +5,9 @@
 #+HTML_HEAD: <link rel="stylesheet" href="../../../css/style.css">
 #+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 
-[[file:unit-inheritance.html][🔙 Back to unit] |
-🔴 Link to Canvas assignment |
-🔗 Direct link to this page
+[[file:https://moosadee.gitlab.io/courses/cs200/unit-XYZ.html][🔙 Back to unit] | ⚠️ TO UPDATE
+🔴 Link to Canvas assignment | ⚠️ TO UPDATE
+[[file:https://moosadee.gitlab.io/courses/csXYZ/labs/uXY_ABCD/instructions.html][🔗 Direct link to this page]
 
 # ------------------------------------------------------------------ Practice 1
 * Practice 1 - ABCDEFG

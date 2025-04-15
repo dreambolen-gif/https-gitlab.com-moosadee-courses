@@ -19,32 +19,32 @@
 
 #+ATTR_HTML: :class navigation
 - 📘 Textbook (PDF)
-- [[file:unit-welcome_and_setup.html][Unit 1: Welcome and setup]] ⬅️ Start here!
-- [[file:unit-programs_and_variables.html][Unit 2: Programs and variables]]
-- [[file:unit-control_flow.html][Unit 3: Control flow]]
-- [[file:unit-structs.html][Unit 4: Structs]]
-- [[file:unit-fileio.html][Unit 5: File I/O]]
-- [[file:unit-pointers.html][Unit 6: Pointers and memory]]
-- [[file:unit-arrays.html][Unit 7: Arrays and vectors]]
-- [[file:unit-functions.html][Unit 8: Functions]]
-- [[file:unit-searchsort.html][Unit 9: Searching and sorting]]
-- [[file:unit-recursion.html][Unit 10: Recursion]]
-- [[file:unit-classes.html][Unit 11: Classes]]
+- [[file:unit-welcome_and_setup.html][Unit 1: Welcome and setup]] ⬅️ Start here! ⚠️ TO UPDATE
+- [[file:unit-programs_and_variables.html][Unit 2: Programs and variables]] ⚠️ TO UPDATE
+- [[file:unit-control_flow.html][Unit 3: Control flow]] ⚠️ TO UPDATE
+- [[file:unit-structs.html][Unit 4: Structs]] ⚠️ TO UPDATE
+- [[file:unit-fileio.html][Unit 5: File I/O]] ⚠️ TO UPDATE
+- [[file:unit-pointers.html][Unit 6: Pointers and memory]] ⚠️ TO UPDATE
+- [[file:unit-arrays.html][Unit 7: Arrays and vectors]] ⚠️ TO UPDATE
+- [[file:unit-functions.html][Unit 8: Functions]] ⚠️ TO UPDATE
+- [[file:unit-searchsort.html][Unit 9: Searching and sorting]] ⚠️ TO UPDATE
+- [[file:unit-recursion.html][Unit 10: Recursion]] ⚠️ TO UPDATE
+- [[file:unit-classes.html][Unit 11: Classes]] ⚠️ TO UPDATE
 - [[file:unit-inheritance.html][Unit 12: Inheritance]]
-- [[file:unit-project.html][Unit 13: Semester project]]
+- [[file:unit-project.html][Unit 13: Semester project]] ⚠️ TO UPDATE
 
 ** Additional resources
 
-- Syllabus
-  - Policies
-- Common errors
-- Reference pages
-  - How tos
-  - Quick reference
+- Syllabus ⚠️ TO UPDATE
+  - Policies ⚠️ TO UPDATE
+- Common errors ⚠️ TO UPDATE
+- Reference pages ⚠️ TO UPDATE
+  - How tos ⚠️ TO UPDATE
+  - Quick reference ⚠️ TO UPDATE
     | The Command Line |                          |
     | IDEs             | VS Code / emacs          |
     | Source control   | Git     / GitLab website |
     | Operating system | Windows / Mac            |
     | Debuggers        | GDB     / LLDB           |
-- Links
+- Links ⚠️ TO UPDATE
   - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]
