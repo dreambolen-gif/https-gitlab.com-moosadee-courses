@@ -38,7 +38,7 @@
 ** Step 2: Practice with labs
 
 - 💾 Lab: Control flow
-  - [[file:labs/u/instructions.html][📜 Instructions] ⚠️ TO UPDATE
+  - [[file:labs/u03_ControlFlow/instructions.html][📜 Instructions]]
   - [[https://canvas.jccc.edu/courses/77797/assignments/1968416][🔴 Canvas assignment]]
 
 

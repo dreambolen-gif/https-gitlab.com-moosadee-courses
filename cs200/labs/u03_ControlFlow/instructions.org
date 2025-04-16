@@ -4,6 +4,10 @@
 
 #+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 
+[[file:https://moosadee.gitlab.io/courses/cs200/unit-control_flow.html][🔙 Back to unit]] |
+[[https://canvas.jccc.edu/courses/77797/assignments/1968416][🔴 Link to Canvas assignment]] |
+[[file:https://moosadee.gitlab.io/courses/cs200/labs/u03_ControlFlow/instructions.html][🔗 Direct link to this page]]
+
 # ------------------------------------------------------------------ PRACTICE 1
 * Practice 1 - if
 

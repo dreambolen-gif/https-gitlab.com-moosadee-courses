@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-11 Fri 20:41 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" href="../../../css/style.css">
+<link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org2ee84ed">Included files</a></li>
+<li><a href="#orgc77e751">Practice programs</a>
+<ul>
+<li><a href="#org60036b2">Practice 1 - Bus Stop struct</a></li>
+<li><a href="#org185753d">Practice 2 - Recipe and Ingredient structs</a></li>
+</ul>
+</li>
+<li><a href="#org790b3b6">Graded programs</a>
+<ul>
+<li><a href="#org544f5ea">Graded program: Virtual pet</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org2ee84ed" class="outline-2">
+<h2 id="org2ee84ed">Included files</h2>
+<div class="outline-text-2" id="text-org2ee84ed">
+<div class="org-src-container">
+<pre class="src src-nil">wk05_Structs
+├── graded_program
+│   └── pet.cpp
+├── instructions.html
+├── instructions.org
+├── practice1_struct
+│   └── bus.cpp
+└── practice2_struct2
+    └── recipe.cpp
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgc77e751" class="outline-2">
+<h2 id="orgc77e751">Practice programs</h2>
+<div class="outline-text-2" id="text-orgc77e751">
+</div>
+<div id="outline-container-org60036b2" class="outline-3">
+<h3 id="org60036b2">Practice 1 - Bus Stop struct</h3>
+<div class="outline-text-3" id="text-org60036b2">
+<p>
+With this program the <code>BusStop</code> struct has already been declared above <code>main()</code>.
+</p>
+
+<p>
+Beneath the <code>// TODO: Create BusStop variables</code> note, create 3 variables
+whose data types are <code>BusStop</code>. Set up each of the variables as follows:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Variable</th>
+<th scope="col" class="org-right">id</th>
+<th scope="col" class="org-left">name</th>
+<th scope="col" class="org-right">lat</th>
+<th scope="col" class="org-right">lon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">stop1</td>
+<td class="org-right">510192</td>
+<td class="org-left">KU LAWRENCE - BECKER DRIVE #375</td>
+<td class="org-right">38.945608</td>
+<td class="org-right">-95.262773</td>
+</tr>
+
+<tr>
+<td class="org-left">stop2</td>
+<td class="org-right">25053</td>
+<td class="org-left">ON TROOST AT 61ST SOUTHBOUND</td>
+<td class="org-right">39.016731</td>
+<td class="org-right">-94.574434</td>
+</tr>
+
+<tr>
+<td class="org-left">stop3</td>
+<td class="org-right">23515</td>
+<td class="org-left">ON 35TH AT CLEVELAND WESTBOUND</td>
+<td class="org-right">39.062246</td>
+<td class="org-right">-94.539234</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+(Or you can customize the data if you want!)
+</p>
+
+<p>
+Further down, I've coded the header of a table:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; left
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">10</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"ID"</span>
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">15</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"LATITUDE"</span>
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">15</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"LONGITUDE"</span>
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">50</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"STOP NAME"</span>
+     &lt;&lt; endl &lt;&lt; string<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">80</span>, <span style="color: #ff6347;">'-'</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+When the program is run, it will look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">ID        LATITUDE       LONGITUDE      STOP NAME
+--------------------------------------------------------------------------------
+</pre>
+</div>
+
+<p>
+The <code>setw</code> function sets the column width of each field, and <code>left</code> sets it
+to left align (the default is right aligned). Below this section of code,
+follow the same cout statement style but instead of writing string literals
+like <code>"ID"</code>, <code>"LATITUDE"</code>, etc, write each BusStop variable's data, like
+<code>stop1.id</code>, <code>stop1.lat</code>, and so on.
+</p>
+</div>
+<div id="outline-container-org2f1c779" class="outline-4">
+<h4 id="org2f1c779">Reference</h4>
+<div class="outline-text-4" id="text-org2f1c779">
+<p>
+Declaration of a struct:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">struct STRUCTNAME
+{
+    // Member variables
+    string STRVAR;
+    float FLOATVAR;
+    int INTVAR;
+}; // semicolon reqiured!
+</pre>
+</div>
+
+<p>
+Declaring a variable whose type is that struct:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">STRUCTNAME VARIABLENAME;
+</pre>
+</div>
+
+<p>
+Accessing members of the struct via the variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">VARIABLENAME.STRVAR = "string";
+cout &lt;&lt; VARIABLENAME.FLOATVAR &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgd49d1d1" class="outline-4">
+<h4 id="orgd49d1d1">Example output</h4>
+<div class="outline-text-4" id="text-orgd49d1d1">
+<div class="org-src-container">
+<pre class="src src-terminal">-- BUS STOP PROGRAM --
+ID        LATITUDE       LONGITUDE      STOP NAME
+--------------------------------------------------------------------------------
+510192    38.95          -95.26         KU LAWRENCE - BECKER DRIVE #375
+25053     39.02          -94.57         ON TROOST AT 61ST SOUTHBOUND
+23515     39.06          -94.54         ON 35TH AT CLEVELAND WESTBOUND
+
+-- GOODBYE! --
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org185753d" class="outline-3">
+<h3 id="org185753d">Practice 2 - Recipe and Ingredient structs</h3>
+<div class="outline-text-3" id="text-org185753d">
+<p>
+In this program two structs are declared at the top. The <code>Ingredient</code> struct
+contains the following members:
+</p>
+
+<ul class="org-ul">
+<li><code>string name</code> - the name of the ingredient (e.g., Peanut Butter)</li>
+<li><code>float amount</code> - the amount of the ingredient to use (e.g., 1)</li>
+<li><code>string unit</code> - the name of the measurement unit (e.g., "cups")</li>
+</ul>
+
+<p>
+Beneath it is the <code>Recipe</code> struct. It has its own <code>name</code>, as well as 3
+<code>Ingredient</code> variables <i>inside</i> of it. The Recipe <i>contains</i> three Ingredients.
+</p>
+
+<p>
+Within <code>main()</code>, declare a <code>Recipe</code> variable and set up its name and its
+Ingredient data. If you want, you can use this example recipe:
+</p>
+
+<p>
+Recipe name: Peanut butter cookies
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Ingredient</th>
+<th scope="col" class="org-left">Name</th>
+<th scope="col" class="org-right">Amount</th>
+<th scope="col" class="org-left">Unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">ing1</td>
+<td class="org-left">peanut butter</td>
+<td class="org-right">1</td>
+<td class="org-left">cups</td>
+</tr>
+
+<tr>
+<td class="org-left">ing2</td>
+<td class="org-left">sugar</td>
+<td class="org-right">0.5</td>
+<td class="org-left">cups</td>
+</tr>
+
+<tr>
+<td class="org-left">ing3</td>
+<td class="org-left">egg</td>
+<td class="org-right">1</td>
+<td class="org-left">total</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+After setting up all of the data, display the recipe and its ingredients
+to the screen. See the example output below.
+</p>
+</div>
+<div id="outline-container-orga8ecb3a" class="outline-4">
+<h4 id="orga8ecb3a">Reference</h4>
+<div class="outline-text-4" id="text-orga8ecb3a">
+<p>
+Accessing a normal member variable of a struct-object:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">MYSTRUCT.MYVAR = 100;
+</pre>
+</div>
+
+<p>
+Accessing a variable inside a struct-object inside a struct-object:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">MYSTRUCT.SUBSTRUCT.MYVAR = "Hello";
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org703be6a" class="outline-4">
+<h4 id="org703be6a">Example output</h4>
+<div class="outline-text-4" id="text-org703be6a">
+<div class="org-src-container">
+<pre class="src src-terminal">./recipe.exe 3
+
+-- COOKIE PROGRAM --
+RECIPE: Peanut butter cookies
+
+INGREDIENTS (3.00 batches)
+1. 3.00 cups of peanut butter
+2. 1.50 cups of sugar
+3. 3.00 total of egg
+
+-- GOODBYE! --
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org790b3b6" class="outline-2">
+<h2 id="org790b3b6">Graded programs</h2>
+<div class="outline-text-2" id="text-org790b3b6">
+</div>
+<div id="outline-container-org544f5ea" class="outline-3">
+<h3 id="org544f5ea">Graded program: Virtual pet</h3>
+<div class="outline-text-3" id="text-org544f5ea">
+<p>
+With this program you'll code a simple virtual pet, like a Tamagatchi.
+</p>
+</div>
+<div id="outline-container-orgfaefb10" class="outline-4">
+<h4 id="orgfaefb10">Reference</h4>
+<div class="outline-text-4" id="text-orgfaefb10">
+<p>
+Create a random integer between 0 and 9:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">int VAR = rand() % 10
+</pre>
+</div>
+
+<p>
+Create a random integer between 1 and 10:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">int VAR = rand() % 10 + 1
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org9a0867f" class="outline-4">
+<h4 id="org9a0867f">Instructions</h4>
+<div class="outline-text-4" id="text-org9a0867f">
+<p>
+You can customize the pet data if you'd like.
+</p>
+
+<ul class="org-ul">
+<li>Within the game loop (<code>while ( running )</code>), first display the pet's
+name and their current stats (health, happiness, hunger).</li>
+</ul>
+
+<p>
+Next the user will select an action from a numbered menu.
+</p>
+
+<ul class="org-ul">
+<li><b>Within choice 1:</b> Add the <code>random</code> value to the pet's <code>happiness</code> variable.
+Also display a message like "You play with [NAME]! +[RAND] happiness!".</li>
+
+<li><b>Within choice 2:</b> Subtract the <code>random</code> value from the pet's <code>hunger</code>
+variable. Also display a message like "You feed [NAME]! -[RAND] hunger!".</li>
+
+<li><b>Within choice 3:</b> Add the <code>random</code> value to the pet's <code>health</code> variable.
+Also display a message like "You gave [NAME] medicine! +[RAND] health!".</li>
+</ul>
+
+<p>
+Further down in the while loop the pet's hunger will go up a little each cycle,
+and its health will go down a little each cycle. After the stat update,
+make sure to display warning messages to the player if the pet's stats
+are in a bad range:
+</p>
+
+<ul class="org-ul">
+<li><b>If pet health is less than 50</b> display a warning ("WARNING! Low health!")
+and also subtract a random amount from the pet's <code>happiness</code>.</li>
+<li><b>If pet hunger is greater than 50</b> display a warning ("WARNING! High hunger!")
+and also subtract a random amount from the pet's <code>health</code> and <code>happiness</code>.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgbf255e8" class="outline-4">
+<h4 id="orgbf255e8">Example output</h4>
+<div class="outline-text-4" id="text-orgbf255e8">
+<div class="org-src-container">
+<pre class="src src-terminal">--------------------------------------------------------------------------------
+PET: Petty McPetFace
+Health: 47%     Happiness: 100%         Hunger: 52%
+
+OPTIONS:
+1. Play
+2. Feed
+3. Medicine
+
+CHOICE: 1
+You play with Petty McPetFace
++3 happiness!
+WARNING! Low health!
+WARNING! High hunger!
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
