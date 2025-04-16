@@ -1,0 +1,6 @@
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./shop 30 y              final price is $27
+2.      ./shop 150 y             final price is 127.50
+3.      ./shop 150 n             final price is 150.00

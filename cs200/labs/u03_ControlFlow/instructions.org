@@ -1,0 +1,740 @@
+# -*- mode: org -*-
+#+OPTIONS: num:2 # Lab documentation
+#+OPTIONS: toc:1 # Lab documentation
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
+
+# ------------------------------------------------------------------ PRACTICE 1
+* Practice 1 - if
+
+** Reference
+
+Form of an if statement:
+
+#+BEGIN_SRC form
+  if ( CONDITION )
+  {
+    // Only executed if CONDITION is true
+  }
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+  $ ./bank.exe 50 25
+  -- BANK BALANCE PROGRAM --
+  Balance: $-25.00 (OVERDRAWN)
+  -- GOODBYE! --
+#+END_SRC
+
+** Test cases
+
+For this practice program I will describe the program's behavior. You can
+implement the program and build it. Reference the =bank-testcases.txt= to view
+the list of *test cases*, run the program for each of those tests and check the
+input against the expected output. If any tests fail, double check your code
+for logic errors. Once they all pass, make sure to update
+=bank-testcases.txt= to indicate that they're passing.
+
+#+BEGIN_SRC file
+TEST    INPUTS                       EXPECTED OUTPUT               PASSES?
+1.      ./bank.exe 50 100            Balance: $50
+2.      ./bank.exe 25 10             Balance: $-15 (OVERDRAWN)
+#+END_SRC
+
+** Instructions
+
+For this practice program I will describe the program's behavior. You can
+implement the program and build it. Reference the =bank-testcases.txt= to view
+the list of *test cases*, run the program for each of those tests and check the
+inputa gainst the expected output. If any tests fail, double check your code for
+logic errors. Once they all pass, make sure to update =bank-testcases.txt= to
+indicate that they're psasing.
+
+The program input arguments are =withdraw=, how much money to withdraw from the
+bank account, and =balance= how much money is in the account.
+
+1. Calculate how much money will be left in the account after the withdraw takes
+   place. Use =withdraw= and =balance= variables, and store the result in the
+    =remaining= variable.
+2. Display "Balance: $" and the =remaining= amount.
+3. If the account is now overdrawn, also display "(OVERDRAWN)".
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ bank.cpp -o bank.exe
+#+END_SRC
+
+To run your program, provide WITHDRAW and BALANCE as arguments:
+
+#+BEGIN_SRC terminal
+  ./bank.exe WITHDRAW BALANCE
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 2
+* Practice 2 - if/else
+
+** Reference
+
+#+BEGIN_SRC form
+  if ( CONDITION )
+  {
+    // Only executed if CONDITION is true
+  }
+  else
+  {
+    // Only executed if CONDITION is false
+  }
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+  $ ./isneg.exe 5
+  -- NEGATIVITY DETECTOR --
+  POSITIVE OR ZERO
+  -- GOODBYE! --
+
+  $ ./isneg.exe -10
+  -- NEGATIVITY DETECTOR --
+  NEGATIVE
+  -- GOODBYE! --
+#+END_SRC
+
+** Test cases
+
+After implementing the program go through each of these test cases in
+=isneg-testcases.txt=. Mark each one off as passing. (If something doesn't pass,
+double check your program code!)
+
+#+BEGIN_SRC file
+TEST CASES
+
+TEST    INPUTS                       EXPECTED OUTPUT          PASSES?
+1.      ./isneg.exe 5                POSITIVE OR ZERO
+2.      ./isneg.exe 0                POSITIVE OR ZERO
+3.      ./isneg.exe -5               NEGATIVE
+#+END_SRC
+
+** Instructions
+
+A =number= is passed into this program as a program argument. This program
+should show "NEGATIVE" if the number is negative. Otherwise, it should show
+"POSITIVE OR ZERO".
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ isneg.cpp -o isneg.exe
+#+END_SRC
+
+To run your program, provide a NUMBER as an argument:
+
+#+BEGIN_SRC terminal
+  ./isneg.exe NUMBER
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 3
+* Practice 3 - if/else if
+
+** Reference
+
+#+BEGIN_SRC form
+  if ( CONDITION1 )
+  {
+    // Only executed if CONDITION1 is true
+  }
+  else if ( CONDITION2 )
+  {
+    // Only executed if CONDITION1 is false
+    //              and CONDITION2 is true
+  }
+  else if ( CONDITION3 )
+  {
+    // Only executed if CONDITION1 is false
+    //              and CONDITION2 is false
+    //              and CONDITION3 is true
+  }
+  else
+  {
+    // Only executed if CONDITION1, CONDITION2,
+    // CONDITION3, and CONDITION4 are all false.
+  }
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+  $ ./grade.exe 50
+  -- GRADING PROGRAM --
+  Grade: F
+  -- GOODBYE! --
+
+  $ ./grade.exe 90
+  -- GRADING PROGRAM --
+  Grade: A
+  -- GOODBYE! --
+#+END_SRC
+
+** Test cases
+
+After implementing the program go through each of these test cases in
+=grade-testcases.txt=. Mark each one off as passing. (If something doesn't
+pass, double check your program code!)
+
+#+BEGIN_SRC file
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./grade 90               Grade: A
+2.      ./grade 85               Grade: B
+3.      ./grade 74               Grade: C
+4.      ./grade 60               Grade: D
+5.      ./grade 59               Grade: F
+#+END_SRC
+
+** Instructions
+
+The program input argument here is =grade=. Based on the value of the =grade= (percent) variable you will display one of the following letter grades.
+
+| Grade letter | Grade percent range              |
+|--------------+----------------------------------|
+| A            | 90 and above                     |
+| B            | 80 (inclusive) to 90 (exclusive) |
+| C            | 70 (inclusive) to 80 (exclusive) |
+| D            | 60 (inclusive) to 70 (exclusive) |
+| F            | Below 60                         |
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ grade.cpp -o grade.exe
+#+END_SRC
+
+To run your program, provide a PERCENT as an argument:
+
+#+BEGIN_SRC terminal
+  ./grade.exe PERCENT
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 4
+* Practice 4 - switch
+
+** Reference
+
+#+BEGIN_SRC form
+  switch( VARIABLE )
+  {
+    case VALUE1:
+      // Executed if VARIABLE == VALUE1 is true
+    break;
+  
+    case VALUE2:
+      // Executed if VARIABLE == VALUE2 is true
+    break;
+
+    default:
+      // Executed if none of the above were executed
+  }
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+./trans.exe h
+-- TRANSLATION PROGRAM --
+English: cat, Hindi: billee
+-- GOODBYE! --
+#+END_SRC
+
+** Test cases
+
+After implementing the program go through each of these test cases in
+=trans-testcases.txt=. Mark each one off as passing. (If something doesn't
+pass, double check your program code!)
+
+#+BEGIN_SRC file
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./trans e                cat = kato
+2.      ./trans s                cat = gato
+3.      ./trans m                cat = mao
+4.      ./trans h                cat = billee
+5.      ./trans q                cat = ?
+#+END_SRC
+
+** Instructions
+
+Here the user will provide an input argument letter to represent a language,
+=char language=. Based on this letter, set the value of =languageName= and
+=translated=, which will then be displayed at the end of the program.
+
+*For this assignment use a switch statement!*
+
+| Input langugage | Language name | Translated |
+|-----------------+---------------+------------|
+| 'e'             | Esperanto     | kato       |
+| 's'             | Spanish       | gato       |
+| 'm'             | Mandarin      | mao        |
+| 'h'             | Hindi         | billee     |
+| OTHERS          | UNKNOWN       | ?          |
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ trans.cpp -o trans.exe
+#+END_SRC
+
+To run your program, provide a LETTER (char) as an argument:
+
+#+BEGIN_SRC terminal
+  ./trans.exe LETTER
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 5
+* Practice 5 - Compound statements
+
+** Reference
+
+#+BEGIN_SRC form
+  if ( CONDITION1 )
+  {
+    if ( CONDITION2 )
+    {
+      // This is only executed if CONDITION1 is true
+      //                      and CONDITION2 is true
+    }
+    else
+    {
+      // This is only executed if CONDITION1 is true
+      //                      and CONDITION2 is false
+    }
+  }
+  else
+  {
+    if ( CONDITION2 )
+    {
+      // This is only executed if CONDITION1 is false
+      //                      and CONDITION2 is true
+    }
+    else
+    {
+      // This is only executed if CONDITION1 is false
+      //                      and CONDITION2 is false
+    }
+  }
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+  $ ./shop.exe 50 y
+  -- SHOP DISCOUNT PROGRAM --
+  MEMBER DISCOUNT: 10% OFF!
+  You will pay: $45.00
+  -- GOODBYE! --
+
+  $ ./shop.exe 200 y
+  -- SHOP DISCOUNT PROGRAM --
+  MEMBER DISCOUNT, PURCHASE OVER $100: 15% OFF!
+  You will pay: $170.00
+  -- GOODBYE! --
+
+  $ ./shop.exe 200 n
+  -- SHOP DISCOUNT PROGRAM --
+  MEMBER DISCOUNT, PURCHASE OVER $100: 15% OFF!
+  You will pay: $170.00
+  -- GOODBYE! --
+#+END_SRC
+
+** Test cases
+
+After implementing the program go through each of these test cases in
+=shop-testcases.txt=. Mark each one off as passing. (If something doesn't
+pass, double check your program code!)
+
+#+BEGIN_SRC
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./shop 30 y              final price is $27
+2.      ./shop 150 y             final price is 127.50
+3.      ./shop 150 n             final price is 150.00
+#+END_SRC
+
+** Instructions
+
+For this program the user specifies how much they're spending on a purchase
+(=price=) and whether they're a deals member (=member=). =member= will be ='y'=
+or ='n'=. Their final price will be calculated based on their membership status
+and how much they're spending.
+
+*Use nested if or if/else statements to solve this.*
+
+1. Spending over $100 as a member: 15% off the price.
+2. Spending $100 or less as a member: 10% off the price.
+3. Not a member: No discount.
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ shop.cpp -o shop.exe
+#+END_SRC
+
+To run your program, provide a PRICE and ISMEMBER (y or n) as an argument:
+
+#+BEGIN_SRC terminal
+  ./shop.exe PRICE ISMEMBER
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 6
+* Practice 6 - Program loop
+
+** Reference
+
+#+BEGIN_SRC form
+  while ( CONDITION )
+  {
+    // This keeps executing until CONDITION is false
+  }
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+./favorites.exe
+
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: 1
+You chose 1
+Masters of Doom
+
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: 2
+You chose 2
+The Lost Skeleton of Cadavra
+
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: 3
+You chose 3
+Divinity Original Sin 2
+
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: 4
+You chose 4
+
+Goodbye.
+#+END_SRC
+
+** Test cases
+
+No file to update for this one, but you can use these test cases to check all
+states and verify that your logic is correct.
+
+#+BEGIN_SRC file
+TEST CASES
+
+TEST    PROGRAM           INPUTS   EXPECTED OUTPUT
+1.      ./favorites.exe   1        Shows fav. book (then returns to main menu)
+2.      ./favorites.exe   2        Shows fav. movie (then returns to main menu)
+3.      ./favorites.exe   3        Shows fav. game (then returns to main menu)
+4.      ./favorites.exe   4        Program ends
+#+END_SRC
+
+** Instructions
+
+This program has a main menu. If the user selects 1, 2, or 3, the program will
+display a favorite book, movie, or game, and then it quits.
+
+We're going to modify the program so it /keeps running/, going back to the main
+menu, until the user selects the Exit option.
+
+- Update the =cout= statements within the =case= statements to have your
+   favorite book, movie, and game.
+- Surround the menu and switch statement in a =while= loop, while the program
+   is running...
+- Add a =case= statement to the switch statement... in case =choice= is 4, then
+   set =running= to =false=.
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ programloop.cpp -o favorites.exe
+#+END_SRC
+
+To run your program just enter the program name:
+
+#+BEGIN_SRC terminal
+  ./favorites.exe
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 7
+* Practice 7 - Validation loop
+
+** Reference
+
+- AND operator: =&&=
+- OR operator: =||=
+- NOT operator: =!=
+
+** Example output
+
+#+BEGIN_SRC terminal
+./verify.exe
+min: 1, max: 10
+Enter a number within the range: 100
+Invalid input
+Enter a number within the range: -5
+Invalid input
+Enter a number within the range: 5
+You entered: 5
+#+END_SRC
+
+** Test cases
+
+No file to update for this one, but you can use these test cases to check all
+states and verify that your logic is correct.
+
+#+BEGIN_SRC file
+TEST CASES
+
+TEST    PROGRAM         INPUTS   EXPECTED OUTPUT                PASSES?
+1.      ./verify.exe    100      Invalid input (asks again)
+2.      ./verify.exe    -5       Invalid input (asks again)
+3.      ./verify.exe    5        Valid input (program ends)
+#+END_SRC
+
+** Instructions
+
+For this program we're going to ask the user to enter a number within a =min= and =max= range. You'll add a while loop to *validate their input* before allowing the program to continue.
+
+- After the =choice= statement, create a while loop. We're going to keep making the user re-enter their selection /while/ their input is invalid.
+- The input is invalid if it's outside of the =min=/=max= range. (=choice= is less than min, OR =choice= is greater than max.)
+  - Within the loop, display an error that their input is invalid. Ask them to enter their selection again.
+  - Use a =cin= statement to get their selection and store it in the =choice= variable.
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ invalidinput.cpp -o verify.exe
+#+END_SRC
+
+To run your program just enter the program name:
+
+#+BEGIN_SRC terminal
+  ./verify.exe
+#+END_SRC
+
+# ------------------------------------------------------------------ PRACTICE 8
+* Practice 8 - Count up
+
+** Reference
+
+A while loop takes this form:
+
+#+BEGIN_SRC form
+// INIT code
+while ( CONDITION )
+{
+  // code that loops
+  // UPDATE code
+}
+#+END_SRC
+
+A for loop takes this form:
+
+#+BEGIN_SRC form
+for ( INIT; CONDITION; UPDATE )
+{
+  // code that loops
+}
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+./count.exe 5 15
+
+LOOPING WITH WHILE LOOP:
+5 7 9 11 13 15
+
+LOOPING WITH FOR LOOP:
+5 7 9 11 13 15
+#+END_SRC
+
+** Instructions
+
+For this program the user will give a =low= and =high= value as program
+arguments. The program should display the numbers in between (going up by 2
+each time) twice, once using a while loop and once using a for loop.
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ countup.cpp -o count.exe
+#+END_SRC
+
+To run your program, provide a LOW and HIGH number as arguments:
+
+#+BEGIN_SRC terminal
+  ./count.exe 5 15
+#+END_SRC
+
+# ------------------------------------------------------------------ GRADED 1
+* Graded program 1 - Have enough money?
+
+** Example output
+
+#+BEGIN_SRC terminal
+  ./shop.exe 100 25 50 10
+  -- SHOP CALCULATOR --
+  Current money:  $100.00
+  Cost of item 1: $25.00
+  Cost of item 2: $50.00
+  Cost of item 3: $10.00
+  You have enough money! You will have $15.00 afterward!
+  -- GOODBYE! --
+#+END_SRC
+
+** Instructions
+
+*Test cases*
+
+Before starting on the code, I would recommend building out the test cases in
+=testcases.txt=. You will need at least 3 test cases.
+The inputs will be the user's money and the price of 3 items. The program will
+calculate how much money is left over after buying those three items. It will
+then display either that they "don't have enough money", "have enough money", or
+"have EXACTLY enough money" (balance after buying the 3 items is $0).
+
+Afterwards, implement your program and use your test cases to check your work.
+
+*Implementation*
+
+1. The program loads in =currentMoney=, the user's amount of money they have,
+    and the price of three items for sale: =price1=, =price2=, and =price3=.
+2. Calculate how much money they will have afterwards if they buy these three
+    items.
+3. If their remaining money is negative, display that they don't have enough
+    money and how much short they are.
+4. Otherwise, if their remaining money is positive, display that they do have
+    enough money and how much they will have left over afterwards.
+5. Otherwise, if their remaining money is 0, dispaly that they have exactly
+    enough money.
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ shop.cpp -o shop.exe
+#+END_SRC
+
+To run your program, provide a NUMBER as an argument:
+
+#+BEGIN_SRC terminal
+  ./shop.exe CURRENT_MONEY PRICE1 PRICE2 PRICE3
+#+END_SRC
+
+# ------------------------------------------------------------------ GRADED 2
+* Graded program 2 - Mars simulation
+
+** Example output
+
+#+BEGIN_SRC terminal
+./mars.exe 100 50 5
+
+-- MARS SIMULATOR PROGRAM --
+DAY 1	 FOOD: 100	 OXYGEN: 50	 PEOPLE: 5
+DAY 2	 FOOD: 85	 OXYGEN: 45	 PEOPLE: 5
+DAY 3	 FOOD: 70	 OXYGEN: 40	 PEOPLE: 5
+DAY 4	 FOOD: 55	 OXYGEN: 35	 PEOPLE: 5
+DAY 5	 FOOD: 40	 OXYGEN: 30	 PEOPLE: 5
+DAY 6	 FOOD: 25	 OXYGEN: 25	 PEOPLE: 5
+DAY 7	 FOOD: 10	 OXYGEN: 20	 PEOPLE: 5
+RAN OUT OF FOOD!
+
+EXPERIMENT ENDED AFTER 7 DAYS
+
+-- GOODBYE! --
+#+END_SRC
+
+** Instructions
+
+This program is a "simulation" of people living on mars with some amount of
+food, oxygen, and a population of people. These parameters are passed into the
+program on run:
+
+=./mars.exe FOOD OXYGEN PEOPLE=
+
+The =days= variable tracks how many days they survive, and the =viable= boolean
+variable should be the condition for the while loop. It will run the "simulation"
+each day, adjust the variables, and once the simulation is unsustainable, it
+will set =viable= to =false= to end the simulation.
+
+- While the simulation is viable, do the following:
+  - Increment =days= by 1.
+  - Display the current DAY and the amount of FOOD, OXYGEN, and PEOPLE.
+  - Adjust oxygen: Subtract the amount of people from the oxygen amount, store
+     the update in the =oxygen= variable.
+  - Adjust food: Subtract the amount of people x 3 from the food amount, store
+     the update in the =food= variable.
+  - If =oxygen= becomes less than or equal to 0, then display "Ran out of
+     oxygen!" and set =viable= to false.
+  - If =food= becomes less than or equal to 0, then display "Ran out of food!"
+     and set =viable= to false.
+
+** Build and run your program
+
+To build your program use:
+
+#+BEGIN_SRC terminal
+  g++ mars.cpp -o mars.exe
+#+END_SRC
+
+To run your program, provide FOOD OXYGEN and PEOPLE arguments (numeric)
+
+#+BEGIN_SRC terminal
+  ./mars.exe 10 10 1
+#+END_SRC
+
+
+

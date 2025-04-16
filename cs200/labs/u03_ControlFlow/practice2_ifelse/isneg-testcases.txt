@@ -1,0 +1,6 @@
+TEST CASES
+
+TEST    INPUTS                       EXPECTED OUTPUT          PASSES?
+1.      ./isneg.exe 5                POSITIVE OR ZERO
+2.      ./isneg.exe 0                POSITIVE OR ZERO
+3.      ./isneg.exe -5               NEGATIVE

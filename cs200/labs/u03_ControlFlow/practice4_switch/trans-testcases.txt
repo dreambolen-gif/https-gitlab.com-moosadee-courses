@@ -1,0 +1,8 @@
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT                                    PASSES?
+1.      ./trans e                English: cat, Esperanto: kato
+2.      ./trans s                English: cat, Spanish: gato
+3.      ./trans m                English: cat, Mandarin: mao
+4.      ./trans h                English: cat, Hindi: billee
+5.      ./trans q                English: cat, UNKNOWN: ??
