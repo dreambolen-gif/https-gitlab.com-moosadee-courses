@@ -2,6 +2,7 @@
 #+OPTIONS: num:2 # Lab documentation
 #+OPTIONS: toc:1 # Lab documentation
 
+#+HTML_HEAD: <link rel="stylesheet" href="../../../css/style.css">
 #+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 
 [[file:https://moosadee.gitlab.io/courses/cs200/unit-control_flow.html][🔙 Back to unit]] |

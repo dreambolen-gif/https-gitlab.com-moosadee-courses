@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-04-15 Tue 20:42 -->
+<!-- 2025-04-15 Tue 20:44 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -193,6 +193,7 @@
     { background-color: #ffff00; color: #000000; font-weight: bold; }
   .org-svg { }
 </style>
+<link rel="stylesheet" href="../../../css/style.css">
 <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
 </head>
 <body>
@@ -201,16 +202,16 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org4ce0d51">1. Practice 1 - if</a></li>
-<li><a href="#orgadc2226">2. Practice 2 - if/else</a></li>
-<li><a href="#org91ad7ae">3. Practice 3 - if/else if</a></li>
-<li><a href="#org079d930">4. Practice 4 - switch</a></li>
-<li><a href="#org2c7c562">5. Practice 5 - Compound statements</a></li>
-<li><a href="#org4ef0b67">6. Practice 6 - Program loop</a></li>
-<li><a href="#org99af032">7. Practice 7 - Validation loop</a></li>
-<li><a href="#orgcfb192e">8. Practice 8 - Count up</a></li>
-<li><a href="#org6751c5c">9. Graded program 1 - Have enough money?</a></li>
-<li><a href="#orgabfe9d7">10. Graded program 2 - Mars simulation</a></li>
+<li><a href="#org3f76792">1. Practice 1 - if</a></li>
+<li><a href="#org241aacb">2. Practice 2 - if/else</a></li>
+<li><a href="#org88c87b8">3. Practice 3 - if/else if</a></li>
+<li><a href="#org9c7fc4d">4. Practice 4 - switch</a></li>
+<li><a href="#org8859076">5. Practice 5 - Compound statements</a></li>
+<li><a href="#orgad3c57e">6. Practice 6 - Program loop</a></li>
+<li><a href="#org5937d15">7. Practice 7 - Validation loop</a></li>
+<li><a href="#orgd9b8ab0">8. Practice 8 - Count up</a></li>
+<li><a href="#orga859d36">9. Graded program 1 - Have enough money?</a></li>
+<li><a href="#org31e285e">10. Graded program 2 - Mars simulation</a></li>
 </ul>
 </div>
 </div>
@@ -219,12 +220,12 @@
 <a href="https://canvas.jccc.edu/courses/77797/assignments/1968416">🔴 Link to Canvas assignment</a> |
 <a href="https://moosadee.gitlab.io/courses/cs200/labs/u03_ControlFlow/instructions.html">🔗 Direct link to this page</a>
 </p>
-<div id="outline-container-org4ce0d51" class="outline-2">
-<h2 id="org4ce0d51"><span class="section-number-2">1.</span> Practice 1 - if</h2>
+<div id="outline-container-org3f76792" class="outline-2">
+<h2 id="org3f76792"><span class="section-number-2">1.</span> Practice 1 - if</h2>
 <div class="outline-text-2" id="text-1">
 </div>
-<div id="outline-container-org7e933a2" class="outline-3">
-<h3 id="org7e933a2"><span class="section-number-3">1.1.</span> Reference</h3>
+<div id="outline-container-org2d40eac" class="outline-3">
+<h3 id="org2d40eac"><span class="section-number-3">1.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-1-1">
 <p>
 Form of an if statement:
@@ -239,8 +240,8 @@ Form of an if statement:
 </div>
 </div>
 </div>
-<div id="outline-container-org397360b" class="outline-3">
-<h3 id="org397360b"><span class="section-number-3">1.2.</span> Example output</h3>
+<div id="outline-container-org4fbefb5" class="outline-3">
+<h3 id="org4fbefb5"><span class="section-number-3">1.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-1-2">
 <div class="org-src-container">
 <pre class="src src-terminal">$ ./bank.exe 50 25
@@ -251,8 +252,8 @@ Balance: $-25.00 (OVERDRAWN)
 </div>
 </div>
 </div>
-<div id="outline-container-org398c33b" class="outline-3">
-<h3 id="org398c33b"><span class="section-number-3">1.3.</span> Test cases</h3>
+<div id="outline-container-org58244cd" class="outline-3">
+<h3 id="org58244cd"><span class="section-number-3">1.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-1-3">
 <p>
 For this practice program I will describe the program's behavior. You can
@@ -271,8 +272,8 @@ for logic errors. Once they all pass, make sure to update
 </div>
 </div>
 </div>
-<div id="outline-container-orgf72e9c9" class="outline-3">
-<h3 id="orgf72e9c9"><span class="section-number-3">1.4.</span> Instructions</h3>
+<div id="outline-container-org1e25407" class="outline-3">
+<h3 id="org1e25407"><span class="section-number-3">1.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-1-4">
 <p>
 For this practice program I will describe the program's behavior. You can
@@ -297,8 +298,8 @@ place. Use <code>withdraw</code> and <code>balance</code> variables, and store t
 </ol>
 </div>
 </div>
-<div id="outline-container-org109af5d" class="outline-3">
-<h3 id="org109af5d"><span class="section-number-3">1.5.</span> Build and run your program</h3>
+<div id="outline-container-org84380b5" class="outline-3">
+<h3 id="org84380b5"><span class="section-number-3">1.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-1-5">
 <p>
 To build your program use:
@@ -320,12 +321,12 @@ To run your program, provide WITHDRAW and BALANCE as arguments:
 </div>
 </div>
 </div>
-<div id="outline-container-orgadc2226" class="outline-2">
-<h2 id="orgadc2226"><span class="section-number-2">2.</span> Practice 2 - if/else</h2>
+<div id="outline-container-org241aacb" class="outline-2">
+<h2 id="org241aacb"><span class="section-number-2">2.</span> Practice 2 - if/else</h2>
 <div class="outline-text-2" id="text-2">
 </div>
-<div id="outline-container-org79eb600" class="outline-3">
-<h3 id="org79eb600"><span class="section-number-3">2.1.</span> Reference</h3>
+<div id="outline-container-org4be56e3" class="outline-3">
+<h3 id="org4be56e3"><span class="section-number-3">2.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-2-1">
 <div class="org-src-container">
 <pre class="src src-form">if ( CONDITION )
@@ -340,8 +341,8 @@ else
 </div>
 </div>
 </div>
-<div id="outline-container-org78fe31b" class="outline-3">
-<h3 id="org78fe31b"><span class="section-number-3">2.2.</span> Example output</h3>
+<div id="outline-container-orgf44a7da" class="outline-3">
+<h3 id="orgf44a7da"><span class="section-number-3">2.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-2-2">
 <div class="org-src-container">
 <pre class="src src-terminal">$ ./isneg.exe 5
@@ -357,8 +358,8 @@ NEGATIVE
 </div>
 </div>
 </div>
-<div id="outline-container-org3a8fc0d" class="outline-3">
-<h3 id="org3a8fc0d"><span class="section-number-3">2.3.</span> Test cases</h3>
+<div id="outline-container-org9089cfb" class="outline-3">
+<h3 id="org9089cfb"><span class="section-number-3">2.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-2-3">
 <p>
 After implementing the program go through each of these test cases in
@@ -377,8 +378,8 @@ TEST    INPUTS                       EXPECTED OUTPUT          PASSES?
 </div>
 </div>
 </div>
-<div id="outline-container-org0dea7c6" class="outline-3">
-<h3 id="org0dea7c6"><span class="section-number-3">2.4.</span> Instructions</h3>
+<div id="outline-container-org6ac8540" class="outline-3">
+<h3 id="org6ac8540"><span class="section-number-3">2.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-2-4">
 <p>
 A <code>number</code> is passed into this program as a program argument. This program
@@ -387,8 +388,8 @@ should show "NEGATIVE" if the number is negative. Otherwise, it should show
 </p>
 </div>
 </div>
-<div id="outline-container-org7f3ec1b" class="outline-3">
-<h3 id="org7f3ec1b"><span class="section-number-3">2.5.</span> Build and run your program</h3>
+<div id="outline-container-orgebebce3" class="outline-3">
+<h3 id="orgebebce3"><span class="section-number-3">2.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-2-5">
 <p>
 To build your program use:
@@ -410,12 +411,12 @@ To run your program, provide a NUMBER as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-org91ad7ae" class="outline-2">
-<h2 id="org91ad7ae"><span class="section-number-2">3.</span> Practice 3 - if/else if</h2>
+<div id="outline-container-org88c87b8" class="outline-2">
+<h2 id="org88c87b8"><span class="section-number-2">3.</span> Practice 3 - if/else if</h2>
 <div class="outline-text-2" id="text-3">
 </div>
-<div id="outline-container-org8db23db" class="outline-3">
-<h3 id="org8db23db"><span class="section-number-3">3.1.</span> Reference</h3>
+<div id="outline-container-orgf82ef35" class="outline-3">
+<h3 id="orgf82ef35"><span class="section-number-3">3.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-3-1">
 <div class="org-src-container">
 <pre class="src src-form">if ( CONDITION1 )
@@ -442,8 +443,8 @@ else
 </div>
 </div>
 </div>
-<div id="outline-container-org29167e5" class="outline-3">
-<h3 id="org29167e5"><span class="section-number-3">3.2.</span> Example output</h3>
+<div id="outline-container-orgd0d2482" class="outline-3">
+<h3 id="orgd0d2482"><span class="section-number-3">3.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-3-2">
 <div class="org-src-container">
 <pre class="src src-terminal">$ ./grade.exe 50
@@ -459,8 +460,8 @@ Grade: A
 </div>
 </div>
 </div>
-<div id="outline-container-orgc36c641" class="outline-3">
-<h3 id="orgc36c641"><span class="section-number-3">3.3.</span> Test cases</h3>
+<div id="outline-container-org486dbc5" class="outline-3">
+<h3 id="org486dbc5"><span class="section-number-3">3.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-3-3">
 <p>
 After implementing the program go through each of these test cases in
@@ -481,8 +482,8 @@ TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 </div>
 </div>
 </div>
-<div id="outline-container-orgaf46e0a" class="outline-3">
-<h3 id="orgaf46e0a"><span class="section-number-3">3.4.</span> Instructions</h3>
+<div id="outline-container-org3c6aa6c" class="outline-3">
+<h3 id="org3c6aa6c"><span class="section-number-3">3.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-3-4">
 <p>
 The program input argument here is <code>grade</code>. Based on the value of the <code>grade</code> (percent) variable you will display one of the following letter grades.
@@ -531,8 +532,8 @@ The program input argument here is <code>grade</code>. Based on the value of the
 </table>
 </div>
 </div>
-<div id="outline-container-org3044487" class="outline-3">
-<h3 id="org3044487"><span class="section-number-3">3.5.</span> Build and run your program</h3>
+<div id="outline-container-orgf9cfda0" class="outline-3">
+<h3 id="orgf9cfda0"><span class="section-number-3">3.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-3-5">
 <p>
 To build your program use:
@@ -554,12 +555,12 @@ To run your program, provide a PERCENT as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-org079d930" class="outline-2">
-<h2 id="org079d930"><span class="section-number-2">4.</span> Practice 4 - switch</h2>
+<div id="outline-container-org9c7fc4d" class="outline-2">
+<h2 id="org9c7fc4d"><span class="section-number-2">4.</span> Practice 4 - switch</h2>
 <div class="outline-text-2" id="text-4">
 </div>
-<div id="outline-container-orgf88dbbd" class="outline-3">
-<h3 id="orgf88dbbd"><span class="section-number-3">4.1.</span> Reference</h3>
+<div id="outline-container-org8310a4a" class="outline-3">
+<h3 id="org8310a4a"><span class="section-number-3">4.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-4-1">
 <div class="org-src-container">
 <pre class="src src-form">switch( VARIABLE )
@@ -579,8 +580,8 @@ To run your program, provide a PERCENT as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-org14988ee" class="outline-3">
-<h3 id="org14988ee"><span class="section-number-3">4.2.</span> Example output</h3>
+<div id="outline-container-org966482d" class="outline-3">
+<h3 id="org966482d"><span class="section-number-3">4.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-4-2">
 <div class="org-src-container">
 <pre class="src src-terminal">./trans.exe h
@@ -591,8 +592,8 @@ English: cat, Hindi: billee
 </div>
 </div>
 </div>
-<div id="outline-container-org5af3bc0" class="outline-3">
-<h3 id="org5af3bc0"><span class="section-number-3">4.3.</span> Test cases</h3>
+<div id="outline-container-orge920414" class="outline-3">
+<h3 id="orge920414"><span class="section-number-3">4.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-4-3">
 <p>
 After implementing the program go through each of these test cases in
@@ -613,8 +614,8 @@ TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 </div>
 </div>
 </div>
-<div id="outline-container-orgb290646" class="outline-3">
-<h3 id="orgb290646"><span class="section-number-3">4.4.</span> Instructions</h3>
+<div id="outline-container-orgc9f0938" class="outline-3">
+<h3 id="orgc9f0938"><span class="section-number-3">4.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-4-4">
 <p>
 Here the user will provide an input argument letter to represent a language,
@@ -677,8 +678,8 @@ Here the user will provide an input argument letter to represent a language,
 </table>
 </div>
 </div>
-<div id="outline-container-org68033de" class="outline-3">
-<h3 id="org68033de"><span class="section-number-3">4.5.</span> Build and run your program</h3>
+<div id="outline-container-orgd1c4f82" class="outline-3">
+<h3 id="orgd1c4f82"><span class="section-number-3">4.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-4-5">
 <p>
 To build your program use:
@@ -700,12 +701,12 @@ To run your program, provide a LETTER (char) as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-org2c7c562" class="outline-2">
-<h2 id="org2c7c562"><span class="section-number-2">5.</span> Practice 5 - Compound statements</h2>
+<div id="outline-container-org8859076" class="outline-2">
+<h2 id="org8859076"><span class="section-number-2">5.</span> Practice 5 - Compound statements</h2>
 <div class="outline-text-2" id="text-5">
 </div>
-<div id="outline-container-org8d9670a" class="outline-3">
-<h3 id="org8d9670a"><span class="section-number-3">5.1.</span> Reference</h3>
+<div id="outline-container-orgcb65421" class="outline-3">
+<h3 id="orgcb65421"><span class="section-number-3">5.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-5-1">
 <div class="org-src-container">
 <pre class="src src-form">if ( CONDITION1 )
@@ -738,8 +739,8 @@ else
 </div>
 </div>
 </div>
-<div id="outline-container-org35497ab" class="outline-3">
-<h3 id="org35497ab"><span class="section-number-3">5.2.</span> Example output</h3>
+<div id="outline-container-org282fe78" class="outline-3">
+<h3 id="org282fe78"><span class="section-number-3">5.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-5-2">
 <div class="org-src-container">
 <pre class="src src-terminal">$ ./shop.exe 50 y
@@ -763,8 +764,8 @@ You will pay: $170.00
 </div>
 </div>
 </div>
-<div id="outline-container-org299fc00" class="outline-3">
-<h3 id="org299fc00"><span class="section-number-3">5.3.</span> Test cases</h3>
+<div id="outline-container-org90f5142" class="outline-3">
+<h3 id="org90f5142"><span class="section-number-3">5.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-5-3">
 <p>
 After implementing the program go through each of these test cases in
@@ -783,8 +784,8 @@ TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 </div>
 </div>
 </div>
-<div id="outline-container-org16fdcab" class="outline-3">
-<h3 id="org16fdcab"><span class="section-number-3">5.4.</span> Instructions</h3>
+<div id="outline-container-org72a59c7" class="outline-3">
+<h3 id="org72a59c7"><span class="section-number-3">5.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-5-4">
 <p>
 For this program the user specifies how much they're spending on a purchase
@@ -804,8 +805,8 @@ and how much they're spending.
 </ol>
 </div>
 </div>
-<div id="outline-container-org75cd921" class="outline-3">
-<h3 id="org75cd921"><span class="section-number-3">5.5.</span> Build and run your program</h3>
+<div id="outline-container-orgea42e31" class="outline-3">
+<h3 id="orgea42e31"><span class="section-number-3">5.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-5-5">
 <p>
 To build your program use:
@@ -827,12 +828,12 @@ To run your program, provide a PRICE and ISMEMBER (y or n) as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-org4ef0b67" class="outline-2">
-<h2 id="org4ef0b67"><span class="section-number-2">6.</span> Practice 6 - Program loop</h2>
+<div id="outline-container-orgad3c57e" class="outline-2">
+<h2 id="orgad3c57e"><span class="section-number-2">6.</span> Practice 6 - Program loop</h2>
 <div class="outline-text-2" id="text-6">
 </div>
-<div id="outline-container-orga80b057" class="outline-3">
-<h3 id="orga80b057"><span class="section-number-3">6.1.</span> Reference</h3>
+<div id="outline-container-orgbea66e0" class="outline-3">
+<h3 id="orgbea66e0"><span class="section-number-3">6.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-6-1">
 <div class="org-src-container">
 <pre class="src src-form">while ( CONDITION )
@@ -843,8 +844,8 @@ To run your program, provide a PRICE and ISMEMBER (y or n) as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-org99fe5c6" class="outline-3">
-<h3 id="org99fe5c6"><span class="section-number-3">6.2.</span> Example output</h3>
+<div id="outline-container-org81f8613" class="outline-3">
+<h3 id="org81f8613"><span class="section-number-3">6.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-6-2">
 <div class="org-src-container">
 <pre class="src src-terminal">./favorites.exe
@@ -893,8 +894,8 @@ Goodbye.
 </div>
 </div>
 </div>
-<div id="outline-container-orgd6c3b7c" class="outline-3">
-<h3 id="orgd6c3b7c"><span class="section-number-3">6.3.</span> Test cases</h3>
+<div id="outline-container-org233481c" class="outline-3">
+<h3 id="org233481c"><span class="section-number-3">6.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-6-3">
 <p>
 No file to update for this one, but you can use these test cases to check all
@@ -913,8 +914,8 @@ TEST    PROGRAM           INPUTS   EXPECTED OUTPUT
 </div>
 </div>
 </div>
-<div id="outline-container-org3117a73" class="outline-3">
-<h3 id="org3117a73"><span class="section-number-3">6.4.</span> Instructions</h3>
+<div id="outline-container-org9d1b537" class="outline-3">
+<h3 id="org9d1b537"><span class="section-number-3">6.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-6-4">
 <p>
 This program has a main menu. If the user selects 1, 2, or 3, the program will
@@ -936,8 +937,8 @@ set <code>running</code> to <code>false</code>.</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org06b234e" class="outline-3">
-<h3 id="org06b234e"><span class="section-number-3">6.5.</span> Build and run your program</h3>
+<div id="outline-container-orgf4cd0e6" class="outline-3">
+<h3 id="orgf4cd0e6"><span class="section-number-3">6.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-6-5">
 <p>
 To build your program use:
@@ -959,12 +960,12 @@ To run your program just enter the program name:
 </div>
 </div>
 </div>
-<div id="outline-container-org99af032" class="outline-2">
-<h2 id="org99af032"><span class="section-number-2">7.</span> Practice 7 - Validation loop</h2>
+<div id="outline-container-org5937d15" class="outline-2">
+<h2 id="org5937d15"><span class="section-number-2">7.</span> Practice 7 - Validation loop</h2>
 <div class="outline-text-2" id="text-7">
 </div>
-<div id="outline-container-org72aa7b2" class="outline-3">
-<h3 id="org72aa7b2"><span class="section-number-3">7.1.</span> Reference</h3>
+<div id="outline-container-org8a488b5" class="outline-3">
+<h3 id="org8a488b5"><span class="section-number-3">7.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-7-1">
 <ul class="org-ul">
 <li>AND operator: <code>&amp;&amp;</code></li>
@@ -973,8 +974,8 @@ To run your program just enter the program name:
 </ul>
 </div>
 </div>
-<div id="outline-container-orge1188da" class="outline-3">
-<h3 id="orge1188da"><span class="section-number-3">7.2.</span> Example output</h3>
+<div id="outline-container-orgdf6621b" class="outline-3">
+<h3 id="orgdf6621b"><span class="section-number-3">7.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-7-2">
 <div class="org-src-container">
 <pre class="src src-terminal">./verify.exe
@@ -989,8 +990,8 @@ You entered: 5
 </div>
 </div>
 </div>
-<div id="outline-container-org47e1e0d" class="outline-3">
-<h3 id="org47e1e0d"><span class="section-number-3">7.3.</span> Test cases</h3>
+<div id="outline-container-orge201ad8" class="outline-3">
+<h3 id="orge201ad8"><span class="section-number-3">7.3.</span> Test cases</h3>
 <div class="outline-text-3" id="text-7-3">
 <p>
 No file to update for this one, but you can use these test cases to check all
@@ -1008,8 +1009,8 @@ TEST    PROGRAM         INPUTS   EXPECTED OUTPUT                PASSES?
 </div>
 </div>
 </div>
-<div id="outline-container-orge80da60" class="outline-3">
-<h3 id="orge80da60"><span class="section-number-3">7.4.</span> Instructions</h3>
+<div id="outline-container-org7bcf53f" class="outline-3">
+<h3 id="org7bcf53f"><span class="section-number-3">7.4.</span> Instructions</h3>
 <div class="outline-text-3" id="text-7-4">
 <p>
 For this program we're going to ask the user to enter a number within a <code>min</code> and <code>max</code> range. You'll add a while loop to <b>validate their input</b> before allowing the program to continue.
@@ -1025,8 +1026,8 @@ For this program we're going to ask the user to enter a number within a <code>mi
 </ul>
 </div>
 </div>
-<div id="outline-container-orge0a9ce5" class="outline-3">
-<h3 id="orge0a9ce5"><span class="section-number-3">7.5.</span> Build and run your program</h3>
+<div id="outline-container-org6c70b34" class="outline-3">
+<h3 id="org6c70b34"><span class="section-number-3">7.5.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-7-5">
 <p>
 To build your program use:
@@ -1048,12 +1049,12 @@ To run your program just enter the program name:
 </div>
 </div>
 </div>
-<div id="outline-container-orgcfb192e" class="outline-2">
-<h2 id="orgcfb192e"><span class="section-number-2">8.</span> Practice 8 - Count up</h2>
+<div id="outline-container-orgd9b8ab0" class="outline-2">
+<h2 id="orgd9b8ab0"><span class="section-number-2">8.</span> Practice 8 - Count up</h2>
 <div class="outline-text-2" id="text-8">
 </div>
-<div id="outline-container-org2ec7d95" class="outline-3">
-<h3 id="org2ec7d95"><span class="section-number-3">8.1.</span> Reference</h3>
+<div id="outline-container-org0206297" class="outline-3">
+<h3 id="org0206297"><span class="section-number-3">8.1.</span> Reference</h3>
 <div class="outline-text-3" id="text-8-1">
 <p>
 A while loop takes this form:
@@ -1082,8 +1083,8 @@ A for loop takes this form:
 </div>
 </div>
 </div>
-<div id="outline-container-org0418d3f" class="outline-3">
-<h3 id="org0418d3f"><span class="section-number-3">8.2.</span> Example output</h3>
+<div id="outline-container-orgaf63dd9" class="outline-3">
+<h3 id="orgaf63dd9"><span class="section-number-3">8.2.</span> Example output</h3>
 <div class="outline-text-3" id="text-8-2">
 <div class="org-src-container">
 <pre class="src src-terminal">./count.exe 5 15
@@ -1097,8 +1098,8 @@ LOOPING WITH FOR LOOP:
 </div>
 </div>
 </div>
-<div id="outline-container-org5d48420" class="outline-3">
-<h3 id="org5d48420"><span class="section-number-3">8.3.</span> Instructions</h3>
+<div id="outline-container-org7a87538" class="outline-3">
+<h3 id="org7a87538"><span class="section-number-3">8.3.</span> Instructions</h3>
 <div class="outline-text-3" id="text-8-3">
 <p>
 For this program the user will give a <code>low</code> and <code>high</code> value as program
@@ -1107,8 +1108,8 @@ each time) twice, once using a while loop and once using a for loop.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb171bb1" class="outline-3">
-<h3 id="orgb171bb1"><span class="section-number-3">8.4.</span> Build and run your program</h3>
+<div id="outline-container-org8ab9cd0" class="outline-3">
+<h3 id="org8ab9cd0"><span class="section-number-3">8.4.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-8-4">
 <p>
 To build your program use:
@@ -1130,12 +1131,12 @@ To run your program, provide a LOW and HIGH number as arguments:
 </div>
 </div>
 </div>
-<div id="outline-container-org6751c5c" class="outline-2">
-<h2 id="org6751c5c"><span class="section-number-2">9.</span> Graded program 1 - Have enough money?</h2>
+<div id="outline-container-orga859d36" class="outline-2">
+<h2 id="orga859d36"><span class="section-number-2">9.</span> Graded program 1 - Have enough money?</h2>
 <div class="outline-text-2" id="text-9">
 </div>
-<div id="outline-container-org5c8e058" class="outline-3">
-<h3 id="org5c8e058"><span class="section-number-3">9.1.</span> Example output</h3>
+<div id="outline-container-orgfc9057a" class="outline-3">
+<h3 id="orgfc9057a"><span class="section-number-3">9.1.</span> Example output</h3>
 <div class="outline-text-3" id="text-9-1">
 <div class="org-src-container">
 <pre class="src src-terminal">./shop.exe 100 25 50 10
@@ -1150,8 +1151,8 @@ You have enough money! You will have $15.00 afterward!
 </div>
 </div>
 </div>
-<div id="outline-container-org53dbcb7" class="outline-3">
-<h3 id="org53dbcb7"><span class="section-number-3">9.2.</span> Instructions</h3>
+<div id="outline-container-org0300e9f" class="outline-3">
+<h3 id="org0300e9f"><span class="section-number-3">9.2.</span> Instructions</h3>
 <div class="outline-text-3" id="text-9-2">
 <p>
 <b>Test cases</b>
@@ -1188,8 +1189,8 @@ enough money.</li>
 </ol>
 </div>
 </div>
-<div id="outline-container-orgb1d3ee9" class="outline-3">
-<h3 id="orgb1d3ee9"><span class="section-number-3">9.3.</span> Build and run your program</h3>
+<div id="outline-container-org0363182" class="outline-3">
+<h3 id="org0363182"><span class="section-number-3">9.3.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-9-3">
 <p>
 To build your program use:
@@ -1211,12 +1212,12 @@ To run your program, provide a NUMBER as an argument:
 </div>
 </div>
 </div>
-<div id="outline-container-orgabfe9d7" class="outline-2">
-<h2 id="orgabfe9d7"><span class="section-number-2">10.</span> Graded program 2 - Mars simulation</h2>
+<div id="outline-container-org31e285e" class="outline-2">
+<h2 id="org31e285e"><span class="section-number-2">10.</span> Graded program 2 - Mars simulation</h2>
 <div class="outline-text-2" id="text-10">
 </div>
-<div id="outline-container-orgee4c1d8" class="outline-3">
-<h3 id="orgee4c1d8"><span class="section-number-3">10.1.</span> Example output</h3>
+<div id="outline-container-orgb06e0f3" class="outline-3">
+<h3 id="orgb06e0f3"><span class="section-number-3">10.1.</span> Example output</h3>
 <div class="outline-text-3" id="text-10-1">
 <div class="org-src-container">
 <pre class="src src-terminal">./mars.exe 100 50 5
@@ -1238,8 +1239,8 @@ EXPERIMENT ENDED AFTER 7 DAYS
 </div>
 </div>
 </div>
-<div id="outline-container-org9ae2e33" class="outline-3">
-<h3 id="org9ae2e33"><span class="section-number-3">10.2.</span> Instructions</h3>
+<div id="outline-container-org1fd8313" class="outline-3">
+<h3 id="org1fd8313"><span class="section-number-3">10.2.</span> Instructions</h3>
 <div class="outline-text-3" id="text-10-2">
 <p>
 This program is a "simulation" of people living on mars with some amount of
@@ -1275,8 +1276,8 @@ and set <code>viable</code> to false.</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org11e7fb0" class="outline-3">
-<h3 id="org11e7fb0"><span class="section-number-3">10.3.</span> Build and run your program</h3>
+<div id="outline-container-orgcf8c257" class="outline-3">
+<h3 id="orgcf8c257"><span class="section-number-3">10.3.</span> Build and run your program</h3>
 <div class="outline-text-3" id="text-10-3">
 <p>
 To build your program use:
@@ -1301,7 +1302,7 @@ To run your program, provide FOOD OXYGEN and PEOPLE arguments (numeric)
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-04-15 Tue 20:42</p>
+<p class="date">Created: 2025-04-15 Tue 20:44</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
