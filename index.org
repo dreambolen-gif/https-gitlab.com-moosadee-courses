@@ -86,7 +86,7 @@ Other years: 2018, 2017
 - [[https://gitlab.com/rachels-courses?sort=name_asc][Course repositories]] - I host a lot of my course stuff on GitLab
 - [[https://gitlab.com/rachels-courses/example-code][Example code]] - An archive of example code for most topics from CS 200 / CS 235
 - [[http://rwsingh.likespizza.com/][R.W. Singh's Teaching Portfolio Page]] - Teaching related blog and information
-- [[file:toc/index.html][Table of Contents]] - Utility to help highlight topic, for referencing back recorded lectures.
+- [[file:webapps/toc/index.html][Table of Contents]] - Utility to help highlight topic, for referencing back recorded lectures.
 
 ** My project/resource links
 - [[https://gitlab.com/rachels-courses/canvas-helper][Canvas API Helper]] - Example API calls to automate Canvas setup :)
