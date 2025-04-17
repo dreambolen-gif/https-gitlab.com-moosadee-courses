@@ -22,10 +22,10 @@
 |      | Spring          | Summer          | Fall          |
 |------+-----------------+-----------------+---------------|
 | 2025 |                 |                 |               |
-| 2024 | [[file:archive/202401_CS200.pdf][🌸 Spring 2024]] | [[file:archive/202406_CS200.pdf][☀️ Summer 2024]] | [[file:202408_Fall/book_corecpp.pdf][🍂 Fall 2024]] |
-| 2023 | [[file:archive/202301_CS200_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202306_CS200_TOC.pdf][☀️ Summer 2023]] | [[file:archive/202308_CS200_TOC.pdf][🍂 Fall 2023]] |
-| 2022 | [[file:archive/202201_CS200_TOC.pdf][🌸 Spring 2022]] | [[file:archive/202206_CS200_TOC.pdf][☀️ Summer 2022]] | [[file:archive/202208_CS200_TOC.pdf][🍂 Fall 2022]] |
-| 2021 |                 |                 | [[file:archive/202108_CS200_TOC.pdf][🍂 Fall 2021]] |
+| 2024 | [[https://rachel.likespizza.com/course-archives/202401_CS200.pdf][🌸 Spring 2024]] | [[https://rachel.likespizza.com/course-archives/202406_CS200.pdf][☀️ Summer 2024]] | [[https://rachel.likespizza.com/course-archives/202408_CS200.pdf][🍂 Fall 2024]] |
+| 2023 | [[https://rachel.likespizza.com/course-archives/202301_CS200_TOC.pdf][🌸 Spring 2023]] | [[https://rachel.likespizza.com/course-archives/202306_CS200_TOC.pdf][☀️ Summer 2023]] | [[https://rachel.likespizza.com/course-archives/202308_CS200_TOC.pdf][🍂 Fall 2023]] |
+| 2022 | [[https://rachel.likespizza.com/course-archives/202201_CS200_TOC.pdf][🌸 Spring 2022]] | [[https://rachel.likespizza.com/course-archives/202206_CS200_TOC.pdf][☀️ Summer 2022]] | [[https://rachel.likespizza.com/course-archives/202208_CS200_TOC.pdf][🍂 Fall 2022]] |
+| 2021 |                 |                 | [[https://rachel.likespizza.com/course-archives/202108_CS200_TOC.pdf][🍂 Fall 2021]] |
 
 Other years: 2018, 2017, 2016
 
@@ -37,10 +37,10 @@ Other years: 2018, 2017, 2016
 |      | Spring          | Fall          |
 |------+-----------------+---------------|
 | 2025 |                 |               |
-| 2024 | [[file:archive/202401_CS235.pdf][🌸 Spring 2024]] | [[file:202408_Fall/book_oopcpp.pdf][🍂 Fall 2024]] |
-| 2023 | [[file:archive/202301_CS235_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202308_CS235_TOC.pdf][🍂 Fall 2023]] |
-| 2022 | [[file:archive/202201_CS235_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
-| 2021 | 🌸 Spring 2021 | [[file:archive/202108_CS235_TOC.pdf][🍂 Fall 2021]] |
+| 2024 | [[https://rachel.likespizza.com/course-archives/202401_CS235.pdf][🌸 Spring 2024]] | [[https://rachel.likespizza.com/course-archives/202408CS235.pdf][🍂 Fall 2024]] |
+| 2023 | [[https://rachel.likespizza.com/course-archives/202301_CS235_TOC.pdf][🌸 Spring 2023]] | [[https://rachel.likespizza.com/course-archives/202308_CS235_TOC.pdf][🍂 Fall 2023]] |
+| 2022 | [[https://rachel.likespizza.com/course-archives/202201_CS235_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
+| 2021 | 🌸 Spring 2021 | [[https://rachel.likespizza.com/course-archives/202108_CS235_TOC.pdf][🍂 Fall 2021]] |
 
 Other years: 2018, 2017
 
@@ -53,19 +53,19 @@ Other years: 2018, 2017
 |      | Spring          | Fall          |
 |------+-----------------+---------------|
 | 2025 |                 |               |
-| 2024 | [[file:archive/202401_CS250.pdf][🌸 Spring 2024]] | [[file:202408_Fall/book_datastructurescpp.pdf][🍂 Fall 2024]] |
-| 2023 | [[file:archive/202301_CS250_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202308_CS250_TOC.pdf][🍂 Fall 2023]] |
-| 2022 | [[file:archive/202201_CS250_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
-| 2021 | 🌸 Spring 2021 | [[file:archive/202108_CS250_TOC.pdf][🍂 Fall 2021]] |
+| 2024 | [[https://rachel.likespizza.com/course-archives/202401_CS250.pdf][🌸 Spring 2024]] | [[https://rachel.likespizza.com/course-archives/202408_CS250.pdf][🍂 Fall 2024]] |
+| 2023 | [[https://rachel.likespizza.com/course-archives/202301_CS250_TOC.pdf][🌸 Spring 2023]] | [[https://rachel.likespizza.com/course-archives/202308_CS250_TOC.pdf][🍂 Fall 2023]] |
+| 2022 | [[https://rachel.likespizza.com/course-archives/202201_CS250_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
+| 2021 | 🌸 Spring 2021 | [[https://rachel.likespizza.com/course-archives/202108_CS250_TOC.pdf][🍂 Fall 2021]] |
 
 Other years: 2018, 2017
 
 
 ** OLDER COURSE SECTIONS
 
-- CS 134: [[file:archive/202308_CS134_TOC.pdf][🍂 Fall 2023]] | [[file:archive/202306_CS134_TOC.pdf][☀️ Summer 2023]] |  [[file:archive/202206_CS134_TOC.pdf][☀️ Summer 2022]] | 2018 | 2017 | 2016
-- CS 210: [[file:archive/202201_CS210_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017 | 2016
-- CS 211: [[file:archive/202201_CS211_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017
+- CS 134: [[https://rachel.likespizza.com/course-archives/202308_CS134_TOC.pdf][🍂 Fall 2023]] | [[https://rachel.likespizza.com/course-archives/202306_CS134_TOC.pdf][☀️ Summer 2023]] |  [[https://rachel.likespizza.com/course-archives/202206_CS134_TOC.pdf][☀️ Summer 2022]] | 2018 | 2017 | 2016
+- CS 210: [[https://rachel.likespizza.com/course-archives/202201_CS210_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017 | 2016
+- CS 211: [[https://rachel.likespizza.com/course-archives/202201_CS211_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017
 
 * Small lessons / stuff for events
 
