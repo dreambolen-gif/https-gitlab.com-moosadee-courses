@@ -317,14 +317,18 @@
 # ------------------------------------------------------------------ Errors
 #+INCLUDE: "../latex/new-page.org"
 ** Common errors
+#+INCLUDE: "../reference/errors_common.org"
 
 # ------------------------------------------------------------------ Reference
 #+INCLUDE: "../latex/new-page.org"
 ** Reference pages
+*** VS Code
+*** Git and GitLab
 
 # ------------------------------------------------------------------ Syllabus
 #+INCLUDE: "../latex/new-page.org"
 ** Syllabus
+#+INCLUDE: "syllabus.org"
 
 # ------------------------------------------------------------------ Appendix
 #+INCLUDE: "../latex/new-page.org"
