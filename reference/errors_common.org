@@ -1,0 +1,74 @@
+* g++: error: No such file or directory. fatal error: no input files.
+
+*Error:*
+
+#+BEGIN_SRC
+g++: error: No such file or directory. fatal error: no input files.
+#+END_SRC
+
+*Solution:*
+
+This means that you used "Open Folder" in the wrong location. Please make sure to open up the subfolder for a given practice or graded program to work on in VS Code.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* make: make is not recognized as the name of a cmdlet.
+
+*Error:*
+
+#+BEGIN_SRC
+make : The term 'make' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify
+that the path is correct and try again.
+At line:1 char:1
++ make debug
++ ~~~~
++ CategoryInfo : ObjectNotFound: (make:String) [], CommandNotFoundException
++ FullyQualifiedErrorId : CommandNotFoundException
+#+END_SRC
+
+*Solution:*
+
+You need to go to C:\MinGW\bin on your computer and rename the "mingw32-make.exe" program to "make.exe".
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* VSCode: Please clean your repository working tree before checkout.
+This means you have pending changes that you have not yet committed and thus
+backed up. Either revert files you don't need the changes of or add them to
+a changeset and create a commit, then you should be able to sync your code.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* VSCode: Can't push refs to remote. Try running "Pull" first to integrate your changes.
+
+Make sure to sync your changes to get latest from the server.
+
+[[file:images/vscode-source-sync.png]]
+
+If that doesn't work, click on the "Show Command Output" button in the
+error dialog to get a more descriptive error message.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* GitLab: You are attempting to check in one or more blobs which exceed the 100.0MiB limit
+
+Particularly with CS 250, this might occur for your CSV data file.
+You will want to make sure you /don't/ commit the CSV file to your
+repository.
+
+If you need to, you can undo some commits until you find
+the one where you committed the large file:
+
+Click on the "..." menu in the source control header, then go to
+the *Commit* submenu and select *Undo Last Commit*. You can do
+this several times.
+
+[[file:ide_vscode/vscode_undo_commit.png]]

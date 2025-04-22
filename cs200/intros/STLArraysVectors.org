@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-*  Intro: C++ Standard Template Library: Arrays and vectors
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 
 ** std::array
 
@@ -27,29 +29,29 @@ be resized.
 
 - *Creating an STL array:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 array<string, 5> products;
-#+END_SRC
+\end{lstlisting}
 
 - *Setting elements of the array:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 products[0] = "Pencil";
 products[1] = "Eraser";
 products[2] = "Pencil case";
 products[3] = "Pencil sharpener";
 products[4] = "Ruler";
-#+END_SRC
+\end{lstlisting}
 
 - *Iterating over the array:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 for ( unsigned int i = 0; i < products.size(); i++ )
 {
     cout << i << ". "; // Display index
     cout << products[i] << endl; // Display element at that index
 }
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{1cm}
@@ -77,60 +79,60 @@ use a vector over an array.
   type - you just have to specify what kind of type the vector stores. The
   format of a vector declaration looks like this:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 // Declaring vectors
 vector<string> students;
 vector<float>  prices;
-#+END_SRC
+\end{lstlisting}
 
 - *Adding data:*
 
   You can add data to a vector by using its =push_back= function, passing the
   data to add as the argument:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 vector<string> students;
 students.push_back( "Rai" );
-#+END_SRC
+\end{lstlisting}
 
 - *Getting the size of the vector:*
 
   The =size= function will return the amount of elements currently stored in
   the vector.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "There are " << students.size() << " students" << endl;
-#+END_SRC
+\end{lstlisting}
 
 - *Clearing the vector:*
 
   You can erase all the data in a vector with the =clear= function:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 students.clear();
-#+END_SRC
+\end{lstlisting}
 
 - *Accessing elements by index:*
 
   Accessing an element at some index looks just like it does with an array:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "Student: " << students[0] << endl;
-#+END_SRC
+\end{lstlisting}
 
 - *Iterating over a vector:*
 
   You can use a for loop to iterate over all the elements of a vector, similar
   to an array:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "Students:" << endl;
 
 for ( int i = 0; i < students.size(); i++ )
 {
     cout << i << "\t" << students[i] << endl;
 }
-#+END_SRC
+\end{lstlisting}
 
   You can also use C++11 style *range-based for loop* if you don't need the
   index. It allows you to iterate over all the elements of =students=, using an
@@ -141,7 +143,7 @@ for ( auto & student : students )
 {
     cout << student << endl;
 }
-#+END_SRC
+\end{lstlisting}
 
 * Review questions
 

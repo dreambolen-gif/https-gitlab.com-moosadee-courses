@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: String library
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u07_Strings_image.png]]
 
@@ -23,9 +25,9 @@ number codes. Keep that in mind for each of the string's functions.
 
 When we declare a string like this:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string str = "pizza";
-#+END_SRC
+\end{lstlisting}
 
 what we have behind-the-scenes is an array like this:
 
@@ -44,13 +46,13 @@ just like an array:
 
 *Example:* Outputting each letter of a string
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << str[0] << endl; // Outputs p
 cout << str[1] << endl; // Outputs i
 cout << str[2] << endl; // Outputs z
 cout << str[3] << endl; // Outputs z
 cout << str[4] << endl; // Outputs a
-#+END_SRC
+\end{lstlisting}
 
 Because we can act on a string like an array, this means we can also use a
 variable to access an arbitrary *index* of a character in the array...
@@ -62,18 +64,18 @@ int i;
 cout << "Get which letter? ";
 cin >> i;
 cout << str[i];
-#+END_SRC
+\end{lstlisting}
 
 Or even iterate over the string with a *for loop*...
 
 *Example:* Iterating and displaying each letter of a string
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 for ( int i = 0; i < str.size(); i++ )
 {
     cout << i << " = " << str[i] << endl;
 }
-#+END_SRC
+\end{lstlisting}
 
 Additionally, strings have a set of *functions* that we can use to manipulate,
 search, and otherwise work with them.
@@ -101,23 +103,23 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/size/]]
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string text;
 cout << "Enter some text: ";
 getline( cin, text );
 cout << "That string is " << text.size()
     << " characters long!" << endl;
-#+END_SRC
+\end{lstlisting}
 
 When the user enters a line of text, it will count all characters (including
 spaces) in the string, so the text ="cats dogs"= would be 9 characters long.
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Enter some text: cats dogs
 That string is 9 characters long!
-#+END_SRC
+\end{lstlisting}
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u07_Strings_catsdogs.png]]
@@ -128,7 +130,7 @@ That string is 9 characters long!
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string text;
 int zCount = 0;
 
@@ -149,14 +151,14 @@ for ( unsigned int i = 0; i < text.size(); i++ )
 // Display the result
 cout << "There were " << zCount
     << " z(s) in the string!" << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Enter some text: The wizard fought a zombie lizard
 There were 3 z(s) in the string!
-#+END_SRC
+\end{lstlisting}
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u07_Strings_wizard.png]]
@@ -178,7 +180,7 @@ string favoriteColor = "purple";
 string petName = "Luna";
 string superSecurePassword = favoriteColor + petName;
 cout << superSecurePassword << endl; // = purpleLuna
-#+END_SRC
+\end{lstlisting}
 
 #+ATTR_LATEX: :width 0.2\textwidth
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
@@ -187,7 +189,7 @@ cout << superSecurePassword << endl; // = purpleLuna
 We can also add onto strings by using the =+== operator. Let's say you're
 building a string over time in a program, and want to *append* parts separately.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string pizzaToppings = "";
 
 // Later on...
@@ -201,7 +203,7 @@ pizzaToppings += "Pineapple";
 
 // Later on...
 cout << pizzaToppings << endl;
-#+END_SRC
+\end{lstlisting}
 
 At the end of the program, the value of =pizzaToppings= would be:
 
@@ -232,7 +234,7 @@ the value of =string::npos= when it is not found.
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string str = "this was written during the 2021 winter storm make it stop please.";
 
 string findMe = "winter";
@@ -241,13 +243,13 @@ size_t position = str.find( findMe );
 
 cout << "The text \"" << findMe
     << "\" was found at position " << position << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 The text "winter" was found at position 33
-#+END_SRC
+\end{lstlisting}
 
 
 *** Finding substrings with substr()
@@ -268,7 +270,7 @@ starting point and a length.
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string text = "Name: Bob";
 
 int start = 6;
@@ -277,13 +279,13 @@ int length = 3;
 string name = text.substr( start, length );
 
 cout << "Extracted \"" << name << "\"." << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Extracted "Bob".
-#+END_SRC
+\end{lstlisting}
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u07_Strings_bob.png]]
@@ -312,7 +314,7 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/compare/]]
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string first;
 string second;
 
@@ -325,16 +327,16 @@ cin >> second;
 int order = first.compare( second );
 
 cout << endl << "Result: " << order << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Enter first string: apple
 Enter second string: banana
 
 Result: -1
-#+END_SRC
+\end{lstlisting}
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u07_Strings_compare.png]]
@@ -354,7 +356,7 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/insert/]]
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string text = "helloworld";
 
 cout << "Original text: " << text << endl;
@@ -371,17 +373,17 @@ cin >> start;
 text = text.insert( start, insertText );
 
 cout << endl << "String is now: " << text << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Original text: helloworld
 Enter text to insert: -to the-
 Enter position to insert: 5
 
 String is now: hello-to the-world
-#+END_SRC
+\end{lstlisting}
 
 *** Erasing a chunk of text with erase()
 
@@ -397,7 +399,7 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/erase/]]
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string text = "helloworld";
 
 cout << "Original text: " << text << endl;
@@ -413,17 +415,17 @@ cin >> length;
 
 text = text.erase( start, length );
 cout << endl << "String is now: " << text << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Original text: helloworld
 Enter position to begin erasing: 2
 Enter length of text to erase: 5
 
 String is now: herld
-#+END_SRC
+\end{lstlisting}
 
 *** Replacing a region of text with replace()
 
@@ -440,7 +442,7 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/replace/]]
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string text = "helloworld";
 
 cout << "Original text: " << text << endl;
@@ -460,18 +462,18 @@ cin >> length;
 
 text = text.replace( start, length, replaceWith );
 cout << endl << "String is now: " << text << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Original text: helloworld
 Enter string to replace with: BYE
 Enter position to begin replacing: 2
 Enter length of text to replacing: 5
 
 String is now: heBYErld
-#+END_SRC
+\end{lstlisting}
 
 * Review questions
 

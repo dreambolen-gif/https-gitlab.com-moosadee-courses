@@ -1,10 +1,11 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: Program arguments
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
 
 Some command line programs take in arguments when you run them. For
 example: =ping yahoo.com= . The =ping= program takes in a URL as an
@@ -14,11 +15,11 @@ of information to the URL and see if there's a response.
 We can also write comamnd line programs with arguments. To do this,
 we need to add a couple of arguments to main:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   int main( int argCount, char* args[] )
   {
   }
-#+END_SRC
+\end{lstlisting}
 
 In this case, any text given after the program name will be stored
 in =args[1]= and after (the program name is in =args[0]=.)
@@ -33,7 +34,7 @@ expect the arguments to be.
 We can convert the arguments to different data types. The following
 code snippet shows examples:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   int main( int argCount, char* args[] )
   {
       if ( argCount < 5 )
@@ -47,4 +48,4 @@ code snippet shows examples:
       string myString = string( args[3] );
       char myChar = args[4][0];
   }
-#+END_SRC
+\end{lstlisting}

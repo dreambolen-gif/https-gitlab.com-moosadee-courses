@@ -11,61 +11,36 @@
 
 * My college courses
 
-** (CS 200) Course 2: Core C++
+** Current semester
+
+*** (CS 200) Course 2: Core C++
 
 - *Course content:*
   - [[file:cs200/8week.html][8-week format]]
   - 16-week format
   - PDF of entire class
 
-*Archived semesters:*
-|      | Spring         | Summer        | Fall         |
-|------+----------------+---------------+--------------|
-| 2025 |                |               |              |
-| 2024 | [[file:archive/202401_CS200.pdf][🌸 Spring 2024]] | [[file:archive/202406_CS200.pdf][☀️ Summer 2024]] | [[file:202408_Fall/book_corecpp.pdf][🍂 Fall 2024]] |
-| 2023 | [[file:archive/202301_CS200_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202306_CS200_TOC.pdf][☀️ Summer 2023]] | [[file:archive/202308_CS200_TOC.pdf][🍂 Fall 2023]] |
-| 2022 | [[file:archive/202201_CS200_TOC.pdf][🌸 Spring 2022]] | [[file:archive/202206_CS200_TOC.pdf][☀️ Summer 2022]] | [[file:archive/202208_CS200_TOC.pdf][🍂 Fall 2022]] |
-| 2021 |                |               | [[file:archive/202108_CS200_TOC.pdf][🍂 Fall 2021]] |
+*** (CS 235) Course 3: Object Oriented Programming with C++
+
+Fall 2025 WIP
+
+*** (CS 250) Course 4: Data Structures with C++
+
+Fall 2025 WIP
+
+** Archived semesters:
+
+|      | Spring CS 200   | Spring CS 235   | Spring CS 250   | Summer CS 200  | Fall CS 200     | Fall CS 235     | Fall CS 250     | Others                           |
+|------+-----------------+-----------------+-----------------+----------------+-----------------+-----------------+-----------------+----------------------------------|
+| 2025 |                 |                 |                 |                |                 |                 |                 |                                  |
+| 2024 | [[https://rachel.likespizza.com/course-archives/202401_CS200.pdf][🌸 CS200-202401]] | [[https://rachel.likespizza.com/course-archives/202401_CS235.pdf][🌸 CS235-202401]] | [[https://rachel.likespizza.com/course-archives/202401_CS250.pdf][🌸 CS250-202401]] | [[https://rachel.likespizza.com/course-archives/202406_CS200.pdf][☀️ CS200-202406]] | [[https://rachel.likespizza.com/course-archives/202408_CS200.pdf][🍂 CS200-202408]] | [[https://rachel.likespizza.com/course-archives/202408CS235.pdf][🍂 CS235-202408]] | [[https://rachel.likespizza.com/course-archives/202408_CS250.pdf][🍂 CS250-202408]] |                                  |
+| 2023 | [[https://rachel.likespizza.com/course-archives/202301_CS200_TOC.pdf][🌸 CS200-202301]] | [[https://rachel.likespizza.com/course-archives/202301_CS235_TOC.pdf][🌸 CS235-202301]] | [[https://rachel.likespizza.com/course-archives/202301_CS250_TOC.pdf][🌸 CS250-202301]] | [[https://rachel.likespizza.com/course-archives/202306_CS200_TOC.pdf][☀️ CS200-202306]] | [[https://rachel.likespizza.com/course-archives/202308_CS200_TOC.pdf][🍂 CS200-202308]] | [[https://rachel.likespizza.com/course-archives/202308_CS235_TOC.pdf][🍂 CS235-202308]] | [[https://rachel.likespizza.com/course-archives/202308_CS250_TOC.pdf][🍂 CS250-202308]] | [[https://rachel.likespizza.com/course-archives/202306_CS134_TOC.pdf][☀️ CS134-202306]] / [[https://rachel.likespizza.com/course-archives/202308_CS134_TOC.pdf][🍂 CS134-202308]] |
+| 2022 | [[https://rachel.likespizza.com/course-archives/202201_CS200_TOC.pdf][🌸 CS200-202201]] | [[https://rachel.likespizza.com/course-archives/202201_CS235_TOC.pdf][🌸 CS235-202201]] | [[https://rachel.likespizza.com/course-archives/202201_CS250_TOC.pdf][🌸 CS250-202201]] | [[https://rachel.likespizza.com/course-archives/202206_CS200_TOC.pdf][☀️ CS200-202206]] | [[https://rachel.likespizza.com/course-archives/202208_CS200_TOC.pdf][🍂 CS200-202208]] |                 |                 | [[https://rachel.likespizza.com/course-archives/202206_CS134_TOC.pdf][☀️ CS134-202206]] / [[https://rachel.likespizza.com/course-archives/202201_CS210_TOC.pdf][🌸 CS210-202201]] |
+| 2021 |                 |                 |                 |                | [[https://rachel.likespizza.com/course-archives/202108_CS200_TOC.pdf][🍂 CS200-202108]] | [[https://rachel.likespizza.com/course-archives/202108_CS235_TOC.pdf][🍂 CS235-202108]] | [[https://rachel.likespizza.com/course-archives/202108_CS250_TOC.pdf][🍂 CS250-202108]] |                                  |
 
 Other years: 2018, 2017, 2016
 
-
-
-** (CS 235) Course 3: Object Oriented Programming with C++
-
-*Archived semesters:*
-|      | Spring          | Fall          |
-|------+-----------------+---------------|
-| 2025 |                 |               |
-| 2024 | [[file:archive/202401_CS235.pdf][🌸 Spring 2024]] | [[file:202408_Fall/book_oopcpp.pdf][🍂 Fall 2024]] |
-| 2023 | [[file:archive/202301_CS235_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202308_CS235_TOC.pdf][🍂 Fall 2023]] |
-| 2022 | [[file:archive/202201_CS235_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
-| 2021 | 🌸 Spring 2021 | [[file:archive/202108_CS235_TOC.pdf][🍂 Fall 2021]] |
-
-Other years: 2018, 2017
-
-
-
-
-** (CS 250) Course 4: Data Structures with C++
-
-*Archived semesters:*
-|      | Spring          | Fall          |
-|------+-----------------+---------------|
-| 2025 |                 |               |
-| 2024 | [[file:archive/202401_CS250.pdf][🌸 Spring 2024]] | [[file:202408_Fall/book_datastructurescpp.pdf][🍂 Fall 2024]] |
-| 2023 | [[file:archive/202301_CS250_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202308_CS250_TOC.pdf][🍂 Fall 2023]] |
-| 2022 | [[file:archive/202201_CS250_TOC.pdf][🌸 Spring 2022]] | 🍂 Fall 2022 |
-| 2021 | 🌸 Spring 2021 | [[file:archive/202108_CS250_TOC.pdf][🍂 Fall 2021]] |
-
-Other years: 2018, 2017
-
-
-** OLDER COURSE SECTIONS
-
-- CS 134: [[file:archive/202308_CS134_TOC.pdf][🍂 Fall 2023]] | [[file:archive/202306_CS134_TOC.pdf][☀️ Summer 2023]] |  [[file:archive/202206_CS134_TOC.pdf][☀️ Summer 2022]] | 2018 | 2017 | 2016
-- CS 210: [[file:archive/202201_CS210_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017 | 2016
-- CS 211: [[file:archive/202201_CS211_TOC.pdf][🌸 Spring 2022]] | 2018 | 2017
+Other classes: CS 134, CS 210, CS 211
 
 * Small lessons / stuff for events
 
@@ -86,7 +61,7 @@ Other years: 2018, 2017
 - [[https://gitlab.com/rachels-courses?sort=name_asc][Course repositories]] - I host a lot of my course stuff on GitLab
 - [[https://gitlab.com/rachels-courses/example-code][Example code]] - An archive of example code for most topics from CS 200 / CS 235
 - [[http://rwsingh.likespizza.com/][R.W. Singh's Teaching Portfolio Page]] - Teaching related blog and information
-- [[file:toc/index.html][Table of Contents]] - Utility to help highlight topic, for referencing back recorded lectures.
+- [[file:webapps/toc/index.html][Table of Contents]] - Utility to help highlight topic, for referencing back recorded lectures.
 
 ** My project/resource links
 - [[https://gitlab.com/rachels-courses/canvas-helper][Canvas API Helper]] - Example API calls to automate Canvas setup :)

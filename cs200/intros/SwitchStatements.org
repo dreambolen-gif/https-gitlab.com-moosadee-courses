@@ -1,9 +1,14 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
-* Intro: Switch statements
+*Overview:*
+
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
+
+
 ** Another way to branch
 Switch statements are a special type of branching mechanism that *only* checks
 if the value of a variable is *equal to* one of several values. Switch
@@ -13,7 +18,7 @@ else where you only have a few, finite, discrete options.
 In C++, switch statements only work with primitive data types, like integers
 and chars - not strings.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 switch ( VARIABLE )
 {
  case VALUE1:
@@ -27,26 +32,26 @@ switch ( VARIABLE )
  default:
   // Default code
 }
-#+END_SRC
+\end{lstlisting}
 
 With a switch statement, each *case* is one equivalence expression. The
 =default= case is executed if none of the previous cases are.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 case VALUE1: // equivalent to: if ( VARIABLE == VALUE1 )
-#+END_SRC
+\end{lstlisting}
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 case VALUE2: // equivalent to: if ( VARIABLE == VALUE2 )
-#+END_SRC
+\end{lstlisting}
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 break: // required at the end of a case statement (unless...)
-#+END_SRC
+\end{lstlisting}
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 default: // equivalent to: else
-#+END_SRC
+\end{lstlisting}
 
 *The default case* is not required, just like how the *else* clause is not
 required in an if statement.
@@ -65,7 +70,7 @@ matches the logic you want to write.
 If you're *declaring a variable* within a *case* statement, you need to enclose
 your case with curly braces ={ }=, otherwise you'll get compiler errors:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 switch ( operation )
 {
  case 'A':
@@ -75,7 +80,7 @@ switch ( operation )
    }
   break;
 }
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -90,7 +95,7 @@ decide what kind of computation to do:
 
 *C++ source:* Basic calculator
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 switch ( operation )
 {
  case 'A': // if ( operation == 'A' )
@@ -111,7 +116,7 @@ switch ( operation )
 }
 
 cout << "Result: " << result << endl;
-#+END_SRC
+\end{lstlisting}
 
 ** Example: Flow-through
 
@@ -120,7 +125,7 @@ execute the same code for each. You can use flow-through in this case. If no
 =break;= is given for a specific =case=, then it will continue to execute code
 for the following =case= until a =break;= is found.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 char choice;
 cout << "Do you want to quit? (Y/N): ";
 cin >> choice;
@@ -140,4 +145,4 @@ case 'n':
 default:
   cout << "Unknown selection!" << endl;
 }
-#+END_SRC
+\end{lstlisting}

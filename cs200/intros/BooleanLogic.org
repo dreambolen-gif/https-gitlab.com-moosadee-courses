@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: Boolean Logic
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 
 ** Introduction
 Computers are all about *binary* - 1's and 0's, on and off, true and
@@ -41,8 +43,6 @@ With the bottom two examples, "is x?" and "is not x?" applies for if
 *x* is a *boolean variable* - a variable that is storing a value of
 either true or false.
 
-[[file:../../images/formatting/spacing.png]]
-
 #+ATTR_LATEX: :width 0.3\textwidth
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u03_CPPBasics_cat.png]]
@@ -51,7 +51,7 @@ either true or false.
 if ( i_have_not_been_fed && it_is_6_am ) {
   MakeLotsOfNoise();
 }
-#+END_SRC
+\end{lstlisting}
 
 ** Compound operations with logic oerators
 
@@ -65,13 +65,11 @@ AND (=&&=), OR (=||=), and NOT (=!=).
   - True if both sub-expressions are true (x==y and x==z).
   - False if one or both sub-expressions are false.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   if ( wantsBeer && isAtLeast21 && likesBeer ) {
       GiveBeer();
   }
-#+END_SRC
-
-[[file:../../images/formatting/spacing.png]]
+\end{lstlisting}
 
 # ------------------------------------------------------------------ TODO: FIX FORMATTING!
 - Is /x == y/ or /x == z/?
@@ -79,21 +77,19 @@ AND (=&&=), OR (=||=), and NOT (=!=).
   - True if at least one sub-expression is true.
   - False if both sub-expressions are false.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   if ( isBaby || isSenior || isVet )
   {
       GiveDiscount();
   }
-#+END_SRC
-
-[[file:../../images/formatting/spacing.png]]
+\end{lstlisting}
 
 - Is /x/ false?
   - In C++ code: =!x=
   - True if the sub-expression is false.
   - False is the sub-expression is true.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   // Just checking documentSaved is true
   if ( documentSaved ) {
       Quit();
@@ -104,14 +100,14 @@ AND (=&&=), OR (=||=), and NOT (=!=).
       Save();
       Quit();
   }
-#+END_SRC
+\end{lstlisting}
 
 ** Boolean variables and relational operations
 
 We can have *boolean variables* that store *true* or *false*, and we
 can then do tests on those values...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   bool quit = false;
 
   // ( pretend there's more code here )
@@ -120,12 +116,12 @@ can then do tests on those values...
   {
       return 0; // exit
   }
-#+END_SRC
+\end{lstlisting}
 
 But we can also create *boolean expressions* by utilizing those
 *relational operators* to compare two values together.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   float balance;
   cout << "Enter your bank balance: ";
   cin >> balance;
@@ -134,12 +130,12 @@ But we can also create *boolean expressions* by utilizing those
   {
       cout << "OVERDRAWN!" << endl;
   }
-#+END_SRC
+\end{lstlisting}
 
 These *relational operators* can also work on *strings*, where =<=
 and =>= will check alphabetical order (sort of).
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   string student1, student2;
 
   cout << "Enter student 1 name: ";
@@ -156,7 +152,7 @@ and =>= will check alphabetical order (sort of).
   {
       cout << "Student 2 goes first" << endl;
   }
-#+END_SRC
+\end{lstlisting}
 
 Note that when using =<= and =>= with strings or chars, it
 will compare them based on alphabetical order - /if/ they're both
@@ -303,12 +299,8 @@ If we're asking "is =a= true and is =b= true?" together, and the result is
 2. =a= is true and =b= is false, or
 3. =a= is false and =b= is false.
 
-[[file:../../images/formatting/spacing.png]]
-
 These are the states where the result of =a && b= is false in the
 truth table.
-
-[[file:../../images/formatting/spacing.png]]
 
 In other words,
 
@@ -336,8 +328,6 @@ is *false* that means only one thing:
 
 This is the only state where the result of =a || b= is false.
 
-[[file:../../images/formatting/spacing.png]]
-
 In other words,
 
 #+BEGIN_center
@@ -345,8 +335,6 @@ In other words,
 #+END_center
 
 =a ‖ b= is false only if =a= is false AND =b= is false.
-
-[[file:../../images/formatting/spacing.png]]
 
 ** Summary
 

@@ -1,15 +1,37 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: Structs
+Declaring *structs* allows us to create our own variable data-type,
+where a struct contains other variables within it. It is also a way
+to group related variables together under one "type".
 
-** Introduction to objects
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Declaring a struct:*
+
+\begin{lstlisting}[style=cppform]
+struct STRUCTNAME
+{
+  TYPE1 MEMBERVAR1;
+  TYPE2 MEMBERVAR2;
+};
+\end{lstlisting}
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Declaring and using an object-variable:*
+
+\begin{lstlisting}[style=cppform]
+STRUCTNAME VARIABLE;
+VARIABLE.MEMBERVAR1 = 123;
+VARIABLE.MEMBERVAR2 = "Hello";
+\end{lstlisting}
+
+----------------------------------------------------------------------
+
+* *Introduction to objects*
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u05_Structs_menuitems.png]]
+# [[file:images/reading_u05_Structs_menuitems.png]]
 
 Programming paradigms (pronounced "pair-uh-dimes") are ways we can classify
 different programming styles. Some programming languages support multiple
@@ -19,7 +41,7 @@ decades different paradigms have been developed and evolved over time.
 these days, and is a big part of how C++, C#, and Java-based programs are
 designed.
 
-*** What are "Objects"?
+** What are "Objects"?
 
 Defining *classes* and *structs* in our programs are a way that we can create
 our own *data types* for our variables. When we define our own structures, we
@@ -31,7 +53,7 @@ Design-wise, the idea is to take real-world objects and find a way to
 /represent them/ in a computer program as an *object* that has *attributes*
 (variables) and *functionality* (functions).
 
-*** OOP design ideals
+** OOP design ideals
 
 The concept of *Object Oriented Programming* is creating a design that is easy
 to maintain over time. In particular, there are some core design goals behind
@@ -58,20 +80,21 @@ OOP, including:
   means that everything inside the object /belongs/ to that object - reduce
   the clutter.
 
-** Making our own data type with =struct=
+* Making our own data type with =struct=
 
-*Structs* are a way we can group related information together into one data type.
+*Structs* are a way we can group related information together into one
+data type.
 
 For example, let's say we were writing a program for a restaurant, and an item
 on the menu would have a name, a price, a calorie count, and a "is it
 vegetarian?" signifier. We could declare these all as separate variables:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string food1_name;
 float food1_price;
 int food1_calories;
 bool food1_is_veggie;
-#+END_SRC
+\end{lstlisting}
 
 But there isn't really anything in the program that says these variables are
 related, except that we as humans have given these variables similar prefixes
@@ -83,11 +106,10 @@ basically making a variable data type that can contain multiple variables!
 
 First we create the struct, which should go in its own .h file:
 
-[[file:../../images/formatting/spacing.png]]
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* MenuItem.h
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 struct MenuItem
 {
   string name;
@@ -95,17 +117,18 @@ struct MenuItem
   int calories;
   bool isVeggie;
 };
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
 #+END_LATEX
 
-[[file:../../images/formatting/spacing.png]]
-
 And then we can declare variables of this type in our program:
 
-#+BEGIN_SRC cpp :class cpp
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Within =int main()=
+
+\begin{lstlisting}[style=cpp]
 MenuItem food1;
 food1.name = "Bean Burrito";
 food1.price = 1.99;
@@ -117,16 +140,16 @@ food2.name = "Crunchy Taco";
 food2.price = 1.99;
 food2.calories = 170;
 food2.isVeggie = false;
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{2cm}
 #+END_LATEX
 
-*** Best practices: Multiple files in C++ programs
+** Best practices: Multiple files in C++ programs
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u05_Structs_structfiles.png]]
+# [[file:images/reading_u05_Structs_structfiles.png]]
 
 When creating a struct, we should create a new source code file in our project.
 Usually the name of the file will be the same name as the struct, with a .h at
@@ -138,23 +161,26 @@ files are file guards. These prevent the compiler from reading the file more
 than once. If it reads it multiple times, it will think you're redeclaring
 things over and over again. Your .h files should always look like this:
 
-#+BEGIN_SRC cpp :class cpp
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Struct .h file
+
+\begin{lstlisting}[style=cpp]
 #ifndef _MYFILE_H
 #define _MYFILE_H
 
 // put code here
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
 Where the "=_MYFILE_H=" should be changed to something unique in each file -
 usually, the name of your file.
 
-*** Creating our own structs
+** Creating our own structs
 
 A basic struct declaration is of the form...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]form
 #ifndef _MYFILE_H
 #define _MYFILE_H
 
@@ -167,7 +193,7 @@ struct STRUCTNAME
 };
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
 Note that the closing curly-brace =}= must end with a =;= otherwise the
 compiler will give you errors.
@@ -182,37 +208,35 @@ they are members of that struct.
 Any new variables you declare whose data type is this struct will have its
 own copy of each of these variables.
 
-*** Declaring object variables
+** Declaring object variables
 
 A object is a type of variable whose data type is a struct (or class). To
 declare a variable whose data type is a struct, it looks like any
 normal variable declaration:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cppform]
 DATATYPE VARIABLE;
-#+END_SRC
+\end{lstlisting}
 
-*** Accessing member variables
+** Accessing member variables
 
 Our *struct object variables* each have their own *member variables*, which
 we access via the dot operator =.=. We can assign values to it, our read its
 value, similar to any normal variable.
 
-*Example:*
-
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 VARIABLE.MEMBER1 = 10;
 VARIABLE.MEMBER2 = "ASDF";
 VARIABLE.MEMBER3 = 2.99;
 
 cout << VARIABLE.MEMBER1 << endl;
-#+END_SRC
+\end{lstlisting}
 
-*** Example: Fraction struct
+** Example: Fraction struct
 
 First we would declare our Fraction struct within *Fraction.h:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #ifndef _FRACTION_H
 #define _FRACTION_H
 
@@ -223,12 +247,12 @@ struct Fraction
 };
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
 Within =main()=, we could then create Fraction variables and work with them:
 
-#+BEGIN_SRC cpp :class cpp
-  #include "Fraction.h"
+\begin{lstlisting}[style=cpp]
+#include "Fraction.h"
 
 int main()
 {
@@ -254,9 +278,9 @@ int main()
 
   return 0;
 }
-#+END_SRC
+\end{lstlisting}
 
-** Composition: Structs with other Structs as member objects
+* Composition: Structs with other Structs as member objects
 
 In addition to creating structs with normal variables, we can also
 create struct-object-variables as members of another struct.
@@ -264,9 +288,10 @@ create struct-object-variables as members of another struct.
 Let's say we have a *Teacher* struct and a *Course* struct, for each
 Course we want to store the teacher of that course...
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Teacher.h:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #ifndef _TEACHER_H
 #define _TEACHER_H
 
@@ -280,11 +305,12 @@ struct Teacher
 };
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Course.h:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #ifndef _COURSE_H
 #define _COURSE_H
 
@@ -302,7 +328,7 @@ struct Course
 };
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
 * Review questions
 

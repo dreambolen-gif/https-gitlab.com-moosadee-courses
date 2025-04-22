@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: OOP and UML
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 #+ATTR_LATEX: :width 0.8\textwidth
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 [[file:images/reading_u11_Classes_titleimage.png]]

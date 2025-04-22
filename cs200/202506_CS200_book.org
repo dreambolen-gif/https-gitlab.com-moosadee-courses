@@ -1,24 +1,32 @@
 # -*- mode: org -*-
 
-#+TITLE: CS 200: Concepts of Programming using C++ (Summer 2025 version)
+#+TITLE: CS 200: Concepts of Programming using C++ (Summer 2025)
 #+AUTHOR: Rachel Wil Sha Singh
 
-#+OPTIONS: toc:2
-# (only include two levels in TOC)
+#+OPTIONS: toc:3
 
-#+LaTeX_CLASS_OPTIONS: [a4paper,twoside]
-
-# #+LATEX_HEADER: \usepackage{../latex/rworgmode}
+# #+LaTeX_CLASS_OPTIONS: [a4paper,twoside]
+#+LATEX_HEADER: \usepackage{../latex/rwlatex}
 #+LATEX_HEADER: \usepackage[utf8]{inputenc}
 #+LATEX_HEADER: \usepackage{graphicx}
+#+LATEX_HEADER: \usepackage{titlesec}
 #+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+#+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
+#+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 
 --------------------------------------------------------------------
-- *I will be updating this book with semester content as the semester goes on.* By the end of this semester, you will be able to download this PDF as an archive of the class topics.
-- Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh is licensed under CC BY 4.0. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/
+# - *I will be updating this book with semester content as the semester
+# goes on.* By the end of this semester, you will be able to download this
+# PDF as an archive of the class topics.
+- Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh
+   is licensed under CC BY 4.0. To view a copy of this license,
+   visit http://creativecommons.org/licenses/by/4.0/
 - Digital textbooks: https://moosadee.gitlab.io/courses/
 - These course documents are written in *emacs orgmode* and the files can
-  be found here: https://gitlab.com/moosadee/courses
+  be found here:
+  https://gitlab.com/moosadee/courses
 - Dedicated to a better world, and those who work to try to create one.
 --------------------------------------------------------------------
 #+BEGIN_LATEX
@@ -29,12 +37,16 @@
 
 # ------------------------------------------------------------------ Unit 1
 ** Unit 1: Welcome and setup
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 
 # ------------------------------------------------------------------ Unit 2
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 2: Programs and variables
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: main() - Structure of a C++ program (Canvas link)
 - 🆕 Intro: Variables and data types (Canvas link)
@@ -44,15 +56,23 @@
 - 🙆 Status update (Week 1/8) (Canvas link)
 
 *** 🆕 Intro: main() - Structure of a C++ program
+#+INCLUDE:"intros/CPPBasics_1_main.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: Variables and data types
+#+INCLUDE:"intros/CPPBasics_2_Variables.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: cout - Console output
+#+INCLUDE:"intros/CPPBasics_3_cout.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: cin - Console input
+#+INCLUDE:"intros/CPPBasics_3_cin.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: Program arguments
+#+INCLUDE:"intros/ProgramArguments.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Variables and output
@@ -60,7 +80,9 @@
 # ------------------------------------------------------------------ Unit 3
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 3: Control flow
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Boolean logic (Canvas link)
@@ -71,26 +93,33 @@
 - 💾 Lab: Control flow (Canvas link)
 
 *** 🆕 Intro: Boolean logic
+#+INCLUDE:"intros/BooleanLogic.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: If/else if/else statements
+#+INCLUDE:"intros/IfStatements.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: switch statements
+#+INCLUDE:"intros/SwitchStatements.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: While loops
+#+INCLUDE:"intros/WhileLoops.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: For loops
+#+INCLUDE:"intros/ForLoops.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Control flow
 
-# ------------------------------------------------------------------ Unit 4
+------------------------------------------------------------------ Unit 4
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 4: Structs
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Structs (Canvas link)
 - 💾 Lab: Structs (Canvas link)
@@ -106,7 +135,9 @@
 # ------------------------------------------------------------------ Unit 5
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 5: File I/O
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Strings (Canvas link)
 - 🆕 Intro: cin - Console input (Canvas link)
@@ -117,13 +148,8 @@
 *** 🆕 Intro: Strings
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: cin - Console input
-
-#+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: ofstream - Saving to text files with ofstream
-
-#+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: ifstream - Loading text from files
+*** 🆕 Intro: File input/output with ifstream and ofstream
+#+INCLUDE:"intros/FileIO.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Strings and File I/O
@@ -132,7 +158,9 @@
 # ------------------------------------------------------------------ Unit 6
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 6: Pointers and memory
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - INTRO: DEBUGGING??? (Canvas link)
 - 🆕 Intro: Pointers and memory (Canvas link)
@@ -143,6 +171,7 @@
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: Pointers and memory
+#+INCLUDE:"../share/intros/PointerBasics.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Pointers
@@ -150,7 +179,9 @@
 # ------------------------------------------------------------------ Unit 7
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 7: Arrays and vectors
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Arrays and storing lists of data (Canvas link)
 - 🆕 Intro: STL Array and STL Vector (Canvas link)
@@ -159,12 +190,15 @@
 - 🧠 Tech Literacy: Jobs in tech (Canvas link)
 
 *** 🆕 Intro: Arrays and storing lists of data
+#+INCLUDE:"intros/TraditionalArrays.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: STL Array and STL Vector
+#+INCLUDE:"intros/STLArraysVectors.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: Dynamic arrays
+#+INCLUDE:"intros/DynamicArrays.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Arrays and vectors
@@ -175,7 +209,9 @@
 # ------------------------------------------------------------------ Unit 8
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 8: Functions
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Functions (Canvas link)
 - 🆕 Intro: Additional info - Functions with structs (Canvas link)
@@ -184,12 +220,7 @@
 - 🙆 Status update (Week 4/8) (Canvas link)
 
 *** 🆕 Intro: Functions
-
-#+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Additional info - Functions with structs
-
-#+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Additional info - Functions with arrays
+#+INCLUDE:"intros/Functions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Functions
@@ -197,7 +228,9 @@
 # ------------------------------------------------------------------ Unit 9
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 9: Searching and sorting
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Searching algorithms (Canvas link)
@@ -205,9 +238,11 @@
 - 💾 Lab: Searching and sorting (Canvas link)
 
 *** 🆕 Intro: Searching algorithms
+#+INCLUDE:"intros/Search.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: Sorting algorithms
+#+INCLUDE:"intros/Sort.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Searching and sorting
@@ -215,13 +250,16 @@
 # ------------------------------------------------------------------ Unit 10
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 10: Recursion
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Recursion (Canvas link)
 - 💾 Lab: Recursion (Canvas link)
 - 🙆 Status update (Week 5/8) (Canvas link)
 
 *** 🆕 Intro: Recursion
+#+INCLUDE:"../share/intros/RecursionBasics.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Recursion
@@ -229,7 +267,9 @@
 # ------------------------------------------------------------------ Unit 11
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 11: Classes
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Object Oriented Programming (Canvas link)
 - 🆕 Intro: Classes (Canvas link)
@@ -237,12 +277,11 @@
 - 💾 Lab: Classes (Canvas link)
 
 *** 🆕 Intro: Object Oriented Programming
+#+INCLUDE:"intros/OOPandUML.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: Classes
-
-#+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: More class features
+#+INCLUDE:"intros/Classes.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Classes
@@ -250,13 +289,16 @@
 # ------------------------------------------------------------------ Unit 12
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 12: Inheritance
-*** Unit links:
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
 - 🎥 Lecture: ASDFASDF (Link)
 - 🆕 Intro: Composition and inheritance with classes (Canvas link)
 - 💾 Lab: Composition and inheritance with classes (Canvas link)
 - 🙆 Status update (Week 6/8) (Canvas link)
 
 *** 🆕 Intro: Composition and inheritance with classes
+#+INCLUDE:"intros/Inheritance.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Composition and inheritance with classes
@@ -264,13 +306,51 @@
 # ------------------------------------------------------------------ Unit 13
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 13: Semester project
-*** Unit links:
 
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+
+# ------------------------------------------------------------------ Additional
 #+INCLUDE: "../latex/new-page.org"
 * Additional resources
 
-** Syllabus
-
+# ------------------------------------------------------------------ Errors
+#+INCLUDE: "../latex/new-page.org"
 ** Common errors
+#+INCLUDE: "../reference/errors_common.org"
 
+# ------------------------------------------------------------------ Reference
+#+INCLUDE: "../latex/new-page.org"
 ** Reference pages
+*** VS Code
+*** Git and GitLab
+
+# ------------------------------------------------------------------ Syllabus
+#+INCLUDE: "../latex/new-page.org"
+** Syllabus
+#+INCLUDE: "syllabus.org"
+
+# ------------------------------------------------------------------ Appendix
+#+INCLUDE: "../latex/new-page.org"
+* Appendix: Lab starter code
+
+** u04 Structs
+
+*** practice 1 - struct
+**** bus.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u04_Structs/practice1_struct/bus.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - struct 2
+**** recipe.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u04_Structs/practice2_struct2/recipe.cpp" src cpp
+#+END_FRAMED
+
+*** graded program
+**** pet.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u04_Structs/graded_program/pet.cpp" src cpp
+#+END_FRAMED
