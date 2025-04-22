@@ -25,7 +25,8 @@
    visit http://creativecommons.org/licenses/by/4.0/
 - Digital textbooks: https://moosadee.gitlab.io/courses/
 - These course documents are written in *emacs orgmode* and the files can
-  be found here: https://gitlab.com/moosadee/courses
+  be found here:
+  https://gitlab.com/moosadee/courses
 - Dedicated to a better world, and those who work to try to create one.
 --------------------------------------------------------------------
 #+BEGIN_LATEX
@@ -34,71 +35,87 @@
 
 * Course contents
 
-# # ------------------------------------------------------------------ Unit 1
-# ** Unit 1: Welcome and setup
-# *** Unit links:
-# 
-# # ------------------------------------------------------------------ Unit 2
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 2: Programs and variables
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: main() - Structure of a C++ program (Canvas link)
-# - 🆕 Intro: Variables and data types (Canvas link)
-# - 🆕 Intro: cout - Console output (Canvas link)
-# - 🆕 Intro: Program arguments (Canvas link)
-# - 💾 Lab: Variables and output (Canvas link)
-# - 🙆 Status update (Week 1/8) (Canvas link)
-# 
-# *** 🆕 Intro: main() - Structure of a C++ program
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Variables and data types
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: cout - Console output
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: cin - Console input
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Program arguments
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Variables and output
-# 
-# # ------------------------------------------------------------------ Unit 3
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 3: Control flow
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Boolean logic (Canvas link)
-# - 🆕 Intro: If/else if/else statements (Canvas link)
-# - 🆕 Intro: switch statements (Canvas link)
-# - 🆕 Intro: While loops (Canvas link)
-# - 🆕 Intro: For loops (Canvas link)
-# - 💾 Lab: Control flow (Canvas link)
-# 
-# *** 🆕 Intro: Boolean logic
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: If/else if/else statements
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: switch statements
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: While loops
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: For loops
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Control flow
-# 
-# ------------------------------------------------------------------ Unit 4
-# #+INCLUDE: "../latex/new-page.org"
+# ------------------------------------------------------------------ Unit 1
+** Unit 1: Welcome and setup
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+
+# ------------------------------------------------------------------ Unit 2
+#+INCLUDE: "../latex/new-page.org"
+** Unit 2: Programs and variables
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: main() - Structure of a C++ program (Canvas link)
+- 🆕 Intro: Variables and data types (Canvas link)
+- 🆕 Intro: cout - Console output (Canvas link)
+- 🆕 Intro: Program arguments (Canvas link)
+- 💾 Lab: Variables and output (Canvas link)
+- 🙆 Status update (Week 1/8) (Canvas link)
+
+*** 🆕 Intro: main() - Structure of a C++ program
+#+INCLUDE:"intros/CPPBasics_1_main.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: Variables and data types
+#+INCLUDE:"intros/CPPBasics_2_Variables.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: cout - Console output
+#+INCLUDE:"intros/CPPBasics_3_cout.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: cin - Console input
+#+INCLUDE:"intros/CPPBasics_3_cin.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: Program arguments
+#+INCLUDE:"intros/ProgramArguments.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Variables and output
+
+# ------------------------------------------------------------------ Unit 3
+#+INCLUDE: "../latex/new-page.org"
+** Unit 3: Control flow
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Boolean logic (Canvas link)
+- 🆕 Intro: If/else if/else statements (Canvas link)
+- 🆕 Intro: switch statements (Canvas link)
+- 🆕 Intro: While loops (Canvas link)
+- 🆕 Intro: For loops (Canvas link)
+- 💾 Lab: Control flow (Canvas link)
+
+*** 🆕 Intro: Boolean logic
+#+INCLUDE:"intros/BooleanLogic.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: If/else if/else statements
+#+INCLUDE:"intros/IfStatements.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: switch statements
+#+INCLUDE:"intros/SwitchStatements.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: While loops
+#+INCLUDE:"intros/WhileLoops.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: For loops
+#+INCLUDE:"intros/ForLoops.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Control flow
+
+------------------------------------------------------------------ Unit 4
+#+INCLUDE: "../latex/new-page.org"
 ** Unit 4: Structs
 
 #+INCLUDE: "../latex/new-paragraph.org"
@@ -131,167 +148,183 @@
 *** 🆕 Intro: Strings
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: ofstream - Saving to text files with ofstream
-
-#+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: ifstream - Loading text from files
+*** 🆕 Intro: File input/output with ifstream and ofstream
+#+INCLUDE:"intros/FileIO.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 💾 Lab: Strings and File I/O
 
 
-# # ------------------------------------------------------------------ Unit 6
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 6: Pointers and memory
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - INTRO: DEBUGGING??? (Canvas link)
-# - 🆕 Intro: Pointers and memory (Canvas link)
-# - 💾 Lab: Pointers (Canvas link)
-# - 🙆 Status update (Week 3/8) (Canvas link)
-# 
-# *** INTRO: DEBUGGING???
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Pointers and memory
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Pointers
-# 
-# # ------------------------------------------------------------------ Unit 7
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 7: Arrays and vectors
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Arrays and storing lists of data (Canvas link)
-# - 🆕 Intro: STL Array and STL Vector (Canvas link)
-# - 🆕 Intro: Dynamic arrays (Canvas link)
-# - 💾 Lab: Arrays and vectors (Canvas link)
-# - 🧠 Tech Literacy: Jobs in tech (Canvas link)
-# 
-# *** 🆕 Intro: Arrays and storing lists of data
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: STL Array and STL Vector
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Dynamic arrays
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Arrays and vectors
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🧠 Tech Literacy: Jobs in tech
-# 
-# # ------------------------------------------------------------------ Unit 8
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 8: Functions
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Functions (Canvas link)
-# - 🆕 Intro: Additional info - Functions with structs (Canvas link)
-# - 🆕 Intro: Additional info - Functions with arrays (Canvas link)
-# - 💾 Lab: Functions (Canvas link)
-# - 🙆 Status update (Week 4/8) (Canvas link)
-# 
-# *** 🆕 Intro: Functions
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Additional info - Functions with structs
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Additional info - Functions with arrays
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Functions
-# 
-# # ------------------------------------------------------------------ Unit 9
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 9: Searching and sorting
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Searching algorithms (Canvas link)
-# - 🆕 Intro: Sorting algorithms (Canvas link)
-# - 💾 Lab: Searching and sorting (Canvas link)
-# 
-# *** 🆕 Intro: Searching algorithms
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Sorting algorithms
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Searching and sorting
-# 
-# # ------------------------------------------------------------------ Unit 10
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 10: Recursion
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Recursion (Canvas link)
-# - 💾 Lab: Recursion (Canvas link)
-# - 🙆 Status update (Week 5/8) (Canvas link)
-# 
-# *** 🆕 Intro: Recursion
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Recursion
-# 
-# # ------------------------------------------------------------------ Unit 11
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 11: Classes
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Object Oriented Programming (Canvas link)
-# - 🆕 Intro: Classes (Canvas link)
-# - 🆕 Intro: More class features (Canvas link)
-# - 💾 Lab: Classes (Canvas link)
-# 
-# *** 🆕 Intro: Object Oriented Programming
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: Classes
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: More class features
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Classes
-# 
-# # ------------------------------------------------------------------ Unit 12
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 12: Inheritance
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Composition and inheritance with classes (Canvas link)
-# - 💾 Lab: Composition and inheritance with classes (Canvas link)
-# - 🙆 Status update (Week 6/8) (Canvas link)
-# 
-# *** 🆕 Intro: Composition and inheritance with classes
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Composition and inheritance with classes
-# 
-# # ------------------------------------------------------------------ Unit 13
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 13: Semester project
-# *** Unit links:
-# 
-# # ------------------------------------------------------------------ Additional
-# #+INCLUDE: "../latex/new-page.org"
-# * Additional resources
-# 
-# # ------------------------------------------------------------------ Errors
-# #+INCLUDE: "../latex/new-page.org"
-# ** Common errors
-# 
-# # ------------------------------------------------------------------ Reference
-# #+INCLUDE: "../latex/new-page.org"
-# ** Reference pages
-# 
-# # ------------------------------------------------------------------ Syllabus
-# #+INCLUDE: "../latex/new-page.org"
-# ** Syllabus
+# ------------------------------------------------------------------ Unit 6
+#+INCLUDE: "../latex/new-page.org"
+** Unit 6: Pointers and memory
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- INTRO: DEBUGGING??? (Canvas link)
+- 🆕 Intro: Pointers and memory (Canvas link)
+- 💾 Lab: Pointers (Canvas link)
+- 🙆 Status update (Week 3/8) (Canvas link)
+
+*** INTRO: DEBUGGING???
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: Pointers and memory
+#+INCLUDE:"../share/intros/PointerBasics.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Pointers
+
+# ------------------------------------------------------------------ Unit 7
+#+INCLUDE: "../latex/new-page.org"
+** Unit 7: Arrays and vectors
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Arrays and storing lists of data (Canvas link)
+- 🆕 Intro: STL Array and STL Vector (Canvas link)
+- 🆕 Intro: Dynamic arrays (Canvas link)
+- 💾 Lab: Arrays and vectors (Canvas link)
+- 🧠 Tech Literacy: Jobs in tech (Canvas link)
+
+*** 🆕 Intro: Arrays and storing lists of data
+#+INCLUDE:"intros/TraditionalArrays.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: STL Array and STL Vector
+#+INCLUDE:"intros/STLArraysVectors.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: Dynamic arrays
+#+INCLUDE:"intros/DynamicArrays.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Arrays and vectors
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🧠 Tech Literacy: Jobs in tech
+
+# ------------------------------------------------------------------ Unit 8
+#+INCLUDE: "../latex/new-page.org"
+** Unit 8: Functions
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Functions (Canvas link)
+- 🆕 Intro: Additional info - Functions with structs (Canvas link)
+- 🆕 Intro: Additional info - Functions with arrays (Canvas link)
+- 💾 Lab: Functions (Canvas link)
+- 🙆 Status update (Week 4/8) (Canvas link)
+
+*** 🆕 Intro: Functions
+#+INCLUDE:"intros/Functions.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Functions
+
+# ------------------------------------------------------------------ Unit 9
+#+INCLUDE: "../latex/new-page.org"
+** Unit 9: Searching and sorting
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Searching algorithms (Canvas link)
+- 🆕 Intro: Sorting algorithms (Canvas link)
+- 💾 Lab: Searching and sorting (Canvas link)
+
+*** 🆕 Intro: Searching algorithms
+#+INCLUDE:"intros/Search.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: Sorting algorithms
+#+INCLUDE:"intros/Sort.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Searching and sorting
+
+# ------------------------------------------------------------------ Unit 10
+#+INCLUDE: "../latex/new-page.org"
+** Unit 10: Recursion
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Recursion (Canvas link)
+- 💾 Lab: Recursion (Canvas link)
+- 🙆 Status update (Week 5/8) (Canvas link)
+
+*** 🆕 Intro: Recursion
+#+INCLUDE:"../share/intros/RecursionBasics.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Recursion
+
+# ------------------------------------------------------------------ Unit 11
+#+INCLUDE: "../latex/new-page.org"
+** Unit 11: Classes
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Object Oriented Programming (Canvas link)
+- 🆕 Intro: Classes (Canvas link)
+- 🆕 Intro: More class features (Canvas link)
+- 💾 Lab: Classes (Canvas link)
+
+*** 🆕 Intro: Object Oriented Programming
+#+INCLUDE:"intros/OOPandUML.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: Classes
+#+INCLUDE:"intros/Classes.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Classes
+
+# ------------------------------------------------------------------ Unit 12
+#+INCLUDE: "../latex/new-page.org"
+** Unit 12: Inheritance
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Composition and inheritance with classes (Canvas link)
+- 💾 Lab: Composition and inheritance with classes (Canvas link)
+- 🙆 Status update (Week 6/8) (Canvas link)
+
+*** 🆕 Intro: Composition and inheritance with classes
+#+INCLUDE:"intros/Inheritance.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Composition and inheritance with classes
+
+# ------------------------------------------------------------------ Unit 13
+#+INCLUDE: "../latex/new-page.org"
+** Unit 13: Semester project
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+
+# ------------------------------------------------------------------ Additional
+#+INCLUDE: "../latex/new-page.org"
+* Additional resources
+
+# ------------------------------------------------------------------ Errors
+#+INCLUDE: "../latex/new-page.org"
+** Common errors
+
+# ------------------------------------------------------------------ Reference
+#+INCLUDE: "../latex/new-page.org"
+** Reference pages
+
+# ------------------------------------------------------------------ Syllabus
+#+INCLUDE: "../latex/new-page.org"
+** Syllabus
 
 # ------------------------------------------------------------------ Appendix
 #+INCLUDE: "../latex/new-page.org"

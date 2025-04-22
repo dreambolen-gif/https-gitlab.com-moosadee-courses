@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: Classes
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 
 ** Structs vs. Classes
 
@@ -26,7 +28,7 @@ Struct declarations go in *header (.h)* files. Usually the file name
 should reflect the name of the struct itself, and the file guard
 labels should also match.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #ifndef _STRUCTNAME
 #define _STRUCTNAME
 
@@ -37,7 +39,7 @@ struct STRUCTNAME
 };
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
 Design-wise, structs should only contain a /small amount of data/.
 While structs /can/ contain functions, it is generally better to
@@ -46,22 +48,22 @@ create a class if you find yourself needing functions.
 An example of a small struct would be grouping =x= and =y=
 coordinates together in a Coordinate Pair...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 struct CoordinatePair
 {
     float x, y;
 };
-#+END_SRC
+\end{lstlisting}
 
 Sometimes we need to group some basic variables together. Structs
 are great for this.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 struct Rectangle
 {
     float left, right, top, bottom;
 };
-#+END_SRC
+\end{lstlisting}
 
 *** Declaring object variables
 
@@ -70,7 +72,7 @@ variable with that data type. To access the internal variables of the
 struct, you use the variable's name followed by the dot operator =.=
 and then the name of the member variable.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 // Declare two variables
 CoordinatePair point1, point2;
 
@@ -82,7 +84,7 @@ cin >> point2.x >> point2.y;
 
 float slope = ( point2.y - point1.y ) / ( point2.x - point1.x );
 cout << "The slope is: " << slope << endl;
-#+END_SRC
+\end{lstlisting}
 
 We will have more examples during the section on Classes, since
 that's mostly what we will be using. Again, structs are useful for
@@ -104,7 +106,7 @@ declaration, we must end the closing curly brace with a semi-colon.
 
 *Example:* Declaring a Player class
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Player
 {
   public:
@@ -114,7 +116,7 @@ class Player
   private:
   int x, y;
 };
-#+END_SRC
+\end{lstlisting}
 
 *** Accessibility
 
@@ -153,12 +155,12 @@ project uses something else, follow that.
 
 #+END_QUOTE
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 *Example:* Rectangle.h - Class declaration
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #ifndef _RECTANGLE_H
 #define _RECTANGLE_H
 
@@ -173,11 +175,11 @@ class Rectangle
 };
 
 #endif
-#+END_SRC
+\end{lstlisting}
 
 *Example:* Rectangle.cpp - Class' function definitions
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #include "Rectangle.h"
 
 void Rectangle::SetPosition( int newX, int newY )
@@ -192,7 +194,7 @@ void Rectangle::SetDimensions( int newWidth,
   width = newWidth;
   height = newHeight;
 }
-#+END_SRC
+\end{lstlisting}
 
 In our source file (.cpp), we need to make sure to include the
 header that goes with our class so it knows about the class
@@ -202,9 +204,9 @@ Note that when we're defining the functions outside of the class
 declaration, we _must_ prefix the function name with the class name,
 followed by the *scope resolution operator =::=*...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 void Rectangle::SetPosition( int newX, int newY )
-#+END_SRC
+\end{lstlisting}
 
 This is the standard way C++ files are organized - for each class
 we create, we create a *header* and a *source* file for it.
@@ -276,7 +278,7 @@ up the entire Rectangle all at once...
 
 *Example:* Rectangle.cpp - Defining Rectangle's Setup function
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 void Rectangle::Setup( int newX, int newY, int newWidth, int newHeight )
 {
   x = newX;
@@ -284,19 +286,19 @@ void Rectangle::Setup( int newX, int newY, int newWidth, int newHeight )
   width = newWidth;
   height = newHeight;
 }
-#+END_SRC
+\end{lstlisting}
 
 ... or just a couple things at a time ...
 
 *Example:* Rectangle.cpp - Defining Rectangle's SetPosition function
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 void Rectangle::SetPosition( int newX, int newY )
 {
   x = newX;
   y = newY;
 }
-#+END_SRC
+\end{lstlisting}
 
 - Setters: ::  Or, we might want to just set one member variable's
    value. In this case, we write a member function called a *setter*
@@ -305,19 +307,19 @@ void Rectangle::SetPosition( int newX, int newY )
 
 *Example:* Rectangle.cpp - Defining Rectangle's SetX function
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 void Rectangle::SetX( int newX )
 {
   x = newX;
 }
-#+END_SRC
+\end{lstlisting}
 
 The good thing about having setters instead of directly updating
 the =x= variable is that we can add error checks in our setter. Say,
 perhaps, that we don't want =x= to be negative, so we validate the
 input before changing it...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 void Rectangle::SetX( int newX )
 {
   if ( newX >= 0 )
@@ -325,7 +327,7 @@ void Rectangle::SetX( int newX )
     x = newX;
   }
 }
-#+END_SRC
+\end{lstlisting}
 
 If somewhere else in the program tries to set a negative value for
 the =x= variable, it will just ignore that command. (We could also
@@ -340,12 +342,12 @@ value - it's up to your design.)
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 int Rectangle::GetX()
 {
   return x;
 }
-#+END_SRC
+\end{lstlisting}
 
 Getters are also handy for *formatting output* prior to returning it,
 or doing some other operation before returning something. Let's say
@@ -354,12 +356,12 @@ function is going to combine their names and return it together:
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 int Student::GetFullName()
 {
   return lastName + ", " + firstName;
 }
-#+END_SRC
+\end{lstlisting}
 
 To summarize...
 
@@ -390,7 +392,7 @@ in a class.
   - Destructor name \underline=must= match name of the class,
     prefixed with a tilde =\~=.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 *Example: Text file wrapper*
@@ -404,13 +406,13 @@ ends and the object is *destroyed*, it will automatically close the
 text file for us.
 
 
-[[file:../../images/formatting/spacing.png]]
+
 
 *Class declaration:*
 
 *Example:* Logger.h - Logger class declaration
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Logger
 {
     public:
@@ -427,9 +429,9 @@ class Logger
     private:
     ofstream m_output;
 };
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 We have *two constructors:* one where we pass in a filename for a
@@ -443,11 +445,11 @@ with an underscore  (=_output=) or (=m_output=). I tend to use the
 latter when writing private member variables of a class. The "m"
 stands for "member".
 
-[[file:../../images/formatting/spacing.png]]
+
 
 The constructor definitions could look like this:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 Logger::Logger( string filename )
 {
     m_output.open( filename );
@@ -457,35 +459,35 @@ Logger::Logger()
 {
     m_output.open( "log.txt" );
 }
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 The =Write= function could be used to write information to that
 text file, and could be implemented like this:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 void Logger::Write( string text )
 {
     m_output << text << endl;
 }
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 And then the destructor would be used to close up the file at the
 end:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 Logger::~Logger()
 {
     m_output.close();
 }
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 Now, we don't have to manually deal with file operations since this
@@ -493,7 +495,7 @@ class *wraps* that functionality and deals with it for us.
 
 To use the program, we just declare the object variable:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   #include "Logger.h"
 
   int main()
@@ -513,7 +515,7 @@ To use the program, we just declare the object variable:
       // goes out of scope and is destroyed.
       return 0;
   }
-#+END_SRC
+\end{lstlisting}
 
 It can often be handy to overload our constructors so that we can
 initialize our objects in several different ways.
@@ -532,7 +534,7 @@ constructor should initialize those pointers to point to =nullptr=.
 
 *Example:* Declaring a class with a default constructor
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class MyClass
 {
 public:
@@ -544,7 +546,7 @@ MyClass() // Default constructor
 private:
   int m_value;
 };
-#+END_SRC
+\end{lstlisting}
 
 When we create a new object of this type like this, the default
 constructor will be called:
@@ -552,11 +554,11 @@ constructor will be called:
 *Example:* Instantiating a MyClass object variable, which will
 automatically call the default constructor
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 MyClass classVar;
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
+
 
 
 *Parameterized Constructors*
@@ -567,7 +569,7 @@ or multiple parameterized constructors for our class.
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class MyClass
 {
   public:
@@ -581,16 +583,16 @@ class MyClass
 
   // etc
 };
-#+END_SRC
+\end{lstlisting}
 
 When we instantiate our object, we can pass in argument(s) in order
 to call the parameterized version of the constructor:
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 MyClass classVar( 100 );
-#+END_SRC
+\end{lstlisting}
 
 If you declare a parameterized constructor but /not/ a default
 constructor, then the C++ compiler will assume that you don't want
@@ -601,7 +603,7 @@ call to the constructor and with arguments.
 If this isn't the desired design, make sure to include a default
 constructor, even if you just leave it blank.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 *Copy Constructors*
 
@@ -611,7 +613,7 @@ to the new object.
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class MyClass
 {
   public:
@@ -633,9 +635,9 @@ class MyClass
   private:
   int m_value;
 };
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
+
 
 In this case, we might already have an object of this type available,
 and when we are creating a new object, we want to make a /copy/ of
@@ -643,10 +645,10 @@ the old object:
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 MyClass classVar( 100 );
 MyClass anotherOne( classVar ); // Copy
-#+END_SRC
+\end{lstlisting}
 
 - *Design:*
   When a class has multiple member variables, it is up to us to
@@ -660,7 +662,7 @@ MyClass anotherOne( classVar ); // Copy
   compiler will   provide one for the class behind-the-scenes.
   This implicit copy constructor will only do shallow copies.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 *Ways to copy:*
 
@@ -674,7 +676,7 @@ MyClass anotherOne( classVar ); // Copy
   class has one)  in order to copy over values of the element of
   the array to the new class copy.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 *Example of a shallow copy:*
 
@@ -686,7 +688,7 @@ version will be pointing to the same address as in the original. If
 the class contains a dynamic array, both the copy and the original
 will end up pointing to the same address of the array in memory.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 *Example of a deep copy:*
 
@@ -708,7 +710,7 @@ variables of this class. This can be handy for methods like a
 *Display()* where we just want to output member variables but should
 never change them.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   class Coordinates
   {
     public:
@@ -723,12 +725,12 @@ never change them.
     private:
     int m_x, m_y;
   };
-#+END_SRC
+\end{lstlisting}
 
 The function definition will also need to have this *const* marked
 at the end of the function header as well.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   int Coordinates::GetX() const
   {
     return m_x;
@@ -738,7 +740,7 @@ at the end of the function header as well.
   {
       cout << "(" << m_x << ", " << m_y << ")";
   }
-#+END_SRC
+\end{lstlisting}
 
 *** this
 Within our class methods, we can explicitly refer to the object we
@@ -746,7 +748,7 @@ are currently working with as =this=. =this= is a pointer, so it is
 pointing to a memory address. Any member of the class can also be
 accessed via the =this= pointer:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   class MyClass
   {
   public:
@@ -759,7 +761,7 @@ accessed via the =this= pointer:
   private:
     int var;
   };
-#+END_SRC
+\end{lstlisting}
 
 In this example, the SetVar function takes in a parameter =var=, but
 the class also has a member variable named =var=. In order to deal
@@ -770,13 +772,13 @@ of our assignment statement.
 Usually I get around this ambiguity by naming my parameters with
 something more unique, like...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
     void SetVar( int newVar )
     {
         // Set member var to parameter var
         var = newVar;
     }
-#+END_SRC
+\end{lstlisting}
 
 * Review questions
 

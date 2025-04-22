@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: While statements
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 
 ** Over and over and over...
 A while statement is another type of loop that operates on a CONDITION, similar
@@ -13,7 +15,7 @@ for conditions.
 
 A while loop takes this form:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 cout << "Before loop" << endl;
 
 while ( CONDITION )
@@ -23,7 +25,7 @@ while ( CONDITION )
 }
 
 cout << "After loop" << endl;
-#+END_SRC
+\end{lstlisting}
 
 Any code within a while loop gets executed while the CONDITION is TRUE. Once
 the condition is no longer true, then the while loop ends and the program
@@ -59,7 +61,7 @@ the loop makes the CONDITION evaluate to FALSE.
 
 For example, if you run this code, it will keep printing out numbers forever:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 #include <iostream>
 using namespace std;
 
@@ -79,7 +81,7 @@ int main()
   cout << "THE END" << endl;
   return 0;
 }
-#+END_SRC
+\end{lstlisting}
 
 
 (You can run this program here: https://replit.com/@rsingh13/Infinite-Loop-1#main.cpp)
@@ -109,20 +111,20 @@ true (NOT /x < y/!). Make sure to keep these in mind...
 The following while loop will start at 1, display the number to the screen,
 and each loop around it will go up by 1 until it gets past 9.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 int num = 1;
 while ( num < 10 )
 {
   cout << num << "\t";
   num++; // add 1 to num
 }
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 1	2	3	4	5	6	7	8	9
-#+END_SRC
+\end{lstlisting}
 
 *** Keep the program running
 
@@ -130,7 +132,7 @@ In some cases, you'll have a main menu and want to return the user back to that
 menu after each operation until they choose to quit. You could implement this
 with a basic boolean variable:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 bool done = false;
 while ( !done )
 {
@@ -142,11 +144,11 @@ while ( !done )
   }
 }
 cout << "Bye" << endl;
-#+END_SRC
+\end{lstlisting}
 
 ...OR...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 bool running = true;
 while ( running )
 {
@@ -158,7 +160,7 @@ while ( running )
   }
 }
 cout << "Bye" << endl;
-#+END_SRC
+\end{lstlisting}
 
 *** Validating user input
 
@@ -167,7 +169,7 @@ on. If you just used an if statement, it would only check the user's input
 /once/, allowing them to enter something invalid the second time. Use a while
 loop to make sure that the program doesn't move on until it has valid data.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "Enter a number between 1 and 10: ";
 cin >> num;
 
@@ -178,17 +180,17 @@ while ( num < 1 || num > 10 )	// out of bounds!
 }
 
 cout << "Thank you" << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Enter a number between 1 and 10: 100
 Invalid number! Try again: -400
 Invalid number! Try again: -5
 Invalid number! Try again: 5
 Thank you
-#+END_SRC
+\end{lstlisting}
 
 ** Do... while loops
 
@@ -196,23 +198,23 @@ A do...while loop is just like a while loop, except the condition goes at the
 end of the code block, and the code within the code block is *always executed
 at least one time*.
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 do
 {
   // Do this at least once
 } while ( CONDITION );
-#+END_SRC
+\end{lstlisting}
 
 For example, you might want to always get user input, but if they enter
 something invalid you'll repeat that step until they enter something valid.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 do
 {
   cout << "Enter a choice: ";
   cin >> choice;
 } while ( choice > 0 );
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{2cm}
@@ -226,7 +228,7 @@ Sometimes you might want to stop the current *iteration* of the loop, but you
 don't want to leave the entire loop. In this case, you can use =continue;= to
 skip the rest of the current iteration and move on to the next.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 int counter = 10;
 while ( counter > 0 )
 {
@@ -237,24 +239,24 @@ while ( counter > 0 )
   }
   cout << counter << " odd number" << endl;
 }
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 9 odd number
 7 odd number
 5 odd number
 3 odd number
 1 odd number
-#+END_SRC
+\end{lstlisting}
 
 *** break
 
 In other cases, maybe you want to leave a loop before its condition has become
 false. You can use a =break;= statement to force a loop to quit.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 while ( true ) // Infinite loop :o
 {
   cout << "Enter QUIT to quit: ";
@@ -264,6 +266,6 @@ while ( true ) // Infinite loop :o
     break; // stop looping
   }
 }
-#+END_SRC
+\end{lstlisting}
 
 (Note: This example is considered bad design!)

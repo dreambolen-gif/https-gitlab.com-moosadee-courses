@@ -1,12 +1,14 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: If statements
+- *Terms to know:*
+- *New code:*
 
-** Branching - this way or that?
+----------------------------------------------------------------------
+
+
+* *Branching - this way or that?*
 
 #+ATTR_LATEX: :width 0.5\textwidth
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
@@ -20,7 +22,7 @@ mostly be using *if / else if / else statements*, though *switch*
 statements have their own use as well. Make sure to get a good
 understanding of how each type of branching mechanism "flows".
 
-** Yes or no? - If/Else statements
+** *Yes or no? - If/Else statements*
 
 The computer only understands "yes/no" questions - questions that
 either result in *true* or *false*. Based on these outcomes, we can
@@ -28,7 +30,7 @@ choose to execute one set of code or another.
 
 *Form of an if/else statement:*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 // Do things 1
 
 if ( CONDITION )
@@ -41,7 +43,7 @@ else
 }
 
 // Do things 3
-#+END_SRC
+\end{lstlisting}
 
 The *else* block is executed when the *if* check fails. If the
 CONDITION is false, we can use *DeMorgan's Laws* to figure out what
@@ -49,11 +51,11 @@ the program's state is during the *else*.
 
 *NOTE:* The else statement NEVER has a CONDITION.
 
-*** Example
+*** *Example*
 *Example C++ source:* Displaying "can't vote" if age is less than
 18, or "can vote" otherwise
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "Enter your age: ";
 cin >> age;
 
@@ -67,7 +69,7 @@ else
 }
 
 cout << "Result: " << result << endl;
-#+END_SRC
+\end{lstlisting}
 
 If the =age= is less than 18, it will set the =result= variable to
 "can't vote". If that boolean expression is *false*, that means
@@ -78,7 +80,7 @@ the =result= variable.
 ** Standalone If statement
 For a basic *if statement*, we use the syntax:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 // Do things 1
 
 if ( CONDITION )
@@ -87,7 +89,7 @@ if ( CONDITION )
 }
 
 // Do things 3
-#+END_SRC
+\end{lstlisting}
 
 The CONDITION will be some *boolean expression*. If the boolean
 expression result is *true*, then any code within this if statement's
@@ -99,7 +101,7 @@ code block is skipped and the program continues.
 *Example: C++ source:* Displaying "(OVERDRAWN!)" only if the bank
 balance is less than 0
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "Bank balance: " << balance;
 
 if ( balance < 0 )
@@ -108,19 +110,19 @@ if ( balance < 0 )
 }
 
 cout << " in account #" << accountNumber << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:* Output with =balance = -50=
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   Bank balance: -50 (OVERDRAWN!) in account #1234
-#+END_SRC
+\end{lstlisting}
 
 *Program output:* Output with =balance = 100=
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   Bank balance: 100 in account #1234
-#+END_SRC
+\end{lstlisting}
 
 - The special message "OVERDRAWN!" only gets displayed when the
   balance is less than 0.
@@ -159,24 +161,24 @@ else
   // Do things 2-d
 }
 // Do things 3
-#+END_SRC
+\end{lstlisting}
 
 *** Example
 *Example:* Displays a letter grade based on range, 90 and above is
 an 'A', and so on...
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "Enter grade: ";
 cin >> grade;
 
-if      ( grade >= 90 )	{ letterGrade = 'A'; }
+if      ( grade >= 90 ) { letterGrade = 'A'; }
 else if ( grade >= 80 ) { letterGrade = 'B'; }
 else if ( grade >= 70 ) { letterGrade = 'C'; }
 else if ( grade >= 60 ) { letterGrade = 'D'; }
 else                    { letterGrade = 'F'; }
 
 cout << "Grade: " << letterGrade << endl;
-#+END_SRC
+\end{lstlisting}
 
 1. I'm first checking if the grade is 90 or above. If it is, then
    I know the letter grade is ='A'=.
@@ -205,7 +207,7 @@ you a boolean expression with an AND.
 
 *Example:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 if ( wantsToVote )
 {
   if ( age >= 18 )
@@ -213,16 +215,16 @@ if ( wantsToVote )
     AllowToVote();
   }
 }
-#+END_SRC
+\end{lstlisting}
 
 *Equivalent logic:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 if ( wantsToVote && age >= 18 )
 {
   AllowToVote();
 }
-#+END_SRC
+\end{lstlisting}
 
 Whether you implement some logic with nested if statements, or with
 if / else if statements using AND operations is a matter of design
@@ -231,7 +233,7 @@ but not always.
 
 *If you have a statement like this:*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 if ( conditionA )
 {
   if ( conditionB )
@@ -243,7 +245,7 @@ if ( conditionA )
     Operation2();
   }
 }
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -251,7 +253,7 @@ if ( conditionA )
 
 *It could be equivalently described like this:*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 if ( conditionA && conditionB )
 {
   Operation1();
@@ -260,7 +262,7 @@ else if ( conditionA && !conditionB )
 {
   Operation2();
 }
-#+END_SRC
+\end{lstlisting}
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -278,19 +280,19 @@ logic operators:
 *If we have an if statement with two conditions combined with an AND*,
 *then the if statement is only executed if all sub-conditions are true:*
 
-#+BEGIN_SRCform
+\begin{lstlisting}[style=cppform]
   if ( CONDITION1 && CONDITION2 )
       DoThingOne(); /* All conditions were true */
   else
       DoThingTwo(); /* One or more conditions were false */
-#+END_SRC
+\end{lstlisting}
 
 *If we have an if statement with two conditions combined with an OR,*
 *then the if statement is executed if at least one sub-condition is true:*
 
-#+BEGIN_SRCform
+\begin{lstlisting}[style=cppform]
   if ( CONDITION1 || CONDITION2 )
       DoThingOne(); /* One or more conditions were true */
   else
       DoThingTwo();/* All conditions were false */
-#+END_SRC
+\end{lstlisting}

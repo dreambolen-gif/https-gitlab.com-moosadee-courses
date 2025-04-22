@@ -1,42 +1,43 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: For loops
+- *Terms to know:*
+- *New code:*
 
-** What is a for loop?
+----------------------------------------------------------------------
+
+* *What is a for loop?*
 A for loop is a type of loop that combines three things needed in
 order to make a counting loop: A snippet of *initializer code*, a
 *"loop while" condition*, and a snippet of *update code*.
 
 With a while loop, we might have to write a counter like this:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 int counter = 0; // initialize
 while ( counter < 10 ) // condition
 {
     cout << counter << endl;
     counter++; // update
 }
-#+END_SRC
+\end{lstlisting}
 
 But with a for loop, we can boil it down into a simpler form:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 for ( int counter = 0; counter < 10; counter++ )
 {
 	cout << counter << endl;
 }
-#+END_SRC
+\end{lstlisting}
 
-** Form of a for loop
+** *Form of a for loop*
 The for loop takes this form:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 for ( INIT; CONDITION; UPDATE )
-#+END_SRC
+\end{lstlisting}
 
 Technically, any kind of command can go in INIT and UPDATE, though
 usually INIT is to declare a counter variable and UPDATE is to add
@@ -54,70 +55,74 @@ or make an update to that counter variable.
 Technically you can use the for loop in a lot of ways, but the most common use
 is something like this:
 
-** Examples
+** *Examples*
 *Example:* Basic for loop
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 for ( int i = 0; i < 10; i++ )
 {
   // Do something 10 times
   cout << i << "\t";
 }
-#+END_SRC
+\end{lstlisting}
 
 For loops are especially useful for anything that we need to do =x= amount of
 times. In this example, we begin our counter variable =i= at 0 and keep looping
 while =i= is less than 10. If we =cout= =i= each time, we will get this:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   0	1	2	3	4	5	6	7	8	9
-#+END_SRC
+\end{lstlisting}
 
 We can have the loop increment by 1's or 2's or any other number, or
 we could subtract by 1's or 2's, or multiply by 1's or 2's, or
 anything else.
 
-[[file:../../images/formatting/spacing.png]]
 
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Count down from 10 to 1 by 1 each time
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 // 10	9	8	7	6	5	4	3	2	1
 for ( int i = 10; i > 0; i-- )
 {
   cout << i << "\t";
 }
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
 
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Count from 0 to 14 by 2's
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 //	0	2	4	6	8	10	12	14
 for ( int i = 0; i >= 14; i += 2 )
 {
   cout << i << "\t";
 }
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
 
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Count from 1 to 100 by doubling the number each time
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 // 1	2	4	8	16	32	64
 for ( int i = 0; i >= 100; i *= 2 )
 {
   cout << i << "\t";
 }
-#+END_SRC
+\end{lstlisting}
 
 For loops will come in even more handy later on once we get to *arrays*.
 
-** Nesting loops
+** *Nesting loops*
 
 If statements, While loops, and For loops all have code blocks:
 They contain internal code, denoted by the opening and closing curly
@@ -136,27 +141,29 @@ each time the outer loop starts one cycle. If the outer loop were to
 go from A to C, and the inner loop went from 1 to 5, the result
 would be like this:
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   A	1	2	3	4	5
   B	1	2	3	4	5
-#+END_SRC
+\end{lstlisting}
 
-[[file:../../images/formatting/spacing.png]]
 
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example nested loop:*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 for ( int outer = 0; outer < 3; outer++ ) {
   for ( int inner = 0; inner < 3; inner++ ) {
     cout << "OUTER: " << outer
       << "\t INNER: " << inner << endl;
   }
 }
-#+END_SRC
+\end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 OUTER: 0	 INNER: 0
 OUTER: 0	 INNER: 1
 OUTER: 0	 INNER: 2
@@ -166,7 +173,7 @@ OUTER: 1	 INNER: 2
 OUTER: 2	 INNER: 0
 OUTER: 2	 INNER: 1
 OUTER: 2	 INNER: 2
-#+END_SRC
+\end{lstlisting}
 
 See how each line, the INNER number goes up each time and the OUTER
 number does NOT go up each time... it only goes up once the INNER

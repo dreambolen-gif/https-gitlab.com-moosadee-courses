@@ -1,10 +1,11 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: Sorting algorithms
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
 
 There are various sorting algorithms that are used to put data in ascending or
 descending order. Some algorithms are slow and some are fast, though the faster
@@ -56,7 +57,7 @@ sorts that are already provided by the language or some third-party library.
       }
       return arr; // Return the sorted version of the vector
   }
-#+END_SRC
+\end{lstlisting}
 
 With Bubble sort the outer loop makes sure we go from the beginning to the end
 of the array (minus one). The inner loop, with variable =j=, is the one that is
@@ -88,7 +89,7 @@ vector<string> SelectionSort(vector<string> arr)
     }
     return arr; // Return the sorted version of the vector
 }
-#+END_SRC
+\end{lstlisting}
 
 With Selection Sort our outer loop =i= goes from the beginning to the end (minus
 one). At the start of this outer loop, we assume the smallest item we've found
@@ -124,7 +125,7 @@ vector<string> InsertionSort(vector<string> arr)
 
     return arr; // Return the sorted version of the vector
 }
-#+END_SRC
+\end{lstlisting}
 
 With Insertion Sort, our outer loop goes from =i=1= to the end of the array.
 We initialize =j= to =i='s value, then our internal loop moves backwards from

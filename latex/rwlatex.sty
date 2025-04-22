@@ -3,7 +3,7 @@
 \usepackage{color}              % colors
 
 
-\definecolor{sectionheader}{rgb}{0.84, 0.60, 0.97}
+\definecolor{sectionheader}{rgb}{0.94, 0.60, 0.97}
 \definecolor{subheader}{rgb}{1, 0395, 0.55}
 
 % FRAMED TEXT EXAMPLE ----------------------------------------------------------
@@ -20,7 +20,7 @@
 
 \newenvironment{HTML}[0]{ } {  }
 
-\newenvironment{FRAMED}[0]{ \begin{mdframed}  } { \end{mdframed}  }
+\newenvironment{FRAMED}[0]{ \small lp\begin{mdframed}  } { \end{mdframed} \normalsize }
 \newenvironment{CPP}[0]{ \begin{lstlisting}[style=cpp]  } { \end{lstlisting}  }
 
 % STYLED CODE OUTPUT EXAMPLE ---------------------------------------------------
@@ -61,6 +61,50 @@
   commentstyle=\ttfamily\color{formcom},
   keywordstyle=\ttfamily\color{formkey},
   backgroundcolor=\color{formbg},
+  breakatwhitespace=false,
+  frame=single,
+  keepspaces=true,
+  breaklines=true,
+  stepnumber=1,
+  numbers=left,
+}
+
+\definecolor{termtxt}{rgb}{1, 1, 1}
+\definecolor{termcom}{rgb}{0.8, 0.8, 0.8}
+\definecolor{termkey}{rgb}{1, 1, 0.8}
+\definecolor{termbg}{rgb}{0.33, 0.33, 0.33}
+
+\lstdefinestyle{terminal}{
+  language=bash,
+  showspaces=false,
+  showstringspaces=false,
+  tabsize=2,
+  basicstyle=\ttfamily\small\color{termtxt},
+  commentstyle=\ttfamily\color{termcom},
+  keywordstyle=\ttfamily\color{termkey},
+  backgroundcolor=\color{termbg},
+  breakatwhitespace=false,
+  frame=single,
+  keepspaces=true,
+  breaklines=true,
+  stepnumber=1,
+  numbers=left,
+}
+
+\definecolor{filetxt}{rgb}{0, 0, 0}
+\definecolor{filecom}{rgb}{0, 0, 0}
+\definecolor{filekey}{rgb}{0, 0, 0}
+\definecolor{filebg}{rgb}{0.9, 0.9, 0.85}
+
+\lstdefinestyle{file}{
+  language=bash,
+  showspaces=false,
+  showstringspaces=false,
+  tabsize=2,
+  basicstyle=\ttfamily\small\color{filetxt},
+  commentstyle=\ttfamily\color{filecom},
+  keywordstyle=\ttfamily\color{filekey},
+  backgroundcolor=\color{filebg},
   breakatwhitespace=false,
   frame=single,
   keepspaces=true,

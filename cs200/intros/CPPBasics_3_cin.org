@@ -1,10 +1,11 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: cin - Character Input
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
 
 When we want the user to enter a value for a variable using the
 keyboard, we use the =cin= command (pronounced as "c-in" or
@@ -13,71 +14,73 @@ keyboard, we use the =cin= command (pronounced as "c-in" or
 For variables like int and float, you will use this format to store
 data from the keyboard into the variable:
 
-** Using =cin >>= for variables
+* *Using =cin >>= for variables*
 
 *Example:* Reading input into one variable
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cin >> VARIABLENAME;
-#+END_SRC
+\end{lstlisting}
 
-You can also chain cin statements together to read multiple value
-s for multiple variables:
+You can also chain cin statements together to read multiple values
+for multiple variables:
 
 *Example:* Inputting data into multiple variables at once (separated
 by spaces)
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
-#+END_SRC
+\end{lstlisting}
 
-** Strings and =cin >>=
+* *Strings and =cin >>=*
 
 When using =cin >>= with a string variable, keep in mind that it will
 only read until the first whitespace character, meaning it can't
 capture spaces or tabs. For example:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Getting one word (ends at spaces) with the input stream
 operator
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string name;
 cin >> name;
-#+END_SRC
+\end{lstlisting}
 
 If you enter "Rachel Singh", name will contain "Rachel". To capture
 spaces, you need to use a different function.
 
-** Using =getline(cin, var);= for Strings
+* *Using =getline(cin, var);= for Strings*
 
 You can use the getline function to capture an entire line of text
 as a string. This is useful when you want to capture spaces and
 multiple words. For example:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Getting a full line of text (including spaces) with the
 getline function
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 string name;
 getline(cin, name);
-#+END_SRC
+\end{lstlisting}
 
-** Mixing =cin >> var;= and =getline(cin, var);=
+* *Mixing =cin >> var;= and =getline(cin, var);=*
 
 If you mix =cin >> var;= and =getline(cin, var);=, you might encounter
 issues with the input buffer. To avoid this, use =cin.ignore();= before
 =getline(cin, var);= if you used =cin >> var;= before it.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 int number;
 string text;
 
 cin >> number;
 cin.ignore();
 getline( cin, text );
-#+END_SRC
+\end{lstlisting}
 
-** Escape Sequences
+* *Escape Sequences*
 
 There are special characters, called escape sequences, that you can use in
 your =cout= statements:
@@ -88,52 +91,46 @@ your =cout= statements:
 | =\t=      | tab                            |
 | =\"=      | double quote                   |
 
-*** Example: Using the newline character
+** *Example: Using the newline character*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "\"hello\nworld\"" << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 "hello
 world"
-#+END_SRC
+\end{lstlisting}
 
-*** Example: Using the tab character
+** *Example: Using the tab character*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "A\tB\tC" << endl;
 cout << "1\t2\t3" << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 A       B       C
 1       2       3
-#+END_SRC
+\end{lstlisting}
 
-*** Example: Displaying text with double quotes in it
+** *Example: Displaying text with double quotes in it*
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 cout << "He said \"Hi!\" to me!" << endl;
-#+END_SRC
+\end{lstlisting}
 
 *Program output:*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 He said "Hi!" to me!
-#+END_SRC
+\end{lstlisting}
 
-* Review questions
+* *Review questions*
 
-1. What is a "console" (aka "terminal")?
-2. What does "=cout=" stand for?
-3. What does "=cin=" stand for?
-4. The "=endl=" command is used for...
-5. The =\t= command is used for...
-6. The =\n= command is used for...
-7. The "=getline=" function is used for...
-8. When do you need to have =cin.ignore();= in your code?
+1. The "=getline=" function is used for...
+2. When do you need to have =cin.ignore();= in your code?

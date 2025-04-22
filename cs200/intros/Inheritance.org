@@ -1,10 +1,12 @@
 # -*- mode: org -*-
 
-#+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
-#+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
+*Overview:*
 
-* Intro: Inheritance
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
 
 ** What is inheritance?
 
@@ -74,12 +76,12 @@ type of other class.
 
 *Example:* Car /is-a/ vehicle:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Car : public Vehicle
 {
   // etc.
 };
-#+END_SRC
+\end{lstlisting}
 
 Whereas Composition, where one class /contains/ another class as a
 member variable object, is known as a "has-a" relationship.
@@ -87,13 +89,13 @@ member variable object, is known as a "has-a" relationship.
 
 *Example:* Car /has-an/ engine:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Car
 {
   private:
   Engine engine;
 };
-#+END_SRC
+\end{lstlisting}
 
 When is composition more appropriate than inheritance? This is a
 design question and it can really depend on how the designer feels
@@ -130,7 +132,7 @@ made up of a 2D array of tiles. Tiles will be very similar to
 objects, but maybe we want more information stored in a tile. We
 could then /inherit/ from the BaseObject...
 
-[[file:../../images/formatting/spacing.png]]
+
 
 #+ATTR_HTML: :width 480px
 [[file:../../images/bytopic/inheritance/gameobj-tile.png]]
@@ -161,7 +163,7 @@ from *Character*.
 | + =Move(...)=    |                          |
 | + =Animate(...)= |                          |
 
-[[file:../../images/formatting/spacing.png]]
+
 
 #+ATTR_HTML: :width 296px
 [[file:../../images/bytopic/inheritance/gameobj-player.png]]
@@ -180,7 +182,7 @@ be controlled via the keyboard (or some other input device), as well
 as have information that a non-player-character generally has, such
 as a score or a level.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 #+ATTR_HTML: :width 302px
 [[file:../../images/bytopic/inheritance/gameobj-npc.png]]
@@ -198,7 +200,7 @@ but with special functionality and attributes of a character in the
 game controlled by the computer itself. This could include some form
 of AI to help the NPC decide how to behave.
 
-[[file:../../images/formatting/spacing.png]]
+
 
 Game object family:
 
@@ -226,7 +228,7 @@ beginning of your class declaration. With a *public inheritance*
 (the most common kind), the child class will inherit all *public and
 protected members* of the parent class.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 // File is the parent
 class File
 {
@@ -247,7 +249,7 @@ protected:
      size_t filesize;
   */
 };
-#+END_SRC
+\end{lstlisting}
 
 *Context:* The *Parent Class* is often known as the *superclass* and
 the *Child Class* is often known as the *subclass*, particularly
@@ -259,7 +261,7 @@ You can also have a class inherit from multiple parents, bringing in
 public/protected members from all parent classes, but again this can muddle
 your program's design somewhat and is generally pretty uncommon.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class AnimationObject  // Parent A
 {
 public:
@@ -290,7 +292,7 @@ public:
 protected:
   string name;
 };
-#+END_SRC
+\end{lstlisting}
 
 ** Accessibility - Private, Public, and Protected
 
@@ -298,7 +300,7 @@ protected:
   class Child : public Parent // A public inheritance
   {
   };
-#+END_SRC
+\end{lstlisting}
 
 Remember that we can declare our member variables and methods as
 *private* and *public*, but we can also make items *protected*.
@@ -347,7 +349,7 @@ different question types. We can write a base "Question" class with
 whatever would be in common
 between all Questions:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   class QuestionInterface
   {
     public:
@@ -358,7 +360,7 @@ between all Questions:
     protected:
     string question;
   };
-#+END_SRC
+\end{lstlisting}
 
 We can then inherit from our Question class to make different types
 of quiz questions: Multiple choice, true/false, and so on. Adding
@@ -369,7 +371,7 @@ This also means that everything in our Question family has a similar
 interface  -- create a question, set it up, and then call
 =AskQuestion()= no matter what kind of question it is.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
   class MultipleChoiceQuestion : public QuestionInterface
   {
     public:
@@ -381,7 +383,7 @@ interface  -- create a question, set it up, and then call
     string answerChoices[4];
     int correctIndex;
   };
-#+END_SRC
+\end{lstlisting}
 
 The MultipleChoiceQuestion has an array of answers to choose from,
 but other question types might use different member variables -
@@ -397,7 +399,7 @@ functionality. We can directly call the parent's version of some
 method from within a child's method by explicitly calling the method
 with the parent class name and the *scope resolution operator ::*.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Lion
 {
   public:
@@ -419,7 +421,7 @@ class HouseCat : public Lion
     cout << "Use catbox" << endl;
   }
 };
-#+END_SRC
+\end{lstlisting}
 
 For this example, the HouseCat does everything the Lion does and
 adds a few activities to the list. We don't have to re-write the same
@@ -438,7 +440,7 @@ well, but we do it via the *initializer list* of a constructor - a
 little bit of code after the constructor's function header that can
 be used to initialize variables and call the parent constructor.
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Person
 {
   public:
@@ -463,11 +465,11 @@ class Student : public Person
   protected:
   string m_major;
 };
-#+END_SRC
+\end{lstlisting}
 
 We can also initialize variables through the initializer list as well:
 
-#+BEGIN_SRC cpp :class cpp
+\begin{lstlisting}[style=cpp]
 class Student : public Person
 {
   public:
@@ -480,4 +482,4 @@ class Student : public Person
   protected:
   string m_major;
 };
-#+END_SRC
+\end{lstlisting}

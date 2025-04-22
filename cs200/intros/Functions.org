@@ -1,0 +1,1599 @@
+# -*- mode: org -*-
+# THIS ALL SHOULD BE REVISED; IT LOOKS LIKE I HAVE THE SAME
+# SECTIONS MULTIPLE TIMES!
+
+
+
+*Overview:*
+
+- *Terms to know:*
+- *New code:*
+
+----------------------------------------------------------------------
+
+# TODO: This all needs to be revised as well.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/reading_u06_Functions_image.png]]
+
+
+* *Program Structure*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/errorinmain.png]]
+
+As programs become more sophisticated and offer more features, the size of the
+program increases. At some point, it becomes too complicated to keep your
+entire program just within =main()=. (You could certainly do it, but
+maintaining it would be a nightmare!)
+
+One of the tools we use to build *modular*, *easier-to-read* code is
+*functions*. By using functions, we can delegate tasks out to other portions
+of the program, passing *inputs* as data to the function, and receiving some
+kind of *output* as a result.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+As a basic example, let's say we need to calculate square footage of a room in
+multiple places in a program. By making a
+=float GetArea( float width, float length )= function. Then, we only have to
+implement the formula *once* and can use the function in every part of the
+program. Then, we wouldn't be copy-and-pasting the same formula over and over
+again in the code - which also means less likelihood of errors, and easier to
+update later as needed.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+* *What is a function?*
+
+Functions are a handy way for us to split out some code from our main()
+function, giving that code a name (the function name) to identify it. When we
+do this, we make very modular programs where it is easier to maintain because
+everything is broken up into distinct, discrete steps.
+
+In math, a function looks like this: /f(x) = 2x+1/
+
+Where /f/ is the function name, /x/ is the input, and whatever is computed on
+the right-hand-side of the equal sign is the return output.
+
+It's the same in programming: Our functions can have inputs, process some data,
+and return some outputs. And, because they're defined elseware in the program,
+we can call them as many times as we want.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Program flow and functions*
+
+Whenever a function is *called*, the program flow is redirected into that
+function, running from top-to-bottom as normal (with branching and loops
+changing that flow). Once the function has completed, it can *return* some
+data, which is received by the *call* location.
+
+
+From a design standpoint, this means we can break out different parts of
+programs into their own sections. Each function has a name, which should be
+used to label what the purpose of its code is.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:images/reading_u06_Functions_functioncall.png]]
+
+
+#+ATTR_LATEX: :width \textwidth
+[[file:images/reading_u06_Functions_programbreakout.png]]
+
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+* *Uses of functions*
+
+** *Functions for formulas*
+
+In algebra, you've seen functions like this:
+
+$$ f(x) = 2x + 3 $$
+
+If you were like me in algebra, you might have thought to yourself, "That's the
+same as $y = 2x + 3$, why did we replace $y$ with $f(x)$?"
+
+The reason is that we want to write a function in terms of its *input*, $x$,
+and its *output* $f(x)$. The equation $2x + 3$ is the *function body*, which
+specifies how we get some output given some input.
+
+We can use functions in programming like with math as well - defining formulas
+that we might need a lot - but there's more to functions than just making
+computations.
+
+Let's say we want to make our "GetArea" function in math. We would need two
+inputs: Width and Length, and the output would end up being the area, so maybe
+we would name the function $A$. It might look like this:
+
+$$ A( w, l ) = w \cdot l $$
+
+In C++, it would look like this:
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+float Area( float width, float length ) {
+  return width * length;
+}
+\end{lstlisting}
+
+(Luckily we don't have to restrict ourselves to single-letter variable and
+function names in C++ :)
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Functions to validate*
+
+Functions can also be handy in validating data and user input, putting the
+validation in one place instead of having to re-implement the same checks over
+and over.
+
+For example, let's say we want to keep some variable percentage in our program
+between 0% and 100% - no negative values, nothing over 100%. We could implement
+a function that takes the percentage as an *input*, and either returns the same
+percentage, or 0%, or 100% as *output*...
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int BoundPercent( int originalPercent ) {
+  if ( originalPercent < 0 ) {
+    return 0;
+  }
+  else if ( originalPercent > 100 ) {
+    return 100;
+  }
+  else {
+    return originalPercent;
+  }
+}
+\end{lstlisting}
+
+Then, *anywhere in the program*, we could use this function to make sure
+our percentages are in the right range...
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Within main()...
+
+\begin{lstlisting}[style=cpp]
+hungerPercent       = BoundPercent( hungerPercent );
+healthPercent       = BoundPercent( healthPercent );
+happinessPercent    = BoundPercent( happinessPercent );
+\end{lstlisting}
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/nocomp.png]]
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Functions to get input*
+
+Getting user input is a common part of writing software, and we will usually
+need to validate what the user is entering /prior/ to doing any operations on
+it. Let's say your program is full of numbered menus and you want to validate
+the user's menu choices easily. You can use a function with a while loop in it:
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int GetUserInput( int min, int max )
+{
+  int choice;
+  cout << "Choice: ";
+  cin >> choice;
+
+  while ( choice < min || choice > max )
+  {
+    cout << "Invalid choice, try again: ";
+    cin >> choice;
+  }
+
+  return choice;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+You write this function once and then you can reuse it in your entire program
+for all menus...
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+cout << "1. Deposit money" << endl
+     << "2. Withdraw money" << endl
+     << "3. View balance" << endl;
+
+choice = GetUserInput( 1, 3 ); // 1, 2, or 3
+
+if ( choice == 1 )
+{
+  cout << "1. Checking account" << endl
+       << "2. Savings account" << endl;
+  choice = GetUserInput( 1, 2 ); // 1 or 2
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Functions to output*
+
+Functions aren't required to return data. Sometimes, you just want a function
+that is responsible for formatting *output* or displaying a menu. In this case,
+a function's return type can be =void=.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+void DisplayStudentInfo( string name, float gpa )
+{
+  cout << "Name:   " << name
+       << "GPA:    " << gpa << endl;
+}
+\end{lstlisting}
+
+You also aren't required to pass *input* to functions. In this case, the
+parameter list between ( ) remains empty, but the () is always required
+for functions:
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+void DisplayMainMenu()
+{
+  cout << "1. Deposit" << endl;
+  cout << "2. Withdraw" << endl;
+  cout << "3. View Balance" << endl;
+  cout << "4. Log Out" << endl;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Other uses*
+
+These are just some examples of why you might use functions in your programs.
+Anything you write in =main()= can go inside of a different function as well -
+it's just another tool for designing *clean*, *maintanable*, and
+*readable* code.
+
+[[file:../../images/badcode.png]]
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+* *Function overview*
+
+** *The function signature*
+
+A function signature in C++ is required as part of both the function
+declaration and the definition. The signature is how you tell functions apart -
+what makes them unique... their signature.
+
+The function signature takes this form:
+
+\begin{lstlisting}[style=cppform]
+RETURN_TYPE FUNCTION_NAME( PARAM1TYPE PARAM1NAME, PARAM2TYPE PARAM2NAME, ... )
+\end{lstlisting}
+
+So for instance, a GetArea function signature could look like this:
+
+\begin{lstlisting}[style=cpp]
+float GetArea( float width, float length )
+\end{lstlisting}
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Creating a function*
+
+[[file:images/function-cat.png]]
+
+When we want to create a function we need to write a function declaration and a function definition.
+
+The function declaration is the function signature and a ; at the end. Declarations should go in header (.h) files.
+
+\begin{lstlisting}[style=cppform]
+int Func( int a, int b );
+\end{lstlisting}
+
+The definition includes the function signature but also a code block - denoted by opening and closing curly braces { }. Within this code block is where we define what the function does.
+
+\begin{lstlisting}[style=cppform]
+int Func( int a, int b )
+{
+  return a * b + 1;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Declaration in the header (.h) file*
+
+When we create a header file, it should end with .h, though sometimes ends with
+.hpp (depending on the programmer's style.)
+
+The header must contain file guards:
+
+\begin{lstlisting}[style=cpp]
+#ifndef _MY_FILE_H
+#define _MY_FILE_H
+
+// put code in here
+
+#endif
+\end{lstlisting}
+
+You can use any label to replace ="_MY_FILE_H"=, but it should be unique for
+each file. The file guard prevents the compiler from reading the same code
+multiple times, and essentially thinking that you've written a bunch of
+duplicate code.
+
+Within the header file we put our function declarations:
+
+\begin{lstlisting}[style=cpp]
+#ifndef _MY_FILE_H
+#define _MY_FILE_H
+
+#include <string>
+using namespace std;
+
+string GetState( int zipcode );
+char GetCurrencyType( string country );
+float Quadratic1( float a, float b, float c );
+float Quadratic2( float a, float b, float c );
+
+#endif
+\end{lstlisting}
+
+
+If any of our function signatures have special data types like string we need
+to make sure to also include the appropriate library in the file as well.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Definition in the source (.cpp) file*
+
+Function definitions should go in source files (.cpp files). Usually, there
+should be one source file for main(), and a separate source file for function
+definitions, based on some grouping.
+
+If you were splitting out reusable functions for doing math, you could create
+something like "Math.h" and "Math.cpp" to store those functions' declarations
+and definitions.
+
+The .cpp files don't need file guards, but you do need to include the
+corresponding header file that contains the functions' declarations. In
+Math.cpp you'd need:
+
+\begin{lstlisting}[style=cpp]
+#include "Math.h"
+\end{lstlisting}
+
+As a program grows, you might have many different sets of files, so it's good
+to group things by similar functionality.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Calling functions*
+
+The third piece is the function call, when we are actually putting it into use
+in our code. The function call occurs from outside of the function, such as
+within main() (or, one function can call another function!)
+
+The function call is of this form:
+
+\begin{lstlisting}[style=cppform]
+FunctionName( arg1, arg2, arg3 );
+\end{lstlisting}
+
+Or, if the function returns data, we need to make sure to put the result
+somewhere. The data type of the variable you use to store the result should
+match the function's return type:
+
+\begin{lstlisting}[style=cpp]
+float result = Sum( 2, 4 );
+\end{lstlisting}
+
+We can pass hard-coded literals in as the input, or we can pass in existing
+variables as the inputs.
+
+\begin{lstlisting}[style=cpp]
+float num1 = 3;
+float num2 = 5;
+float result = Sum( num1, num2 ); // Two variables
+float result2 = Sum( 1, 3 ); // Two int literals
+float result3 = Sum( num1, 3 ); // A variable and a literal
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Arguments vs. parameters*
+
+Another key piece of terminology is parameters versus arguments.
+
+When we're declaring or defining a function and we have input variables in the
+signature, like this:
+
+\begin{lstlisting}[style=cpp]
+float Sum( float a, float b );
+\end{lstlisting}
+
+Those two input variables a and b are known as parameters. When we're creating
+the function, we define the input parameters.
+
+When we're calling the function and passing in data - whether as a literal or a
+variable's data, like this:
+
+\begin{lstlisting}[style=cpp]
+float result = Sum( 1, 2 );
+float result = Sum( myNum1, myNum2 );
+\end{lstlisting}
+
+The data being passed as input are called arguments.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Pass-by-value*
+
+When we create a parameter in our function and declare it as a normal variable,
+that parameter is *pass-by-value*. This means that a *copy* of the argument
+is made, and any changes to the parameter /within/ the function will only
+exist within that function... back out at the caller, the original argument
+will not have any changes.
+
+\begin{lstlisting}[style=cpp]
+  void PassByValue( int num )
+  {
+      cout << "Before assignment: " << num << endl;
+      num = 10;
+      cout << "After assignment: " << num << endl;
+  }
+
+  int main()
+  {
+      int number = 100;
+
+      cout << "Before function: " << number << endl;
+      PassByValue( number );
+      cout << "After function: " << number << endl;
+
+      return 0;
+  }
+\end{lstlisting}
+
+Within =main()=, the =number= variable will always be 100. In the function,
+=num= will start off with 100, but then be changed to 10. This change isn't
+preserved back out in =main()=.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Pass-by-reference*
+
+We can also pass our arguments by-reference. To do this, in our function
+signature we mark the parameter's type with an ampersand, this marks it as
+"pass-by-reference":
+
+\begin{lstlisting}[style=cpp]
+  void PassByReference( int& num )
+  {
+      cout << "Before assignment: " << num << endl;
+      num = 10;
+      cout << "After assignment: " << num << endl;
+  }
+\end{lstlisting}
+
+The function call from =main()= will look the same, but now any changes made
+to =num= within the function will be applied to =number= back out in
+=main()=.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** Passing arrays
+
+When traditional arrays are passed to functions, they are automatically
+passed as a pointer. Any change made to the array /within the function/ will
+be reflected back out at the caller level.
+
+\begin{lstlisting}[style=cpp]
+  void Setup( string names[], int size )
+  {
+      for ( int i = 0; i < size; i++ )
+      {
+          cout << "Enter name " << i << ": ";
+          getline( cin, names[i] );
+      }
+  }
+
+  int main()
+  {
+      string names[3];
+      Setup( names, 3 );
+  }
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Passing pointers*
+
+We can also mark a parameter as a pointer-variable. This gives the parameter
+access to the /address/ of the argument, so we can also change the original
+argument's value.
+
+\begin{lstlisting}[style=cpp]
+  void PassPointer( int* ptrNum )
+  {
+      cout << "Before assignment: " << *ptrNum << endl;
+      *ptrNum = 10;
+      cout << "After assignment: " << *ptrNum << endl;
+  }
+
+  int main()
+  {
+      int number = 100;
+
+      cout << "Before function: " << number << endl;
+      PassPointer( &number ); // Pass the address
+      cout << "After function: " << number << endl;
+
+      return 0;
+  }
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Scope*
+
+Variables have different life times. Where they exist in the program is known
+as its scope. A variable lives within the code block { } it is declared within,
+and does not exist outside of it.
+
+For example, this variable =totalCats= will exist all throughout main():
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  int totalCats = 10;
+  // ...
+}
+\end{lstlisting}
+
+And the variable quotient only exists within this if statement:
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  float num = 3, denom = 4;
+  
+  if ( denom != 0 )
+  {
+    float quotient = num / denom;
+  }
+  
+  // ...
+  return 0;
+}
+\end{lstlisting}
+
+Variables can be used within code blocks that are inside their own code block
+and beneath where the variable is declared. Here, a can be used anywhere in
+main(), including in the if statement. b, however, can only be used within
+main() anywhere after its declaration. c can only be used inside the if
+statement it was declared within:
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  int a = 1;
+  
+  if ( a < 0 )
+  {
+    int c = -a;
+  }
+  
+  int b = 2;
+  cout << b << endl;
+  
+  // ...
+  return 0;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Just like how a variable declared at the top of main() will exist throughout
+main(), the same is true for functions. If we declare a variable at the top,
+we can use it throughout the entire function - and, we can use the function's
+parameters anywhere within the function.
+
+But variables don't exist between functions. Something declared in one function
+cannot be used in another function. Variable names can, however, be reused in
+different scopes.
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+* *In-depth: Anatomy of a function*
+
+** *Function declaration*
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+float GetArea( float width, float height );
+\end{lstlisting}
+
+Before you start using a function, you have to declare and define it... A
+function declaration is similar to a variable declaration - we tell the program
+"hey, we want to use this function, here's its name and some info about it."
+Declaration statements end with a semi-colon and don't contain a code block
+(the function body) because it's /just/ a declaration.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Function header*
+
+The function header is the first line of a function, which includes the
+following information: /return type/, /function name/, and /parameter list/.
+
+*Example:* Form of a function header
+
+#+BEGIN_SRC
+RETURNTYPE FUNCNAME(PARAM1TYPE PARAM1NAME, ...)
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Function return type*
+
+The *return type* of a function specifies /what kind of data/ is returned from
+this function. The return type can be /any data type/, or it can be =void= if
+nothing is going to be returned.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Function name*
+
+The function name should describe what the responsibility of the function is -
+what it does.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Function parameters*
+
+The parameters of a function are a list of *input variables* that are expected
+to be passed into the function from elseware. The parameter list is located
+between the ( and ) in the function header.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** *Function definition*
+
+*Example:* Definition of the GetArea function
+
+\begin{lstlisting}[style=cpp]
+float GetArea( float width, float height )
+{
+  return width * height;
+}
+\end{lstlisting}
+
+The function definition is where we actually write /what the function does/.
+It includes the same information as the function declaration, but we include
+the function body in a code block.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Function body*
+
+The function body is the code block, written between ={= and =}=, defining
+what logic the function performs.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Function call*
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+float room1Sqft = GetArea( 5, 10 );
+float room2Sqft = GetArea( room2width, room2length );
+\end{lstlisting}
+
+After a function is defined, we can then *call* that function to execute its
+internal code. If the function has input parameters, we can pass in literal
+values (hard-coded data) or variables to provide that input data.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Calling a function*
+
+Once the function has been defined, you can call it from anywhere in
+your program...
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  float width, height;
+  cout << "Enter width and height: ";
+  cin >> width >> height;
+
+  // Call GetArea
+  float area = GetArea( width, height );
+
+  cout << "Area: " << area << endl;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Function call:*
+
+Calling a function requires the *function name*, and passing in a series of
+*inputs* that become the function's parameters. In the example above, the
+=GetArea= function is called, with the values from the =width= and =height=
+variables being passed in. Once *GetArea* returns its *output*, that output is
+then stored in the =area= variable.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Arguments:*
+
+An *argument* is the name of the value or variables being passed into the
+function during the *function call*. These arguments become the values that the
+*function parameters* within the *function definition* uses.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Here in the function call, 10 and 20 are the arguments:
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+// Call GetArea
+float area = GetArea( 10, 20 );
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+So the values of 10 and 20 get used as the width and length parameters' values:
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+float GetArea( float width, float height )
+{
+  return width * height;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+The arguments of a function call can be *hard-coded values*, like 10 and 20
+above, or you can pass in other variables as arguments. Then, whatever is
+stored in those variables is copied over to the parameters.
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+// Call GetArea twice
+float area1 = GetArea( room1Width, room1Length );
+float area2 = GetArea( room2Width, room2Length );
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+The arguments passed in *do not need to share a name with the parameters*;
+these are not the same variables. They're only sharing the data stored
+within them.
+
+The first time =GetArea= is called, whatever is stored within =room1Width= is
+copied from that variable and stored in the parameter variable =width= within
+the function's definition.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*Common function errors:*
+
+When you're *declaring/defining* a function you specify data types - the return
+type and the parameters' data types. When you're *calling* a function,
+*you do not include data types!*
+
+- YES:
+
+=sqft = GetArea( room_width, room_length );=
+
+- NO:
+
+=sqft = GetArea( float room_width, float room_length );=
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Functions *must have parentheses* =()=! If you're missing the parentheses,
+your program isn't going to call the function!
+
+- YES:
+
+=DisplayMenu();=
+
+- NO:
+
+=DisplayMenu;=
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+If a function contains a =return= statement, then *you must store the returned
+data in a variable!* If you don't assign the return anywhere, it will be lost!
+
+- YES:
+
+=sqft = GetArea( room_width, room_length );=
+
+- NO:
+
+=GetArea( room_width, room_length );=
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+* *Variable scope*
+
+*Scope* refers to *the location* in the code where a variable exists.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*main():*
+
+If you declare a variable at the top of the =main()= function, not inside any
+if statements or loops, then that variable is *in scope* for the entire
+duration of =main()=, starting with the line it was declared on.
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  int a;
+  // ...etc...
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*Variables declared within if statements and loops:*
+
+Variables declared /within/ the code block of an if statement or a loop only
+exists within that code block.
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+if ( a == 3 )
+{
+  int b;  // only exists within this block
+}
+
+for ( int i = 0; i < 10; i++ )
+{
+  cout << i; // only exists within this block
+}
+\end{lstlisting}
+
+If you try to use these variables somewhere below the code block, your compiler
+will give an error, stating that the variable does not exist in that scope.
+Once the program leaves the code block, the variable is *out of scope*.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Functions:*
+
+Remember that =main()= is a function, just like any other functions we write
+in our program. Any variables declared within a function are *local to that
+function*, and accessible anywhere from the variable's declaration until the
+end of the function.
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int GetChoice()
+{
+  int choice; // local variable
+  cout << "Choice: ";
+  cin >> choice;
+  return choice;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Parameters:*
+
+Variables declared in the *parameter list* of a function are also local to
+that function and can be used anywhere within the function.
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int Sum( int a, int b, int c )
+{
+  // a, b, and c are local to this function.
+  return a + b + c;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Same names?*
+
+The same *name* can be reused for different variables in *different scopes*.
+Even if they share the same name, they are not related in any way.
+
+*Example:*
+
+\begin{lstlisting}[style=cpp]
+int GetChoice()
+{
+  int choice;     // Variable A
+  cout << "Choice: ";
+  cin >> choice;
+  return choice;
+}
+
+int main()
+{
+  int choice;     // Variable B
+  choice = GetChoice();
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+* Parameters and arguments
+
+** Pass-by-value
+
+When we have a function declared with a parameter...
+
+\begin{lstlisting}[style=cpp]
+void Example( int someNumber )
+{
+  cout << someNumber;
+}
+\end{lstlisting}
+
+...and we call that function elseware, passing in another variable as
+an argument...
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  int myNumber = 2;
+  Example( myNumber );
+  return 0;
+}
+\end{lstlisting}
+
+... What happens is that the *value* of the variable *myNumber* is copied and
+passed to the function parameter =someNumber=. This works the same as if you
+simply pass in =Example( 10 )=, passing in a hard-coded value instead of using
+a variable.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+If you wrote the function to change the value of its parameter, that change
+would only be reflected *within the function* and would /not/ affect the
+original argument passed as part of the function call.
+
+\begin{lstlisting}[style=cpp]
+void Example( int someNumber )
+{
+  cout << "Example begin: " << someNumber << endl;
+  someNumber = 100;
+  cout << "Example end: " << someNumber << endl;
+}
+
+int main()
+{
+  int myNumber = 2;
+
+  Example( myNumber );
+
+  cout << "main end: " << myNumber << endl;
+
+  return 0;
+}
+\end{lstlisting}
+
+The output of this program would be:
+
+*Program output:*
+
+#+BEGIN_SRC
+Example begin: 2
+Example end: 100
+main end: 2
+\end{lstlisting}
+
+Even though the value of =someNumber= from the =Example= function changes
+(which is valid), that change doesn't affect =myNumber= within *main()*,
+because *only the value was copied over*.
+
+This is known as *pass-by-value*.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** Pass-by-reference
+
+If we wanted to change the value of an argument variable within a function,
+we'd have to change the parameter to *pass-by-reference*. To do this, we use
+the symbol = &= in the parameter's declaration, after the data type and before
+the variable name.
+
+\begin{lstlisting}[style=cpp]
+void Example( int& someNumber )
+{
+  cout << "Example begin: " << someNumber << endl;
+  someNumber = 100;
+  cout << "Example end: " << someNumber << endl;
+}
+\end{lstlisting}
+
+The ampersand symbol can go next to the data type (=int & blah=), next to the
+variable name (=int  &blah=), or separate from both (=int  & blah=).
+
+Once we've made the parameter a *reference*, then when the function is called,
+the argument is *not copied* - a /reference/ to that variable is passed to the
+function. Any changes to the reference parameter in the function also affects
+the original argument variable.
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+  int myNumber = 2;
+
+  // Calling it looks the same as before
+  Example( myNumber );
+
+  cout << "main end: " << myNumber << endl;
+
+  return 0;
+}
+\end{lstlisting}
+
+*Program output:*
+
+#+BEGIN_SRC
+Example begin: 2
+Example end: 100
+main end: 100
+\end{lstlisting}
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Pass-by-reference instead of return*
+
+In some cases, you may need to return multiple pieces of data from a function
+- however, you can only *return one item* from a function with the =return=
+  statement (in C++). One option is to set the information you want
+  "returned" as pass-by-reference parameters of the function.
+
+\begin{lstlisting}[style=cpp]
+void DoubleTheseNumbers( int & a, int & b, int & c )
+{
+  a *= 2;
+  b *= 2;
+  c *= 2;
+}
+
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Pass-by-reference of large things*
+
+We haven't gone over *arrays* or *classes/objects* yet, but another reason we
+might want to pass something by-reference instead of by-value is when the
+parameter is big (which can be the case with arrays and objects).
+
+If we have a large object we need to pass to a function, doing a copy of the
+entire thing is inefficient - it is much simpler and faster to pass the large
+object by-reference.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/copyparameter.png]]
+
+
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+* Summary: Ways to pass data to/from functions
+
+The following table illustrates different ways we can define our parameters,
+and what the goal is. "RT" means "Return Type", "T" is the "Type" of
+the parameter.
+
+|    | Function                | Read | Return | Info                        |
+|----+-------------------------+------+--------+-----------------------------|
+| 1. | =RT func( T X )=        | yes  | no     | Pass-by-value =X=           |
+| 2. | =RT func( const T& X )= | yes  | no     | Const pass-by-reference =X= |
+| 3. | =RT func( T& X )=       | yes  | yes    | Pass-by-reference =X=       |
+
+1. =X= is pass-by-value, which is fine for primitive data types like ints,
+   floats, chars, and bools.
+2. =X= is passed by const-reference because =X= is a mose sophisticated data
+   type like a string or other class-based object. (Longer time to copy if
+   passed by value.)
+3. The function can read from =X= but also overwrite its value and the change
+   will be reflected back to the argument being passed to the function call.
+
+
+
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+* Default parameters
+
+When declaring a function, you can also set *default parameters*. These are
+the default values assigned to the parameters if the user doesn't pass anything
+in. The default parameters are *only specified in a function declaration* -
+NOT the definition!
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+In this example, it could be a function that displays ingredients for a recipe,
+and by default the batch is set to 1.0 (one batch).
+
+\begin{lstlisting}[style=cpp]
+void OutputIngredients( float eggs, float sugar, float flour, float batch = 1.0 );
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+The function could be called without passing in a batch:
+
+\begin{lstlisting}[style=cpp]
+cout << "Ingredients:" << endl;
+OutputIngredients( 1, 2.0, 3.5 );
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Or they could pass a batch amount explicitly:
+
+\begin{lstlisting}[style=cpp]
+cout << "Ingredients:" << endl;
+OutputIngredients( 1, 2.0, 3.5, 0.5 );  // half batch
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+You can have multiple *default parameters* specified in your function
+declaration - but all variables with default values must go /after/ any
+variables /without default values/.
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+* Function Overloading
+
+In C++, you can also write multiple functions that have the *same name*, but a
+different *parameter list*. This is known as *function overloading*.
+
+
+Let's say you want to be able to sum numbers, and you make a version for floats
+and a version for integers:
+
+\begin{lstlisting}[style=cpp]
+int Sum( int a, int b )
+{
+  return a + b;
+}
+
+float Sum( float a, float b )
+{
+  return a + b;
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+You can write as many versions of the function as you like, so long as the
+function headers are *uniquely identifiable* to the compiler, which means:
+
+-    The functions have a different *amount* of parameters, or
+-    The *data types* of the parameters are different, or
+-    The parameters are in a *different order* (when mixing data types).
+
+These will become much more useful once we cover classes and objects.
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+
+
+--------------------------------------------------------------------------------
+
+* Functions and structs
+
+Structs can also be passed to functions and returned from functions. Let's say
+we have a product struct:
+
+#+BEGIN_SRC cpp
+struct Product
+{
+  string name;
+  float price;
+  int inStock;
+};
+\end{lstlisting}
+
+And we want some helper functions. Here are some example declarations:
+
+#+BEGIN_SRC cpp
+void Load1( Product& prod, string filename );
+Product Load2( string filename );
+void Display( Product prod );
+\end{lstlisting}
+
+The first Load function takes a Product item as a pass-by-reference parameter,
+loads data from a text file, and updates that product parameter:
+
+#+BEGIN_SRC cpp
+void Load1( Product& prod, string filename )
+{
+  ifstream input( filename );
+  getline( input, prod.name );
+  input >> prod.price;
+  input >> prod.inStock;
+}
+\end{lstlisting}
+
+In main(), we create a Product and then pass it in to that function:
+
+#+BEGIN_SRC cpp
+Product product1;
+Load1( product1, "product1.txt" );
+\end{lstlisting}
+
+We pass this struct as "pass-by-reference" (denoted by the ampersand next to
+the parameter data type: =Product&=) so that any changes we make to the
+object /within the function/ will also be preserved /outside of the function/.
+If we didn't do this, the function would only have a /copy/ of the object and
+not be making changes to the original item.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+The second load function doesn't take in a Product parameter but instead has a
+Product as its return type. It still loads data from a file but a Product is
+created within the function itself, and then returned with the return keyword:
+
+#+BEGIN_SRC cpp
+Product Load2( string filename )
+{
+  Product newProd;
+  ifstream input( filename );
+  getline( input, newProd.name );
+  input >> newProd.price;
+  input >> newProd.inStock;
+  return newProd;
+}
+\end{lstlisting}
+
+This time when we call the function, we need to call the function and assign its return value to our Product in main():
+
+#+BEGIN_SRC cpp
+Product product2;
+product2 = Load2( "product2.txt" );
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+The Display function takes in a pass-by-value Product and will display its
+contents to the screen in a clean way:
+
+#+BEGIN_SRC cpp
+void Display( Product prod )
+{
+  cout << setw( 10 ) << prod.name
+    << setw( 1 ) << "$"
+    << setw( 9 ) << prod.price
+    << setw( 10 ) << prod.inStock << endl;
+}
+\end{lstlisting}
+
+The function can be called with any Product variables we've created:
+
+#+BEGIN_SRC cpp
+Display( product1 );
+Display( product2 );
+\end{lstlisting}
+
+With a function that is only meant to display contents to the screen, any
+reasonable person would assume that the "display" function isn't going to
+/also alter the data/. In this case, we can pass the Product item either as
+pass-by-value (make a copy) with =Product prod=, or we could pass it by
+const-reference, which would be the most efficient: =const Product& prod=.
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+--------------------------------------------------------------------------------
+
+* Functions and arrays
+
+Arrays can be passed into functions as well, and this can be useful for
+initializing array content, displaying array contents, or other operations.
+
+We can pass both traditional arrays and std::array objects to functions, and the
+parameter will look like a normal array declaration:
+
+#+BEGIN_SRC cpp
+void Function1( int arr[4], int size );
+void Function2( array<int, 4> arr );
+void Function3( array<int, 4>& arr );
+\end{lstlisting}
+
+When we call these functions and want to pass the array data, we just use the
+array name - no other information:
+
+#+BEGIN_SRC cpp
+int testArray1[4] = { 1, 1, 1, 1 };
+Function1( testArray1, 4 );
+
+array<int, 4> testArray2 = { 2, 2, 2, 2 };
+Function2( testArray2 );
+
+array<int, 4> testArray3 = { 3, 3, 3, 3 };
+Function3( testArray3 );
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*FUNCTION TEST 1:* In the example code for test 1, we create a traditional
+array and pass it into Function1:
+
+#+BEGIN_SRC cpp
+int testArray1[4] = { 1, 1, 1, 1 };
+Function1( testArray1, 4 );
+\end{lstlisting}
+
+Function1 iterates through all the elements of the array and replaces each item:
+
+#+BEGIN_SRC cpp
+void Function1( int arr[4], int size )
+{
+  for ( int i = 0; i < size; i++ )
+  {
+    arr[i] = i;
+  }
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*FUNCTION TEST 2:* In the example code for test 2, we create a traditional
+array and pass it into Function2:
+
+#+BEGIN_SRC cpp
+array<int, 4> testArray2 = { 2, 2, 2, 2 };
+Function2( testArray2 );
+\end{lstlisting}
+
+Function2 iterates through all the elements of the array and replaces each item:
+
+#+BEGIN_SRC cpp
+void Function2( array<int, 4> arr )
+{
+  for ( size_t i = 0; i < arr.size(); i++ )
+  {
+    arr[i] = i;
+  }
+}
+\end{lstlisting}
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*FUNCTION TEST 3:* In the example code for test 3, we create a traditional
+array and pass it into Function3:
+
+#+BEGIN_SRC cpp
+array<int, 4> testArray3 = { 3, 3, 3, 3 };
+Function3( testArray3 );
+\end{lstlisting}
+
+Function3 receives the array as pass-by-reference and iterates through all the
+elements of the array and replaces each item:
+
+#+BEGIN_SRC cpp
+void Function3( array<int, 4>& arr )
+{
+  for ( size_t i = 0; i < arr.size(); i++ )
+  {
+    arr[i] = i;
+  }
+}
+\end{lstlisting}
+
+
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+--------------------------------------------------------------------------------
+
+* Review questions:
+
+
+1. Build the function signature given the following specs:
+   - The function is named "GetRectArea".
+   - The function returns a float.
+   - The function takes in a float for the width and a float for the length
+2. Identify each code snippet (function declaration / definition / call):
+   - a.
+\begin{lstlisting}[style=cpp]
+float PercentToDecimal( float percent )
+{
+  return percent / 100.0;
+}
+\end{lstlisting}
+
+   - b.
+\begin{lstlisting}[style=cpp]
+float PercentToDecimal( float percent );
+\end{lstlisting}
+
+   - c.
+\begin{lstlisting}[style=cpp]
+float decimal = PercentToDecimal( percent );
+\end{lstlisting}
+
+3. Identify how the following parameters are passed (by value / by reference),
+   given this function declaration:
+\begin{lstlisting}[style=cpp]
+void SomeFunction( int& a, int b );
+\end{lstlisting}
+   - =a= is passed... (by value / by reference)
+   - =b= is passed... (by value / by reference)
