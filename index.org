@@ -19,13 +19,13 @@
   - PDF of entire class
 
 *Archived semesters:*
-|      | Spring          | Summer          | Fall          |
-|------+-----------------+-----------------+---------------|
-| 2025 |                 |                 |               |
+|      | Spring         | Summer        | Fall         |
+|------+----------------+---------------+--------------|
+| 2025 |                |               |              |
 | 2024 | [[file:archive/202401_CS200.pdf][🌸 Spring 2024]] | [[file:archive/202406_CS200.pdf][☀️ Summer 2024]] | [[file:202408_Fall/book_corecpp.pdf][🍂 Fall 2024]] |
 | 2023 | [[file:archive/202301_CS200_TOC.pdf][🌸 Spring 2023]] | [[file:archive/202306_CS200_TOC.pdf][☀️ Summer 2023]] | [[file:archive/202308_CS200_TOC.pdf][🍂 Fall 2023]] |
 | 2022 | [[file:archive/202201_CS200_TOC.pdf][🌸 Spring 2022]] | [[file:archive/202206_CS200_TOC.pdf][☀️ Summer 2022]] | [[file:archive/202208_CS200_TOC.pdf][🍂 Fall 2022]] |
-| 2021 |                 |                 | [[file:archive/202108_CS200_TOC.pdf][🍂 Fall 2021]] |
+| 2021 |                |               | [[file:archive/202108_CS200_TOC.pdf][🍂 Fall 2021]] |
 
 Other years: 2018, 2017, 2016
 
