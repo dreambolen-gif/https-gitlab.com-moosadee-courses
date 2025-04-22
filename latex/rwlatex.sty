@@ -3,12 +3,19 @@
 \usepackage{color}              % colors
 
 
-\definecolor{sectionheader}{rgb}{0.94, 0.60, 0.97}
-\definecolor{subheader}{rgb}{1, 0395, 0.55}
+\definecolor{sectionheader}{rgb}{0.90, 0.60, 0.97}
+\definecolor{subheader}{rgb}{1, 1, 0.55}
+\definecolor{review}{rgb}{0.76, 0.98, 0.97}
+\definecolor{hint}{rgb}{0.9, 1.0, 0.9}
 
 % FRAMED TEXT EXAMPLE ----------------------------------------------------------
-\definecolor{hint}{rgb}{0.9, 1.0, 0.9}
-\newenvironment{hint}[1]{ \begin{mdframed}[backgroundcolor=hint]\noindent \textbf{ #1 } \\ } { \end{mdframed} }
+\newenvironment{hint}[1]
+               { \begin{mdframed}[backgroundcolor=hint] }
+               { \end{mdframed} }
+
+\newenvironment{review}[0]
+               { \begin{mdframed}[backgroundcolor=review] }
+               { \end{mdframed} }
 
 \newtoggle{show}
 \togglefalse{show}
@@ -22,6 +29,7 @@
 
 \newenvironment{FRAMED}[0]{ \small lp\begin{mdframed}  } { \end{mdframed} \normalsize }
 \newenvironment{CPP}[0]{ \begin{lstlisting}[style=cpp]  } { \end{lstlisting}  }
+
 
 % STYLED CODE OUTPUT EXAMPLE ---------------------------------------------------
 

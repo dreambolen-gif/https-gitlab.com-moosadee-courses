@@ -9,7 +9,7 @@ to group related variables together under one "type".
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Declaring a struct:*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=cppform]3
 struct STRUCTNAME
 {
   TYPE1 MEMBERVAR1;
@@ -53,7 +53,7 @@ Design-wise, the idea is to take real-world objects and find a way to
 /represent them/ in a computer program as an *object* that has *attributes*
 (variables) and *functionality* (functions).
 
-** OOP design ideals
+** *OOP design ideals*
 
 The concept of *Object Oriented Programming* is creating a design that is easy
 to maintain over time. In particular, there are some core design goals behind
@@ -80,7 +80,7 @@ OOP, including:
   means that everything inside the object /belongs/ to that object - reduce
   the clutter.
 
-* Making our own data type with =struct=
+* *Making our own data type with =struct=*
 
 *Structs* are a way we can group related information together into one
 data type.
@@ -99,6 +99,12 @@ bool food1_is_veggie;
 But there isn't really anything in the program that says these variables are
 related, except that we as humans have given these variables similar prefixes
 in their names.
+
+\begin{review}
+\textbf{Question:}
+If we were storing multiple food items and using this approach for
+each, what might be a downside to the design?
+\end{review}
 
 A better design would be to create a new datatype called MenuItem (or something
 similar), and the MenuItem will contain these four variables within it. We're
@@ -146,7 +152,14 @@ food2.isVeggie = false;
 \vspace{2cm}
 #+END_LATEX
 
-** Best practices: Multiple files in C++ programs
+\begin{review}
+\textbf{Question:}
+Given a struct named \texttt{Recipe}, how would you declare a variable
+of the \texttt{Recipe} type and name the variable \texttt{bananaBread}?
+\end{review}
+
+
+** *Best practices: Multiple files in C++ programs*
 
 # ------------------------------------------------------------------ TODO: FIX IMAGE!
 # [[file:images/reading_u05_Structs_structfiles.png]]
@@ -176,7 +189,15 @@ things over and over again. Your .h files should always look like this:
 Where the "=_MYFILE_H=" should be changed to something unique in each file -
 usually, the name of your file.
 
-** Creating our own structs
+
+\begin{review}
+\textbf{Question:}
+Why are file guards are needed in .h files?
+\end{review}
+
+
+
+** *Creating our own structs*
 
 A basic struct declaration is of the form...
 
@@ -208,7 +229,7 @@ they are members of that struct.
 Any new variables you declare whose data type is this struct will have its
 own copy of each of these variables.
 
-** Declaring object variables
+** *Declaring object variables*
 
 A object is a type of variable whose data type is a struct (or class). To
 declare a variable whose data type is a struct, it looks like any
@@ -218,7 +239,7 @@ normal variable declaration:
 DATATYPE VARIABLE;
 \end{lstlisting}
 
-** Accessing member variables
+** *Accessing member variables*
 
 Our *struct object variables* each have their own *member variables*, which
 we access via the dot operator =.=. We can assign values to it, our read its
@@ -232,7 +253,20 @@ VARIABLE.MEMBER3 = 2.99;
 cout << VARIABLE.MEMBER1 << endl;
 \end{lstlisting}
 
-** Example: Fraction struct
+\begin{review}
+\textbf{Question:}
+Given a struct Teacher that contains member variables for name
+and email (both strings), and a Teacher variable declared named
+cs200Teacher, would the following code work? If it would, what
+would it display? If not, what should be written instead?
+
+\begin{verbatim}
+cout << cs200Teacher << endl;
+\end{verbatim}
+\end{review}
+
+
+** *Example: Fraction struct*
 
 First we would declare our Fraction struct within *Fraction.h:*
 
@@ -280,7 +314,7 @@ int main()
 }
 \end{lstlisting}
 
-* Composition: Structs with other Structs as member objects
+* *Composition: Structs with other Structs as member objects*
 
 In addition to creating structs with normal variables, we can also
 create struct-object-variables as members of another struct.
@@ -330,7 +364,7 @@ struct Course
 #endif
 \end{lstlisting}
 
-* Review questions
+* *Review questions*
 
 1. File guards are needed because...
 2. What kind of data would be good to represent with a struct?
