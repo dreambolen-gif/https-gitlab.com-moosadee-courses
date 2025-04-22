@@ -1,5 +1,6 @@
 # -*- mode: org -*-
 
+
 #+TITLE: CS 200: Concepts of Programming using C++ (Summer 2025)
 #+AUTHOR: Rachel Wil Sha Singh
 
@@ -124,6 +125,8 @@
 - 🆕 Intro: Structs (Canvas link)
 - 💾 Lab: Structs (Canvas link)
 - 🙆 Status update (Week 2/8) (Canvas link)
+
+# Put review questions here instead of within "intro" ??
 
 *** 🆕 Intro: Structs
 #+INCLUDE:"intros/Structs.org"
