@@ -1,7 +1,7 @@
 # -*- mode: org -*-
 
 #+OPTIONS: html-postamble:nil
-#+OPTIONS: num:nil # Nil for unit pages
+# #+OPTIONS: num:nil # Nil for unit pages
 #+HTML_HEAD: <link rel="stylesheet" href="../../css/style.css">
 
 * Intro: Structs
