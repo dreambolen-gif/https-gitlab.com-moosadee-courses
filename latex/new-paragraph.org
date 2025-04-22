@@ -1,0 +1,7 @@
+# -*- mode: org -*-
+
+#+BEGIN_LATEX
+\textcolor{white}{~\\}
+#+END_LATEX
+
+

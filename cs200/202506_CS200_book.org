@@ -9,8 +9,12 @@
 #+LATEX_HEADER: \usepackage{../latex/rwlatex}
 #+LATEX_HEADER: \usepackage[utf8]{inputenc}
 #+LATEX_HEADER: \usepackage{graphicx}
+#+LATEX_HEADER: \usepackage{titlesec}
 #+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
 #+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+#+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
+#+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 
 --------------------------------------------------------------------
 # - *I will be updating this book with semester content as the semester
@@ -28,8 +32,8 @@
 \newpage
 #+END_LATEX
 
-# * Course contents
-# 
+* Course contents
+
 # # ------------------------------------------------------------------ Unit 1
 # ** Unit 1: Welcome and setup
 # *** Unit links:
@@ -93,46 +97,49 @@
 # #+INCLUDE: "../latex/new-page.org"
 # *** 💾 Lab: Control flow
 # 
-# # ------------------------------------------------------------------ Unit 4
+# ------------------------------------------------------------------ Unit 4
 # #+INCLUDE: "../latex/new-page.org"
-# ** Unit 4: Structs
-# 
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Structs (Canvas link)
-# - 💾 Lab: Structs (Canvas link)
-# - 🙆 Status update (Week 2/8) (Canvas link)
-# 
-# *** 🆕 Intro: Structs
-# #+INCLUDE:"intros/Structs.org"
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Structs
-# #+INCLUDE: "labs/u04_Structs/instructions.org"
-# 
-# # ------------------------------------------------------------------ Unit 5
-# #+INCLUDE: "../latex/new-page.org"
-# ** Unit 5: File I/O
-# *** Unit links:
-# - 🎥 Lecture: ASDFASDF (Link)
-# - 🆕 Intro: Strings (Canvas link)
-# - 🆕 Intro: cin - Console input (Canvas link)
-# - 🆕 Intro: ofstream - Saving to text files with ofstream (Canvas link)
-# - 🆕 Intro: ifstream - Loading text from files (Canvas link)
-# - 💾 Lab: Strings and File I/O (Canvas link)
-# 
-# *** 🆕 Intro: Strings
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: ofstream - Saving to text files with ofstream
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 🆕 Intro: ifstream - Loading text from files
-# 
-# #+INCLUDE: "../latex/new-page.org"
-# *** 💾 Lab: Strings and File I/O
-# 
-# 
+** Unit 4: Structs
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Structs (Canvas link)
+- 💾 Lab: Structs (Canvas link)
+- 🙆 Status update (Week 2/8) (Canvas link)
+
+*** 🆕 Intro: Structs
+#+INCLUDE:"intros/Structs.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Structs
+#+INCLUDE: "labs/u04_Structs/instructions.org"
+
+# ------------------------------------------------------------------ Unit 5
+#+INCLUDE: "../latex/new-page.org"
+** Unit 5: File I/O
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Unit links:*
+- 🎥 Lecture: ASDFASDF (Link)
+- 🆕 Intro: Strings (Canvas link)
+- 🆕 Intro: cin - Console input (Canvas link)
+- 🆕 Intro: ofstream - Saving to text files with ofstream (Canvas link)
+- 🆕 Intro: ifstream - Loading text from files (Canvas link)
+- 💾 Lab: Strings and File I/O (Canvas link)
+
+*** 🆕 Intro: Strings
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: ofstream - Saving to text files with ofstream
+
+#+INCLUDE: "../latex/new-page.org"
+*** 🆕 Intro: ifstream - Loading text from files
+
+#+INCLUDE: "../latex/new-page.org"
+*** 💾 Lab: Strings and File I/O
+
+
 # # ------------------------------------------------------------------ Unit 6
 # #+INCLUDE: "../latex/new-page.org"
 # ** Unit 6: Pointers and memory

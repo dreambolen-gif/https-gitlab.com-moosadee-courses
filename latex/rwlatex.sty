@@ -3,6 +3,8 @@
 \usepackage{color}              % colors
 
 
+\definecolor{sectionheader}{rgb}{0.84, 0.60, 0.97}
+\definecolor{subheader}{rgb}{1, 0395, 0.55}
 
 % FRAMED TEXT EXAMPLE ----------------------------------------------------------
 \definecolor{hint}{rgb}{0.9, 1.0, 0.9}
@@ -19,24 +21,46 @@
 \newenvironment{HTML}[0]{ } {  }
 
 \newenvironment{FRAMED}[0]{ \begin{mdframed}  } { \end{mdframed}  }
-\newenvironment{CPP}[0]{ \begin{lstlisting}  } { \end{lstlisting}  }
+\newenvironment{CPP}[0]{ \begin{lstlisting}[style=cpp]  } { \end{lstlisting}  }
 
 % STYLED CODE OUTPUT EXAMPLE ---------------------------------------------------
 
-\definecolor{textz}{rgb}{0.54, 0.27, 0.07}
-\definecolor{commentz}{rgb}{0,0.02,0.6}
-\definecolor{keywordz}{rgb}{0.69,0.18, 0.36}
-\definecolor{backgroundz}{rgb}{1.0, 0.95, 0.77}
+\definecolor{cpptxt}{rgb}{0.54, 0.27, 0.07}
+\definecolor{cppcom}{rgb}{0,0.02,0.6}
+\definecolor{cppkey}{rgb}{0.69,0.18, 0.36}
+\definecolor{cppbg}{rgb}{1.0, 0.98, 0.90}
 
 \lstdefinestyle{cpp}{
   language=C++,
   showspaces=false,
   showstringspaces=false,
   tabsize=2,
-  basicstyle=\ttfamily\small\color{textz},
-  commentstyle=\ttfamily\color{commentz},
-  keywordstyle=\ttfamily\color{keywordz},
-  backgroundcolor=\color{backgroundz},
+  basicstyle=\ttfamily\small\color{cpptxt},
+  commentstyle=\ttfamily\color{cppcom},
+  keywordstyle=\ttfamily\color{cppkey},
+  backgroundcolor=\color{cppbg},
+  breakatwhitespace=false,
+  frame=single,
+  keepspaces=true,
+  breaklines=true,
+  stepnumber=1,
+  numbers=left,
+}
+
+\definecolor{formtxt}{rgb}{0.06, 0, 0.34}
+\definecolor{formcom}{rgb}{0,0.02,0.6}
+\definecolor{formkey}{rgb}{0.69,0.18, 0.36}
+\definecolor{formbg}{rgb}{0.93, 0.91, 1.0}
+
+\lstdefinestyle{cppform}{
+  language=C++,
+  showspaces=false,
+  showstringspaces=false,
+  tabsize=2,
+  basicstyle=\ttfamily\small\color{formtxt},
+  commentstyle=\ttfamily\color{formcom},
+  keywordstyle=\ttfamily\color{formkey},
+  backgroundcolor=\color{formbg},
   breakatwhitespace=false,
   frame=single,
   keepspaces=true,
