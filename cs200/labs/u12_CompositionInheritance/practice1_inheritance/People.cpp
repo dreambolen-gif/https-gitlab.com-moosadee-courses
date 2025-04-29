@@ -20,7 +20,7 @@ string Person::GetName() const
 
 void Person::Display() const
 {
-    cout << endl << left
+    cout << left
          << setw( 20 ) << "Type: PERSON"
          << setw( 20 ) << string( "Name: " + GetName() ) << endl;
 }

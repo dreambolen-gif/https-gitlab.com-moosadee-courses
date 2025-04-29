@@ -1,45 +1,32 @@
 # -*- mode: org -*-
-#+OPTIONS: num:2 # Lab documentation
-#+OPTIONS: toc:1 # Lab documentation
 
-#+HTML_HEAD: <link rel="stylesheet" href="../../../css/style.css">
-#+HTML_HEAD: <link rel="stylesheet" href="https://moosadee.gitlab.io/courses-future/css/style.css">
-
-[[file:https://moosadee.gitlab.io/courses/cs200/unit-inheritance.html][🔙 Back to unit] |
-🔴 Link to Canvas assignment | ⚠️ TO UPDATE
-[[file:https://moosadee.gitlab.io/courses/cs200/labs/u12_CompositionInheritance/instructions.html][🔗 Direct link to this page]]
-
-* Practice 1 - Inheritance
+* *Practice 1 - Inheritance*
 
 ** Reference
 
 To have a child class inherit from a parent class, its declaration will look
 like this:
 
-#+BEGIN_SRC form
-  class CHILD : public PARENT
-  {
-  };
-#+END_SRC
+\begin{lstlisting}[style=form]
+class CHILD : public PARENT
+{
+};
+\end{lstlisting}
 
 The *PARENT*'s *public* and *protected* member variables and functions will
 be inherited and availabe to the CHILD class.
 
 ** Example output
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 --------------------------------------------------------------------------------
 PEOPLE:
-
 Type: PERSON        Name: Maryam
-
 Type: PERSON        Name: Jazmine
 
 --------------------------------------------------------------------------------
 EMPLOYEES:
-
 Type: EMPLOYEE      Name: Erin          Wage: $15.000000
-
 Type: EMPLOYEE      Name: Aaron         Wage: $14.000000
 
 --------------------------------------------------------------------------------
@@ -54,83 +41,72 @@ Transactions:
 Type: CUSTOMER      Name: Manuel
 Transactions:
 0. $100.00
-#+END_SRC
+\end{lstlisting}
 
 ** Instructions
 
-Within *People.h* the =Person= base-class is declared:
+Within *People.h* the =Person= base-class is declared
+and two child classes, =Employee= and =Customer=.
 
-#+BEGIN_SRC cpp
-class Person
-{
-public:
-    void SetName( string newName );
-    string GetName() const;
+#+ATTR_LATEX: :mode table :align | l |
+|----------------------------------------|
+| *Person*                               |
+|----------------------------------------|
+| # =m_name= : string                    |
+|----------------------------------------|
+| + SetName( newName : string ) : void ) |
+| + GetName() const : string             |
+| + Display() const : void               |
+|----------------------------------------|
 
-    void Display() const;
+#+ATTR_LATEX: :mode table :align | l |
+|-------------------------------------|
+| *Employee*                          |
+|-------------------------------------|
+| # =m_hourlyWage= : float            |
+|-------------------------------------|
+| + SetWage( newWage : float ) : void |
+| + GetWage() const : float           |
+| + Display() const : void            |
+|-------------------------------------|
 
-protected:
-    string m_name;
-};
-#+END_SRC
+#+ATTR_LATEX: :mode table :align | l |
+|-------------------------------------------|
+| *Customer*                                |
+|-------------------------------------------|
+| # =m_transactions= : vector<float>        |
+|-------------------------------------------|
+| + AddTransaction( amount : float ) : void |
+| + Display() const : void                  |
+|-------------------------------------------|
 
-And two child classes: =Employee=:
-
-#+BEGIN_SRC cpp
-class Employee : public Person
-{
-public:
-    void SetWage( float newWage );
-    float GetWage() const;
-
-    void Display() const;
-
-protected:
-    float m_hourlyWage;
-};
-#+END_SRC
-
-And =Customer=:
-
-#+BEGIN_SRC cpp
-class Customer : public Person
-{
-public:
-    void AddTransaction( float amount );
-
-    void Display() const;
-
-protected:
-    vector<float> m_transactions;
-};
-#+END_SRC
 
 You don't need to change the Person.h file but you will update the Person.cpp
 file to implement the functions.
 
-*** void Person::SetName( string newName )
+*** *=void Person::SetName( string newName )=*
 
 Set the corresponding member variable to the value passed in as the parameter.
 
-*** string Person::GetName() const
+*** *=string Person::GetName() const=*
 
 Return the corresponding member variable.
 
-*** void Employee::SetWage( float newWage )
+*** *=void Employee::SetWage( float newWage )=*
 
 If the new wage given (the input parameter) is greater than 7.25 then update
 the corresponding member variable. Otherwise, display an error message that
 the wage cannot be beneath /minimum wage/.
 
-*** float Employee::GetWage() const
+*** *=float Employee::GetWage() const=*
 
 Return the corresponding member variable.
 
-*** void Customer::AddTransaction( float amount )
+*** *=void Customer::AddTransaction( float amount )=*
 
 Return the corresponding member variable.
 
-*** main()
+*** *=main()=*
 
 Within the main function we have a vector of =Person= objects, =Customer=
 objects, and =Employee= objects.
@@ -151,24 +127,30 @@ call the =AddTransaction= function several times to add multiple transactions.
 
 Afterwards in main each Person-family object will be Displayed.
 
-* Practice 2 - Composition
+
+#+BEGIN_LATEX
+\textcolor{white}{~\\}
+#+END_LATEX
+----------------------------------------------------------------------
+
+* *Practice 2 - Composition*
 
 ** Reference
 
 A class can contain a second class as a member variable object; this is known
 as composition.
 
-#+BEGIN_SRC form
-  class CLASS1
-  {
+\begin{lstlisting}[style=form]
+class CLASS1
+{
   private:
-    CLASS2 obj;
-  };
-#+END_SRC
+  CLASS2 obj;
+};
+\end{lstlisting}
 
 ** Example output
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ./quiche.exe 2
 RECIPE: Quiche (2 batches)
 
@@ -187,69 +169,68 @@ INGREDIENTS:
 - 0.5 package of Chopped spinach
 - 6 total of Large eggs
 - 1 cups of Milk
-#+END_SRC
+\end{lstlisting}
 
 ** Instructions
 
-The =Ingredient= class is already declared:
+The =Ingredient= class is already declared,
+as is the =Recipe= class, which contains a vector of =Ingredient= objects.
 
-#+BEGIN_SRC cpp
-class Ingredient
-{
-public:
-    Ingredient();
-    Ingredient( string newName, float newAmount, string newUnitType );
-    void Setup( string newName, float newAmount, string newUnitType );
+#+ATTR_LATEX: :mode table :align | l |
+|-----------------------------------------------------------------------------|
+| *Ingredient*                                                                |
+|-----------------------------------------------------------------------------|
+| - =m_name= : string                                                         |
+| - =m_amount= : float                                                        |
+| - =m_unitType= : string                                                     |
+|-----------------------------------------------------------------------------|
+| + Ingredient()                                                              |
+| + Ingredient( newName : string, newAmount : float, newUnitType : string )   |
+| + Setup( newName : string, newAmount : float, newUnitType : string ) : void |
+| + GetName() const : string                                                  |
+| + GetAmount() const : float                                                 |
+| + GetUnit() const : string                                                  |
+|-----------------------------------------------------------------------------|
 
-    string GetName() const;
-    float GetAmount() const;
-    string GetUnit() const;
-
-private:
-    string m_name;
-    float m_amount;
-    string m_unitType;
-};
-#+END_SRC
-
-As is the =Recipe= class, which contains a vector of =Ingredient= objects.
-
-#+BEGIN_SRC cpp
-class Recipe
-{
-public:
-    void SetName( string newName );
-    void AddIngredient( Ingredient newIngredient );
-
-    string GetName() const;
-    void Display( int batches ) const;
-
-private:
-    string m_name;
-    vector<Ingredient> m_ingredients;
-};
-#+END_SRC
+#+ATTR_LATEX: :mode table :align | l |
+|------------------------------------------------------|
+| *Recipe*                                             |
+|------------------------------------------------------|
+| - =m_name= : string                                  |
+| - =m_ingredients= : vector<Ingredient>               |
+|------------------------------------------------------|
+| + SetName( newName : string ) : void                 |
+| + AddIngredient( newIngredient : Ingredient ) : void |
+| + GetName() const : string                           |
+| + Display( batches : int ) const : void              |
+|------------------------------------------------------|
 
 Within *Recipe.cpp* you will update the following functions:
 
-**** void Recipe::AddIngredient( Ingredient newIngredient )
+*** *=void Recipe::AddIngredient( Ingredient newIngredient )=*
 
 Take the input parameter =newIngredient= and push it to the member vector
 =m_ingredients=.
 
-**** void Recipe::Display( int batches ) const
+*** *=void Recipe::Display( int batches ) const=*
 
 Use a for loop to iterate over all of the =m_ingredients=. Within the loop,
 display each Ingredient's amount (=GetAmount()=), unit (=GetUnit()=),
 and name (=GetName()=). Make sure to multiple the amount by the =batches= given.
 
-* Graded program 1
+
+#+BEGIN_LATEX
+\textcolor{white}{~\\}
+#+END_LATEX
+----------------------------------------------------------------------
+
+* *Graded program 1*
 
 ** Example output
 
 Game output:
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ./game.exe
 
 --------------------------------------------------------------------------------
@@ -282,11 +263,11 @@ Bob performs "attack"...
 Bob hits Giant Mosquito for 20 damage!
 Giant Mosquito performs "attack"...
 Giant Mosquito hits Bob for 2 damage!
-#+END_SRC
+\end{lstlisting}
 
 Test output:
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ./game.exe test
 TESTS BEGIN (Area)--------------------------------------------------------------
 [PASS] Area - Default constructor should set pointers to nullptr
@@ -327,235 +308,185 @@ TESTS BEGIN (Character)---------------------------------------------------------
 [NOTE] Player/NPC DecideAction() should be tested manually!
 [NOTE] Character Display() should be tested manually!
 FINISHED (14 TESTS, 14 PASS, 0 FAIL)--------------------------------------------
-#+END_SRC
+\end{lstlisting}
 
 ** Instructions
 
 The following classes have been declared.
 
-*Area* - One location in the game. It contains pointers to other =Area=
+
+#+ATTR_LATEX: :mode table :align | l |
+|---------------------------------------------------------------|
+| *Area*                                                        |
+|---------------------------------------------------------------|
+| - =m_name= : string                                           |
+| - =m_description= : string                                    |
+| - =m_ptrNorth= : Area*                                        |
+| - =m_ptrSouth= : Area*                                        |
+| - =m_ptrEast= : Area*                                         |
+| - =m_ptrWest= : Area*                                         |
+| - =m_enemy= : NPC                                             |
+|---------------------------------------------------------------|
+| + Area()                                                      |
+| + Area( newName : string, newDescription : string )           |
+| + Setup( newName : string, newDescription : string ) : void   |
+| + SetName( newName : string ) : void                          |
+| + SetDescription( newDescription : string ) : void            |
+| + SetNeighbor( direction : char, areaPointer : Area* ) : void |
+| + SetEnemy( newEnemy : NPC ) : void                           |
+| + GetName() const : string                                    |
+| + GetDescription() const : string                             |
+| + GetNeighbor( direction : char ) : Area*                     |
+| + GetEnemyRef() : NPC&                                        |
+| + Display() const : void                                      |
+|---------------------------------------------------------------|
+
+One location in the game. It contains pointers to other =Area=
 objects as well as an =NPC= (enemy/monster) that can be in that location.
 
-#+BEGIN_SRC cpp
-class Area
-{
-public:
-    Area();
-    Area( string newName, string newDescription );
-    void Setup( string newName, string newDescription );
+#+ATTR_LATEX: :mode table :align | l |
+|------------------------------------------------------------|
+| *Character*                                                |
+|------------------------------------------------------------|
+| - =m_name= : string                                        |
+| - =m_health= : int                                         |
+| - =m_maxHealth= : int                                      |
+| - =m_attackPower= : int                                    |
+| - =m_healPower= : int                                      |
+|------------------------------------------------------------|
+| + Character()                                              |
+| + Character( newName : string, newHealth : int,            |
+| ........... newAttackPower : int, newHealPower : int )     |
+| + Setup( newName : string, newHealth : int,                |
+| ........ newAttackPower : int, newHealPower : int ) : void |
+| + SetName( newName : string ) : void                       |
+| + GetName() const : string                                 |
+| + SetHealth( newHealth : int ) : void                      |
+| + GetHealth() const : int                                  |
+| + GetMaxHealth() const : int                               |
+| + SetAttackPower( newAttackPower : int ) : void            |
+| + GetAttackPower() const : int                             |
+| + SetHealPower( newHealPower : int ) : void                |
+| + GetHealPower() const : int                               |
+| + TakeDamage( damage : int ) : void                        |
+| + HealSelf() : void                                        |
+| + DecideAction() const : string                            |
+| + Display() const : void                                   |
+|------------------------------------------------------------|
 
-    void SetName( string newName );
-    void SetDescription( string newDescription );
-    void SetNeighbor( char direction, Area* areaPointer );
-    void SetEnemy( NPC newEnemy );
+#+ATTR_LATEX: :mode table :align | l |
+|------------------------------------------------------|
+| *Player* (inherits Character)                        |
+|------------------------------------------------------|
+| + Player()                                           |
+| + Player( newName : string, newHealth : int          |
+| ......... newAttackPower : int, newHealPower : int ) |
+| + DecideAction() const : string                      |
+|------------------------------------------------------|
 
-    string GetName() const;
-    string GetDescription() const;
-    Area* GetNeighbor( char direction );
-    NPC& GetEnemyRef();
+#+ATTR_LATEX: :mode table :align | l |
+|---------------------------------------------------|
+| *NPC* (inherits Character)                        |
+|---------------------------------------------------|
+| + NPC()                                           |
+| + NPC( newName : string, newHealth : int,         |
+| ...... newAttackPower : int, newHealPower : int ) |
+| + DecideAction() const : string                   |
+|---------------------------------------------------|
 
-    void Display() const;
-
-private:
-    string m_name;
-    string m_description;
-
-    Area* m_ptrNorth;
-    Area* m_ptrSouth;
-    Area* m_ptrEast;
-    Area* m_ptrWest;
-
-    NPC m_enemy;
-
-    friend class AreaTester;
-};
-#+END_SRC
-
-In *Characters.h* a family of character types are declared.
-
-*Character base class:*
-
-#+BEGIN_SRC cpp
-class Character
-{
-public:
-    Character();
-    Character( string newName, int newHealth,
-               int newAttackPower, int newHealPower );
-
-    void Setup( string newName, int newHealth,
-                int newAttackPower, int newHealPower );
-
-    void SetName( string newName );
-    string GetName() const;
-
-    void SetHealth( int newHealth );
-    int GetHealth() const;
-    int GetMaxHealth() const;
-
-    void SetAttackPower( int newAttackPower );
-    int GetAttackPower() const;
-
-    void SetHealPower( int newHealPower );
-    int GetHealPower() const;
-
-    void TakeDamage( int damage );
-    void HealSelf();
-    string DecideAction() const;
-    void Display() const;
-
-protected:
-    string m_name;
-    int m_health;
-    int m_maxHealth;
-    int m_attackPower;
-    int m_healPower;
-
-    friend class CharacterTester;
-};
-#+END_SRC
-
-*Player subclass:*
-
-#+BEGIN_SRC cpp
-class Player : public Character
-{
-public:
-    Player();
-    Player( string newName, int newHealth,
-            int newAttackPower, int newHealPower );
-    string DecideAction() const;
-};
-#+END_SRC
-
-*NPC subclass:*
-
-#+BEGIN_SRC cpp
-class NPC : public Character
-{
-public:
-    NPC();
-    NPC( string newName, int newHealth, int newAttackPower, int newHealPower );
-    string DecideAction() const;
-};
-#+END_SRC
 
 You will be implementing the following functions, and check your work with
 the automated unit tests. After all the tests pass, the game should be playable.
 
-*** Area.cpp
+*** *Area.cpp*
 
-**** *void Area::SetName( string newName )*
+**** *=void Area::SetName( string newName )=*
+
 Set the corresponding member variable to the value passed in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Area::SetDescription( string newDescription )*
+**** *=void Area::SetDescription( string newDescription )=*
+
 Set the corresponding member variable to the value passed in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Area::SetEnemy( NPC newEnemy )*
+**** *=void Area::SetEnemy( NPC newEnemy )=*
+
 Set the corresponding member variable to the value passed in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *string Area::GetName() const*
+**** *=string Area::GetName() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *string Area::GetDescription() const*
+**** *=string Area::GetDescription() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Area::SetNeighbor( char direction, Area* areaPointer )*
+**** =void Area::SetNeighbor( char direction, Area* areaPointer )=
+
 Check the =direction= parameter given, and then set the corresponding neighbor
 pointer to the =areaPointer= given.
 
 | Direction | Neighbor pointer |
 |-----------+------------------|
-| 'N'       | =m_ptrNorth=     |
-| 'S'       | =m_ptrSouth=     |
-| 'E'       | =m_ptrEast=      |
-| 'W'       | =m_ptrWest=      |
+| ='N'=     | =m_ptrNorth=     |
+| ='S'=     | =m_ptrSouth=     |
+| ='E'=     | =m_ptrEast=      |
+| ='W'=     | =m_ptrWest=      |
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *Area Area::GetNeighbor( char direction )*
+**** =Area* Area::GetNeighbor( char direction )=
 Depending on the value of =direction= return the corresponding neighbor pointer.
 
-| Direction | Neighbor pointer |
-|-----------+------------------|
-| 'N'       | =m_ptrNorth=     |
-| 'S'       | =m_ptrSouth=     |
-| 'E'       | =m_ptrEast=      |
-| 'W'       | =m_ptrWest=      |
+*** *Characters.cpp*
 
-*** Characters.cpp
+**** *=void Character::SetName( string newName )=*
 
-**** *void Character::SetName( string newName )*
 Set the corresponding member variable to the value passed in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Character::SetAttackPower( int newAttackPower )*
+**** *=void Character::SetAttackPower( int newAttackPower )=*
+
 Set the corresponding member variable to the value passed in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Character::SetHealPower( int newHealPower )*
+**** *=void Character::SetHealPower( int newHealPower )=*
+
 Set the corresponding member variable to the value passed in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *string Character::GetName() const*
+**** *=string Character::GetName() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *int Character::GetHealth() const*
+**** *=int Character::GetHealth() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *int Character::GetMaxHealth() const*
+**** *=int Character::GetMaxHealth() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *int Character::GetAttackPower() const*
+**** *=int Character::GetAttackPower() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *int Character::GetHealPower() const*
+**** *=int Character::GetHealPower() const=*
+
 Return the corresponding member variable.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Character::SetHealth( int newHealth )*
+**** *=void Character::SetHealth( int newHealth )=*
+
 Set the =m_health= and =m_maxHealth= member variables to the value passed
 in as a parameter.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Character::TakeDamage( int damage )*
+**** *=void Character::TakeDamage( int damage )=*
+
 Subtract the damage from the =m_health=.
 If =m_health= is less than 0, set it to 0.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *void Character::HealSelf()*
+**** *=void Character::HealSelf()=*
+
 Add the =m_healPower= value to the =m_health= for the character.
 
 If =m_health= is greater than =m_maxHealth=, then set =m_health= to the
 max value.
 
-# ------------------------------------------------------------------
-[[file:../../../images/formatting/spacing.png]]
-**** *string Player::DecideAction() const*
+**** *=string Player::DecideAction() const=*
 
 Display a list of choices to the player: ATTACK or HEAL.
 
