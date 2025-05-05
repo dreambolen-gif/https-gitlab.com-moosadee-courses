@@ -1,0 +1,2 @@
+Undefined reference to [function]
+- Function declaration and definition don't match
