@@ -16,9 +16,7 @@
 *** (CS 200) Course 2: Core C++
 
 - *Course content:*
-  - [[file:cs200/8week.html][8-week format]]
-  - 16-week format
-  - PDF of entire class
+  - [[file:cs200/202506_CS200_book.pdf][Course textbook]] (currently making updates)
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
 
