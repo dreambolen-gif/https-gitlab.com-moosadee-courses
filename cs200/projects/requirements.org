@@ -1,0 +1,65 @@
+- store owner
+  - Store owner
+    - Manage employees.
+    - Manage pay.
+    - Manage products and price.
+    - Manage city tax rate in the system.
+    - View log of transactions and returns.
+  - Employee
+    - Enter product and quantity to add to receipt and price calculation.
+    - Remove an item from a current transaction.
+    - Print receipt at the end.
+    - Issue a refund / process a return.
+
+- UberEats
+  - Driver
+    - Get next order
+    - Update order status
+    - Check payment / delivery log
+  - Restaurant
+    - Add menu items
+    - Check order log
+  - Customer
+    - View restaurants
+    - Add menu items to cart
+    - Create delivery order
+    - Rate driver and restaurant
+    - View order log
+
+
+- Learning Management System
+  - Teacher
+    - Create assignment, points amount
+    - View student assignment submissions, assign grade
+    - View completion and grade for all students
+  - Student
+    - View all assignments and due dates
+    - Submit assignment
+    - View own grades
+
+
+- Goodreads
+  - Reader
+    - Search for a book
+    - Add book to a list
+    - Review a book
+    - Mark reading log
+
+
+- Game data?
+  - Monster bestiary
+  - List of locations, items, ?
+
+
+
+
+
+
+Example from https://www.atlassian.com/work-management/project-management/acceptance-criteria
+User story: As a customer, I want to search for products by name to find certain items easily.
+
+    Acceptance criteria:
+        The search function should return results that exactly match the entered product name.
+        The search function should also return results that partially match the entered product name (with at least three matching characters).
+        Search results should be displayed clearly and organized, including the product name, image, and price.
+        The search results page should allow pagination to display a maximum of 20 items per page.
