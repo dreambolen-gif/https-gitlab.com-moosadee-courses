@@ -38,7 +38,18 @@
 
 # ------------------------------------------------------------------ Intros
 ** Concept introductions
+*** Unit 1 Intro: Welcome to the course!
+#+INCLUDE:"../share/intros/RWCourse.org"
 
+#+INCLUDE: "../latex/new-page.org"
+*** Unit 1 Intro: Ethics and Academic Honesty
+#+INCLUDE:"../share/intros/AcademicHonesty.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Unit 1 Intro: Setup
+#+INCLUDE:"../share/intros/Setup.org"
+
+#+INCLUDE: "../latex/new-page.org"
 *** Unit 2 Intro: main() - Structure of a C++ program
 #+INCLUDE:"intros/CPPBasics_1_main.org"
 
@@ -137,7 +148,8 @@
 #+INCLUDE: "../latex/new-paragraph.org"
 ** Lab instructions
 
-*** Unit 2 Lab: Variables and output
+*** Unit 2 Lab: Programs and Variables
+#+INCLUDE: "labs/u02_ProgramsAndVariables/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 3 Lab: Control flow
@@ -205,6 +217,34 @@
 # ------------------------------------------------------------------ Appendix
 #+INCLUDE: "../latex/new-page.org"
 * Appendix: Lab starter code
+** u02 Programs and Variables
+*** practice 1 - greetings
+**** greetings.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice1_greetings/greetings.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - sum
+**** sum.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice2_sum/sum.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - order
+**** order.cpp
+**** sum.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice3_order/order.cpp" src cpp
+#+END_FRAMED
+
+*** graded program - apartment
+**** apartment.cpp
+**** sum.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/graded_program/apartment.cpp" src cpp
+#+END_FRAMED
+
+
 
 ** u04 Structs
 

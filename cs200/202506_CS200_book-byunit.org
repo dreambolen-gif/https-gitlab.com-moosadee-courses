@@ -42,20 +42,20 @@
 #+INCLUDE: "../latex/new-paragraph.org"
 *Unit links:*
 
+*** Unit 1 Intro: Welcome to the course!
+#+INCLUDE:"../share/intros/RWCourse.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Unit 1 Intro: Ethics and Academic Honesty
+#+INCLUDE:"../share/intros/AcademicHonesty.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Unit 1 Intro: Setup
+#+INCLUDE:"../share/intros/Setup.org"
+
 # ------------------------------------------------------------------ Unit 2
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 2: Programs and variables
-
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- 🆕 Intro: main() - Structure of a C++ program (Canvas link)
-- 🆕 Intro: Variables and data types (Canvas link)
-- 🆕 Intro: cout - Console output (Canvas link)
-- 🆕 Intro: cin - Console input (Canvas link)
-- 🆕 Intro: Program arguments (Canvas link)
-- 💾 Lab: Variables and output (Canvas link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968433][🙆 Status update (Week 1/8) (Canvas link)]]
 
 *** 🆕 Intro: main() - Structure of a C++ program
 #+INCLUDE:"intros/CPPBasics_1_main.org"
@@ -78,7 +78,8 @@
 #+INCLUDE:"intros/ProgramArguments.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Variables and output
+*** 💾 Lab: Programs and Variables
+#+INCLUDE: "labs/u02_ProgramsAndVariables/instructions.org"
 
 # ------------------------------------------------------------------ Unit 3
 #+INCLUDE: "../latex/new-page.org"
@@ -338,6 +339,34 @@
 # ------------------------------------------------------------------ Appendix
 #+INCLUDE: "../latex/new-page.org"
 * Appendix: Lab starter code
+** u02 Programs and Variables
+*** practice 1 - greetings
+**** greetings.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice1_greetings/greetings.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - sum
+**** sum.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice2_sum/sum.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - order
+**** order.cpp
+**** sum.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice3_order/order.cpp" src cpp
+#+END_FRAMED
+
+*** graded program - apartment
+**** apartment.cpp
+**** sum.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/graded_program/apartment.cpp" src cpp
+#+END_FRAMED
+
+
 
 ** u04 Structs
 

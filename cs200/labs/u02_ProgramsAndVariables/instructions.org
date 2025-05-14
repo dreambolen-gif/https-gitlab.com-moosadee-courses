@@ -1,0 +1,265 @@
+# -*- mode: org -*-
+
+* *Practice 1 - Greetings*
+
+** Example output
+\begin{lstlisting}[style=terminal]
+$ ./Greet.exe
+
+-- GREETINGS PROGRAM --
+Welcome to CS 200, Semester: Summer 2025
+
+-- GOODBYE! --
+\end{lstlisting}
+
+** Reference
+
+*** Variable declaration
+Variable declarations require a data-type and a name. Variable names
+CANNOT have spaces. Style-wise, variable names should start with
+a lower-case letter.
+
+\begin{lstlisting}[style=form]
+TYPE NAME;
+\end{lstlisting}
+
+\begin{lstlisting}[style=cpp]
+int number;
+string text;
+\end{lstlisting}
+
+*** Variable assignment
+To assign a value to a variable, we use the assignment operator =.
+Note that string values must be written in double-quotes.
+
+\begin{lstlisting}[style=form]
+STRINGVAR = "VALUE";
+INTVAR = 123;
+\end{lstlisting}
+
+*** Display text with cout
+Use the =cout= command to write variable values or string literals
+to the screen. The =endl= command ends the line. You can chain
+multiple items together by putting the stream operator =<<= between
+the items.
+
+\begin{lstlisting}[style=form]
+cout << "TEXT: " << VARIABLE << endl;
+\end{lstlisting}
+
+*** Building the program
+Go to *View > Terminal*. Type in =g++ greetings.cpp -o Greet.exe=
+
+*** Running the program
+- After building, type in =./Greet.exe= to run the program.
+
+** Instructions
+
+Three variables have already been declared:
+
+\begin{lstlisting}[style=cpp]
+string course_name;
+string season;
+int year;
+\end{lstlisting}
+
+1. Assign values to each of the variables:
+
+   | Variable name | Value              |
+   |---------------+--------------------|
+   | =course_name= | "CS 200"           |
+   | =season=      | The current season |
+   | =year=        | The year           |
+
+2. Next, use =cout= statements to display labels (e.g., "Welcome to ")
+   followed by the variable.
+
+--------------------------------------------------------------------------------
+
+* *Practice 2 - Sum*
+
+** Example output
+
+\begin{lstlisting}[style=terminal]
+$ ./Sum.exe
+
+-- SUM PROGRAM --
+Not enough arguments! Expected: ./Sum.exe NUMBER1 NUMBER2
+
+
+$ ./Sum.exe 3 5
+
+-- SUM PROGRAM --
+3 + 5 = 8
+
+-- GOODBYE! --
+\end{lstlisting}
+
+** Reference
+
+*** Math expression with assignment statement
+An assignment statement can have a mathematical expression on the
+RHS (Right Hand Side):
+
+\begin{lstlisting}[style=form]
+VARIABLE = ITEM1 + ITEM2 - ITEM3;
+\end{lstlisting}
+
+*** Programs with arguments
+Programs that take in arguments have a =main= function that looks
+like this:
+
+\begin{lstlisting}[style=cpp]
+int main( int argCount, char* args[] )
+\end{lstlisting}
+
+When a program has an argument, that means you run it
+and then provide additional information on the same line.
+
+Running program without arguments:
+\begin{lstlisting}[style=terminal]
+$ ./Sum.exe
+\end{lstlisting}
+
+Running program with arguments:
+\begin{lstlisting}[style=terminal]
+$ ./Sum.exe 3 5
+\end{lstlisting}
+
+The items given after the program name can be loaded into the
+program. They start off as strings, but we can convert them to
+integers with =stoi= or floats with =stof=.
+
+\begin{lstlisting}[style=cpp]
+int myNumber = stoi( args[1] );
+\end{lstlisting}
+
+*** Building the program
+Go to *View > Terminal*. Type in =g++ sum.cpp -o Sum.exe=
+
+*** Running the program
+- After building, type in =./Sum.exe ARG1 ARG2= to run the program.
+  This program expects you to pass in two numbers to calculate.
+
+** Instructions
+
+When launching this program the user needs to provide two numbers.
+This program will then compute the sum of those two numbers and
+display the result on the screen.
+
+In the program, three variablse are already declared: =number1=,
+=number2=, and =result=. The =number1= and =number2= variables are
+storing the values passed in as arguments, as floats.
+
+Use an assignment statement to calculate =number1 + number2= and
+store the result in the =result= variable.
+
+#+BEGIN_LATEX
+\textcolor{white}{~\\}
+#+END_LATEX
+--------------------------------------------------------------------------------
+
+* *Practice 3 - Order*
+
+** Example output
+
+\begin{lstlisting}[style=terminal]
+$ ./Order.exe
+
+-- ORDER PROGRAM --
+Not enough arguments! Expected: ./Order.exe FOOD PRICE AMOUNT
+
+
+$ ./Order.exe burrito 2.99 3
+
+-- ORDER PROGRAM --
+Food: burrito
+Price, each: $2.99
+Amount ordered: 3
+Total price: $8.97
+
+-- GOODBYE! --
+\end{lstlisting}
+
+** Reference
+
+*** Building the program
+Go to *View > Terminal*. Type in =g++ order.cpp -o Order.exe=
+
+*** Running the program
+- After building, type in =./Order.exe ARG1 ARG2 ARG3= to run the program.
+  This program expects you to give a food (string), a price (float),
+  and a quantity (integer).
+
+** Instructions
+
+When launching this program the user needs to provide three
+arguments: 1. the name of a food (one word only), 2. the price of
+that food, and 3. the quantity of that food to be ordered.
+
+Calculate the total cost of the purchase, which will be the =amount=
+times the =price=. Store the result in the =total_cost= variable.
+
+Afterwards, use =cout= statements to display each of the following items:
+- A label "Food:", followed by the variable =food=.
+- A label "Price, each: $", followed by the variable =price=.
+- A label "Amount ordered:", followed by the variable =amount=.
+
+#+BEGIN_LATEX
+\textcolor{white}{~\\}
+#+END_LATEX
+--------------------------------------------------------------------------------
+
+* Graded program - Apartment
+
+** Example output
+
+\begin{lstlisting}[style=terminal]
+  $ ./a.out
+  -- APARTMENT PROGRAM --
+  Not enough arguments! Expected: ./a.out ROOM1NAME ROOM1WIDTH ROOM1LENGTH ROOM2NAME ROOM2WIDTH ROOM2LENGTH
+
+  $ ./Apart.exe Bathroom 10 12 Kitchen 20 25
+
+  -- APARTMENT PROGRAM --
+  ROOM 1: Bathroom
+  Dimensions: 10 x 12
+  Area: 120 sqft
+
+  ROOM 2: Kitchen
+  Dimensions: 20 x 25
+  Area: 500 sqft
+
+  Total apartment sqft: 620
+
+  -- GOODBYE! --
+\end{lstlisting}
+
+** Reference
+
+*** Building the program
+Go to *View > Terminal*. Type in =g++ apartment.cpp -o Apartment.exe=
+
+*** Running the program
+- After building, type in
+  =./Apartment.exe NAME WIDTH LENGTH NAME WIDTH LENGTH=.
+  This program expects you to pass ih the name, width, and length
+  for two rooms.
+
+** Instructions
+
+In this program the user will pass in a *name, width, and length* for
+two rooms (so 6 arguments total).
+The program will calculate each room's *area*, display its *dimensions
+and area*, and also calculate the total area for both rooms together.
+
+*** Instructions
+
+The arguments are saved in the various room variables in the starter code.
+
+The program will display both rooms' names and dimensions (as
+"WIDTH X LENGTH") and calculate the area, displaying it with "sqft"
+at the end.
+
+See the example output for what the program output should look like.
+(Doesn't have to match exactly.)

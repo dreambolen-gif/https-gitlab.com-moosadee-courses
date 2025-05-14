@@ -1,0 +1,199 @@
+
+#+ATTR_LATEX: :width 0.2\textwidth
+[[file:../../images/rw/greet.png]]
+
+Hi! I'm R.W.! Let's go over some of the aspects of my course and
+policies to get you acquainted with the way I design my courses.
+You can also find more specific details in the course *Syllabus*.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *What grade do you need? What grade do you want?*
+
+Some students have criteria they need to meet in order to get
+financial aid or VA benefits or maintain visa status or other things.
+Keep this in mind - once it's towards the end of the semester, it
+will be harder to catch up on things if you're already really behind!
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*It is pretty easy to get an A in my class.*
+
+Most students who receive F's just don't turn in work all semester.
+Similar for D's, and C's are usually also missing a big chunk of work.
+Completing all of the assignments should at least get you a B, if not an A.
+
+I try to make sure all my assignments are pertinent and as concise
+as I can make them; I don't just create busy work. All of what I
+design is meant to give you a foundation, scaffolding, and help you
+learn the concepts, learn how to learn, and practice problem solving.
+
+You can also redo your work. Turn in what you have by the due date -
+even if it's incomplete - and I'll give feedback and you can fix it
+up with no late penalty to the updates.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *Delivery methods: Online or HyFlex*
+
+- *Online:* These courses don't have set meeting times, though I
+  do have links to archived lectures on the topics.
+- *HyFlex:* These courses have a scheduled class time. I will be in
+  the classroom at the scheduled class time and you can either:
+  1. Attend in person
+  2. Attend via zoom
+  3. Not attend, then watch the archived video later. (Please make
+     sure you watch the archived videos to keep up with course
+     news and topics we cover!)
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *Course supplies*
+
+We'll cover set up in another section, but the supplies for this
+course will be:
+- *Textbook:* (This document)
+- *Zoom:* You can use this to remotely join office hours or, if
+  we have a scheduled class, you can removely join that way.
+- *GitLab account:* We will be using source control for storing
+  source code throughout the semester. I'll have more info on
+  setup later on.
+- *Compiler:* MinGW for Windows, g++ for Linux, and Mac
+  technically uses clang but you can use it through the g++ comamnd.
+- *Debugger:* gdb for Windows and Linux, lldb for Mac.
+- *Additional:* make and the git software.
+- *IDE:* VS Codium (preferred) or VS Code.
+  - You can use another code editor like vim, emacs, geany, etc.
+    if you prefer (please not Visual Studio or Code::Blocks).
+    We will be building and debugging our programs from the terminal.
+
+If you get stuck on any part of setup (covered later), please reach
+out to me *immediately* so we can get it ironed out! The best way
+to contact me is via the *Canvas inbox*.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *Computer skills and study skills*
+
+I expect you to have these base level *computer skills.* If you do not,
+you can find tutorials online and on YouTube.
+
+- Navigating your Operating System, including:
+  - Installing software
+  - Running software
+  - Locating saved files on your computer
+  - Writing text documents, exporting to PDF
+  - Taking screenshots
+  - Editing .txt and other plaintext files
+- Navigating the internet:
+  - Navigating websites, using links
+  - Sending emails
+  - Uploading attachments
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+For *study skills* you'll need to be able to keep up with dates and
+notes that you can reference back while working on assignments.
+You'll be practicing problem solving skills as well. You don't need
+to be a master of these yet, but you will be getting more practice
+this semester:
+
+- Breaking down problems - Looking at a problem in small pieces and
+   tackling them one part at a time.
+- Organizing your notes so you can use them for reference while coding.
+- Reading an entire part of an assignment before starting - these
+  aren't step-by-step to-do lists.
+- Learning how to ask a question - Where are you stuck, what are you
+  stuck on, what have you tried?
+- Recognizing when additional learning resources are needed and
+   seeking them out - such as utilizing JCCC's Academic Achievement
+   Center tutors.
+- Managing your time to give yourself enough time to tackle challenges,
+   rather than waiting until the last minute.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*How to ask questions* - When asking questions about a programming
+assignment via email, please include the following information so
+I can answer your question:
+
+- Be sure to let me know WHICH ASSIGNMENT IT IS, the specific
+  assignment name, so I can find it.
+- Commit and push your code to the GitLab server so I can view it.
+- Include a SCREENSHOT of what's going wrong.
+- What have you tried so far?
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *Course attendance*
+
+I count attendance as completing one or more assignments assigned
+for a given week.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*First week attendance*
+
+During the first week of classes, instructors are required to log
+student attendance. Students who have not attended during the first
+week of classes will get auto-dropped by the system. You can get
+reinstated into a class if this happens.
+
+(JCCC Reinstatement info:
+[[https://www.jccc.edu/admissions/enrollment/reinstatement.html]])
+
+For my courses, to be counted as "in attendance", you must finish
+the setup assignments.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*No auto-withdrawal*
+I do not auto-drop students for non-attendance. Make sure to keep on
+top of the last-withdrawal date and your grade and figure out what
+is best for you.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *Due dates*
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/coursenav/duedates.png]]
+
+Assignments have a Due Date and an Available Until Date (on the
+teacher side, it says "End Date" so sometimes I call it that).
+
+- *Due dates* are set as a guide for when you should have your
+   assignments in by.
+  - Assignments turned in after the due date will have a small daily
+    penalty taken from the maximum available score.
+- *End dates/available until dates* are a hard-stop for when an
+   assignment can be turned in. Assignments cannot be turned in after
+    this date.
+- *Resubmissions:*
+  - *Concept introductions:* You can take these as many times as
+     you'd like. Highest grade is saved.
+  - *Labs:* After I've graded your work and given feedback, you can
+     go back and fix it up and turn it in again for an improved score.
+     If you turned in a good-faith effort originally before the
+     due-date then any fixes after the due date will not have the
+     late penalty. If you're really stuck, turn in what you have
+     and I'll give feedback and you can fix it afterwards.
+  - *Project:* The project is a single assignment in multiple parts.
+    You can turn it in multiple times to get updated scores, working
+     towards the final version.
+  - *Exam:* The Mastery Check is cumulative and can be taken once a
+     week. Highest score is saved. It is built from a pool of
+     questions so each time might be a little different.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+* *Grading style*
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/coursenav/example-grade-breakdown.png]]
+
+In my courses I set all assignments for all students to at 0% score
+at the start of the semester. Every student starts at a 0% grade.
+As you work on assignments, your grade will continue going up -
+it won't ever go down! You can watch course progress throughout the
+semester. I attempt to do all the grading once a week and then update
+this graph. You will be working up toward the final grade that you
+want to get.
+
+Note that certain assignment types are worth more than others; the
+exam is 40% of your grade, so even getting 50% on the exam will make
+your grade go up by +20%.
+
+
+
+# * Ethics and Academic Honesty
+
+# * Getting started with classwork

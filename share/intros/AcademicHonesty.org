@@ -1,0 +1,69 @@
+Basically, I come from industry where I worked as a software
+developer. I think it is reasonable to expect that students will have
+access to their textbooks, their IDE to write code, other people, AI,
+and search engines to try to solve problems. At the same time, it's
+important that you know why you're implementing what you are and just
+having someone or something else implement your work for you doesn't
+help your own growth as an expert.
+
+In particular, there are situations where you won't have a computer
+to be able to reference things as needed. The biggest here is probably
+the job interview where "whiteboarding" or solving problems on
+whiteboards or paper without a computer is a pretty common testing
+mechanic during technical interviews. It's fine if you don't have
+syntax 100% memorized, but you should understand the features of a
+language and have problem solving skills.
+
+I've designed everything in this course, trying to set things up so
+it starts easier and hand-holdy and increases with difficulty over
+time, like a video game. I try to make sure that I provide you with
+all the background knowledge and practice you need ahead of time to
+prepare you for larger assignments and exams. I also make my resources
+publicly available online so you can also keep referencing them after
+the class is over, on YouTube and on my textbook website.
+
+I want to help you learn how to program. I am a resource here at the
+college, as is the tutoring services of the Academic Achievement
+Center, your classmates, and the computing clubs here on campus. If
+you're stuck on something or need help with problem solving, I am
+here to help you out. I have office hours, class time, you can email
+me on Canvas or message me on Discord.
+
+The main thing I ask from you is that you don't plagiarize.
+Presenting somebody or something else's work as your own is the thing
+I take issue with the most. I want you to work on assignments, I
+expect that you'll make mistakes, but you have every chance to redo
+lab and project assignments and make them better. We're able to
+collaborate together to improve your initial work. So, I hope that
+you don't feel the need to resort to plagiarizing in this class.
+
+So, basically:
+
+    ❌ *DON'T:* copy/paste test coding questions into an AI and have
+    it spit out the "solution" for you, to paste back in as your own
+    work. - Even if you lose points on an exam, your overall grade
+    will probably be fine, or we can come up with new tasks to earn
+    some of those points back.
+    ❌ *DON'T:* copy/paste lab and project code from other people,
+    AI, forums online, homework reference websites, etc. You're going
+    to learn the best by trying to work on it, and asking for guidance
+    from me or a tutor or even brainstorming with classmates.
+    ✅ *OK:* Referencing code and using it to learn from is fine.
+    But you need to make sure you understand what you're reading.
+    ✅ *OK:* If you're going to copy/paste a bit of code (i.e., a line
+    of code or two) from elseware, please "cite" your source by pasting
+    a link to the code in a comment nearby.
+
+I take note of plagiarism issues as I grade throughout the semester,
+though I might not mention anything right away, or might only mention
+one place at first. I might not contact you about this until later in
+the semester. Found instances of academic dishonesty will result in
+points lost on assignments as a first warning, and then a report
+to the department afterwards.
+
+Again, I'm here to help you learn and I am a resource. You're
+responsible for knowing what you need help with and seeking that
+help out in an academically honest manner. Feel free to reach out
+to me any time with any questions.
+
+--RW
