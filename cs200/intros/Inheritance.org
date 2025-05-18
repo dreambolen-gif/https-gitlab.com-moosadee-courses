@@ -4,8 +4,20 @@
 
 - *Terms to know:* Inheritance, composition, protected accessibility,
   function overriding,
+- *Concepts:*
 - *New code:* How to have one class inherit from another.
   How to have one class compose another.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/pointers/pointto.png]]
+
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
+
+\begin{lstlisting}[style=cpp]
+\end{lstlisting}
 
 ----------------------------------------------------------------------
 

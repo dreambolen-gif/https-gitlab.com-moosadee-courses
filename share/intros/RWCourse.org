@@ -177,6 +177,7 @@ teacher side, it says "End Date" so sometimes I call it that).
 #+INCLUDE: "../../latex/new-paragraph.org"
 * *Grading style*
 
+#+CAPTION: A line chart. X-axis is date, Y-axis is grade percent. The lines represent different students' progress throughout the semester.
 #+ATTR_LATEX: :width 0.7\textwidth
 [[file:../../images/coursenav/example-grade-breakdown.png]]
 
@@ -191,9 +192,3 @@ want to get.
 Note that certain assignment types are worth more than others; the
 exam is 40% of your grade, so even getting 50% on the exam will make
 your grade go up by +20%.
-
-
-
-# * Ethics and Academic Honesty
-
-# * Getting started with classwork

@@ -1,13 +1,27 @@
 # -*- mode: org -*-
 # THIS ALL SHOULD BE REVISED; IT LOOKS LIKE I HAVE THE SAME
 # SECTIONS MULTIPLE TIMES!
+:PROPERTIES:
+:ID:       92a81ca4-cc47-4e45-97e2-8a257584b110
+:END:
 
 
 
 *Overview:*
-
 - *Terms to know:*
+- *Concepts:*
 - *New code:*
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/pointers/pointto.png]]
+
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
+
+\begin{lstlisting}[style=cpp]
+\end{lstlisting}
 
 ----------------------------------------------------------------------
 

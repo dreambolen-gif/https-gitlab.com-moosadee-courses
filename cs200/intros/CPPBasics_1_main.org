@@ -158,7 +158,8 @@ The =<<= sign is known as the *output stream operator.*
 --------------------------------------------------------------------
 * *Programs with arguments*
 
-#+ATTR_LATEX: :width 0.8\textwidth
+#+CAPTION: The VS Code IDE with a code file on top and the terminal with the program running on the bottom, showing the order of the arguments.
+#+ATTR_LATEX: :width 0.7\textwidth
 [[file:../../images/reference/vscode-simpleargs.png]]
 
 Traditional command line programs may also take in program arguments

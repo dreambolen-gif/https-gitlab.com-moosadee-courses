@@ -15,7 +15,7 @@ You will also need a code editor
 Just complete the Canvas assignment as well,
 "🛠️ Linux setup - IDE, Source Control, and Dev Tools install"
 
-#+INCLUDE: "../../latex/new-paragraph.org"
+--------------------------------------------------------------------
 * *Setup for Mac*
 
 Go to the App Store and install XCode.
@@ -29,7 +29,7 @@ VS Code ([[https://code.visualstudio.com/download]]).
 View the testing steps in the Canvas assignment,
 "🛠️ Mac setup - IDE, Source Control, and Dev Tools install"
 
-#+INCLUDE: "../../latex/new-paragraph.org"
+--------------------------------------------------------------------
 * *Setup for Windows*
 
 You will need to install g++, make, and gdb via the MinGW installer:
@@ -45,6 +45,7 @@ Also install Git: [[https://git-scm.com/downloads]]
 For step-by-step instructions, view the Canvas assignment,
 "🛠️ Windows Setup - IDE, Source Control, and Dev Tools install".
 
+--------------------------------------------------------------------
 * *All - Setting up and configuring Git*
 
 See the Canvas assignment for step-by-step instructions:

@@ -257,6 +257,7 @@ Price: $10.90
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** Tables and columns
 
+#+CAPTION: A simple table in a command line C++ program. There are three columns: ID, Student, and GPA, with the column headers shown on top.
 #+ATTR_LATEX: :width 0.4\textwidth
 [[file:../../images/bytopic/iostream/nice-output.png]]
 

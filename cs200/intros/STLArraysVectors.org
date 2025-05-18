@@ -3,12 +3,22 @@
 *Overview:*
 
 - *Terms to know:*
+- *Concepts:*
 - *New code:*
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/pointers/pointto.png]]
+
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
+
+\begin{lstlisting}[style=cpp]
+\end{lstlisting}
+
 ----------------------------------------------------------------------
-
-
-** std::array
+* *std::array*
 
 C++ provides various handy functionality in it's standard library (abbreviated,
 unfortunately, as "std"). This includes a smarter array, as well as another

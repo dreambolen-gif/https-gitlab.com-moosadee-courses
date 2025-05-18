@@ -3,12 +3,22 @@
 *Overview:*
 
 - *Terms to know:*
+- *Concepts:*
 - *New code:*
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/pointers/pointto.png]]
+
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
+
+\begin{lstlisting}[style=cpp]
+\end{lstlisting}
+
 ----------------------------------------------------------------------
-
-
-* Intro: Traditional arrays
+* *Intro: Traditional array*s
 # TODO: I tried to "sync" this back up with the Concept Introduction on
 #       Canvas, but I don't like the order that everything is in. But there's
 #       a ton of this work to do so I'm not going to clean this up right now.

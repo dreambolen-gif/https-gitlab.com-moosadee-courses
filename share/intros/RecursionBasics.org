@@ -1,5 +1,25 @@
 # -*- mode: org -*-
 
+*Overview:*
+
+- *Terms to know:*
+- *Concepts:*
+- *New code:*
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/pointers/pointto.png]]
+
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
+
+\begin{lstlisting}[style=cpp]
+\end{lstlisting}
+
+----------------------------------------------------------------------
+
+
 *NOTE: The math notation will only show up properly in the PDF file!*
 
 #+ATTR_LATEX: :width 0.6\textwidth

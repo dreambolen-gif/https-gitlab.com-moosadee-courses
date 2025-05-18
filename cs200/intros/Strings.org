@@ -2,9 +2,12 @@
 
 *Overview:*
 
-- *Terms to know:* 
+- *Terms to know:* Strings, library, concatenation,
 - *Concepts:*
-  - A =string= is technically an array of...
+  - To use string library you need to have =#include <string>=
+  - A =string= is technically an array of characters.
+  - =string::npos= is used for the find function when a substring
+    is NOT found within the first string.
 - *New code:*
   - The [[https://cplusplus.com/reference/string/string/][C++ std::string library functionality]]
     - [[https://cplusplus.com/reference/string/string/size/][size()]]
@@ -15,17 +18,10 @@
     - [[https://cplusplus.com/reference/string/string/erase/][erase(pos, len)]]
     - [[https://cplusplus.com/reference/string/string/replace/][replace(pos, len, str)]]
 
-- How would you output the letter at position 0 in a string? At position 2?
-- What function is used to get the amount of characters in a string?
-- What operator is used to combine (concatenate) two strings together?
-- What does the find() function return if the searched-for substring is
-  not found?
 
 ----------------------------------------------------------------------
 
-* *The C++ string library*
-
-#+ATTR_LATEX: :width 0.5\textwidth
+#+ATTR_LATEX: :width 0.3\textwidth
 [[file:../../images/bytopic/strings/stringarray.png]]
 
 A *string* is a special data type that really is just an *array of char*
@@ -38,7 +34,8 @@ the letter ='a'= and ='A'= different, since they are represented by different
 number codes. Keep that in mind for each of the string's functions.
 
 
-** *Strings as arrays8
+----------------------------------------------------------------------
+* *Strings as arrays*
 
 When we declare a string like this:
 
@@ -56,7 +53,8 @@ Declaring a string actually gives us an *array of =char= variables*. We
 can access the string as a whole by using the string variable's name (=str=),
 or access one =char= at a time by treating =str= like an array.
 
-** *Subscript operator - get one char with [ ]*
+----------------------------------------------------------------------
+* *Subscript operator - get one char with [ ]*
 
 We can access each letter of the string directly with the *subscript operator*,
 just like an array:
@@ -71,6 +69,7 @@ cout << str[3] << endl; // Outputs z
 cout << str[4] << endl; // Outputs a
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 Because we can act on a string like an array, this means we can also use a
 variable to access an arbitrary *index* of a character in the array...
 
@@ -83,6 +82,7 @@ cin >> i;
 cout << str[i];
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 Or even iterate over the string with a *for loop*...
 
 *Example:* Iterating and displaying each letter of a string
@@ -97,9 +97,13 @@ for ( int i = 0; i < str.size(); i++ )
 Additionally, strings have a set of *functions* that we can use to manipulate,
 search, and otherwise work with them.
 
-** *String functionality*
+----------------------------------------------------------------------
+* *String library functionality*
 
-*** *Size of the string*
+** *Size of the string*
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/strings/catsdogs.png]]
 
 #+BEGIN_QUOTE
 
@@ -113,12 +117,11 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/size/]]
 #+END_QUOTE
 
 
-- Example: Outputting a string's length ::
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example: Outputting a string's length*
 
-   Let's write a little program that asks the user to enter some text, and then
-   outputs the length of the string:
-
-*Example:*
+Let's write a little program that asks the user to enter some text, and then
+outputs the length of the string:
 
 \begin{lstlisting}[style=cpp]
 string text;
@@ -138,14 +141,14 @@ Enter some text: cats dogs
 That string is 9 characters long!
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../images/bytopic/strings/catsdogs.png]]
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example: Counting z's*
 
-- Example: Counting z's ::
-  If we wanted to use a *for loop* to iterate over all the letters of an
-  array, we could! Perhaps we want to count the amount of z's that show up:
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/strings/wizard.png]]
 
-*Example:*
+If we wanted to use a *for loop* to iterate over all the letters of an
+array, we could! Perhaps we want to count the amount of z's that show up:
 
 \begin{lstlisting}[style=cpp]
 string text;
@@ -177,11 +180,12 @@ Enter some text: The wizard fought a zombie lizard
 There were 3 z(s) in the string!
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../images/bytopic/strings/wizard.png]]
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Concatenating strings with +*
 
-*** *Concatenating strings with +*
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:../../images/bytopic/strings/luna.png]]
 
 We can use the =+= operator to add strings together as well. This is called
 *concatenation*.
@@ -190,8 +194,6 @@ Let's say we have two strings we want to combine - =favoriteColor= and
 =petName=, we can use the concatenation operator =+= to build a new
 string, =superSecurePassword=.
 
-*Example:*
-
 \begin{lstlisting}[style=cpp]
 string favoriteColor = "purple";
 string petName = "Luna";
@@ -199,9 +201,7 @@ string superSecurePassword = favoriteColor + petName;
 cout << superSecurePassword << endl; // = purpleLuna
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../images/bytopic/strings/luna.png]]
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 We can also add onto strings by using the =+== operator. Let's say you're
 building a string over time in a program, and want to *append* parts separately.
 
@@ -225,11 +225,10 @@ At the end of the program, the value of =pizzaToppings= would be:
 
 ="Buffalo sauce, Cheese, Pineapple"=
 
-
-*** *Finding text with find()*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Finding text with find()*
 
 #+BEGIN_QUOTE
-
 *=size_t find (const string& str, size_t pos = 0 ) const;=*
 
 The find function can be used to look for a substring in a bigger string. If
@@ -247,8 +246,6 @@ So when we want to search a string for some text, we can call it like
 unsigned integer: the location of the =findMeString= within =bigString=, or
 the value of =string::npos= when it is not found.
 
-
-*Example:*
 
 \begin{lstlisting}[style=cpp]
 string str = "this was written during the 2021 winter storm make it stop please.";
@@ -268,10 +265,14 @@ The text "winter" was found at position 33
 \end{lstlisting}
 
 
-*** *Finding substrings with substr()*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Finding substrings with substr()*
+
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/strings/bob.png]]
 
 #+BEGIN_QUOTE
-
 *=string substr (size_t pos = 0, size_t len = npos) const;=*
 
 Returns a string within the string, starting at the position =pos= provided,
@@ -283,8 +284,6 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/substr/]]
 
 With the =substr()= function, we can pull part of a string out, using a
 starting point and a length.
-
-*Example:*
 
 \begin{lstlisting}[style=cpp]
 string text = "Name: Bob";
@@ -303,10 +302,11 @@ cout << "Extracted \"" << name << "\"." << endl;
 Extracted "Bob".
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../images/bytopic/strings/bob.png]]
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Comparing text with compare()*
 
-*** *Comparing text with compare()*
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/strings/compare.png]]
 
 #+BEGIN_QUOTE
 
@@ -327,8 +327,6 @@ comparing ='a'= to ='A'= would actually return a positive number.)
 
 Documentation: [[https://www.cplusplus.com/reference/string/string/compare/]]
 #+END_QUOTE
-
-*Example:*
 
 \begin{lstlisting}[style=cpp]
 string first;
@@ -354,14 +352,11 @@ Enter second string: banana
 Result: -1
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../images/bytopic/strings/compare.png]]
 
-
-*** *Inserting text into a string with insert()*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Inserting text into a string with insert()*
 
 #+BEGIN_QUOTE
-
 *=string& insert (size_t pos, const string& str);=*
 
 This function will take the calling string and modify it by inserting the
@@ -369,8 +364,6 @@ string =str= at the position =pos=.
 
 Documentation: [[https://www.cplusplus.com/reference/string/string/insert/]]
 #+END_QUOTE
-
-*Example:*
 
 \begin{lstlisting}[style=cpp]
 string text = "helloworld";
@@ -401,7 +394,8 @@ Enter position to insert: 5
 String is now: hello-to the-world
 \end{lstlisting}
 
-*** *Erasing a chunk of text with erase()*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Erasing a chunk of text with erase()*
 
 #+BEGIN_QUOTE
 
@@ -412,8 +406,6 @@ This function will return a string with a portion erased, starting at position
 
 Documentation: [[https://www.cplusplus.com/reference/string/string/erase/]]
 #+END_QUOTE
-
-*Example:*
 
 \begin{lstlisting}[style=cpp]
 string text = "helloworld";
@@ -443,7 +435,8 @@ Enter length of text to erase: 5
 String is now: herld
 \end{lstlisting}
 
-*** *Replacing a region of text with replace()*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Replacing a region of text with replace()*
 
 #+BEGIN_QUOTE
 
@@ -454,9 +447,6 @@ place of the erased text.
 
 Documentation: [[https://www.cplusplus.com/reference/string/string/replace/]]
 #+END_QUOTE
-
-
-*Example:*
 
 \begin{lstlisting}[style=cpp]
 string text = "helloworld";

@@ -40,6 +40,7 @@
 # #+ATTR_LATEX: :width 0.4\textwidth
 # file:../../images/reference/vscode-simpleprogram.png
 # 
+[[file:../../images/bytopic/pointers/pointto.png]]
 # \begin{lstlisting}[style=terminal]
 # \end{lstlisting}
 # 

@@ -2,13 +2,35 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Terms to know:* Input file stream, output file stream, stream operator
+- *Concepts:*
+  - To use file I/O you need to have =#include <fstream>=
+  - How to save files and load and parse them.
 - *New code:*
+  - Declare an Input File variable: =ifstream VARIABLE;=
+  - Declare an Output File variable: =ofstream VARIABLE;=
+  - Open a file (either type of stream): =VARIABLE.open( "filename.txt" );=
+  - To check if there's an error opening the file:
+    \begin{lstlisting}[style=cpp]
+    ifstream infile( "filename.txt" );
+    if ( infile.fail() )
+    {
+        cout << "Error! Could not find file!" << endl;
+        return 1;
+    }
+    \end{lstlisting}
+  - Read a word from an input file infile to a variable: =infile >> VARIABLE;=
+  - Read a line of text from an input file infile to a variable:: =getline( infile, VARIABLE );=
+  - Write a string literal to an output file outfile: =outfile << "Hello!";=
+  - Write a variable value to an output file outfile: =outfile << VARIABLE;=
+  - Write a newline into the output file outfile: =outfile << endl;==
+  - And you can chain them together with =<<=.
+
 
 ----------------------------------------------------------------------
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u08_FileIO_image.png]]
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/fstream/fileio.png]]
 
 * *Output streams*
 
@@ -59,6 +81,7 @@ variable values, etc. just like with your =cout= statements.
 Once the file is closed, you will see the file on your computer,
 usually the same directory as your *.cpp* files.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Writing output to files*
 
 To write information to the screen first we need to include the file
@@ -101,28 +124,31 @@ outputFile.close();
 Otherwise, the ofstream object will close automatically when the program
 closes or when the function it's declared within exits.
 
-#+BEGIN_LATEX
-\vspace{1cm}
-#+END_LATEX
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *The path of the output file*
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../reference/images/textfile.png]]
+#+CAPTION: A folder view of a directory where a text file is located.
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/fstream/textfile.png]]
 
-# ------------------------------------------------------------------ TODO: CHANGE IDE HERE!
-When you're saving a file with ofstream the default output path on
-your hard drive will be wherever your project file is, at least with
-Visual Studio and Code::Blocks. If you're building from the command
-line (with =g++=, for example), then the default base directory will
-be wherever your executable file is (e.g., =a.out=, =a.exe=).
+When you've built a program with =g++= and are running it as
+=./program.out= or =./program.exe=, the path of that exe file is
+the *working directory*. This is the default directory where text
+files will be saved, and the default directory it will look at
+to try to open files to load.
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../reference/images/textfileB.png]]
+You can adjust the path using =../= to go back/up one folder or,
+if you have a subfolder like a "data" directory, you can use
+the folder's name =FOLDERNAME/file.txt= as a path.
+
+#+CAPTION: A plaintext editor open showing the contents of restaurants.txt, which contains restaurant names, addresses, and prices.
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/fstream/textfileB.png]]
 
 You can open the text file output with a text editor like *notepad*
 or a code editor like VS Code. It's just plaintext!
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Outputting different file types*
 
 Many file formats are just plain text files if you open them in Notepad.
@@ -185,10 +211,11 @@ int main()
 }
 \end{lstlisting}
 
-** *Reading documentation*
+--------------------------------------------------------------------
+* *Reading documentation*
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/coding-strategy.png]]
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/general/coding-strategy.png]]
 
 Documentation is an important part of software development. People
 who write code that's used by others need to provide documentation
@@ -203,10 +230,11 @@ Under the "Public member functions" header is a list of functions
 that ofstream provides, and clicking on a function will give you
 some example code and more information.
 
+--------------------------------------------------------------------
 * *Input streams*
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../reference/images/fileinput.png]]
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/fstream/fileinput.png]]
 
 We can use the *ofstream* library to write text and data out to text
 files. In the same family of tools, the *ifstream* library ("input
@@ -253,6 +281,7 @@ Just like with using =cin=, you can use the input stream operator
 =(>>)= and the =getline()= function with the file streams to get text.
 You will also need one or more variable to store the text read in.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Reading input*
 
 We will use the same library to get access to both ofstream and ifstream.
@@ -301,6 +330,7 @@ And, we can close the file manually if we'd like:
 inputFile.close();
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *What if the file isn't found?*
 
 When we're saving an file with ofstream we don't really have to
@@ -324,6 +354,7 @@ if ( input.fail() )
 }
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Reading an entire file*
 
 - Reading chunks of data: ::
@@ -415,6 +446,7 @@ reading, but it had no pictures or conversations in it,
 pictures or conversations?"
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Parsing plaintext files*
 
 There are different ways you can design a text file's save format so
@@ -425,10 +457,11 @@ in our class projects.
 A plaintext file is a file that just contains text, which can be
 opened in a program like notepad.
 
+--------------------------------------------------------------------
 * *Saving and loading data*
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../reference/images/parse1.png]]
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/fstream/parse1.png]]
 
 ** *Parsing files*
 Reading in data from a file is one thing, but making sense of what
@@ -444,6 +477,7 @@ output save data in a consistent and readable way.
 Let's say two developers come up with different formats to store a
 video game save file:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *File:* Output save game file (FORMAT 1)
 
 \begin{lstlisting}[style=file]
@@ -453,6 +487,7 @@ RachelsGame
 RegnierCenter
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *File:* Output save game file (FORMAT 2)
 
 \begin{lstlisting}[style=file]
@@ -462,6 +497,7 @@ GOLD            1000
 LOCATION        RegnierCenter
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 - For *FORMAT 1*, we would have to make sure to write our program so
    that it always saves and loads in the specific order: GAME-NAME,
    LEVEL, GOLD, LOCATION.
@@ -472,6 +508,7 @@ LOCATION        RegnierCenter
     space to savegame file, and that information is mostly just
      useful to the humans reading it.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 If every save file from the program is formatted in the same way
 (*FORMAT 1*), then when reading the file we can make assumptions...
 
@@ -481,6 +518,7 @@ If every save file from the program is formatted in the same way
 - Fourth word: Player's location - store in =location=.
 
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ...And so on. This could work, but we could also take advantage of
 those human-readable labels that were added into the file (*FORMAT 2*):
 
@@ -492,6 +530,7 @@ those human-readable labels that were added into the file (*FORMAT 2*):
 
 
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 So, let's say we have our four variables for a save game:
 
 | Name           | Data type |
@@ -610,15 +649,29 @@ the data labels, because after buffer is read, we immediately read
 the second item in the line of text. Once the second item is read,
 the next thing to be read will be the next label.
 
-* *Review questions*
+--------------------------------------------------------------------
 
-#+NAME: content
-1. What library is required in order to use file I/O in C++?
-2. What data type is used to create a file that *inputs* (reads in) text from
-   an outside file?
-3. What data type is used to create a file that *outputs* (writes out) text to
-   an outside file?
-4. How do you write out the string literal "Hello world" to an output file?
-5. How do you write out the value of a variable to an output file?
-6. How do you read in *one word* from an input file?
-7. How do you read in *one line* from an input file?
+* *Working with files in the Real World*
+
+Usually you would be working with some kind of *library* that handles
+*serializing* data between its file format to models in the program
+code, or at least handles reading and parsing the data file and
+provides a format that's easier for you to use to fill in that
+data model in the program.
+
+JSON (JavaScript Object Notation) is widely used on the web,
+especially to transmit data between client (your web browser) and
+server (a web host).
+
+#+CAPTION: The Firefox network inspector showing a JSON response from GitLab
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/bytopic/fstream/json.png]]
+
+Other common formats are *XML*, *CSV*, or even *Binary files*.
+
+There are also databases, but those work differently from just
+storing a plaintext file on your system.
+
+#+CAPTION: An XML view of the NPR RSS feed.
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/bytopic/fstream/xml.png]]
