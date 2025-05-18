@@ -40,7 +40,6 @@
 # #+ATTR_LATEX: :width 0.4\textwidth
 # file:../../images/reference/vscode-simpleprogram.png
 # 
-[[file:../../images/bytopic/pointers/pointto.png]]
 # \begin{lstlisting}[style=terminal]
 # \end{lstlisting}
 # 
@@ -127,7 +126,7 @@
 #+INCLUDE:"../share/intros/PointerBasics.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** Unit 7 Intro: Arrays and storing lists of data
+*** Unit 7 Intro: Traditional arrays and storing lists of data
 #+INCLUDE:"intros/TraditionalArrays.org"
 
 #+INCLUDE: "../latex/new-page.org"

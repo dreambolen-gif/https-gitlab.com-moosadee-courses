@@ -2,40 +2,36 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Terms to know:* Index, element, array, subscript operator,
+  initializer list, parallel arrays, multidimensional arrays
 - *Concepts:*
+  - Why must an array's size be CONSTANT and known at compile-time?
+  - Minimum and maximum valid indices of an array given a size is...
+  - With a traditional array, we need to create separate variables
+    and named constants to store *array size* and
+    *total items stored in the array* if we want to work with these
+    numbers. Why?
+  - How do you use an integer variable to access an element of an
+    array at some index?
+  - How do you use a for loop to iterate over a 1D array? A 2D array?
 - *New code:*
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
+  - Declare a traditional array: =TYPE ARRNAME[SIZE];=
+  - Declare an array with an initializer list: =TYPE ARRNAME[] = { ITEM1, ITEM2, ITEM3 };=
+  - Access an element of the array at index 0: =ARRNAME[0]=
+  - Display the item at element 2: =cout << ARRNAME[2];=
 
 ----------------------------------------------------------------------
-* *Intro: Traditional array*s
-# TODO: I tried to "sync" this back up with the Concept Introduction on
-#       Canvas, but I don't like the order that everything is in. But there's
-#       a ton of this work to do so I'm not going to clean this up right now.
 
-[[file:https://gitlab.com/moosadee/courses/-/raw/main/images/topics/arrays.png?ref_type=heads]]
+* *Array basics - what are arrays?*
 
-** Array basics - what are arrays?
+In C++, arrays are a built-in way to store a series of similar data
+all under one name.
+Before now, if we wanted to store a list of students in a class (or
+similar kind of data), we would have to declare a bunch of separate
+variables and write the same code over and over to manage it:
 
-In C++, arrays are a built-in way to store a series of similar data all under
-one name.
-
-Before now, if we wanted to store a list of students in a class (or similar
-kind of data), we would have to declare a bunch of separate variables and write
-the same code over and over to manage it:
-
-*Example:* Creating separate variables for three students and creating 3
-different prompts and inputs for each variable
+*Example:* Creating separate variables for three students and
+creating 3 different prompts and inputs for each variable
 
 \begin{lstlisting}[style=cpp]
 string student1, student2, student3;
@@ -50,10 +46,11 @@ cout << "Enter student 3 name: ";
 cin >> student3;
 \end{lstlisting}
 
-This would quickly become unmanageable if you were writing a program with tens,
-hundreds, or thousands of students stored in it. Instead, we can make use of
+This would quickly become unmanageable if you were writing a program
+with tens, hundreds, or thousands of students stored in it. Instead, we can make use of
 *arrays* to store a series of related data together.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Creating an array and asking the user to enter a value for every
 element of the array
 
@@ -71,10 +68,15 @@ different *elements* of the array with an *index* number. This way, we can
 write code to act on the data /once/, just modifying that index to work with
 different pieces of data.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example: student array of size 4:*
 
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|
+|-----------+-----+------+---------+------|
 | *Element* | Rai | Anuj | Rebekah | Rose |
+|-----------+-----+------+---------+------|
 | *Index*   |   0 |    1 |       2 |    3 |
+|-----------+-----+------+---------+------|
 
 Each item in the array has a corresponding *index* marking its position in the
 list, with 0 being the first value. If an array is of size $n$, then the valid
@@ -83,11 +85,13 @@ indices are 0 through $n-1$.
 An *element* is the information stored at that index position, which is
 essentially a single variable in an array of variables.
 
-** Declaring arrays
+----------------------------------------------------------------------
+* *Declaring traditional (C-style) arrays*
 
 In C++, we declare an array similarly to how we declare a variable, except
 that we need to specify an array *size* during declaration:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Declaring an array of strings of size 100
 
 \begin{lstlisting}[style=cpp]
@@ -99,6 +103,7 @@ Or, if we already have data to put into it, we can initialize it with an
 *initializer list*. Then the array will be sized at however many items you
 give it.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Declaring an array of strings, initializing the data with an
 initializer list
 
@@ -107,11 +112,9 @@ initializer list
 string students[] = {"Rai", "Anuj", "Rebekah", "Rose"};
 \end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
+#+INCLUDE: "../../latex/new-paragraph.org"
 
-*** Size must be known at compile-time
+** *Size must be known at compile-time*
 
 Traditional C-style arrays must have its size be defined during its declaration
 and the array *cannot* be resized during the program's execution. Because the
@@ -119,6 +122,7 @@ array size can't change, and because we may need to know the size of the array
 throughout the program, we will generally use a *named constant* to store the
 size of the array.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Using a named constant integer and using it to define how many
 elements are in a new array
 
@@ -127,7 +131,8 @@ const int MAX_STUDENTS = 100;
 string students[MAX_STUDENTS];
 \end{lstlisting}
 
-*** A variable to store the # of items in the array
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *A variable to store the # of items in the array*
 
 Because an array's size cannot be changed after its declaration, it often
 becomes necessary to /overshoot/ the amount of spaces we need in the array so
@@ -140,6 +145,7 @@ C++ doesn't have a function to directly get the amount of elements in an array,
 so generally when declaring an array we need to also have an associated variable
 to track how many items we've stored in the array.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Declaring an array, storing a value for the element at index 0,
 adding 1 to the item count
 
@@ -152,27 +158,33 @@ students[0] = "Rai";            // setting up first student
 studentCount++;                 // adding 1 to student count
 \end{lstlisting}
 
-*** Array data types
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Array data types*
 
 Arrays can be declared with any data type. To the computer, we are just
 declaring $n$ amount of some variable, and it takes care of putting all the
 =n= variables back-to-back in memory.
 
-** Accessing elements of an array
+--------------------------------------------------------------------
+* *Accessing elements of an array*
 
-*** Valid indices
+** *Valid indices*
 
 As stated earlier, if an array is of size $n$, then its valid indices are 0 to
 =n-1=. In most computer languages, arrays and lists start at index 0 and go up
 from there, meaning to count for items we have "0, 1, 2, 3".
 
+#+BEGIN_hint
 *Warning!*
 
 A common source of program crashes is *going outside the bounds of an array*!
 This happens if you try to access an invalid index, such as =student[-1]=
 or =student[100]= (for an array of size 100; valid indices are 0-99).
+#+END_hint
 
-*** Accessing array elements via index
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Accessing array elements via index*
+
 After we've declared an array, we can treat its *elements* like normal
 variables, storing data within it and accessing that data. Each one can be
 accessed via its *index* (position in the array) and the *subscript operator*:
@@ -190,6 +202,7 @@ But with C++, subscripts look like this:
 
 So, declaring an array and accessing its values can look like this:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Declaring an array and storing values for each element, displaying
 the value of the element at index 0
 
@@ -204,8 +217,9 @@ cout << "First course: " << courses[0] << endl;
 \end{lstlisting}
 
 Or, with modern C++ (from 2011 and later) you can initialize an array with an
-initializer list, ={}=:
+initializer list, ={}=
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Using an initializer list to initialize an array's elements
 
 \begin{lstlisting}[style=cpp]
@@ -228,13 +242,141 @@ So, to be clear, it is best to give your arrays /plural/ names: =courses=,
 =products=, =grades=, instead of singular.
 #+END_hint
 
-*** Accessing indices with variables
+--------------------------------------------------------------------
+* *Arrays and memory*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/arrays/addresses.png]]
+
+When we declare any variable it is assigned a memory address as it is stored
+somewhere in memory. You can think of this as it being stored in RAM (though
+the operating system abstracts this a bit more). When a program starts and
+variables are declared, space is taken up "in RAM" and then freed when the
+program closes or when the variable is destroyed. This way, other programs
+running in the operating system can utilize that space.
+
+A memory address is a numeric value. Computers work on binary, but we often
+write memory addresses in hexadecimal to shorten the length of the addresses.
+
+An example memory address is: 0x7ffd1f7ba26c.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Here's a simple program that creates two different variables,
+assigns values, and outputs the values and their memory addresses:
+
+\begin{lstlisting}[style=cpp]
+int main()
+{
+    int num = 10;
+    string name = "Hello!";
+
+    cout << "The variable 'num' has a value of " << num
+         << "\n at the address " << &num << endl << endl;
+    cout << "The variable 'name' has a value of " << name
+         << "\n at the address " << &name << endl;
+
+    return 0;
+}
+\end{lstlisting}
+
+When it is run, it will give output like this:
+
+\begin{lstlisting}[style=terminal]
+The variable 'num' has a value of 10
+at the address 0x7fff28b210bc
+
+The variable 'name' has a value of "Hello!"
+at the address 0x7fff28b210c0
+\end{lstlisting}
+
+Because we need to know the array's size at compile time (while writing the
+program, vs. run time, while the program is running), we can set the array size
+with an integer literal:
+
+\begin{lstlisting}[style=cpp]
+string studentNames[22];
+\end{lstlisting}
+
+Or a named constant:
+
+\begin{lstlisting}[style=cpp]
+const int TOTAL_SEATS = 22;
+string studentNames[TOTAL_SEATS];
+\end{lstlisting}
+
+But not a variable:
+
+\begin{lstlisting}[style=cpp]
+int totalSeats;
+cout << "Enter total seats: ";
+cin >> totalSeats;
+string studentNames[totalSeats];
+\end{lstlisting}
+
+Though down the road we will be able to create a "Dynamic Variable", which we
+can set its size during runtime with a variable - but not right now with these
+standard ol' arrays.
+
+Now, some compilers (especially old ones) may let you actually declare an array
+with a variable size. HOWEVER, not every compiler allows this so it should not
+be used.
+
+--------------------------------------------------------------------
+* *Array management functionality*
+
+Since arrays require quite a bit of management to work with, you could
+implement some basic functions to do this management, instead of having to
+re-write the same code over and over.
+
+** *Storing array size and item count*
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/arrays/studentarray.png]]
+
+Let's say we have our student array and a maximum amount of 22 seats:
+
+\begin{lstlisting}[style=cpp]
+const int TOTAL_SEATS = 22;
+string students[TOTAL_SEATS];
+\end{lstlisting}
+
+One design consideration to think about here is that, if we iterate from i = 0
+to =TOTAL_SEATS=, we're going to iterate over seats that have students AND seats
+that are empty. What if we were writing a program and JUST wanted to display a
+list of students enrolled in the course, and not waste paper space or screen
+space drawing blank links for empty seats?
+
+In this case we usually need to keep a variable to track how many items we're
+actually storing in the array. For example:
+
+\begin{lstlisting}[style=cpp]
+int studentCount;
+\end{lstlisting}
+
+so the =TOTAL_SEATS= would be the size of the array, but the studentCount might
+be less than or equal to that number. Every time we added a student we would
+add +1 to the studentCount. That way, we could use studentCount in our for loop
+to display just active students, none of the empty seats.
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/arrays/studentarray2.png]]
+
+... The =TOTAL_SEATS= remain the same, even as the =studentCount= grows from
+more students taking up space in available seats...
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/arrays/studentarray3.png]]
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Accessing indices with variables*
 
 Since the array *index* is always an integer, we could use a variable to
 determine which item in an array to modify - such as asking the user which item
 they want to edit.
 
-*Example:* Asking the user to enter an index and displaying the element at that index
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Asking the user to enter an index and displaying the
+element at that index
 
 \begin{lstlisting}[style=cpp]
 cout << "Edit which item? (0-9): ";
@@ -243,13 +385,12 @@ cout << "Enter price for item: ";
 cin >> prices[ itemIndex ];
 \end{lstlisting}
 
-*** Using for loops with arrays
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Design pattern: Asking the user to enter all elements*
 
 Using for loops is the most common way to iterate over all the data in an
 array, setting data or accessing data. Have an array of size =n=? We want to
 iterate from =i= = 0 to $n-1$, going up by 1 each time.
-
-*** Design pattern: Asking the user to enter all elements
 
 We can iterate over all the items in an array and have the user enter
 information for each element by using a loop. Since the first index is 0, we
@@ -257,7 +398,9 @@ sometimes just add +1 to the index for the user's benefit, since people
 generally aren't used to lists
 starting at 0.
 
-*Example:* Iterating over an array, asking the user to enter each element's value
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Iterating over an array, asking the user to enter each
+element's value
 
 \begin{lstlisting}[style=cpp]
 const int TOTAL_ITEMS = 10;
@@ -270,11 +413,8 @@ for ( int i = 0; i < TOTAL_ITEMS; i++ )
 }
 \end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-*** Code pattern: Displaying all items in an array
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Code pattern: Displaying all items in an array*
 
 We can display all the elements of an array by using a loop as well, though we
 usually /don't/ want to show /all elements/ of the array - usually just the
@@ -307,7 +447,82 @@ for ( auto & student : students )
 }
 \end{lstlisting}
 
-** Parallel arrays
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Clear array*
+
+Sets all elements of this string array to an empty string and resets
+the =elementCount= to 0 afterwards.
+
+*Example:* Iterating over an array and setting each element's value to 0
+
+\begin{lstlisting}[style=cpp]
+void Clear( string arr[], int & elementCount )
+{
+  for ( int i = 0; i < elementCount; i++ )
+  {
+    arr[i] = "";
+  }
+  elementCount = 0;
+}
+\end{lstlisting}
+
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Add new element to array*
+
+Often in our programs we will only set up one item at a time (perhaps when
+selected from a menu). This means we need to get the data for the array and
+figure out where in the array it will go.
+
+*Example:* Asking the user t o enter a new value, storing it in the array at
+the first available empty space
+
+\begin{lstlisting}[style=cpp]
+void AddItem( string arr[], int & elementCount )
+{
+  cout << "Enter new element: ";
+  cin >> arr[ elementCount ];
+  elementCount++;
+}
+\end{lstlisting}
+
+For an array, =elementCount= starts at 0 when the array is empty. This also
+happens to be the *index* where we will insert our first element - at 0.
+
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|
+|-----------+---+---+---+---|
+| *Element* |   |   |   |   |
+|-----------+---+---+---+---|
+| *Index*   | 0 | 1 | 2 | 3 |
+|-----------+---+---+---+---|
+
+Once we add our first element, our =elementCount= will be 1, and the next index
+to insert data at will also be 1.
+
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|
+|-----------+------+---+---+---|
+| *Element* | Cats |   |   |   |
+|-----------+------+---+---+---|
+| *Index*   |    0 | 1 | 2 | 3 |
+|-----------+------+---+---+---|
+
+
+Then, =elementCount= will be 2, and the next index to insert at will be 2.
+
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|
+|-----------+------+------+---+---|
+| *Element* | Cats | Dogs |   |   |
+|-----------+------+------+---+---|
+| *Index*   |    0 |    1 | 2 | 3 |
+|-----------+------+------+---+---|
+
+Because of this, the =elementCount= variable both tells us how many
+items have been stored in the array /and/ what is the next index to
+store new information at.
+
+--------------------------------------------------------------------
+* *Parallel arrays*
 
 Let's say we're writing a simple restaurant program where we need a list of
 dishes /and/ their prices together. Later on, we will write our own data type
@@ -315,6 +530,7 @@ using *structs and classes* to keep these items together. But for now, we
 would implement this relationship by keeping track of two separate arrays with
 the data we need.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Using 3 parallel arrays to store a dish's name, price, and if
 its vegetarian
 
@@ -350,252 +566,33 @@ cout << "Selection: ";
 cin >> whichDish;
 \end{lstlisting}
 
-** Arrays with Functions: Arrays as arguments
-
-they could potentially take up a lot of memory. Because of this, passing an
-array as a pass-by-value parameter would be inefficient - remember that
-pass-by-value means that the parameter is /copied/ from the caller argument.
-
-C++ automatically passes arrays around as *pass-by-reference* instead. You
-don't have to inclue the =&= symbol in your parameter list for an array, it
-just happens! But - keep in mind that any problems with pass-by-reference also
-apply to arrays. If you want to pass an array to a function but you *don't want
-the data changed*, then you would need to mark that array parameter as *const*.
-
-*Example:* Creating a function to iterate over all element of an array
-
-\begin{lstlisting}[style=cpp]
-void DisplayAllItems( const string arr[], int size )
-{
-  for ( int i = 0; i < size; i++ )
-  {
-    cout << arr[i] << endl;
-  }
-}
-\end{lstlisting}
-
-When using an array as a parameter, you don't have to hard-code a size to it.
-You can leave the square brackets empty (but you DO need square brackets to
-show that it's an array!) and then pass any array (with matching data type) to
-the function. However, you will also want to have an int parameter to pass the
-size of the array as well.
-
-** Arrays and memory
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/arrays_addresses.png]]
-
-When we declare any variable it is assigned a memory address as it is stored
-somewhere in memory. You can think of this as it being stored in RAM (though
-the operating system abstracts this a bit more). When a program starts and
-variables are declared, space is taken up "in RAM" and then freed when the
-program closes or when the variable is destroyed. This way, other programs
-running in the operating system can utilize that space.
-
-A memory address is a numeric value. Computers work on binary, but we often
-write memory addresses in hexadecimal to shorten the length of the addresses.
-
-An example memory address is: 0x7ffd1f7ba26c.
-
-*Example:* Here's a simple program that creates two different variables,
-assigns values, and outputs the values and their memory addresses:
-
-#+BEGIN_SRC cpp
-  int main()
-  {
-      int num = 10;
-      string name = "Hello!";
-
-      cout << "The variable 'num' has a value of " << num
-           << "\n at the address " << &num << endl << endl;
-      cout << "The variable 'name' has a value of " << name
-           << "\n at the address " << &name << endl;
-
-      return 0;
-  }
-\end{lstlisting}
-
-When it is run, it will give output like this:
-
-\begin{lstlisting}[style=terminal]
-The variable 'num' has a value of 10
-at the address 0x7fff28b210bc
-
-The variable 'name' has a value of "Hello!"
-at the address 0x7fff28b210c0
-\end{lstlisting}
-
-Because we need to know the array's size at compile time (while writing the
-program, vs. run time, while the program is running), we can set the array size
-with an integer literal:
-
-#+BEGIN_SRC cpp
-string studentNames[22];
-\end{lstlisting}
-
-Or a named constant:
-
-#+BEGIN_SRC cpp
-const int TOTAL_SEATS = 22;
-string studentNames[TOTAL_SEATS];
-\end{lstlisting}
-
-But not a variable:
-
-#+BEGIN_SRC cpp
-int totalSeats;
-cout << "Enter total seats: ";
-cin >> totalSeats;
-string studentNames[totalSeats];
-\end{lstlisting}
-
-Though down the road we will be able to create a "Dynamic Variable", which we
-can set its size during runtime with a variable - but not right now with these
-standard ol' arrays.
-
-Now, some compilers (especially old ones) may let you actually declare an array
-with a variable size. HOWEVER, not every compiler allows this so it should not
-be used.
-
-** Array size vs. item count
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/arrays_studentarray.png]]
-
-Let's say we have our student array and a maximum amount of 22 seats:
-
-#+BEGIN_SRC cpp
-const int TOTAL_SEATS = 22;
-string students[TOTAL_SEATS];
-\end{lstlisting}
-
-One design consideration to think about here is that, if we iterate from i = 0
-to =TOTAL_SEATS=, we're going to iterate over seats that have students AND seats
-that are empty. What if we were writing a program and JUST wanted to display a
-list of students enrolled in the course, and not waste paper space or screen
-space drawing blank links for empty seats?
-
-In this case we usually need to keep a variable to track how many items we're
-actually storing in the array. For example:
-
-#+BEGIN_SRC cpp
-int studentCount;
-\end{lstlisting}
-
-so the =TOTAL_SEATS= would be the size of the array, but the studentCount might
-be less than or equal to that number. Every time we added a student we would
-add +1 to the studentCount. That way, we could use studentCount in our for loop
-to display just active students, none of the empty seats.
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/arrays_studentarray2.png]]
-
-... The =TOTAL_SEATS= remain the same, even as the =studentCount= grows from
-more students taking up space in available seats...
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/arrays_studentarray3.png]]
-
-** Array management functionality
-
-Since arrays require quite a bit of management to work with, you could
-implement some basic functions to do this management, instead of having to
-re-write the same code over and over. For example...
-
-*** Clear array
-
-Sets all elements of this string array to an empty string and resets
-the =elementCount= to 0 afterwards.
-
-*Example:* Iterating over an array and setting each element's value to 0
-
-\begin{lstlisting}[style=cpp]
-void Clear( string arr[], int & elementCount )
-{
-  for ( int i = 0; i < elementCount; i++ )
-  {
-    arr[i] = "";
-  }
-  elementCount = 0;
-}
-\end{lstlisting}
-
-*** Display all elements
-
-Shows all the elements of an array.
-
-*Example:* Iterating over an array and display each element's index and value
-
-\begin{lstlisting}[style=cpp]
-void Display( const string arr[], int elementCount )
-{
-  for ( int i = 0; i < elementCount; i++ )
-  {
-    cout << i << "\t" << arr[i] << endl;
-  }
-}
-\end{lstlisting}
-
-*** Add new element to array
-
-Often in our programs we will only set up one item at a time (perhaps when
-selected from a menu). This means we need to get the data for the array and
-figure out where in the array it will go.
-
-*Example:* Asking the user t o enter a new value, storing it in the array at
-the first available empty space
-
-\begin{lstlisting}[style=cpp]
-void AddItem( string arr[], int & elementCount )
-{
-  cout << "Enter new element: ";
-  cin >> arr[ elementCount ];
-  elementCount++;
-}
-\end{lstlisting}
-
-For an array, =elementCount= starts at 0 when the array is empty. This also
-happens to be the *index* where we will insert our first element - at 0.
-
-#+ATTR_LATEX: :align center
-| *Element* |   |   |   |   |
-| *Index*   | 0 | 1 | 2 | 3 |
-
-Once we add our first element, our =elementCount= will be 1, and the next index
-to insert data at will also be 1.
-
-#+ATTR_LATEX: :align center
-| *Element* | Cats |   |   |   |
-| *Index*   |    0 | 1 | 2 | 3 |
-
-
-Then, =elementCount= will be 2, and the next index to insert at will be 2.
-
-#+ATTR_LATEX: :align center
-| *Element* | Cats | Dogs |   |   |
-| *Index*   |    0 |    1 | 2 | 3 |
-
-Because of this, the =elementCount= variable both tells us how many items have
-been stored in the array /and/ what is the next index to store new information at.
-
-** Multidimensional arrays
+--------------------------------------------------------------------
+* *Multidimensional arrays*
 
 We can declare an array with two dimensions. A 1 dimensional array we can think
 of like this:
 
+#+ATTR_LATEX: :mode table :align |c|c|c|c|c|
+|-------+-------+-------+-------+-------|
 | CS134 | CS200 | CS210 | CS211 | CS235 |
+|-------+-------+-------+-------+-------|
 
 Whereas a 2 dimensional array we can think of like a spreadsheet with
 multiple rows and columns:
 
-| CS134  | Spring 2022 | PW      | A     |
-| CS200  | Summer 2022 | RS      | A     |
-| CS235  | Fall 0222   | RS      | A     |
+#+ATTR_LATEX: :mode table :align |l|l|c|c|
+|-------+-------------+----+---|
+| CS134 | Spring 2022 | PW | A |
+|-------+-------------+----+---|
+| CS200 | Summer 2022 | RS | A |
+|-------+-------------+----+---|
+| CS235 | Fall 0222   | RS | A |
+|-------+-------------+----+---|
 
 Or even as a 2D display on a screen with an (x, y) position for pixels:
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/arrays_pixelarray.png]]
+#+ATTR_LATEX: :width 0.2\textwidth
+[[file:../../images/bytopic/arrays/pixelarray.png]]
 
 Generally when talking about rows and columns, rows comes first and columns
 come second.
@@ -604,8 +601,8 @@ Row is a horizontal grouping of information, a column is a vertical grouping of
 information. On a spreadsheet, a "cell" is a single item denoted by a row and
 a column.
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/arrays_rowscols.png]]
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/arrays/rowscols.png]]
 
 Often, the *column* relates to a specific field of data (such as a student's
 name, age, gpa, etc.) - Think of a struct and its member variables.
@@ -614,7 +611,29 @@ Then, each *row* corresponds to one record. So if we had an array of students,
 each row would be student 0, 1, 2, 3, etc. and then each column would be name,
 age, gpa, etc.
 
-*** Example: Declaring a 2D and a 3D array
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Displaying all the elements of a 2D array*
+
+To display the contents of a 2D array, it can be useful to have two for loops,
+one nested in the other. The outer for loop will only increment once the inner
+one finishes its cycle. I usually put the *rows* as the outer loop and the
+*columns* as the inner-loop.
+
+\begin{lstlisting}[style=cpp]
+for ( int row = 0; row < ROWS; row++ )
+{
+    cout << "Row: " << row << endl;
+    for ( int col = 0; col < COLUMNS; col++ )
+    {
+        cout << "\t Col: " << col
+             << ": " << arr[row][col]
+             << endl;
+    }
+}
+\end{lstlisting}
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Example: Declaring a 2D and a 3D array*
 
 \begin{lstlisting}[style=cpp]
 string spreadsheet[32][32];	// rows and columns
@@ -636,7 +655,8 @@ We can convert this into a 2D array of strings (the "task"), with one dimension
 being for "day of the week" and the other dimension being for "hour of the
 day"...
 
-*Example:* Declaring a 2D array of strings
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Declaring a 2D array of strings*
 
 \begin{lstlisting}[style=cpp]
 int DAYS_OF_WEEK = 7;
@@ -648,8 +668,12 @@ We could ask the user what day they want to set a task for, and if they type
 "Sunday" that could translate to 0, and "Saturday" could translate to 6 (or
 however you want to organize your week)...
 
+#+ATTR_LATEX: :mode table :align |c|c|c|c|c|c|c|
+|--------+--------+---------+-----------+----------+--------+----------|
 | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
+|--------+--------+---------+-----------+----------+--------+----------|
 |      0 |      1 |       2 |         3 |        4 |      5 |        6 |
+|--------+--------+---------+-----------+----------+--------+----------|
 
 We could ask them next for what hour the task is at, and that can map to the
 second index: "0" for midnight, "8" for 8 am, "13" for 1 pm, and so on to 23.
@@ -657,7 +681,8 @@ second index: "0" for midnight, "8" for 8 am, "13" for 1 pm, and so on to 23.
 With this information, we can get the user's todo task and store it at the
 appropriate indices:
 
-*Example:* Asking the user to enter a day and hour and using those as indices
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Asking the user to enter a day and hour and using those as indices*
 
 \begin{lstlisting}[style=cpp]
 int day, hour;
@@ -684,7 +709,8 @@ cin >> todo[ day ][ hour ];
 With the user's week planned out, you could then display it back to the user by
 using a *nested for loop*: One loop for the day, one loop for the hour.
 
-*Example:* Nested for loop to display all elements of the 2D array
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Nested for loop to display all elements of the 2D array*
 
 \begin{lstlisting}[style=cpp]
 cout << "YOUR SCHEDULE" << endl;
@@ -703,34 +729,34 @@ for ( int day = 0; day < DAYS_OF_WEEK; day++ )
 Though you'd probably want to do some extra formatting; such as determining
 that if the day is 0, then write "Sunday" instead of the number "0".
 
-*** Displaying all the elements of a 2D array
+----------------------------------------------------------------------
+* *Arrays with Functions: Arrays as arguments*
 
-To display the contents of a 2D array, it can be useful to have two for loops,
-one nested in the other. The outer for loop will only increment once the inner
-one finishes its cycle. I usually put the *rows* as the outer loop and the
-*columns* as the inner-loop.
+they could potentially take up a lot of memory. Because of this, passing an
+array as a pass-by-value parameter would be inefficient - remember that
+pass-by-value means that the parameter is /copied/ from the caller argument.
 
-#+BEGIN_SRC cpp
-  for ( int row = 0; row < ROWS; row++ )
+C++ automatically passes arrays around as *pass-by-reference* instead. You
+don't have to inclue the =&= symbol in your parameter list for an array, it
+just happens! But - keep in mind that any problems with pass-by-reference also
+apply to arrays. If you want to pass an array to a function but you *don't want
+the data changed*, then you would need to mark that array parameter as *const*.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Example:* Creating a function to iterate over all element of an array
+
+\begin{lstlisting}[style=cpp]
+void DisplayAllItems( const string arr[], int size )
+{
+  for ( int i = 0; i < size; i++ )
   {
-      cout << "Row: " << row << endl;
-      for ( int col = 0; col < COLUMNS; col++ )
-      {
-          cout << "\t Col: " << col
-               << ": " << arr[row][col]
-               << endl;
-      }
+    cout << arr[i] << endl;
   }
+}
 \end{lstlisting}
 
-* Review questions
-
-1. Do all items in an array need to be the same data type in C++?
-2. What is an /element/ of an array?
-3. What is an /index/?
-4. The subscript operator is...
-5. What code would you write to display the item at position 0 in an array?
-6. What code would you write to display the item at position 2 in an array?
-7. Given an array of size $n$, the valid indices of the array are...
-8. How do you /iterate/ over all elements of an array?
-
+When using an array as a parameter, you don't have to hard-code a size to it.
+You can leave the square brackets empty (but you DO need square brackets to
+show that it's an array!) and then pass any array (with matching data type) to
+the function. However, you will also want to have an int parameter to pass the
+size of the array as well.

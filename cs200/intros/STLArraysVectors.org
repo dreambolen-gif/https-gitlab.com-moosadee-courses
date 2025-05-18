@@ -2,31 +2,31 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Terms to know:* array, vector
 - *Concepts:*
+  - To use std::array library you need to have =#include <array>=
+  - To use std::vector library you need to have =#include <vector>=
+  - std::array is still a fixed length.
+  - std::vectors will resize as needed.
 - *New code:*
+  - Declare an std::array: =array<TYPE, SIZE> ARRNAME;=
+  - Declare an std::vector: =vector<TYPE> VECNAME;=
+  - Get the size (of either): =ARRNAME.size()=
+  - Add a new item to a vector: =VECNAME.push_back( VALUE );=
 
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
-
-----------------------------------------------------------------------
+--------------------------------------------------------------------
 * *std::array*
 
 C++ provides various handy functionality in it's standard library (abbreviated,
 unfortunately, as "std"). This includes a smarter array, as well as another
 structure we'll look at in a moment.
-
 The documentation for the std::array (aka array object) is available
-here: [[https://www.cplusplus.com/reference/array/array/]]
+here:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+[[https://www.cplusplus.com/reference/array/array/]]
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 Just like our standard array, we still need to know its size at compile time,
 but it keeps track of its own size so we don't need to declare a named constant
 like const int =ARRAY_SIZE = 10;=
@@ -37,13 +37,17 @@ interchangable, ecxept the =array= object gives us access to the =.size()=
 function, making our job slightly easier. However, the =array= still can't
 be resized.
 
-- *Creating an STL array:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Creating an STL array:*
 
 \begin{lstlisting}[style=cpp]
+// Provide the <DATATYPE, SIZE>.
+// Just like the traditional array, size must be constant here.
 array<string, 5> products;
 \end{lstlisting}
 
-- *Setting elements of the array:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Setting elements of the array:*
 
 \begin{lstlisting}[style=cpp]
 products[0] = "Pencil";
@@ -53,7 +57,8 @@ products[3] = "Pencil sharpener";
 products[4] = "Ruler";
 \end{lstlisting}
 
-- *Iterating over the array:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Iterating over the array:*
 
 \begin{lstlisting}[style=cpp]
 for ( unsigned int i = 0; i < products.size(); i++ )
@@ -63,27 +68,28 @@ for ( unsigned int i = 0; i < products.size(); i++ )
 }
 \end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{1cm}
-#+END_LATEX
 
-** std::vector
-
-Documentation: https://cplusplus.com/reference/vector/vector/
+----------------------------------------------------------------------
+* *std::vector*
 
 The C++ Standard Template Library contains a special structure called a
 *vector*. A vector is a *class* (something we'll learn about later) and it
 is implemented on top of a *dynamic array* (which we will learn about later
 with pointers). Basically, it's a resizable array and it has functionality to
-make managing data a bit more manageable.
+make managing data a bit more manageable. Its documentation is here:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+https://cplusplus.com/reference/vector/vector/
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 Generally, in Computer Science curriculum, we teach you how to build
 *data structures* (structures that store data) like vectors, lists, and other
 items because it's important to know how they work (thus why we're covering
 arrays), but for your own projects and in the real world, you would probably
 use a vector over an array.
 
-- *Declaring a vector:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Declaring a vector:*
 
   Vectors are a type of *templated* object, meaning it can store any data
   type - you just have to specify what kind of type the vector stores. The
@@ -95,7 +101,8 @@ vector<string> students;
 vector<float>  prices;
 \end{lstlisting}
 
-- *Adding data:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Adding data:*
 
   You can add data to a vector by using its =push_back= function, passing the
   data to add as the argument:
@@ -105,35 +112,39 @@ vector<string> students;
 students.push_back( "Rai" );
 \end{lstlisting}
 
-- *Getting the size of the vector:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Getting the size of the vector:*
 
-  The =size= function will return the amount of elements currently stored in
-  the vector.
+The =size= function will return the amount of elements currently stored in
+the vector.
 
 \begin{lstlisting}[style=cpp]
 cout << "There are " << students.size() << " students" << endl;
 \end{lstlisting}
 
-- *Clearing the vector:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Clearing the vector:*
 
-  You can erase all the data in a vector with the =clear= function:
+You can erase all the data in a vector with the =clear= function:
 
 \begin{lstlisting}[style=cpp]
 students.clear();
 \end{lstlisting}
 
-- *Accessing elements by index:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Accessing elements by index:*
 
-  Accessing an element at some index looks just like it does with an array:
+Accessing an element at some index looks just like it does with an array:
 
 \begin{lstlisting}[style=cpp]
 cout << "Student: " << students[0] << endl;
 \end{lstlisting}
 
-- *Iterating over a vector:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Iterating over a vector:*
 
-  You can use a for loop to iterate over all the elements of a vector, similar
-  to an array:
+You can use a for loop to iterate over all the elements of a vector, similar
+to an array:
 
 \begin{lstlisting}[style=cpp]
 cout << "Students:" << endl;
@@ -144,19 +155,13 @@ for ( int i = 0; i < students.size(); i++ )
 }
 \end{lstlisting}
 
-  You can also use C++11 style *range-based for loop* if you don't need the
-  index. It allows you to iterate over all the elements of =students=, using an
-  alias of  =student= for each element.
+You can also use C++11 style *range-based for loop* if you don't need the
+index. It allows you to iterate over all the elements of =students=, using an
+alias of  =student= for each element.
 
-  #+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 for ( auto & student : students )
 {
     cout << student << endl;
 }
 \end{lstlisting}
-
-* Review questions
-
-1. How do you declare an STL =array= object?
-2. How do you declare an STL =vector= object?
-3. How do you add new items to a =vector= object?

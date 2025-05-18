@@ -2,16 +2,21 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Concepts:*
+  - Why are traditional arrays fixed-length and dynamic arrays can
+    be "resized"?
+  - What are the steps of allocating and deallocating memory via
+    a pointer?
+  - What are the steps for "resizing" the dynamic array?
 - *New code:*
+  - Declaring a dynamic array: =TYPE* ARRNAME = new TYPE[SIZE];=
+  - Freeing memory from a dynamic array: =delete [] ARRNAME;=
 
 ----------------------------------------------------------------------
+* *Program memory*
 
-
-** Program memory
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/topics/program-memory-space.png]]
+#+ATTR_LATEX: :width 0.2\textwidth
+[[file:../../images/bytopic/arrays/progmemspace.png]]
 
 Programs have a memory space where different types of data is stored.
 
@@ -27,6 +32,7 @@ stack space.
 
 Dynamically allocated variables and arrays are stored on the Heap.
 
+----------------------------------------------------------------------
 * *Dynamic array*
 
 We can use Dynamic Arrays to allocate space for an array at run-time,
@@ -38,6 +44,7 @@ deallocate memory. Because we have to manually manage this memory,
 it's important to remember to *delete* anything that has been
 allocated via *new*.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Creating a dynamic array*
 
 We don't have to know the size of the array at compile-time, so we
@@ -53,6 +60,7 @@ string* products = new string[size];
 like ask the user to enter a size, or otherwise base its size off
 a variable.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Setting elements of the array*
 
 We can access elements of the dynamic array with the subscript
@@ -68,6 +76,7 @@ products[3] = "Pencil sharpener";
 products[4] = "Ruler";
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Iterating over the array*
 
 Accessing elements of the array and iterating over the array is done
@@ -81,6 +90,7 @@ for ( unsigned int i = 0; i < size; i++ )
 }
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Freeing the memory when done*
 
 Before your pointer loses scope we need to make sure to free the
@@ -90,6 +100,7 @@ space that we allocated:
 delete [] products;
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *"Resizing" the array*
 
 When memory is allocated for an array we must know the entire size
@@ -126,8 +137,16 @@ array. Here are the steps:
    size = size + 10;
    \end{lstlisting}
 
-* *Review questions*
+----------------------------------------------------------------------
+* *Arrays in the Real World*
 
-1. How do you allocate memory for an array via a pointer?
-2. How do you deallocate memory for a dynamic array?
-3. What are the steps to "resize" a dynamic array?
+Knowing how a *Dynamic Array* works is an important part of understanding
+how software works and by knowing more about memory management you'll
+gain insight into how to write efficient code. This will return
+moreso in a Data Structures course.
+
+At work and for your own projects just use =std::vector= or whatever
+built-in array/list type available for your language of choice.
+It's been written, it takes care of resizing and memory management,
+and you can implement what you need with something that's already
+robust and proven.
