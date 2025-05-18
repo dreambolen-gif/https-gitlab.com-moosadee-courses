@@ -2,36 +2,37 @@
 
 *Overview:*
 
-Declaring *structs* allows us to create our own variable data-type,
-where a struct contains other variables within it. It is also a way
-to group related variables together under one "type".
+- *Terms to know:* File guards, objects, Object Oriented Programming,
+  encapsulation, loose coupling, high cohesion, structs, members,
+- *New code:*
+  - Creating a file guard in a .h file:
+    \begin{lstlisting}[style=cppform]
+    #ifndef _LABEL
+    #define _LABEL
+    // code goes here
+    #endif
+    \end{lstlisting}
+  - Declaring a struct:
+    \begin{lstlisting}[style=cppform]
+    struct NAME
+    {
+        int MEMBERVAR1;
+        float MEMBERVAR2;
+        string MEMBERVAR3;
+    };
+    \end{lstlisting}
+  - Declaring a variable whose data type is a struct:
+    =STRUCTNAME STRUCTVAR;=
+  - Accessing members of the struct:
+    - =STRUCTVAR.MEMBERVAR1 = 123;=
+    - =cout << STRUCTVAR.MEMBERVAR2 << endl;=
 
-#+INCLUDE: "../../latex/new-paragraph.org"
-*Declaring a struct:*
-
-\begin{lstlisting}[style=cppform]3
-struct STRUCTNAME
-{
-  TYPE1 MEMBERVAR1;
-  TYPE2 MEMBERVAR2;
-};
-\end{lstlisting}
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-*Declaring and using an object-variable:*
-
-\begin{lstlisting}[style=cppform]
-STRUCTNAME VARIABLE;
-VARIABLE.MEMBERVAR1 = 123;
-VARIABLE.MEMBERVAR2 = "Hello";
-\end{lstlisting}
-
-----------------------------------------------------------------------
+--------------------------------------------------------------------
 
 * *Introduction to objects*
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-# [[file:images/reading_u05_Structs_menuitems.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/structs/menuitems.png]]
 
 Programming paradigms (pronounced "pair-uh-dimes") are ways we can classify
 different programming styles. Some programming languages support multiple
@@ -41,7 +42,8 @@ decades different paradigms have been developed and evolved over time.
 these days, and is a big part of how C++, C#, and Java-based programs are
 designed.
 
-** What are "Objects"?
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *What are "Objects"?*
 
 Defining *classes* and *structs* in our programs are a way that we can create
 our own *data types* for our variables. When we define our own structures, we
@@ -53,6 +55,7 @@ Design-wise, the idea is to take real-world objects and find a way to
 /represent them/ in a computer program as an *object* that has *attributes*
 (variables) and *functionality* (functions).
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *OOP design ideals*
 
 The concept of *Object Oriented Programming* is creating a design that is easy
@@ -80,6 +83,7 @@ OOP, including:
   means that everything inside the object /belongs/ to that object - reduce
   the clutter.
 
+--------------------------------------------------------------------
 * *Making our own data type with =struct=*
 
 *Structs* are a way we can group related information together into one
@@ -100,11 +104,11 @@ But there isn't really anything in the program that says these variables are
 related, except that we as humans have given these variables similar prefixes
 in their names.
 
-\begin{review}
-\textbf{Question:}
-If we were storing multiple food items and using this approach for
-each, what might be a downside to the design?
-\end{review}
+# \begin{review}
+# \textbf{Question:}
+# If we were storing multiple food items and using this approach for
+# each, what might be a downside to the design?
+# \end{review}
 
 A better design would be to create a new datatype called MenuItem (or something
 similar), and the MenuItem will contain these four variables within it. We're
@@ -148,21 +152,17 @@ food2.calories = 170;
 food2.isVeggie = false;
 \end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{2cm}
-#+END_LATEX
+# \begin{review}
+# \textbf{Question:}
+# Given a struct named \texttt{Recipe}, how would you declare a variable
+# of the \texttt{Recipe} type and name the variable \texttt{bananaBread}?
+# \end{review}
 
-\begin{review}
-\textbf{Question:}
-Given a struct named \texttt{Recipe}, how would you declare a variable
-of the \texttt{Recipe} type and name the variable \texttt{bananaBread}?
-\end{review}
+--------------------------------------------------------------------
+* *Best practices: Multiple files in C++ programs*
 
-
-** *Best practices: Multiple files in C++ programs*
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-# [[file:images/reading_u05_Structs_structfiles.png]]
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/structs/structfiles.png]]
 
 When creating a struct, we should create a new source code file in our project.
 Usually the name of the file will be the same name as the struct, with a .h at
@@ -189,15 +189,13 @@ things over and over again. Your .h files should always look like this:
 Where the "=_MYFILE_H=" should be changed to something unique in each file -
 usually, the name of your file.
 
+# \begin{review}
+# \textbf{Question:}
+# Why are file guards are needed in .h files?
+# \end{review}
 
-\begin{review}
-\textbf{Question:}
-Why are file guards are needed in .h files?
-\end{review}
-
-
-
-** *Creating our own structs*
+--------------------------------------------------------------------
+* *Creating our own structs*
 
 A basic struct declaration is of the form...
 
@@ -229,7 +227,8 @@ they are members of that struct.
 Any new variables you declare whose data type is this struct will have its
 own copy of each of these variables.
 
-** *Declaring object variables*
+--------------------------------------------------------------------
+* *Declaring object variables*
 
 A object is a type of variable whose data type is a struct (or class). To
 declare a variable whose data type is a struct, it looks like any
@@ -239,7 +238,8 @@ normal variable declaration:
 DATATYPE VARIABLE;
 \end{lstlisting}
 
-** *Accessing member variables*
+--------------------------------------------------------------------
+* *Accessing member variables*
 
 Our *struct object variables* each have their own *member variables*, which
 we access via the dot operator =.=. We can assign values to it, our read its
@@ -253,20 +253,20 @@ VARIABLE.MEMBER3 = 2.99;
 cout << VARIABLE.MEMBER1 << endl;
 \end{lstlisting}
 
-\begin{review}
-\textbf{Question:}
-Given a struct Teacher that contains member variables for name
-and email (both strings), and a Teacher variable declared named
-cs200Teacher, would the following code work? If it would, what
-would it display? If not, what should be written instead?
+# \begin{review}
+# \textbf{Question:}
+# Given a struct Teacher that contains member variables for name
+# and email (both strings), and a Teacher variable declared named
+# cs200Teacher, would the following code work? If it would, what
+# would it display? If not, what should be written instead?
+#
+# \begin{verbatim}
+# cout << cs200Teacher << endl;
+# \end{verbatim}
+# \end{review}
 
-\begin{verbatim}
-cout << cs200Teacher << endl;
-\end{verbatim}
-\end{review}
-
-
-** *Example: Fraction struct*
+--------------------------------------------------------------------
+* *Example: Fraction struct*
 
 First we would declare our Fraction struct within *Fraction.h:*
 
@@ -314,6 +314,7 @@ int main()
 }
 \end{lstlisting}
 
+--------------------------------------------------------------------
 * *Composition: Structs with other Structs as member objects*
 
 In addition to creating structs with normal variables, we can also
@@ -363,17 +364,3 @@ struct Course
 
 #endif
 \end{lstlisting}
-
-* *Review questions*
-
-1. File guards are needed because...
-2. What kind of data would be good to represent with a struct?
-   - A character in a video game including the amount of experience points they
-     have, their current hit points, and current level
-   - The tax rate of a city
-   - The URL of a website you're visiting
-   - An address, including recipient name, street address, city, state, and
-     zip code
-3. If we declared an object variable like =Course cs200;= , How would we assign
-   "cs" to the =department= member variable
-   and 200 to the =code= member variable?

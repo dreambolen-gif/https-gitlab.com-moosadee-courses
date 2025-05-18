@@ -2,13 +2,12 @@
 
 *Overview:*
 
-- *Terms to know:*
-- *New code:*
+- *Terms to know:* continue, break, while loop, do...while loop
+- *New code:* How to write a while loop
+# - *Common errors:*
 
 ----------------------------------------------------------------------
-
-
-** Over and over and over...
+* *Over and over and over...*
 A while statement is another type of loop that operates on a CONDITION, similar
 to a for loop. For loops are better for counting, and while loops are better
 for conditions.
@@ -35,11 +34,12 @@ Remember that we can build *conditional* statements with the greater-than,
 less-than, greater-than-or-equal-to, less-than-or-equal-to, equal-to, and
 not-equal-to operators.
 
-*Warning!:* Because a while loop will keep going until the condition is false,
+*Warning!* Because a while loop will keep going until the condition is false,
 it is possible to write a program where the condition /never becomes false/,
 resulting in an *infinite loop*!
 
-** Relational operators
+--------------------------------------------------------------------
+* *Relational operators*
 
 The Relational Operators are operators where you compare two values or
 variables. Their names are:
@@ -54,7 +54,8 @@ variables. Their names are:
 All of these are basically "yes/no" questions, and can be used to build
 conditions for if statements and while loops.
 
-** Infinite loops
+--------------------------------------------------------------------
+* *Infinite loops*
 
 An infinite loop error can occur if you're using a while loop and nothing inside
 the loop makes the CONDITION evaluate to FALSE.
@@ -83,19 +84,15 @@ int main()
 }
 \end{lstlisting}
 
-
-(You can run this program here: https://replit.com/@rsingh13/Infinite-Loop-1#main.cpp)
-
 There needs to be enough logic inside your while loop to effect the CONDITION.
 In the example above, we have a *running* variable, but nothing INSIDE the while
 loop ever sets it to *False*. Because it's always true, the loop always
 keeps running.
 
-** Logical opposites
+--------------------------------------------------------------------
+* *Logical opposites*
 
-If we're asking
-
-/(x > y)?/
+If we're asking /(x > y)?/
 
 If it's *true*, then yes, /x > y/. If it's *false*, however, then /x <= y/ is
 true (NOT /x < y/!). Make sure to keep these in mind...
@@ -104,9 +101,10 @@ true (NOT /x < y/!). Make sure to keep these in mind...
 2. The OPPOSITE of /x < y/ is /x >= y/.
 3. The OPPOSITE of /x == y/ is /x != y/.
 
-** Uses of while loops
+--------------------------------------------------------------------
+* *Uses of while loops*
 
-*** Counting up
+** *Counting up*
 
 The following while loop will start at 1, display the number to the screen,
 and each loop around it will go up by 1 until it gets past 9.
@@ -126,7 +124,8 @@ while ( num < 10 )
 1	2	3	4	5	6	7	8	9
 \end{lstlisting}
 
-*** Keep the program running
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Keep the program running*
 
 In some cases, you'll have a main menu and want to return the user back to that
 menu after each operation until they choose to quit. You could implement this
@@ -162,7 +161,8 @@ while ( running )
 cout << "Bye" << endl;
 \end{lstlisting}
 
-*** Validating user input
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Validating user input*
 
 Sometimes you want to make sure what the user entered is valid before continuing
 on. If you just used an if statement, it would only check the user's input
@@ -192,7 +192,8 @@ Invalid number! Try again: 5
 Thank you
 \end{lstlisting}
 
-** Do... while loops
+--------------------------------------------------------------------
+* *Do... while loops*
 
 A do...while loop is just like a while loop, except the condition goes at the
 end of the code block, and the code within the code block is *always executed
@@ -220,9 +221,10 @@ do
 \vspace{2cm}
 #+END_LATEX
 
-** Special commands
+--------------------------------------------------------------------
+* *Special commands*
 
-*** continue
+** *continue*
 
 Sometimes you might want to stop the current *iteration* of the loop, but you
 don't want to leave the entire loop. In this case, you can use =continue;= to
@@ -251,7 +253,8 @@ while ( counter > 0 )
 1 odd number
 \end{lstlisting}
 
-*** break
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *break*
 
 In other cases, maybe you want to leave a loop before its condition has become
 false. You can use a =break;= statement to force a loop to quit.

@@ -2,17 +2,14 @@
 
 *Overview:*
 
-- *Terms to know:*
-- *New code:*
+- *Terms to know:* Condition
+- *New code:* How to write
+  if statements, if/else statements, if/else if statements
+# - *Common errors:*
 
-----------------------------------------------------------------------
-
-
-* *Branching - this way or that?*
-
-#+ATTR_LATEX: :width 0.5\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/c2_u01_branching.png]]
+--------------------------------------------------------------------
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/branching/branching.png]]
 
 Branching is one of the core forms of *controlling the flow of the*
 *program*. We ask a question, and based on the result we perhaps do
@@ -22,12 +19,15 @@ mostly be using *if / else if / else statements*, though *switch*
 statements have their own use as well. Make sure to get a good
 understanding of how each type of branching mechanism "flows".
 
-** *Yes or no? - If/Else statements*
+#+INCLUDE: "../../latex/new-paragraph.org"
+--------------------------------------------------------------------
+* *Yes or no? - If/Else statements*
 
 The computer only understands "yes/no" questions - questions that
 either result in *true* or *false*. Based on these outcomes, we can
 choose to execute one set of code or another.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Form of an if/else statement:*
 
 \begin{lstlisting}[style=cppform]
@@ -51,7 +51,8 @@ the program's state is during the *else*.
 
 *NOTE:* The else statement NEVER has a CONDITION.
 
-*** *Example*
+#+INCLUDE: "../../latex/new-paragraph.org"
+
 *Example C++ source:* Displaying "can't vote" if age is less than
 18, or "can vote" otherwise
 
@@ -77,7 +78,10 @@ If the =age= is less than 18, it will set the =result= variable to
 Finally, either way, it will display "Result: " with the value of
 the =result= variable.
 
-** Standalone If statement
+#+INCLUDE: "../../latex/new-paragraph.org"
+--------------------------------------------------------------------
+* *Standalone If statement*
+
 For a basic *if statement*, we use the syntax:
 
 \begin{lstlisting}[style=cppform]
@@ -97,7 +101,8 @@ expression result is *true*, then any code within this if statement's
 result of the expression is *false*, then the entire if statement's
 code block is skipped and the program continues.
 
-*** Example
+#+INCLUDE: "../../latex/new-paragraph.org"
+
 *Example: C++ source:* Displaying "(OVERDRAWN!)" only if the bank
 balance is less than 0
 
@@ -129,7 +134,9 @@ cout << " in account #" << accountNumber << endl;
 - The following =cout= that gives the account number is displayed
    in all cases.
 
-** If/Else if/Else statements
+#+INCLUDE: "../../latex/new-paragraph.org"
+--------------------------------------------------------------------
+* *If/Else if/Else statements*
 
 In some cases, there will be multiple scenarios we want to search for,
 each with their own logic. We can add as many *else if* statements as
@@ -141,8 +148,7 @@ of the previous if / else if statements are true, then *else* gets
 executed instead. However, the else is not required.
 
 *Form of an if/else if/else statement*
-
-#+BEGIN_SRCform
+\begin{lstlisting}[style=cppform]
 // Do things 1
 if ( CONDITION1 )
 {
@@ -163,7 +169,7 @@ else
 // Do things 3
 \end{lstlisting}
 
-*** Example
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Displays a letter grade based on range, 90 and above is
 an 'A', and so on...
 
@@ -188,7 +194,8 @@ cout << "Grade: " << letterGrade << endl;
 4. Since the next statement checks if */grade >= 80/*
 5. if this one is TRUE, I know that: */grade < 90/ AND /grade >= 80/*
 
-** Nesting if statements
+--------------------------------------------------------------------
+* *Nesting if statements*
 
 If statements, While loops, and For loops all have code blocks:
 They contain internal code, denoted by the opening and closing curly
@@ -199,12 +206,7 @@ in loops in loops.
 Nesting an if statement within another if statement basically gives
 you a boolean expression with an AND.
 
-*** Example
-
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:*
 
 \begin{lstlisting}[style=cpp]
@@ -231,6 +233,7 @@ if / else if statements using AND operations is a matter of design
 preference- in some cases, one might be cleaner than the other,
 but not always.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *If you have a statement like this:*
 
 \begin{lstlisting}[style=cppform]
@@ -268,7 +271,8 @@ else if ( conditionA && !conditionB )
 \vspace{0.5cm}
 #+END_LATEX
 
-** Logic operators with if statements
+--------------------------------------------------------------------
+* *Logic operators with if statements*
 
 We can also combine multiple conditions together using our
 logic operators:
@@ -277,22 +281,24 @@ logic operators:
 - OR: =||=
 - NOT: =!=
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *If we have an if statement with two conditions combined with an AND*,
 *then the if statement is only executed if all sub-conditions are true:*
 
 \begin{lstlisting}[style=cppform]
-  if ( CONDITION1 && CONDITION2 )
-      DoThingOne(); /* All conditions were true */
-  else
-      DoThingTwo(); /* One or more conditions were false */
+if ( CONDITION1 && CONDITION2 )
+    DoThingOne(); /* All conditions were true */
+else
+    DoThingTwo(); /* One or more conditions were false */
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *If we have an if statement with two conditions combined with an OR,*
 *then the if statement is executed if at least one sub-condition is true:*
 
 \begin{lstlisting}[style=cppform]
-  if ( CONDITION1 || CONDITION2 )
-      DoThingOne(); /* One or more conditions were true */
-  else
-      DoThingTwo();/* All conditions were false */
+if ( CONDITION1 || CONDITION2 )
+    DoThingOne(); /* One or more conditions were true */
+else
+    DoThingTwo();/* All conditions were false */
 \end{lstlisting}

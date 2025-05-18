@@ -4,6 +4,13 @@
 
 - *Terms to know:*
 - *New code:*
+  - The amount of arguments passed into the program: =argCount=
+  - The list of arguments: =args=
+  - Argument with the program name: =args[0]=
+  - Arguments after that: =args[1]=, =args[2]=, etc.
+  - Store argument in string variable: =string VAR = string( args[1] );=
+  - Store argument in float variable: =float VAR = stof( args[1] );=
+  - Store argument in int variable: =int VAR = stoi( args[1] );=
 
 ----------------------------------------------------------------------
 
@@ -16,9 +23,9 @@ We can also write comamnd line programs with arguments. To do this,
 we need to add a couple of arguments to main:
 
 \begin{lstlisting}[style=cpp]
-  int main( int argCount, char* args[] )
-  {
-  }
+int main( int argCount, char* args[] )
+{
+}
 \end{lstlisting}
 
 In this case, any text given after the program name will be stored
@@ -35,17 +42,17 @@ We can convert the arguments to different data types. The following
 code snippet shows examples:
 
 \begin{lstlisting}[style=cpp]
-  int main( int argCount, char* args[] )
-  {
-      if ( argCount < 5 )
-      {
-          cerr << "Not enough arguments!" << endl;
-          return 1;
-      }
+int main( int argCount, char* args[] )
+{
+    if ( argCount < 5 )
+    {
+        cerr << "Not enough arguments!" << endl;
+        return 1;
+    }
 
-      int myInteger = stoi( args[1] );
-      float myFloat = stof( args[2] );
-      string myString = string( args[3] );
-      char myChar = args[4][0];
-  }
+    int myInteger = stoi( args[1] );
+    float myFloat = stof( args[2] );
+    string myString = string( args[3] );
+    char myChar = args[4][0];
+}
 \end{lstlisting}

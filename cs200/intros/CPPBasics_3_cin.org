@@ -2,19 +2,34 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Terms to know:* input stream operator,
 - *New code:*
+  - Get input (ints, floats, strings, etc.): =cin >> VARNAME;=
+  - Get string line input: =getline( cin, STRINGNAME );=
+  - Flush the input buffer: =cin.ignore();=
+- *Common errors:*
+  - If you're using =cin >> STRINGNAME;= to get input for a string,
+    it will only get ONE WORD and stop at the first space.
+    If you want to allow spaces, use =getline= instead.
+  - =getline= can only be used for strings, not ints/floats/etc.
+  - If you're switching between =cin >> ...= and =getline( cin, ... )=,
+    you need to put =cin.ignore()= after the =cin >>= and before
+    the =getline=.
+    - If your program is skipping an input, it means you're missing
+      a =cin.ignore()=.
+    - If your program is getting input but truncating the first
+      letter of what you typed, you have /too many/ =cin.ignore()=
+      calls.
 
-----------------------------------------------------------------------
+- The "=getline=" function is used for...
+- When do you need to have =cin.ignore();= in your code?
+
+--------------------------------------------------------------------
+* *Using =cin >>= for variables*
 
 When we want the user to enter a value for a variable using the
 keyboard, we use the =cin= command (pronounced as "c-in" or
 "character-in").
-
-For variables like int and float, you will use this format to store
-data from the keyboard into the variable:
-
-* *Using =cin >>= for variables*
 
 *Example:* Reading input into one variable
 
@@ -32,6 +47,7 @@ by spaces)
 cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
 \end{lstlisting}
 
+--------------------------------------------------------------------
 * *Strings and =cin >>=*
 
 When using =cin >>= with a string variable, keep in mind that it will
@@ -50,6 +66,7 @@ cin >> name;
 If you enter "Rachel Singh", name will contain "Rachel". To capture
 spaces, you need to use a different function.
 
+--------------------------------------------------------------------
 * *Using =getline(cin, var);= for Strings*
 
 You can use the getline function to capture an entire line of text
@@ -65,6 +82,7 @@ string name;
 getline(cin, name);
 \end{lstlisting}
 
+--------------------------------------------------------------------
 * *Mixing =cin >> var;= and =getline(cin, var);=*
 
 If you mix =cin >> var;= and =getline(cin, var);=, you might encounter
@@ -79,58 +97,3 @@ cin >> number;
 cin.ignore();
 getline( cin, text );
 \end{lstlisting}
-
-* *Escape Sequences*
-
-There are special characters, called escape sequences, that you can use in
-your =cout= statements:
-
-| Character | Description                    |
-|-----------+--------------------------------|
-| =\n=      | newline (equivalent to =endl=) |
-| =\t=      | tab                            |
-| =\"=      | double quote                   |
-
-** *Example: Using the newline character*
-
-\begin{lstlisting}[style=cpp]
-cout << "\"hello\nworld\"" << endl;
-\end{lstlisting}
-
-*Program output:*
-
-\begin{lstlisting}[style=terminal]
-"hello
-world"
-\end{lstlisting}
-
-** *Example: Using the tab character*
-
-\begin{lstlisting}[style=cpp]
-cout << "A\tB\tC" << endl;
-cout << "1\t2\t3" << endl;
-\end{lstlisting}
-
-*Program output:*
-
-\begin{lstlisting}[style=terminal]
-A       B       C
-1       2       3
-\end{lstlisting}
-
-** *Example: Displaying text with double quotes in it*
-
-\begin{lstlisting}[style=cpp]
-cout << "He said \"Hi!\" to me!" << endl;
-\end{lstlisting}
-
-*Program output:*
-
-\begin{lstlisting}[style=terminal]
-He said "Hi!" to me!
-\end{lstlisting}
-
-* *Review questions*
-
-1. The "=getline=" function is used for...
-2. When do you need to have =cin.ignore();= in your code?

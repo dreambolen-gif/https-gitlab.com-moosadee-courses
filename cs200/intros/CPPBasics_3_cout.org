@@ -2,17 +2,23 @@
 
 *Overview:*
 
-- *Terms to know:* input stream operator, escape sequences
+- *Terms to know:* output stream operator, escape sequences, tab,
+  endl, cout,
 - *New code:*
+  - Write a string literal to the screen:
+    =cout << "Hello!";=
+  - Write a newline to the screen:
+    =cout << endl;=
+  - Write a variable's value to the screen:
+    =cout << VARNAME;=
+  - Chain together multiple items:
+    =cout << "Price: " << VARNAME << endl;=
 
 ----------------------------------------------------------------------
-
-
 * *The =iostream= library*
 
 #+ATTR_LATEX: :width 0.2\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/cuties/terminal-hi.png]]
+[[file:../../images/general/terminal-hi.png]]
 
 A *library* is a set of prewritten code that we can use in our
 programs. C++ has a set of libraries that come with it, and third
@@ -48,10 +54,11 @@ on all of our iostream commands:
   }
 \end{lstlisting}
 
+--------------------------------------------------------------------
 * *Outputting Information with =cout=*
 
 #+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../../images/console-output.png]]
+[[file:../../images/bytopic/iostream/cout.png]]
 
 The =cout= command (pronounced as /"c-out"/ for "character-out") is
 used to write information to the screen. This can include outputting
@@ -76,6 +83,7 @@ cout << "Hello, " << yourName << "!" << endl;
 In C++, we use the *output stream operator* =<<= to string together
 multiple items for our output.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Newlines with endl*
 
 The =endl= command stands for /"end-line"/ and ensures there is a vertical
@@ -87,13 +95,13 @@ cout << "Hello";
 cout << "World";
 \end{lstlisting}
 
-#+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
 \begin{lstlisting}[style=terminal]
 HelloWorld
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 If we want to separate them on two different lines, we can write:
 
 \begin{lstlisting}[style=cpp]
@@ -113,21 +121,18 @@ can split your =cout= statement across multiple lines, as long as
 you're chaining items together with =<<= and only adding a =;= on
 the last line:
 
-*C++ source:* Displaying several string literals and variable values
-
 \begin{lstlisting}[style=cpp]
 cout << "Name:   " << name
      << "Age:    " << age
      << "State:  " << state << endl;
 \end{lstlisting}
 
-~
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Good user interfaces*
 
 #+ATTR_LATEX: :width 0.4\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/bad-output.png]]
+[[file:../../images/bytopic/iostream/bad-output.png]]
 
 One of the important parts of writing software is making sure users
 know how to navigate and use your program. While writing your programs,
@@ -135,7 +140,8 @@ assume that the person running it knows nothing about this program.
 Make sure everything they need to know about the program is given to
 them as instructions, and make sure menus are easy to read.
 
-** *Drawing a line of characters across the screen8
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Drawing a line of characters across the screen*
 
 We can use the =string= library to create a line of characters with
 some width, without having to type out all those characters ourselves.
@@ -151,14 +157,14 @@ An example of it being used is:
 cout << "MAIN MENU" << endl << string( 20, '-' ) << endl;
 \end{lstlisting}
 
-#+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
-\begin{lstlsting}[style=terminal]
+\begin{lstlisting}[style=terminal]
 MAIN MENU
 --------------------
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Escape Sequences*
 
 There are special characters, called escape sequences, that you can
@@ -174,7 +180,6 @@ use in your =cout= statements:
 cout << "\"hello\nworld\"" << endl;
 \end{lstlisting}
 
-#+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
 \begin{lstlisting}[style=terminal]
@@ -190,7 +195,6 @@ cout << "A\tB\tC" << endl;
 cout << "1\t2\t3" << endl;
 \end{lstlisting}
 
-#+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
 \begin{lstlisting}[style=terminal]
@@ -209,11 +213,11 @@ cout << "He said \"Hi!\" to me!" << endl;
 
 *Program output:*
 
-#+INCLUDE: "../../latex/new-paragraph.org"
 \begin{lstlisting}[style=terminal]
 He said "Hi!" to me!
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Formatting currency*
 
 By default, the following code:
@@ -229,8 +233,9 @@ Will give us output like this:
 Price: $10.9
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 To get our program to always display two numbers to the right of the
-decimal place,  we need to include the iomanip (input/output
+decimal place, we need to include the iomanip (input/output
 manipulation) library:
 
 \begin{lstlisting}[style=cpp]
@@ -249,11 +254,11 @@ Then, our program's output will look like this:
 Price: $10.90
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *** Tables and columns
 
 #+ATTR_LATEX: :width 0.4\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/nice-output.png]]
+[[file:../../images/bytopic/iostream/nice-output.png]]
 
 If we want to make a table in our program, we need to use columns
 with fixed widths. We will need to #include <iomanip> again.
@@ -295,6 +300,7 @@ cout
 
 This will create a nice table that is easy for the user to read.
 
+--------------------------------------------------------------------
 * *Inputting Information with =cin=*
 
 When we want the user to enter a value for a variable using the
@@ -304,6 +310,7 @@ keyboard, we use the =cin= command (pronounced as "c-in" or
 For variables like int and float, you will use this format to store
 data from the keyboard into the variable:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Using =cin >>= for variables*
 
 \begin{lstlisting}[style=cppform]
@@ -321,6 +328,7 @@ for multiple variables:
 cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Strings and =cin >>=*
 
 When using =cin >>= with a string variable, keep in mind that it
@@ -335,6 +343,7 @@ cin >> name;
 If you enter "Rachel Singh", name will contain "Rachel". To capture
 spaces, you need to use a different function.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Using =getline(cin, var);= for Strings*
 
 You can use the getline function to capture an entire line of text
@@ -346,6 +355,7 @@ string name;
 getline(cin, name);
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Mixing =cin >> var;= and =getline(cin, var);=*
 
 If you mix =cin >> var;= and =getline(cin, var);=, you might encounter
@@ -360,10 +370,3 @@ cin >> number;
 cin.ignore();
 getline( cin, text );
 \end{lstlisting}
-
-* *Review questions*
-
-1. What is a "console" (aka "terminal")?
-2. What does "=cout=" stand for?
-4. The =\t= command is used for...
-5. The =\n= command is used for...

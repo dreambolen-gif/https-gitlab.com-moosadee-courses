@@ -2,13 +2,11 @@
 
 *Overview:*
 
-- *Terms to know:*
-- *New code:*
+- *Terms to know:* logic operators, relational operators, true, false,
+  boolean expressions, and, or, not, truth tables, DeMorgan's Law
 
 ----------------------------------------------------------------------
-
-
-** Introduction
+* *Introduction*
 Computers are all about *binary* - 1's and 0's, on and off, true and
 false. A large part of writing logic with our programs is all about
 asking "yes/no" questions. If "criteria" is true, then execute this
@@ -24,7 +22,8 @@ expression that evaluates to true or false. For example:
 - if the account balance is less than 0, then...
 - if the "done" variable is set to true, then...
 
-** True/false questions in programming
+----------------------------------------------------------------------
+* *True/false questions in programming*
 
 | *Question*                           | *Represented as C++ code* |
 |--------------------------------------+---------------------------|
@@ -43,17 +42,17 @@ With the bottom two examples, "is x?" and "is not x?" applies for if
 *x* is a *boolean variable* - a variable that is storing a value of
 either true or false.
 
-#+ATTR_LATEX: :width 0.3\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u03_CPPBasics_cat.png]]
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:../../images/bytopic/branching/cat.png]]
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 if ( i_have_not_been_fed && it_is_6_am ) {
   MakeLotsOfNoise();
 }
 \end{lstlisting}
 
-** Compound operations with logic oerators
+----------------------------------------------------------------------
+* *Compound operations with logic oerators*
 
 We can also create *compound boolean expressions* from separate
 boolean expressions using *logic operators*. Logic operators are
@@ -102,65 +101,71 @@ AND (=&&=), OR (=||=), and NOT (=!=).
   }
 \end{lstlisting}
 
-** Boolean variables and relational operations
+#+INCLUDE: "../../latex/new-paragraph.org"
+----------------------------------------------------------------------
+* *Boolean variables and relational operations*
 
 We can have *boolean variables* that store *true* or *false*, and we
 can then do tests on those values...
 
 \begin{lstlisting}[style=cpp]
-  bool quit = false;
+bool quit = false;
 
-  // ( pretend there's more code here )
+// ( pretend there's more code here )
 
-  if ( quit ) // If quit is true
-  {
-      return 0; // exit
-  }
+if ( quit ) // If quit is true
+{
+    return 0; // exit
+}
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 But we can also create *boolean expressions* by utilizing those
 *relational operators* to compare two values together.
 
 \begin{lstlisting}[style=cpp]
-  float balance;
-  cout << "Enter your bank balance: ";
-  cin >> balance;
+float balance;
+cout << "Enter your bank balance: ";
+cin >> balance;
 
-  if ( balance < 0 ) // balance < 0 will return true or false
-  {
-      cout << "OVERDRAWN!" << endl;
-  }
+if ( balance < 0 ) // balance < 0 will return true or false
+{
+    cout << "OVERDRAWN!" << endl;
+}
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 These *relational operators* can also work on *strings*, where =<=
 and =>= will check alphabetical order (sort of).
 
 \begin{lstlisting}[style=cpp]
-  string student1, student2;
+string student1, student2;
 
-  cout << "Enter student 1 name: ";
-  getline( cin, student1 );
+cout << "Enter student 1 name: ";
+getline( cin, student1 );
 
-  cout << "Enter student 2 name: ";
-  getline( cin, student2 );
+cout << "Enter student 2 name: ";
+getline( cin, student2 );
 
-  if ( student1 < student2 )
-  {
-      cout << "Student 1 goes first" << endl;
-  }
-  else
-  {
-      cout << "Student 2 goes first" << endl;
-  }
+if ( student1 < student2 )
+{
+    cout << "Student 1 goes first" << endl;
+}
+else
+{
+    cout << "Student 2 goes first" << endl;
+}
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 Note that when using =<= and =>= with strings or chars, it
 will compare them based on alphabetical order - /if/ they're both
 the same case (both uppercase or both lowercase). The code 65
 represents ='A'=, but the code 97 represents ='a'=, so items will be
 "sorted" based on these codes.
 
-** Truth tables
+----------------------------------------------------------------------
+* *Truth tables*
 
 We can use *truth tables* to help us visualize the logic that we're
 working with, and to validate if our assumptions are true. Truth
@@ -168,7 +173,8 @@ tables are for when we have an expression with more than one variable
 (usually) and want to see the result of using ANDs, ORs, and NOTs
 to combine them.
 
-*** Truth table for NOT:
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Truth table for NOT:*
 
 On the top-left of the truth table we will have the boolean
 variables or expressions written out, and we will write down all its
@@ -191,7 +197,8 @@ true $\to$ false, and false $\to$ true.
 \vspace{2cm}
 #+END_LATEX
 
-*** Truth table for AND:
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Truth table for AND:*
 For a truth table that deals with two variables, =p= and =q=, the
 total amount of states will be 4:
 
@@ -212,7 +219,8 @@ total amount of states will be 4:
 This is just a generic truth table. We can replace
 the values with boolean expressions in C++ to check our logic.
 
-*** Truth table for OR:
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Truth table for OR:*
 This also deals with 2 variables, $p$ and $q$, so 4 total states.
 If /at least one/ of the two variables are *true*, then the entire
 expression is *true*. An expression with an "or" is only *false* when
@@ -226,7 +234,8 @@ expression is *true*. An expression with an "or" is only *false* when
 | F   | T   | T       |
 | F   | F   | F      |
 
-*** Example - AND:
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Example - AND:*
 
 We will only quit the program if the game is saved and the user
 wants to quit:
@@ -249,31 +258,8 @@ The states are:
 4. *F:* *=gameSaved= is false and =wantToQuit= is false:* The user doesn't
    want to quit and the game hasn't been saved; don't quit.
 
-*** Example - OR:
-
-If the store has cakes OR ice cream, then suggest it to the user
-that wants dessert.
-
-#+ATTR_LATEX: :align center
-| =hasCake= | =hasIcecream= | =hasCake= ‖ =hasIceCream= |
-|-----------+---------------+---------------------------|
-| T         | T             | T                         |
-| T         | F             | T                         |
-| F         | T             | T                         |
-| F         | F             | F                         |
-
-The states are:
-
-1. *T:* *=hasCake= is true and =hasIcecream=* is true: The store has desserts;
-   suggest it to the user.
-2. *T:* *=hasCake= is true and =hasIcecream=* is false: The store has cake but
-    no ice cream; suggest it to the user.
-3. *T:* *=hasCake= is false and =hasIcecream=* is true: The store has no cake
-    but it has ice cream; suggest it to the user.
-4. *F:* *=hasCake= is false and =hasIcecream=* is false: The store doesn't
-   have cake and it doesn't have ice cream; don't suggest it to the user.
-
-** DeMorgan's Laws
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *DeMorgan's Laws*
 
 Finally, we need to cover DeMorgan's Laws, which tell us what the /opposite/
 of an expression means.
@@ -282,6 +268,7 @@ For example, if we ask the program *"is a $>$ 20?"* and the result is *false*,
 then what does this imply? If $a > 20$ is false, then $a \leq 20$ is true...
 notice that the opposite of "greater than" is "less than OR equal to"!
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *** Opposite of =a && b=
 
 #+ATTR_LATEX: :align center
@@ -311,6 +298,7 @@ In other words,
 If $a$ is false, or $b$ is false, or both are false, then the
 result of =a && b= is false.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *** Opposite of =a ‖ b=:
 
 #+ATTR_LATEX: :align center
@@ -336,7 +324,33 @@ In other words,
 
 =a ‖ b= is false only if =a= is false AND =b= is false.
 
-** Summary
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Example - OR:*
+
+If the store has cakes OR ice cream, then suggest it to the user
+that wants dessert.
+
+#+ATTR_LATEX: :align center
+| =hasCake= | =hasIcecream= | =hasCake= ‖ =hasIceCream= |
+|-----------+---------------+---------------------------|
+| T         | T             | T                         |
+| T         | F             | T                         |
+| F         | T             | T                         |
+| F         | F             | F                         |
+
+The states are:
+
+1. *T:* *=hasCake= is true and =hasIcecream=* is true: The store has desserts;
+   suggest it to the user.
+2. *T:* *=hasCake= is true and =hasIcecream=* is false: The store has cake but
+    no ice cream; suggest it to the user.
+3. *T:* *=hasCake= is false and =hasIcecream=* is true: The store has no cake
+    but it has ice cream; suggest it to the user.
+4. *F:* *=hasCake= is false and =hasIcecream=* is false: The store doesn't
+   have cake and it doesn't have ice cream; don't suggest it to the user.
+
+--------------------------------------------------------------------
+* *Summary*
 
 In order to be able to write *if statements* or *while loops*, you
 need to understand how these boolean expressions work. If you're not

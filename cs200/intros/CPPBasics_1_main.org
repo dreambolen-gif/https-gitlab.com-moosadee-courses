@@ -38,6 +38,7 @@ header files as well as other .cpp source files. The file that
 contains the program starting point is usually named =main.cpp=,
 though this name is not required.
 
+--------------------------------------------------------------------
 * *Contents of a starter C++ program*
 
 The bare-minimum C++ program looks like this:
@@ -68,6 +69,7 @@ it more as the class continues. But, some basic info:
 Additionally, C++ is case sensitive, so capitalization matters. Make
 sure you write =main()= in all lower case - =Main()= and =MAIN()= won't work!
 
+--------------------------------------------------------------------
 * *Creating a program: Building source code into a program*
 
 Remember that your computer *expects to read binary 1010101010*, and
@@ -112,8 +114,9 @@ the terminal like this:
 
 \vspace{0.5cm}
 
-Though at the moment, this program does nothing except exit! :)
+Though at the moment, this program does nothing except exit! :
 
+--------------------------------------------------------------------
 * *Displaying text to the screen*
 
 In order to display text to the screen with our program, we need to
@@ -152,6 +155,7 @@ std::cout << "Hello!" << std::endl << "World!" << std::endl;
 
 The =<<= sign is known as the *output stream operator.*
 
+--------------------------------------------------------------------
 * *Programs with arguments*
 
 #+ATTR_LATEX: :width 0.8\textwidth

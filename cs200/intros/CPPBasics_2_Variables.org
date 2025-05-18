@@ -6,16 +6,25 @@
   strings, variable declaration, assignment, initialization,
   named constants, garbage data, arithmetic operators,
   compound operations, string concatenation, LHS, RHS, unsigned
-  data types,
+  data types, literal, auto, unsigned, case sensitivity
 - *New code:*
+  - Variable declaration: =TYPE VARNAME;=
+  - Variable declaration and initialization: =TYPE VARNAME = VALUE;=
+  - Variable assignment (after declaration): =VARNAME = VALUE;=
+  - Variable assignment with math expression: =VARNAME = NUM1 + NUM2;=
+  - Named constant declaration: =const TYPE NAME = VALUE;=
+  - string literals must be written in double quotes "",
+    char literals must be written in single quotes ''.
+- *Common errors:*
+  - If you don't initialize a variable with a value, then it will
+    contain *garbage* by default.
+
 
 ----------------------------------------------------------------------
-
 * *Storing data in variables*
 
-#+ATTR_LATEX: :width \textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/c2_u01_variables.png]]
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/variables/variables.png]]
 
 *Variables* are named locations where we can store information.
 
@@ -47,6 +56,7 @@ in the program.
   - =float price=, the price of the product
   - =int quantity=, how much of this product is in stock
 
+--------------------------------------------------------------------
 * *Data types*
 
 In C++, when we want to create a variable we need to tell the
@@ -96,6 +106,7 @@ of values). For instance, a normal int can store values from
 -2,147,483,648 to 2,147,483,647, but if you mark it as unsigned,
 then your range is 0 to 4,294,967,295.
 
+--------------------------------------------------------------------
 * *Declaring variables and assigning values to variables*
 
 ** *Variable declaration*
@@ -135,7 +146,6 @@ candiesPerKid = totalCandies / totalKids;
 \end{lstlisting}
 
 
-
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Code to display the price plus tax to the user
 
@@ -145,7 +155,6 @@ float tax = 0.11;
 // Text output to the screen. Can do math within!
 cout << "Please pay " << (price + price * tax);
 \end{lstlisting}
-
 
 
 *Additional information: Modern C++: =auto=*
@@ -213,9 +222,8 @@ string bestStudent;
 bestStudent = student3;
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.8\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/c2_u01_assignment1.png]]
+#+ATTR_LATEX: :width 0.6\textwidth
+[[file:../../images/bytopic/variables/assignment.png]]
 
 ** *Variable copying*
 
@@ -259,10 +267,8 @@ make sure to *initialize* your variables!
 
 ** *Named constants*
 
-#+ATTR_LATEX: :width 0.5\textwidth
-#+ATTR_HTML: :width 500px
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/topics/const.png]]
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/variables/const.png]]
 
 Whenever you find yourself using a literal value in your assignment
 statements, you may want to think about whether you should replace it
@@ -307,10 +313,8 @@ your program, then perhaps consider replacing it with a named constant.
 
 ** *Naming conventions*
 
-#+ATTR_LATEX: :width 0.5\textwidth
-#+ATTR_HTML: :width 500px
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/variable-naming.png]]
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/variables/varnames.png]]
 
 While you can /generally/ name a variable whatever you'd like, you
 still need to adhere to the syntax rules of the C++ language.
@@ -344,6 +348,7 @@ variable =username=, it will be a different variable from one named
 "username," the compiler will complain at you because it doesn't know
 what you mean).
 
+--------------------------------------------------------------------
 * *Basic operations on variables*
 
 Now that you have variables available in your program to play with, what can
@@ -407,9 +412,7 @@ There will be more information on input and output in a later section.
 ** *Math operations*
 
 #+ATTR_LATEX: :width 0.2\textwidth
-#+ATTR_HTML: :width 200px
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:../../../images/math-operators.png]]
+[[file:../../images/bytopic/variables/mathoperators.png]]
 
 With variables with numeric data types (ints, floats, doubles), we
 can do arithmetic with the +, -, *, and / operators.
@@ -444,8 +447,7 @@ totalCats = totalCats + 1;
 \end{lstlisting}
 
 #+ATTR_LATEX: :width 0.2\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/c2_u01_cats.png]]
+[[file:../../images/bytopic/variables/cats.png]]
 
 ** *Compound operations*
 There are also shortcut operations you can use to quickly do some
@@ -509,17 +511,3 @@ char letter3 = food[2];  // Stores 'z'
 char letter4 = food[3];  // Stores 'z'
 char letter5 = food[4];  // Stores 'a'
 \end{lstlisting}
-
-* *Review question*s
-
-1. Before a variable can be used, it must be...
-2. "LHS" stands for...
-3. "RHS" stands for...
-4. The "assignment operator" is...
-5. A "literal" is...
-6. How do you write a *variable declaration*?
-7. How do you write a *variable initialization*?
-8. How do you write a *variable assignment*?
-9. What does the =auto= keyword do?
-10. What does marking a variable =unsigned= mean?
-11. What does *case sensitive* mean?

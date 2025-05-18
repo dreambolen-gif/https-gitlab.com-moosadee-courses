@@ -2,14 +2,31 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Terms to know:* 
+- *Concepts:*
+  - A =string= is technically an array of...
 - *New code:*
+  - The [[https://cplusplus.com/reference/string/string/][C++ std::string library functionality]]
+    - [[https://cplusplus.com/reference/string/string/size/][size()]]
+    - [[https://cplusplus.com/reference/string/string/at/][at(pos)]]
+    - [[https://cplusplus.com/reference/string/string/find/][find(str)]]
+    - [[https://cplusplus.com/reference/string/string/operator+=/][Concatenation]]
+    - [[https://cplusplus.com/reference/string/string/insert/][insert(pos, str)]]
+    - [[https://cplusplus.com/reference/string/string/erase/][erase(pos, len)]]
+    - [[https://cplusplus.com/reference/string/string/replace/][replace(pos, len, str)]]
+
+- How would you output the letter at position 0 in a string? At position 2?
+- What function is used to get the amount of characters in a string?
+- What operator is used to combine (concatenate) two strings together?
+- What does the find() function return if the searched-for substring is
+  not found?
 
 ----------------------------------------------------------------------
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u07_Strings_image.png]]
+* *The C++ string library*
 
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/strings/stringarray.png]]
 
 A *string* is a special data type that really is just an *array of char*
 variables. A string has a lot going on behind-the-scenes, and it also has a
@@ -21,7 +38,7 @@ the letter ='a'= and ='A'= different, since they are represented by different
 number codes. Keep that in mind for each of the string's functions.
 
 
-** Strings as arrays
+** *Strings as arrays8
 
 When we declare a string like this:
 
@@ -39,7 +56,7 @@ Declaring a string actually gives us an *array of =char= variables*. We
 can access the string as a whole by using the string variable's name (=str=),
 or access one =char= at a time by treating =str= like an array.
 
-** Subscript operator - get one char with [ ]
+** *Subscript operator - get one char with [ ]*
 
 We can access each letter of the string directly with the *subscript operator*,
 just like an array:
@@ -59,7 +76,7 @@ variable to access an arbitrary *index* of a character in the array...
 
 *Example:* Accessing one letter at some position =i=
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int i;
 cout << "Get which letter? ";
 cin >> i;
@@ -80,9 +97,9 @@ for ( int i = 0; i < str.size(); i++ )
 Additionally, strings have a set of *functions* that we can use to manipulate,
 search, and otherwise work with them.
 
-** String functionality
+** *String functionality*
 
-*** Size of the string
+*** *Size of the string*
 
 #+BEGIN_QUOTE
 
@@ -121,8 +138,8 @@ Enter some text: cats dogs
 That string is 9 characters long!
 \end{lstlisting}
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u07_Strings_catsdogs.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/strings/catsdogs.png]]
 
 - Example: Counting z's ::
   If we wanted to use a *for loop* to iterate over all the letters of an
@@ -160,11 +177,11 @@ Enter some text: The wizard fought a zombie lizard
 There were 3 z(s) in the string!
 \end{lstlisting}
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u07_Strings_wizard.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/strings/wizard.png]]
 
 
-*** Concatenating strings with +
+*** *Concatenating strings with +*
 
 We can use the =+= operator to add strings together as well. This is called
 *concatenation*.
@@ -175,16 +192,15 @@ string, =superSecurePassword=.
 
 *Example:*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 string favoriteColor = "purple";
 string petName = "Luna";
 string superSecurePassword = favoriteColor + petName;
 cout << superSecurePassword << endl; // = purpleLuna
 \end{lstlisting}
 
-#+ATTR_LATEX: :width 0.2\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u07_Strings_luna.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/strings/luna.png]]
 
 We can also add onto strings by using the =+== operator. Let's say you're
 building a string over time in a program, and want to *append* parts separately.
@@ -210,7 +226,7 @@ At the end of the program, the value of =pizzaToppings= would be:
 ="Buffalo sauce, Cheese, Pineapple"=
 
 
-*** Finding text with find()
+*** *Finding text with find()*
 
 #+BEGIN_QUOTE
 
@@ -252,7 +268,7 @@ The text "winter" was found at position 33
 \end{lstlisting}
 
 
-*** Finding substrings with substr()
+*** *Finding substrings with substr()*
 
 #+BEGIN_QUOTE
 
@@ -287,10 +303,10 @@ cout << "Extracted \"" << name << "\"." << endl;
 Extracted "Bob".
 \end{lstlisting}
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u07_Strings_bob.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/strings/bob.png]]
 
-*** Comparing text with compare()
+*** *Comparing text with compare()*
 
 #+BEGIN_QUOTE
 
@@ -338,11 +354,11 @@ Enter second string: banana
 Result: -1
 \end{lstlisting}
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u07_Strings_compare.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/strings/compare.png]]
 
 
-*** Inserting text into a string with insert()
+*** *Inserting text into a string with insert()*
 
 #+BEGIN_QUOTE
 
@@ -385,7 +401,7 @@ Enter position to insert: 5
 String is now: hello-to the-world
 \end{lstlisting}
 
-*** Erasing a chunk of text with erase()
+*** *Erasing a chunk of text with erase()*
 
 #+BEGIN_QUOTE
 
@@ -427,7 +443,7 @@ Enter length of text to erase: 5
 String is now: herld
 \end{lstlisting}
 
-*** Replacing a region of text with replace()
+*** *Replacing a region of text with replace()*
 
 #+BEGIN_QUOTE
 
@@ -474,13 +490,3 @@ Enter length of text to replacing: 5
 
 String is now: heBYErld
 \end{lstlisting}
-
-* Review questions
-
-#+NAME: content
-1. A =string= is technically an array of...
-2. How would you output the letter at position 0 in a string? At position 2?
-3. What function is used to get the amount of characters in a string?
-4. What operator is used to combine (concatenate) two strings together?
-5. What does the find() function return if the searched-for substring is
-   not found?
