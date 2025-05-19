@@ -2,25 +2,22 @@
 
 *Overview:*
 
-- *Terms to know:*
+- *Terms to know:* Struct, class, object, dot operator, member variable,
+  member function (method), accessibility, public, private, protected,
+  getter (accessor), setter (mutator), constructor, destructor,
+  scope resolution operator, shallow copy, deep copy
 - *Concepts:*
-- *New code:*
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
+  - How to declare a class and its members in a .h file.
+  - How to define a class' member functions (methods) in a .cpp file.
+  - How to declare an object-variable whose type is a class.
+  - How to access members via an object-variable.
+  - What can access public, protected, and private members?
+  - How to declare and define *getter* and *setter* functions.
+  - How to declare and define *constructors* and *destructors*
 
 ----------------------------------------------------------------------
 
-
-** Structs vs. Classes
+* *Structs vs. Classes*
 
 Structs in C++ have all the same functionality of a Class, but are
 generally used design-wise to group a few variables together, maybe
@@ -34,7 +31,8 @@ This means that anything in the program can access those
 variables/functions. For Classes, everything is =private= by
 default - only that Class itself can use the variables/functions.
 
-*** Declaring a struct
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Declaring a struct*
 
 Struct declarations go in *header (.h)* files. Usually the file name
 should reflect the name of the struct itself, and the file guard
@@ -57,6 +55,7 @@ Design-wise, structs should only contain a /small amount of data/.
 While structs /can/ contain functions, it is generally better to
 create a class if you find yourself needing functions.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 An example of a small struct would be grouping =x= and =y=
 coordinates together in a Coordinate Pair...
 
@@ -77,7 +76,8 @@ struct Rectangle
 };
 \end{lstlisting}
 
-*** Declaring object variables
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Declaring object variables*
 
 Once a struct has been declared in a program, you can then create a
 variable with that data type. To access the internal variables of the
@@ -104,7 +104,8 @@ combining a small amount of member variables together under one name,
 usually used for structures for math (coordinates, rectangles, etc.)
 but more sophisticated objects ought to be created with a *class*.
 
-** Classes
+--------------------------------------------------------------------
+* *Classes*
 
 Traditionally, a *struct* is used to create small objects that join
 a few variables together. Classes are much more heavily used in C++
@@ -130,7 +131,8 @@ class Player
 };
 \end{lstlisting}
 
-*** Accessibility
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Accessibility*
 
 We can define our member variables and functions with three different
 levels of accessibility, dictating where these members can be
@@ -146,7 +148,8 @@ accessed throughout the program:
    from the   class we're defining will also have access to protected
     members. More on this when we cover *inheritance*.
 
-*** Header and Source files
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Header and Source files*
 
 When we are creating a class, we generally will put the class
 *declaration* within its own header file. Header files end with .h
@@ -167,10 +170,10 @@ project uses something else, follow that.
 
 #+END_QUOTE
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Example: Rectangle class*
 
-
-
-*Example:* Rectangle.h - Class declaration
+Rectangle.h - Class declaration
 
 \begin{lstlisting}[style=cpp]
 #ifndef _RECTANGLE_H
@@ -189,7 +192,8 @@ class Rectangle
 #endif
 \end{lstlisting}
 
-*Example:* Rectangle.cpp - Class' function definitions
+#+INCLUDE: "../../latex/new-paragraph.org"
+Rectangle.cpp - Class' function definitions
 
 \begin{lstlisting}[style=cpp]
 #include "Rectangle.h"
@@ -208,10 +212,10 @@ void Rectangle::SetDimensions( int newWidth,
 }
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 In our source file (.cpp), we need to make sure to include the
 header that goes with our class so it knows about the class
 declaration. Then, we can *define* the member functions here.
-
 Note that when we're defining the functions outside of the class
 declaration, we _must_ prefix the function name with the class name,
 followed by the *scope resolution operator =::=*...
@@ -223,11 +227,8 @@ void Rectangle::SetPosition( int newX, int newY )
 This is the standard way C++ files are organized - for each class
 we create, we create a *header* and a *source* file for it.
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-*** Additional context with classes
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Additional context with classes*
 
 - *What is =#ifndef=?*
   - In C++, when we =#include "Rectangle.h"= in a different source
@@ -272,7 +273,8 @@ we create, we create a *header* and a *source* file for it.
     "method", it means that, whereas a "function" would be a
     standalone function elseware in the program.
 
-*** Getters and Setters
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Getters and Setters*
 
 In Object Oriented Programming, we generally want to hide the
 inner-workings of a class from the outside world (other functions and
@@ -280,7 +282,6 @@ other classes). If everything were exposed, then other parts of the
 program could make changes to our class and it could be difficult to
 track down all those modifying locations (this, in particular, is a
 nightmare at a job with a large codebase).
-
 We generally write all our member variables as *private* - accessible
 /only/ to the class' member functions themselves - and use *public*
 member functions to interface with those variables as needed.
@@ -288,7 +289,8 @@ member functions to interface with those variables as needed.
 For example, in our Rectangle class, we might have a function to set
 up the entire Rectangle all at once...
 
-*Example:* Rectangle.cpp - Defining Rectangle's Setup function
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Rectangle.cpp - Defining Rectangle's Setup function*
 
 \begin{lstlisting}[style=cpp]
 void Rectangle::Setup( int newX, int newY, int newWidth, int newHeight )
@@ -302,7 +304,8 @@ void Rectangle::Setup( int newX, int newY, int newWidth, int newHeight )
 
 ... or just a couple things at a time ...
 
-*Example:* Rectangle.cpp - Defining Rectangle's SetPosition function
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Rectangle.cpp - Defining Rectangle's SetPosition function*
 
 \begin{lstlisting}[style=cpp]
 void Rectangle::SetPosition( int newX, int newY )
@@ -312,12 +315,16 @@ void Rectangle::SetPosition( int newX, int newY )
 }
 \end{lstlisting}
 
-- Setters: ::  Or, we might want to just set one member variable's
-   value. In this case, we write a member function called a *setter*
-   (aka *mutator*) that is responsible for setting a member variable's
-    value:
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Setter functions (mutators)*
 
-*Example:* Rectangle.cpp - Defining Rectangle's SetX function
+Or, we might want to just set one member variable's
+value. In this case, we write a member function called a *setter*
+(aka *mutator*) that is responsible for setting a member variable's
+value:
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Rectangle.cpp - Defining Rectangle's SetX function*
 
 \begin{lstlisting}[style=cpp]
 void Rectangle::SetX( int newX )
@@ -346,13 +353,14 @@ the =x= variable, it will just ignore that command. (We could also
 throw an exception or display an error message or set a default
 value - it's up to your design.)
 
-- Getters: ::  Likewise, sometimes we want to access those member
-   variables to see what values they store. In this case, we write
-    *Getter* member functions that are responsible for returning a
-    copy of the data (or, in some cases, a reference to it - but
-    that's a design decision).
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Getter functions (accessors)*
 
-*Example:*
+Likewise, sometimes we want to access those member
+variables to see what values they store. In this case, we write
+*Getter* member functions that are responsible for returning a
+copy of the data (or, in some cases, a reference to it - but
+that's a design decision).
 
 \begin{lstlisting}[style=cpp]
 int Rectangle::GetX()
@@ -366,8 +374,6 @@ or doing some other operation before returning something. Let's say
 we have a member function for a =Student= class, and a =GetName=
 function is going to combine their names and return it together:
 
-*Example:*
-
 \begin{lstlisting}[style=cpp]
 int Student::GetFullName()
 {
@@ -375,6 +381,7 @@ int Student::GetFullName()
 }
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 To summarize...
 
 -   *Setters:* Sets the value of a member variable. Generally, return
@@ -385,7 +392,8 @@ To summarize...
    return type matches that variable, and there are no parameters.
     =int GetThing();=
 
-*** Constructors and Destructors
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Constructors and Destructors*
 
 Constructors and Destructors are special types of member functions
 in a class.
@@ -404,10 +412,8 @@ in a class.
   - Destructor name \underline=must= match name of the class,
     prefixed with a tilde =\~=.
 
-
-
-
-*Example: Text file wrapper*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Example: Text file wrapper*
 
 Let's say we're writing a class that works with a text file.
 
@@ -417,12 +423,8 @@ to that text file as the program is running. Then, when the program
 ends and the object is *destroyed*, it will automatically close the
 text file for us.
 
-
-
-
-*Class declaration:*
-
-*Example:* Logger.h - Logger class declaration
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Logger.h - Logger class declaration*
 
 \begin{lstlisting}[style=cpp]
 class Logger
@@ -443,13 +445,11 @@ class Logger
 };
 \end{lstlisting}
 
-
-
-
 We have *two constructors:* one where we pass in a filename for a
 file to open, and one where we don't. In the second case, we can use
 a default file name.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Context:* Why "=m_=" with the variable?
 
 In some places, it is standard to prefix private member variables
@@ -457,8 +457,7 @@ with an underscore  (=_output=) or (=m_output=). I tend to use the
 latter when writing private member variables of a class. The "m"
 stands for "member".
 
-
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 The constructor definitions could look like this:
 
 \begin{lstlisting}[style=cpp]
@@ -473,9 +472,7 @@ Logger::Logger()
 }
 \end{lstlisting}
 
-
-
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 The =Write= function could be used to write information to that
 text file, and could be implemented like this:
 
@@ -486,9 +483,7 @@ void Logger::Write( string text )
 }
 \end{lstlisting}
 
-
-
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 And then the destructor would be used to close up the file at the
 end:
 
@@ -499,42 +494,40 @@ Logger::~Logger()
 }
 \end{lstlisting}
 
-
-
-
 Now, we don't have to manually deal with file operations since this
 class *wraps* that functionality and deals with it for us.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 To use the program, we just declare the object variable:
 
 \begin{lstlisting}[style=cpp]
-  #include "Logger.h"
+#include "Logger.h"
 
-  int main()
-  {
-      // This one calls the default constructor
-      Logger logDefault;
+int main()
+{
+    // This one calls the default constructor
+    Logger logDefault;
 
-      // This one calls the parameterized constructor
-      Logger log( "logfile.txt" );
+    // This one calls the parameterized constructor
+    Logger log( "logfile.txt" );
 
-      // Writing to the text file
-      log.Write( "Hello!" );
-      log.Write( "How are you?" );
+    // Writing to the text file
+    log.Write( "Hello!" );
+    log.Write( "How are you?" );
 
-      // Program ends here. The destructor
-      // is called automatically when the log variable
-      // goes out of scope and is destroyed.
-      return 0;
-  }
+    // Program ends here. The destructor
+    // is called automatically when the log variable
+    // goes out of scope and is destroyed.
+    return 0;
+}
 \end{lstlisting}
 
 It can often be handy to overload our constructors so that we can
 initialize our objects in several different ways.
 
-**** Types of constructors
-
-*Default Constructors*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Types of constructors*
+**** *Default Constructors*
 
 A default constructor is a constructor with no parameters in it. This
 will be called when a variable of this class type is declared with no
@@ -544,7 +537,8 @@ Usually, a default constructor would be used to initialize variables
 to default values, and if your class contains pointers, this
 constructor should initialize those pointers to point to =nullptr=.
 
-*Example:* Declaring a class with a default constructor
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Declaring a class with a default constructor*
 
 \begin{lstlisting}[style=cpp]
 class MyClass
@@ -563,23 +557,22 @@ private:
 When we create a new object of this type like this, the default
 constructor will be called:
 
-*Example:* Instantiating a MyClass object variable, which will
-automatically call the default constructor
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Instantiating a MyClass object variable, which will automatically call the default constructor*
 
 \begin{lstlisting}[style=cpp]
 MyClass classVar;
 \end{lstlisting}
 
-
-
-
-*Parameterized Constructors*
+#+INCLUDE: "../../latex/new-paragraph.org"
+**** *Parameterized Constructors*
 
 Parameterized Constructors take in one or more parameters to help
 initialize the member variables of the object. We can have 0, one,
 or multiple parameterized constructors for our class.
 
-*Example:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*A class with a default constructor and a parameterized constructor*
 
 \begin{lstlisting}[style=cpp]
 class MyClass
@@ -600,7 +593,8 @@ class MyClass
 When we instantiate our object, we can pass in argument(s) in order
 to call the parameterized version of the constructor:
 
-*Example:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Creating an object with its parameterized constructor*
 
 \begin{lstlisting}[style=cpp]
 MyClass classVar( 100 );
@@ -615,15 +609,15 @@ call to the constructor and with arguments.
 If this isn't the desired design, make sure to include a default
 constructor, even if you just leave it blank.
 
-
-
-*Copy Constructors*
+#+INCLUDE: "../../latex/new-paragraph.org"
+**** *Copy Constructors*
 
 A copy constructor takes in another object of the same type as its
 parameter and uses this to /copy over/ members from the parameter
 to the new object.
 
-*Example:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*A class with default, parameterized, and copy constructors*
 
 \begin{lstlisting}[style=cpp]
 class MyClass
@@ -649,19 +643,20 @@ class MyClass
 };
 \end{lstlisting}
 
-
-
 In this case, we might already have an object of this type available,
 and when we are creating a new object, we want to make a /copy/ of
 the old object:
 
-*Example:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*First object is created with the parameterized constructor,*
+*second object is created with the copy constructor.*
 
 \begin{lstlisting}[style=cpp]
 MyClass classVar( 100 );
 MyClass anotherOne( classVar ); // Copy
 \end{lstlisting}
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 - *Design:*
   When a class has multiple member variables, it is up to us to
    decide which   variables get copied over during this operation.
@@ -675,8 +670,8 @@ MyClass anotherOne( classVar ); // Copy
   This implicit copy constructor will only do shallow copies.
 
 
-
-*Ways to copy:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Ways to copy:*
 
 - A *Shallow Copy* is where *values* of   variables are copied over.
   This is generally fine for any sort of non-pointer-based variables.
@@ -689,11 +684,11 @@ MyClass anotherOne( classVar ); // Copy
   the array to the new class copy.
 
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+**** *Example of a shallow copy:*
 
-*Example of a shallow copy:*
-
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u11_Classes_ShallowCopy.png]]
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/classes/shallow_copy.png]]
 
 With the implicit copy constructor, any pointers in the copied
 version will be pointing to the same address as in the original. If
@@ -702,19 +697,21 @@ will end up pointing to the same address of the array in memory.
 
 
 
-*Example of a deep copy:*
+#+INCLUDE: "../../latex/new-paragraph.org"
+**** *Example of a deep copy:*
 
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u11_Classes_DeepCopy.png]]
-
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/classes/deep_copy.png]]
 
 A new block of memory has been allocated for the =int * numArr=. The
 values from InstanceA's =numArr= would be copied to InstanceB's
 =numArr= via a for loop during construction.
 
-** Additional class concepts
 
-*** Const member methods
+--------------------------------------------------------------------
+* *Intermediate class concepts*
+
+** *Const member methods*
 
 When we declare a class' member function as *const*, we are saying
 that this function /should not ever/ change any values of any member
@@ -723,38 +720,40 @@ variables of this class. This can be handy for methods like a
 never change them.
 
 \begin{lstlisting}[style=cpp]
-  class Coordinates
-  {
-    public:
-    int GetX() const;   // Can't change m_x or m_y
-    int GetY() const;   // Can't change m_x or m_y
+class Coordinates
+{
+  public:
+  int GetX() const;   // Can't change m_x or m_y
+  int GetY() const;   // Can't change m_x or m_y
 
-    void SetX( int val );
-    void SetY( int val );
+  void SetX( int val );
+  void SetY( int val );
 
-    void Display() const; // Can't change m_x or m_y
+  void Display() const; // Can't change m_x or m_y
 
-    private:
-    int m_x, m_y;
-  };
+  private:
+  int m_x, m_y;
+};
 \end{lstlisting}
 
 The function definition will also need to have this *const* marked
 at the end of the function header as well.
 
 \begin{lstlisting}[style=cpp]
-  int Coordinates::GetX() const
-  {
-    return m_x;
-  }
+int Coordinates::GetX() const
+{
+  return m_x;
+}
 
-  void Coordinates::Display() const
-  {
-      cout << "(" << m_x << ", " << m_y << ")";
-  }
+void Coordinates::Display() const
+{
+    cout << "(" << m_x << ", " << m_y << ")";
+}
 \end{lstlisting}
 
-*** this
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *=this= pointer*
+
 Within our class methods, we can explicitly refer to the object we
 are currently working with as =this=. =this= is a pointer, so it is
 pointing to a memory address. Any member of the class can also be
@@ -781,30 +780,14 @@ with the ambiguity, we use =this->var= to explicitly mark that we
 want "this" object's member variable version on the left-hand side
 of our assignment statement.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 Usually I get around this ambiguity by naming my parameters with
 something more unique, like...
 
 \begin{lstlisting}[style=cpp]
-    void SetVar( int newVar )
-    {
-        // Set member var to parameter var
-        var = newVar;
-    }
+void SetVar( int newVar )
+{
+    // Set member var to parameter var
+    m_var = newVar;
+}
 \end{lstlisting}
-
-* Review questions
-
-#+NAME: content
-1. True or false: A class can have member variables and functions (methods).
-2. Class declarations go in what kind of file?
-3. Class function (method) definitions go in what kind of file?
-4. A class' public members can be accessed by...
-5. A class' protected members can be accessed by...
-6. A class' private members can be accessed by...
-7. When defining a function that is a member of a class, the function name
-   needs to be prefixed with...
-8. What does a /getter/ (accessor) function do?
-9. What does a /setter/ (mutator) function do?
-10. When does a constructor function run?
-11. When does a destructor function run?
-12. The constructor and destructor name must match what?

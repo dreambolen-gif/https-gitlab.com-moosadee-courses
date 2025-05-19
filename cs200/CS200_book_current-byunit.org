@@ -70,7 +70,6 @@
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: cin - Console input
-
 #+INCLUDE:"intros/CPPBasics_3_cin.org"
 
 #+INCLUDE: "../latex/new-page.org"
@@ -151,6 +150,7 @@
 - [[https://canvas.jccc.edu/courses/77797/assignments/1968421][💾 Lab: Strings and File I/O (Canvas link)]]
 
 *** 🆕 Intro: Strings
+#+INCLUDE:"intros/Strings.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🆕 Intro: File input/output with ifstream and ofstream

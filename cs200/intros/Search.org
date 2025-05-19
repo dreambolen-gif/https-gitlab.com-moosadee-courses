@@ -1,25 +1,6 @@
 # -*- mode: org -*-
 
-*Overview:*
-
-- *Terms to know:*
-- *Concepts:*
-- *New code:*
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
-
-----------------------------------------------------------------------
-
-** Linear search
+* *Linear search*
 
 When we're searching for items in an */unsorted/ linear structure* there's not
 much we can do to speed up the process. We can basically either start at the
@@ -55,7 +36,8 @@ int LinearSearch( const vector<T>& arr, T findme )
      we can do about that, which is why we have different types of data
      structures that sort data as it is inserted - more on those later on.
 
-** Binary search
+----------------------------------------------------------------------
+* *Binary search*
 
 *OK, but what if the structure /is/ sorted?*
 
@@ -65,8 +47,12 @@ have a structure that /is/ sorted? How can we more intelligently look for some
 
 Let's say we have a simple array like this:
 
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|c|c|
+|--------+------------+-------+-------+-------+------------+-------|
 | Value: | "aardvark" | "bat" | "cat" | "dog" | "elephant" | "fox" |
+|--------+------------+-------+-------+-------+------------+-------|
 | Index: |          0 |     1 |     2 |     3 |          4 |     5 |
+|--------+------------+-------+-------+-------+------------+-------|
 
 And we want to see if *"dog"* is in the array. We could investigate what the
 first item is (Hm, starts with an *"a"*) and the last item (*"f"*), and realize
@@ -123,38 +109,57 @@ With the binary search we look at the left-most index, right-most index, and
 mid-point. Each iteration of the loop, we look at our search value =findme= --
 is its value greater than the middle or less than the middle?
 
-*** Example: Binary search on a sorted array
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Example: Binary search on a sorted array*
 
 Let's say we have this array, and we are searching for 'p':
 
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|c|c|c|c|c|c|
+|--------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----|
 | Value: | 'a' | 'c' | 'e' | 'h' | 'i' | 'k' | 'm' | 'o' | 'p' | 'r' |
+|--------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----|
 | Index: |   0 |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |
+|--------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----|
 
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Step 1:* =left= is at 0, =right= is at 9, =mid= is =(0+9)/2 = 4=
 (integer division).
 
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|c|c|c|c|c|c|
+|--------+------+-----+-----+-----+-----+-----+-----+-----+-----+-------|
 | Value: | 'a'  | 'c' | 'e' | 'h' | 'i' | 'k' | 'm' | 'o' | 'p' | 'r'   |
+|--------+------+-----+-----+-----+-----+-----+-----+-----+-----+-------|
 | Index: | 0    |   1 |   2 |   3 | 4   |   5 |   6 |   7 |   8 | 9     |
+|--------+------+-----+-----+-----+-----+-----+-----+-----+-----+-------|
 |        | left |     |     |     | mid |     |     |     |     | right |
 
 Next we compare =i= to ='p'=. ='p'= comes later in the alphabet (so =p > i=),
 so next we're going to change the =left= value to look at =mid+1= and keep
 =right= as it is.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Step 2:* =left= is at 5, =right= is at 9, =mid= is =(5+9)/2 = 7)=.
 
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|c|c|c|c|c|c|
+|--------+-----+-----+-----+-----+-----+------+-----+-----+-----+-------|
 | Value: | 'a' | 'c' | 'e' | 'h' | 'i' | 'k'  | 'm' | 'o' | 'p' | 'r'   |
+|--------+-----+-----+-----+-----+-----+------+-----+-----+-----+-------|
 | Index: |   0 |   1 |   2 |   3 |   4 | 5    |   6 | 7   |   8 | 9     |
+|--------+-----+-----+-----+-----+-----+------+-----+-----+-----+-------|
 |        |     |     |     |     |     | left |     | mid |     | right |
 
 Now we compare the item at =arr[mid]= ='o'= to what we're searching for
 (='p'=). =p > o= so we adjust our left point again to our current midpoint.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Step 3:* =left= is at 7, =right= is at 9, =mid= is =(7+9)/2 - 8=.
 
+#+ATTR_LATEX: :mode table :align |l|c|c|c|c|c|c|c|c|c|c|
+|--------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------|
 | Value: | ='a'= | ='c'= | ='e'= | ='h'= | ='i'= | ='k'= | ='m'= | ='o'= | ='p'= | ='r'= |
+|--------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------|
 | Index: |     0 |     1 |     2 |     3 |     4 |     5 |     6 | 7     | 8     | 9     |
+|--------+-------+-------+-------+-------+-------+-------+-------+-------+-------+-------|
 |        |       |       |       |       |       |       |       | left  | mid   | right |
 
 Now we compare the item at =arr[mid]= (*'p'*) to what we're searching for

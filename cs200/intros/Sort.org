@@ -1,23 +1,5 @@
 # -*- mode: org -*-
 
-*Overview:*
-
-- *Terms to know:*
-- *Concepts:*
-- *New code:*
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
-
-----------------------------------------------------------------------
 
 There are various sorting algorithms that are used to put data in ascending or
 descending order. Some algorithms are slow and some are fast, though the faster
@@ -36,7 +18,8 @@ to see how they work and become acquainted with them.
 In the real world you won't be implementing sorting algorithms; you'll be using
 sorts that are already provided by the language or some third-party library.
 
-** Sorting algorithm efficiency
+----------------------------------------------------------------------
+* *Sorting algorithm efficiency*
 *Sorting algorithm efficiency* (From https://www.bigocheatsheet.com/)
 
 | Algorithm      | Best time        | Average time     | Worst time  |
@@ -47,28 +30,25 @@ sorts that are already provided by the language or some third-party library.
 | Merge Sort     | \Omega(n log(n)) | \Theta(n log(n)) | O(n log(n)) |
 | Quick Sort     | \Omega(n log(n)) | \Theta(n log(n)) | O(n^{2})    |
 
-** Bubble Sort
+----------------------------------------------------------------------
+* *Bubble Sort*
 [[https://www.youtube.com/watch?v=u3z-X4kz1Wo][Video: Bubble Sort Visualization by Abhilas Biswas]]
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-#+BEGIN_SRC cpp
-  vector<string> BubbleSort(vector<string> arr)
-  {
-      for ( size_t i = 0; i < arr.size() - 1; i++ )
-      {
-          for ( size_t j = 0; j < arr.size() - i - 1; j++ )
-          {
-              if ( arr[j] > arr[j+1] )
-              {
-                  Swap( arr[j], arr[j+1] );
-              }
-          }
-      }
-      return arr; // Return the sorted version of the vector
-  }
+\begin{lstlisting}[style=cpp]
+vector<string> BubbleSort(vector<string> arr)
+{
+    for ( size_t i = 0; i < arr.size() - 1; i++ )
+    {
+        for ( size_t j = 0; j < arr.size() - i - 1; j++ )
+        {
+            if ( arr[j] > arr[j+1] )
+            {
+                Swap( arr[j], arr[j+1] );
+            }
+        }
+    }
+    return arr; // Return the sorted version of the vector
+}
 \end{lstlisting}
 
 With Bubble sort the outer loop makes sure we go from the beginning to the end
@@ -77,11 +57,12 @@ actually used to check each element =j= with its right neighbor =j+1=. If
 =arr[j]= is greater than =arr[j+1]= then they're out of order and will be
 swapped.
 
-** Selection sort
+--------------------------------------------------------------------
+* *Selection sort*
 
 [[https://www.youtube.com/watch?v=FH7PtwJ-dIk][Video: Selection Sort Visualization by Abhilas Biswas]]
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 vector<string> SelectionSort(vector<string> arr)
 {
     for ( size_t i = 0; i < arr.size() - 1; i++)
@@ -115,10 +96,11 @@ array. Each =arr[j]= will be inspected and if =arr[j]= is less than the
 After the =j= loop ends, if the =minIndex= is not equal to =i=, then that means
 we found a new smallest item, so we swap =arr[i]= and =arr[minIndex]=.
 
-** Insertion Sort
+--------------------------------------------------------------------
+* *Insertion Sort*
 [[https://www.youtube.com/watch?v=Q1JdRUh1_98][Video: Insertion Sort Visualization by Professor Painter]]
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 vector<string> InsertionSort(vector<string> arr)
 {
     size_t i = 1;

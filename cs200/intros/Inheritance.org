@@ -3,26 +3,14 @@
 *Overview:*
 
 - *Terms to know:* Inheritance, composition, protected accessibility,
-  function overriding,
+  function overriding
 - *Concepts:*
-- *New code:* How to have one class inherit from another.
-  How to have one class compose another.
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
+  - How to have one class inherit from another.
+  - How to have one class compose another.
 
 ----------------------------------------------------------------------
 
-
-** *What is inheritance?*
+* *What is inheritance?*
 
 #+ATTR_LATEX: :width 175px
 [[file:../../images/bytopic/inheritance/inherit-filetypes.png]]
@@ -33,6 +21,7 @@ and the child class can have additional member variables and
 functions defined, making it a more /specialized/ version of the
 parent class.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Reusing functionality*
 
 Let's say we're designing an operating system that will store files.
@@ -43,6 +32,8 @@ commonality could go in a *base class* (aka *parent class*).
 So, a generic *File* class might have contain variables and
 functions like:
 
+#+ATTR_LATEX: :mode table :align |l l|
+|---------------------+--------------|
 | File                |              |
 |---------------------+--------------|
 | - =m_filename=      | : =string=   |
@@ -54,6 +45,7 @@ functions like:
 | + =RenameFile(...)= | : =void=     |
 | + =GetSize()=       | : =size_t=   |
 | + =GetPath()=       | : =string=   |
+|---------------------+--------------|
 
 Then we could have specialized file classes that inherit from the
 original File, such as TextFile, ImageFile, SoundFile, and so on.
@@ -65,10 +57,10 @@ specifically to its own specialization.
 - *ImageFile:* =m_pixels[][]=, =Draw()=, =EditPixel( x, y )=
 - *SoundFile:* =m_audioSample=, =m_length=, =Play()=, =Pause()=, =Stop()=
 
-\vspace{0.5cm}
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Example: The iostream and fstream family*
 
-#+ATTR_LATEX: :width \textwidth
+#+ATTR_LATEX: :width 0.8\textwidth
 [[file:../../images/bytopic/inheritance/iosfam.png]]
 
 Part of the ios family. You can see the full library's family tree
@@ -85,12 +77,14 @@ type of =istream= and =ostream= so that our class can handle =cin=
 / =cout= AND =ifstream= / =ofstream=, as well as any other streams
 in that family tree.
 
-\vspace{0.5cm}
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Inheritance (Is-A) vs. Composition (Has-A)*
 
 Another way we think about inheritance is that one class "is-a"
 type of other class.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Car /is-a/ vehicle:
 
 \begin{lstlisting}[style=cpp]
@@ -103,7 +97,7 @@ class Car : public Vehicle
 Whereas Composition, where one class /contains/ another class as a
 member variable object, is known as a "has-a" relationship.
 
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Car /has-an/ engine:
 
 \begin{lstlisting}[style=cpp]
@@ -118,14 +112,18 @@ When is composition more appropriate than inheritance? This is a
 design question and it can really depend on how the designer feels
 about each one.
 
-\vspace{0.5cm}
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Example: Game objects*
 
 For example, when writing a game, I find /inheritance/ handy for
 creating game objects. A *BaseObject* can contain everything that's
-in common between all
-objects (characters, items, tiles, etc.), such as:
+in common between all objects (characters, items, tiles, etc.), such as:
 
+
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *BaseObject*
 #+ATTR_HTML: :width 360px
 #+ATTR_LATEX: :width 180px
 [[file:../../images/bytopic/inheritance/gameobj-baseobj.png]]
@@ -134,6 +132,8 @@ Any items that don't animate, don't move, and just sit there in the
 level could be instantiated as a simple BaseObject and it would
 be fine.
 
+#+ATTR_LATEX: :mode table :align |l l|
+|----------------------+----------------|
 | BaseObject           |                |
 |----------------------+----------------|
 | # =m_position=       | : =Coordinate= |
@@ -145,13 +145,15 @@ be fine.
 | + =Update(...)=      |                |
 | + =SetPosition(...)= |                |
 | + =Draw(...)=        |                |
+|----------------------+----------------|
 
 Then, let's say we want to build a 2D game level and each level is
 made up of a 2D array of tiles. Tiles will be very similar to
 objects, but maybe we want more information stored in a tile. We
 could then /inherit/ from the BaseObject...
 
-
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Tile*
 
 #+ATTR_HTML: :width 480px
 #+ATTR_LATEX: :width 240px
@@ -161,18 +163,25 @@ The *Tile* class would have all the *public* and *protected* members
 from its parent, plus any new member variables and methods we declare
 within this class.
 
+#+ATTR_LATEX: :mode table :align |l l|
+|------------------+--------------------------|
 | Tile             | Inherits from BaseObject |
 |------------------+--------------------------|
 | - =m_isSolid=    | : =bool=                 |
 | - =m_doesDamage= | : =bool=                 |
+|------------------+--------------------------|
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Character*
 
 For the game characters, there would be two different types usually:
 characters that the players control and characters that the computer
 controls. *Character* could be its own base-class as well,
 implementing anything a character can do, with a *Player* and *NPC*
-(non-player-character) classes inheriting
-from *Character*.
+(non-player-character) classes inheriting from *Character*.
 
+#+ATTR_LATEX: :mode table :align |l l|
+|------------------+--------------------------|
 | Character        | Inherits from BaseObject |
 |------------------+--------------------------|
 | # =m_speed=      | : =int=                  |
@@ -182,13 +191,17 @@ from *Character*.
 |------------------+--------------------------|
 | + =Move(...)=    |                          |
 | + =Animate(...)= |                          |
+|------------------+--------------------------|
 
-
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Player*
 
 #+ATTR_HTML: :width 296px
 #+ATTR_LATEX: :width 148px
 [[file:../../images/bytopic/inheritance/gameobj-player.png]]
 
+#+ATTR_LATEX: :mode table :align |l l|
+|-------------------------+-------------------------|
 | Player                  | Inherits from Character |
 |-------------------------+-------------------------|
 | - =m_score=             | : =int=                 |
@@ -197,18 +210,21 @@ from *Character*.
 |-------------------------+-------------------------|
 | + =HandleKeyboard(...)= |                         |
 | + =LevelUp(...)=        |                         |
+|-------------------------+-------------------------|
 
 The *Player* class would be a specialized type of Character that can
 be controlled via the keyboard (or some other input device), as well
 as have information that a non-player-character generally has, such
 as a score or a level.
 
-
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *NonPlayerCharacter*
 
 #+ATTR_HTML: :width 302px
 #+ATTR_LATEX: :width 151px
 [[file:../../images/bytopic/inheritance/gameobj-npc.png]]
 
+#+ATTR_LATEX: :mode table :align |l l|
 | NPC                       | Inherits from Character |
 |---------------------------+-------------------------|
 | - =m_difficulty=          | : =int=                 |
@@ -222,11 +238,10 @@ but with special functionality and attributes of a character in the
 game controlled by the computer itself. This could include some form
 of AI to help the NPC decide how to behave.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Game object family:*
 
-
-Game object family:
-
-#+ATTR_LATEX: :width 0.8\textwidth
+#+ATTR_LATEX: :width 0.7\textwidth
 [[file:../../images/bytopic/inheritance/gameobj-famtree.png]]
 
 With this family of game objects, we could also write functions that
@@ -236,8 +251,8 @@ collision between items, because they all have a common parent.
 #+ATTR_LATEX: :width 0.6\textwidth
 [[file:../../images/bytopic/inheritance/gameobj-screenshot.png]]
 
-\vspace{0.5cm}
-** *Implementing inheritance*
+--------------------------------------------------------------------
+* *Implementing inheritance*
 
 In C++ a class can inherit from one or more other classes. Note that
 Java and C# do not support multiple inheritance directly, if you end
@@ -245,7 +260,8 @@ up switching to those languages. Design-wise, however, it can be
 messy to inherit from more than one parent and as an alternative,
 you might find a /composition (has-a)/ approach a better design.
 
-*** *Inheriting from one parent*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Inheriting from one parent*
 
 To inherit from one other class in C++, all you need to do is add
 "=: public OTHERCLASS=" after the "=class CLASSNAME=" at the
@@ -280,7 +296,8 @@ protected:
 the *Child Class* is often known as the *subclass*, particularly
 from the Java perspective.
 
-*** *Inheriting from multiple parents*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Inheriting from multiple parents*
 
 You can also have a class inherit from multiple parents, bringing in
 public/protected members from all parent classes, but again this can muddle
@@ -319,8 +336,8 @@ protected:
 };
 \end{lstlisting}
 
-\vspace{0.5cm}
-** *Accessibility - Private, Public, and Protected*
+--------------------------------------------------------------------
+* *Accessibility - Private, Public, and Protected*
 
 \begin{lstlisting}[style=cpp]
 class Child : public Parent // A public inheritance
@@ -358,12 +375,12 @@ This could be used if, for some reason, you want a child class to
 inherit certain members but don't want "grandchildren" to have
 access to those members as well.
 
-\vspace{0.5cm}
-** *Function overriding*
+--------------------------------------------------------------------
+* *Function overriding*
 
 When a child class inherits from a parent class, the parent class'
 public and protected methods are passed down to the child and these
-functions are still callable for objects of the child type. 
+functions are still callable for objects of the child type.
 If we would like, the child class can also *override* any methods
 from the parent. This means that we write a new version of the
 function with the same return type and parameter list, and when that
@@ -417,8 +434,8 @@ but other question types might use different member variables -
 a true/false question could store =bool correctAnswer=, a fill in
 the blank question could store =string correctAnswer=, and so on.
 
-\vspace{0.5cm}
-** *Calling the parents' version of a method*
+--------------------------------------------------------------------
+* *Calling the parents' version of a method*
 
 In some cases, perhaps the parent version of a method has some common
 functionality we will need no matter what version in the family we're
@@ -456,7 +473,8 @@ adds a few activities to the list. We don't have to re-write the same
 Activities from Lion - we can just call the parent's version of the
 method directly with =Lion::Activities();=.
 
-** *Constructors and Destructors in the family*
+--------------------------------------------------------------------
+* *Constructors and Destructors in the family*
 
 We often use constructors to initialize member variables for a class,
 and when a child is inheriting its parents' member variables, we

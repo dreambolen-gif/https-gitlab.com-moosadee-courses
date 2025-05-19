@@ -166,7 +166,7 @@
 #+INCLUDE:"intros/Inheritance.org"
 
 # ------------------------------------------------------------------ Labs
-#+INCLUDE: "../latex/new-paragraph.org"
+#+INCLUDE: "../latex/new-page.org"
 ** Lab instructions
 
 *** Unit 2 Lab: Programs and Variables

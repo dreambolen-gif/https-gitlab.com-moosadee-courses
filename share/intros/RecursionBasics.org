@@ -2,29 +2,10 @@
 
 *Overview:*
 
-- *Terms to know:*
-- *Concepts:*
-- *New code:*
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
+- *Terms to know:* Recursive case, terminating case
+- *Concepts:* Iterative approach vs. recursive approach
 
 ----------------------------------------------------------------------
-
-
-*NOTE: The math notation will only show up properly in the PDF file!*
-
-#+ATTR_LATEX: :width 0.6\textwidth
-# [[file:images/reading_u14_Recursion_recursionB.png]]
-
 
 * *Examples of recursion in math*
 
@@ -32,10 +13,14 @@ Recursion is a manner of solving a problem by breaking it down into
 smaller pieces - and those smaller pieces are solved in the same way
 as the big-picture version.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Example: Summation:*
 
-** *Summation:*
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/recursion/recursionB.png]]
 
-A summation can be broken down into smaller chunks but using the same structure as the original.
+A summation can be broken down into smaller chunks but using the
+same structure as the original.
 
 Let's say we have
 $$ \sum_{i=1}^{6} { i } = 1 + 2 + 3 + 4 + 5 + 6 $$
@@ -48,13 +33,16 @@ The summation from $i = 1$ to $6$ is equivalent to whatever the sum is
 at $i=6$, plus the sum from $i = 1$ to $5$.
 
 
-We can continue this way until we get to a case that we know (e.g., $\sum_{i=1}^{1} { i }$).
+#+INCLUDE: "../../latex/new-paragraph.org"
+We can continue this way until we get to a case that we know
+(e.g., $\sum_{i=1}^{1} { i }$).
 - $\sum_{i=1}^{6} { i } = 6 + \sum_{i=1}^{5} { i }$
 - $\sum_{i=1}^{5} { i } = 5 + \sum_{i=1}^{4} { i }$
 - $\sum_{i=1}^{4} { i } = 4 + \sum_{i=1}^{3} { i }$
 - $\sum_{i=1}^{3} { i } = 3 + \sum_{i=1}^{2} { i }$
 - $\sum_{i=1}^{2} { i } = 2 + \sum_{i=1}^{1} { i }$
-- We know that $\sum_{i=1}^{1} { i } = 1$, then we move back up to sub out this value.
+- We know that $\sum_{i=1}^{1} { i } = 1$, then we move back up
+   to sub out this value.
 
 
 | Recursive problem                                          |             |                          |   |
@@ -78,14 +66,12 @@ Now we start substituting this value back for each step...
 | J. $$\sum_{i=1}^{5} { i } =$$       | $$5 + \sum_{i=1}^{4} { i } =$$ | $$5 + 10 = 15$$ |
 | K. DONE! $$\sum_{i=1}^{6} { i } =$$ | $$6 + \sum_{i=1}^{5} { i } =$$ | $$6 + 15 = 21$$ |
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+**  *Example: Factorials:*
 
+#+ATTR_LATEX: :width 0.6\textwidth
+[[file:../../images/bytopic/recursion/factorial.png]]
 
-
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-**  *Factorials:*
 
 With a factorial of $n$, written $n!$ the formula to solve this is:
 
@@ -104,26 +90,16 @@ $4!$ is equivalent to $4 \cdot 3!$
 $n!$ is equivalent to $n \cdot (n-1)!$
 
 
-Thinking of breaking down the problem here in this way is looking at it recursively.
+Thinking of breaking down the problem here in this way is looking
+at it recursively.
 
-
-#+ATTR_LATEX: :width \textwidth
-# file:images/reading_u14_Recursion_recursivefactorial.png]]
-
-
-
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
+--------------------------------------------------------------------
 * *Recursion in programming*
 
-In programming, we usually approach problems *iteratively*, using a for-loop or a while-loop:
+In programming, we usually approach problems *iteratively*, using a
+for-loop or a while-loop:
 
---------------------------------------------------------------------------------
-*C++ source: Iterative solution*
-
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int Sum( int n )
 {
     int result = 0;
@@ -133,8 +109,7 @@ int Sum( int n )
     }
     return result;
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
 Which solves this summation:
 
@@ -144,12 +119,7 @@ But some types of problems lend themselves better to a *recursive*
 solution. To be fair, though, many problems are /better solved/ /iteratively/.
 So how do we know which method is better?
 
-
-
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Recursion basics*
 
 When defining a problem recursively in programming, we need two things:
@@ -157,7 +127,8 @@ When defining a problem recursively in programming, we need two things:
 1. A *terminating case:* A case that ends our recursing.
    Often, this is some known data, something hard-coded.
    For example with our summation,
-   the terminating case would be that $$ \sum_{i=1}^1 {i} = 1 $$ or for a factorial, $1! = 1$ and $0! = 1$.
+   the terminating case would be that $$ \sum_{i=1}^1 {i} = 1 $$ or
+   for a factorial, $1! = 1$ and $0! = 1$.
 2. A *recursive case:* A recursive case is what happens
    otherwise - if we're not to a solution yet (via the terminating case),
    we call the same function again, but with updated arguments. For example:
@@ -168,11 +139,10 @@ When defining a problem recursively in programming, we need two things:
 
 We can solve these basic math operations both iteratively and recursively:
 
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Factorial - Iterative solution*
 
---------------------------------------------------------------------------------
-*C++ source: Factorial - Iterative solution*
-
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int FactorialI( int n )
 {
     int result = 1;
@@ -182,27 +152,26 @@ int FactorialI( int n )
     }
     return result;
 }
-#+END_SRC
+\end{lstlisting}
 
-*C++ source: Factorial - Recursive solution*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Factorial - Recursive solution*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int FactorialR( int n )
 {
     if ( n == 1 || n == 0 ) { return 1; }
     return n * FactorialR( n-1 );
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{2cm}
-#+END_LATEX
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 ** *Breaking down problems into recursive solutions*
 
 
-# [[file:images/reading_u14_Recursion_recursionstress.png]]
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/recursion/stress.png]]
 
 
 One of the most challenging parts of recursion, at least for me,
@@ -212,15 +181,16 @@ so don't worry if it's confusing at first.
 
 Let's tackle some basic design problems to practice.
 
-*** *Summation*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Example: Summation*
 
-Try to convert the Summation function to be recursive. Think about what the *terminating case* would be
+Try to convert the Summation function to be recursive. Think about what
+the *terminating case* would be
 and the *recursive case*. Use the Factorial function for reference.
 
---------------------------------------------------------------------------------
-*C++ source: Summation - Iterative solution*
+*Summation - Iterative solution*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int SumI( int n )
 {
     int result = 0;
@@ -230,43 +200,43 @@ int SumI( int n )
     }
     return result;
 }
-#+END_SRC
+\end{lstlisting}
 
-*C++ source: Summation - Recursive starter*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Summation - Recursive starter*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int SumR( int n )
 {
     // Terminating case?
     // Recursive case?
 }
-#+END_SRC
+\end{lstlisting}
 
-*C++ source: Summation - Recursive solution*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Summation - Recursive solution*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 int SumR( int n )
 {
     if ( n == 1 ) { return 1; }  // Terminating case
     return n + SumR( n-1 );      // Recursive case
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
 
-*** *Draw a line*
+#+INCLUDE: "../../latex/new-paragraph.org"
+
+*** *Example: Draw a line*
 
 Now let's make a function that
 will draw a line of symbols, with a parameter being the length.
 Iteratively, it could look like this:
 
---------------------------------------------------------------------------------
-*C++ source: DrawLine - Iterative solution*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*DrawLine - Iterative solution*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 void DrawLineI( int amount )
 {
     for ( int i = 0; i < amount; i++ )
@@ -274,8 +244,7 @@ void DrawLineI( int amount )
         cout << "-";
     }
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
 How would we repeat this behavior recursively? How do we have a
 "count up" sort of functionality? What would be the terminating case?
@@ -284,18 +253,17 @@ We're going to think of it a little differently:
 The recursive function will only output one "-" before it recurses.
 Each time it recurses, it draws one more dash...
 
---------------------------------------------------------------------------------
-*C++ source: DrawLine - Recursive work in progress*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*DrawLine - Recursive work in progress*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 void DrawLine_Recursive( int amount )
 {
     cout << "-";
     // Recursive case
     DrawLineR( amount );
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
 However, we don't have a *terminating case*... it will continue
 looping, but it won't go /forever/ like a bad while loop. We
@@ -307,10 +275,11 @@ each time? Since =amount= is the one parameter we have, let's
 have the recursion stop once it is 0. Each time we recurse, we can
 pass in =amount-1= to the next call...
 
---------------------------------------------------------------------------------
-*C++ source: DrawLine - Recursive solution*
 
-#+BEGIN_SRC
+#+INCLUDE: "../../latex/new-paragraph.org"
+*DrawLine - Recursive solution*
+
+\begin{lstlisting}[style=cpp]
 void DrawLine_Recursive( int amount )
 {
     cout << "-";
@@ -321,25 +290,20 @@ void DrawLine_Recursive( int amount )
     // Recursive case
     DrawLineR( amount - 1 );
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
-
-#+BEGIN_LATEX
-\vspace{2cm}
-#+END_LATEX
-
-*** *Counting up*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*** *Example: Counting up*
 
 How can we write a function that takes a =start= and =end= integer,
 and outputs each number between them (including the start and end)?
 
 Iteratively, it could look like this:
 
---------------------------------------------------------------------------------
-*C++ source: CountUp - Iterative solution*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*CountUp - Iterative solution*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 void CountUpI( int start, int end )
 {
     for ( int i = start; i <= end; i++ )
@@ -347,21 +311,23 @@ void CountUpI( int start, int end )
         cout << i << "\t";
     }
 }
-#+END_SRC
+\end{lstlisting}
 
-*C++ source: CountUp - Recursive starter*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*CountUp - Recursive starter*
 
 Try to fill in this function to build a recursive solution:
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 void CountUpR( int start, int end )
 {
 }
-#+END_SRC
+\end{lstlisting}
 
-*C++ source: CountUp - Recursive solution*
+#+INCLUDE: "../../latex/new-paragraph.org"
+*CountUp - Recursive solution*
 
-#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
 void CountUpR( int start, int end )
 {
     cout << start << "\t";
@@ -372,23 +338,20 @@ void CountUpR( int start, int end )
     // recursive case
     CountUp_Recursive( start+1, end );
 }
-#+END_SRC
---------------------------------------------------------------------------------
+\end{lstlisting}
 
-#+BEGIN_LATEX
-\vspace{2cm}
-#+END_LATEX
-
-** *A case for recursion*
+--------------------------------------------------------------------
+* *A case for recursion*
 
 Although there are a lot of problems we could convert from
 an iterative solution to a recursive solution, there are some
 types of problems that really are better suited to recursion.
 
-*** *Searching a File System*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Example: Searching a File System*
 
-
-# file:images/reading_u14_Recursion_filesystem.png]]
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/bytopic/recursion/filesystem.png]]
 
 
 On a harddrive, we generally have files and folders.
@@ -430,60 +393,64 @@ The algorithm would then run like...
 
 Let's say we have a recursive function, =Find( FOLDERNAME, currentFolder )=.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 For this functionality, terminating cases would be:
 
-1. Have we found the item? Return it.
-2. Are we out of places to search? Return nothing.
+- Have we found the item? Return it.
+- Are we out of places to search? Return nothing.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 And the recursive case would be:
 
-1. Has a subfolder? Call Find() on that folder.
+- Has a subfolder? Call Find() on that folder.
 
-Example filesystem:
+#+INCLUDE: "../../latex/new-paragraph.org"
+So looking at an example set of folders and files like this:
 
 #+BEGIN_SRC
 C:
-├── games
-│   └── DOOM
-├── school
-│   ├── cs210
-│   └── cs235
-│       └── recursion
-└── work
-    └── TPSreports
+|-- games/
+|   |--DOOM.exe
+|-- school/
+|   |-- cs210/
+|   |-- cs235/
+|       |-- recursion.txt
+|-- work/
+    |-- TPSreports/
 #+END_SRC
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 So steps to locate the "Recursion" folder would look like this:
 
 #+BEGIN_SRC
-Find( "recursion", "C:" )
-Does "C:" have the recursion folder? NO...
+Find( "recursion.txt", "C:" )
+Does "C:" have the recursion.txt file? NO...
 Does it have subfolders? YES... OK, Recurse.
 |
-|  Find( "recursion", "C:\games" )
-|  Does "C:\games" have the recursion folder? NO...
+|  Find( "recursion.txt", "C:\games" )
+|  Does "C:\games" have the recursion.txt file? NO...
 |  Does it have subfolders? YES... OK, Recurse.
 |  |
-|  |  Find( "recursion", "C:\games\DOOM" )
-|  |  Does "C:\games\DOOM" have the recursion folder? NO...
+|  |  Find( "recursion.txt", "C:\games\DOOM.exe" )
+|  |  Does "C:\games\DOOM.exe" match "recursion.txt"? NO...
 |  |  Does it have subfolders? NO... Return.
 |  |
 |  Does "C:\games" have any more subfolders? NO... Return.
 |
 Does "C:" have any more subfolders? YES... OK, Recurse.
 |
-|  Find( "recursion", "C:\school" )
-|  Does "C:\school" have the recursion folder? NO...
+|  Find( "recursion.txt", "C:\school" )
+|  Does "C:\school" have the recursion.txt file? NO...
 |  Does it have subfolders? YES... OK, Recurse.
 |  |
-|  |  Find( "recursion", "C:\school\cs210" )
-|  |  Does "C:\school\cs210" have the recursion folder?
+|  |  Find( "recursion.txt", "C:\school\cs210" )
+|  |  Does "C:\school\cs210" have the recursion.txt file?
 |  |  NO... Does it have subfolders? NO... Return.
 |  |
 |  Does "C:\school" have any more subfolders? YES... OK, Recurse.
 |  |
-|  |  Find( "recursion", "C:\school\cs235" )
-|  |  Does "C:\school\cs235" have the recursion folder? *YES*...
+|  |  Find( "recursion.txt", "C:\school\cs235" )
+|  |  Does "C:\school\cs235" have the recursion.txt file? *YES*...
 |  |  OK, return this path.
 |  |
 |  "C:\school\cs235" path was returned, continue returning it.
@@ -491,22 +458,10 @@ Does "C:" have any more subfolders? YES... OK, Recurse.
 "C:\school\cs235" path was returned, continue returning it.
 #+END_SRC
 
-
 And the result for finding the *recursion* folder is ="C:\school\cs235"=.
 
-
-
-
-
-
-
-
-
-#+BEGIN_LATEX
-\vspace{0.5cm}
-#+END_LATEX
-
-*** *Solving a maze*
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Example: Solving a maze*
 
 #+ATTR_LATEX: :width 0.5\textwidth
 # [[file:images/reading_u14_Recursion_maze.png]]
@@ -514,11 +469,14 @@ And the result for finding the *recursion* folder is ="C:\school\cs235"=.
 Solving a maze can be approached from a recursive standpoint
 much easier than an iterative one.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Terminating cases:*
 1. If we get to the end of the maze, SUCCESS.
 2. If we hit a dead-end, GO BACK (return).
 
-*Recursive case:* Explore each available direction, except the direction you came from.
+#+INCLUDE: "../../latex/new-paragraph.org"
+*Recursive case:* Explore each available direction, except the
+direction you came from.
 1. Try to go NORTH
 2. Try to go EAST
 3. Try to go SOUTH

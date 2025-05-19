@@ -8,22 +8,20 @@
   - What does pass-by-value mean?
   - What does pass-by-reference mean?
   - How are array parameters passed?
+  - What is function overloading?
+  - How do you use default parameters?
 - *New code:*
+  - Function header: =RETURNTYPE FUNCNAME( PARAM1TYPE PARAM1NAME, ... )=
+  - Function declaration is the header with a semicolon at the end.
+  - Function definition is the function header plus a body within
+    curly braces ={ }=
+  - Function call: =TYPE VAR = FUNCNAME( VALUE1, VALUE2, ...);=
 - *Common errors:*
+  - *Don't* specify data types for arguments in a function call.
+  - *Function calls* must have () even if there are no arguments.
+  - *Don't forget*
 
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/functions/
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
-
-----------------------------------------------------------------------
-
+--------------------------------------------------------------------
 * *Program Structure*
 
 #+ATTR_LATEX: :width 0.3\textwidth

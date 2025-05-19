@@ -2,28 +2,17 @@
 
 *Overview:*
 
-- *Terms to know:*
-- *Concepts:*
-- *New code:*
-
-#+INCLUDE: "../../latex/new-paragraph.org"
-
-#+ATTR_LATEX: :width 0.4\textwidth
-[[file:../../images/bytopic/pointers/pointto.png]]
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-\begin{lstlisting}[style=cpp]
-\end{lstlisting}
+- *Terms to know:* Object Oriented Programming, abstraction,
+  encapsulation, coupling, cohesion, inheritance, composition,
+  accessibility levels, public, private, protected, UML
+- *Concepts:* Be able to read UML diagrams
 
 --------------------------------------------------------------------
 
-#+ATTR_LATEX: :width 0.8\textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u11_Classes_titleimage.png]]
+* *Programming paradigms*
 
-** Programming paradigms
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/classes/catobject.png]]
 
 Programming paradigms (pronounced "pair-uh-dimes") are ways we can classify
 different programming languages based on features they have available or the
@@ -55,11 +44,12 @@ There are other programming paradigms, but we are going to focus on Object
 Oriented Programming (OOP) now since it's a large part of using C++ and other
 languages like Java, C#, and Python.
 
-** Introduction to Object Oriented Programming
 
-#+ATTR_LATEX: :width \textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_UMLandOOP_relationships.png]]
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Introduction to Object Oriented Programming*
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/classes/relationships.png]]
 
 Object Oriented Programming (or "OOP") is probably one of the most popular ways
 to design and implement software these days. In programming, an *object* is some
@@ -73,7 +63,8 @@ parentheses - these are /input parameters/. Functions can also /return data/
 as well, so each interaction between objects can pass inputs between objects,
 and return data between objects.
 
-*** Design ideals
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Design ideals*
 
 Designing programs in an OOP style helps us pursue certain design goals:
 
@@ -105,11 +96,11 @@ Designing programs in an OOP style helps us pursue certain design goals:
   /high cohesion/ means that everything inside the object /belongs/ in that
   object. Reduce the clutter.
 
-*** Inheritance and composition
+--------------------------------------------------------------------
+* *Inheritance and composition*
 
-#+ATTR_LATEX: :width \textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_u11_Classes_Game.png]]
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/classes/game.png]]
 
 Sometimes we have multiple objects that are /similar/ but still have different
 sets of data (member variables) - think of a File, how we might have an Image
@@ -118,10 +109,10 @@ but the actual file contents are different.
 
 And sometimes we have an object that is best represented by being "inside"
 another object - think of a House with an array of Room objects.
-
 These are the two ideas between *inheritance*, an "is-a" relationship, and
 *composition*, a "has-a" relationship.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *With inheritance:*
 
 - Variables and functions from a class can be /inherited/ by child classes.
@@ -130,6 +121,7 @@ These are the two ideas between *inheritance*, an "is-a" relationship, and
 - We use this to create /specialized versions/ of some generic object, like a
   GameObject, PlayerObject, and NPCObject, or a Shape, Square, and Circle.
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *With composition:*
 
 - One class is a /member variable/ of another class, and is generally a
@@ -142,7 +134,8 @@ These are the two ideas between *inheritance*, an "is-a" relationship, and
   class' features are encapsulated within a variable, and not more
   inherited variables added onto the pile-o-variables a class has.
 
-*** Accessibility levels
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Accessibility levels*
 
 When we're designing our objects we don't want to give unrestricted access to
 every part of the program. We generally create a class and it is responsible
@@ -160,14 +153,16 @@ class can be marked as one of these three accessibility levels:
   class we're defining will also have access to protected members. More on this
   when we cover *inheritance*.
 
-** Modeling C++ classes using UML
+--------------------------------------------------------------------
+* *Modeling C++ classes using UML*
 
 UML (Unified Modeling Language) is a way to diagram classes, their member
 variables and functions (methods), and relationships between those classes. It
 is meant as a language-agnostic way to describe your codebase or how something
 should be designed.
 
-*** Describing a single object
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Describing a single object*
 
 A UML diagram for a single class looks like this:
 
@@ -198,13 +193,13 @@ Here's how to read it:
 - A =#= pound sign signifies =protected= accessibility level (used with
   inheritance, which we will cover more later).
 
-*** Describing relationships between objects
+#+INCLUDE: "../../latex/new-paragraph.org"
+** *Describing relationships between objects*
 
 UML diagrams are also used to show the *relationship* between classes.
 
-#+ATTR_LATEX: :width \textwidth
-# ------------------------------------------------------------------ TODO: FIX IMAGE!
-[[file:images/reading_UMLandOOP_diagram.png]]
+#+ATTR_LATEX: :width 0.9\textwidth
+[[file:../../images/bytopic/classes/uml_diagram.png]]
 
 In a diagram that shows a relationship between objects you will see arrows
 going between classes.
