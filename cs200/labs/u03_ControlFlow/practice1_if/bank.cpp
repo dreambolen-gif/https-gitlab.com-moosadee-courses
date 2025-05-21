@@ -4,8 +4,7 @@ using namespace std;
 
 int main( int argCount, char* args[] )
 {
-    cout << string( 80, '-' ) << endl
-         << "-- BANK BALANCE PROGRAM -- " << endl;
+    cout << "-- BANK BALANCE PROGRAM -- " << endl;
     if ( argCount < 3 )
     {
         cout << "NOT ENOUGH ARGUMENTS! Expected: "
@@ -20,8 +19,14 @@ int main( int argCount, char* args[] )
     cout << fixed << setprecision( 2 ); // USD formatting
 
     // TODO: Implement withdrawal and balance check
+    remaining = balance - withdraw;                                 // SOLUTION
+    cout << "Balance: $" << remaining;                              // SOLUTION
+    if ( remaining < 0 )                                            // SOLUTION
+    {                                                               // SOLUTION
+        cout << " (OVERDRAWN)";                                     // SOLUTION
+    }                                                               // SOLUTION
+    cout << endl;
 
-
-    cout << endl << "-- GOODBYE! --" << endl;
+    cout << endl;
     return 0;
 }

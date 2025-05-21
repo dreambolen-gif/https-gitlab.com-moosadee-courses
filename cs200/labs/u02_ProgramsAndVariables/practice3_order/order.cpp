@@ -32,7 +32,10 @@ int main( int argCount, char* args[] )
     // TODO: Use `cout` to display the price of each item
     // TODO: Use `cout` to display the total amount of this item being ordered
 
-
+    total_cost = amount * price;                                      // SOLUTION
+    cout << "Food: " << food << "\t";                                 // SOLUTION
+    cout << "Price, each: $" << price << "\t";                        // SOLUTION
+    cout << "Amount ordered: " << amount << "\t";                     // SOLUTION
     cout << "Total price: $" << total_cost << endl;
 
     cout << endl;

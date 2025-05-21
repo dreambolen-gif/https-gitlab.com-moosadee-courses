@@ -33,6 +33,20 @@ int main( int argCount, char* args[] )
 
     float  total_area   = 0;
 
+    room1_area = room1_width * room1_length;                        // SOLUTION
+    cout << "ROOM 1: " << room1_name << "\t\t";                     // SOLUTION
+    cout << "Dimensions: "                                          // SOLUTION
+         << room1_width << " x " << room1_length << "\t\t";         // SOLUTION
+    cout << "Area: " << room1_area << " sqft" << endl;              // SOLUTION
+                                                                    // SOLUTION
+    room2_area = room2_width * room2_length;                        // SOLUTION
+    cout << "ROOM 2: " << room2_name << "\t\t";                     // SOLUTION
+    cout << "Dimensions: "                                          // SOLUTION
+         << room2_width << " x " << room2_length << "\t\t";         // SOLUTION
+    cout << "Area: " << room2_area << " sqft" << endl;              // SOLUTION
+                                                                    // SOLUTION
+    total_area = room1_area + room2_area;                           // SOLUTION
+    cout << "Total apartment sqft: " << total_area << endl;         // SOLUTION
 
     cout << endl;
     return 0;

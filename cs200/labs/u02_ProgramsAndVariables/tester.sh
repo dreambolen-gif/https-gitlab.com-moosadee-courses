@@ -1,4 +1,4 @@
-starterpath="/home/moose/courses/current/cs200/student-repo"
+starterpath="/home/moose/courses/cs200/labs"
 studentpath=`pwd`
 thislab="u02_ProgramsAndVariables"
 outfile="report.org"
@@ -123,6 +123,78 @@ inputs=""; args="taco 1.50 5"; CALL_RUN_PROGRAM
 # - Remove binary file
 rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
+
+
+
+
+
+
+
+
+
+
+
+# ------------------------------------------------------------------- PRACTICE 2
+programfolder="practice2_cinwords"
+echo "################################################################################"
+echo "# $programfolder #"
+sourcecode=( "cin.cpp" )
+buildpath="$studentpath/$programfolder/*.cpp"
+echo "**** $programfolder" >> $outfile 2>&1
+
+CALL_PRINT_SOURCE
+
+CALL_BUILD_SOURCE
+
+echo "***** Run program" >> $outfile 2>&1
+echo "****** $programfolder.exe (eastern blazing star)" >> $outfile 2>&1
+echo 1 | ./$programfolder.exe >> $outfile 2>&1
+echo "****** flower-info.txt:" >> $outfile 2>&1
+cat flower-info.txt >> $outfile 2>&1
+echo "****** $programfolder.exe (bee balm)" >> $outfile 2>&1
+echo 2 | ./$programfolder.exe >> $outfile 2>&1
+echo "****** flower-info.txt:" >> $outfile 2>&1
+cat flower-info.txt >> $outfile 2>&1
+echo "****** $programfolder.exe (butterfly milkweed)" >> $outfile 2>&1
+echo 3 | ./$programfolder.exe >> $outfile 2>&1
+echo "****** flower-info.txt:" >> $outfile 2>&1
+cat flower-info.txt >> $outfile 2>&1
+
+# - Remove binary file
+rm "$programfolder.exe"
+echo "------------------------------------------------------" >> $outfile 2>&1
+
+# ------------------------------------------------------------------- PRACTICE 3
+programfolder="practice3_cinlines"
+echo "################################################################################"
+echo "# $programfolder #"
+sourcecode=( "todo.cpp" )
+buildpath="$studentpath/$programfolder/*.cpp"
+echo "**** $programfolder" >> $outfile 2>&1
+
+CALL_PRINT_SOURCE
+
+CALL_BUILD_SOURCE
+
+echo "***** Run program" >> $outfile 2>&1
+echo "MUST BE RUN MANUALLY DUE TO GETLINE!" >> $outfile 2>&1
+
+# - Remove binary file
+rm "$programfolder.exe"
+echo "------------------------------------------------------" >> $outfile 2>&1
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

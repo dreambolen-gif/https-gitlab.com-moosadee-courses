@@ -433,6 +433,7 @@ pointer to the =areaPointer= given.
 | ='W'=     | =m_ptrWest=      |
 
 **** =Area* Area::GetNeighbor( char direction )=
+
 Depending on the value of =direction= return the corresponding neighbor pointer.
 
 *** *Characters.cpp*

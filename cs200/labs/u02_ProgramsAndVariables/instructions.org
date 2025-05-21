@@ -1,8 +1,9 @@
 # -*- mode: org -*-
 
+# ------------------------------------------------------------------ PRACTICE 1
 * *Practice 1 - Greetings*
 
-** Example output
+** *Example output*
 \begin{lstlisting}[style=terminal]
 $ ./Greet.exe
 
@@ -12,9 +13,11 @@ Welcome to CS 200, Semester: Summer 2025
 -- GOODBYE! --
 \end{lstlisting}
 
-** Reference
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
 
-*** Variable declaration
+*** *Variable declaration*
+
 Variable declarations require a data-type and a name. Variable names
 CANNOT have spaces. Style-wise, variable names should start with
 a lower-case letter.
@@ -28,7 +31,9 @@ int number;
 string text;
 \end{lstlisting}
 
-*** Variable assignment
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Variable assignment*
+
 To assign a value to a variable, we use the assignment operator =.
 Note that string values must be written in double-quotes.
 
@@ -37,7 +42,9 @@ STRINGVAR = "VALUE";
 INTVAR = 123;
 \end{lstlisting}
 
-*** Display text with cout
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Display text with cout*
+
 Use the =cout= command to write variable values or string literals
 to the screen. The =endl= command ends the line. You can chain
 multiple items together by putting the stream operator =<<= between
@@ -47,13 +54,18 @@ the items.
 cout << "TEXT: " << VARIABLE << endl;
 \end{lstlisting}
 
-*** Building the program
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Building the program*
+
 Go to *View > Terminal*. Type in =g++ greetings.cpp -o Greet.exe=
 
-*** Running the program
-- After building, type in =./Greet.exe= to run the program.
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Running the program*
 
-** Instructions
+After building, type in =./Greet.exe= to run the program.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
 Three variables have already been declared:
 
@@ -74,11 +86,11 @@ int year;
 2. Next, use =cout= statements to display labels (e.g., "Welcome to ")
    followed by the variable.
 
---------------------------------------------------------------------------------
+------------------------------------------------------------------
 
 * *Practice 2 - Sum*
 
-** Example output
+** *Example output*
 
 \begin{lstlisting}[style=terminal]
 $ ./Sum.exe
@@ -95,9 +107,11 @@ $ ./Sum.exe 3 5
 -- GOODBYE! --
 \end{lstlisting}
 
-** Reference
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
 
-*** Math expression with assignment statement
+*** *Math expression with assignment statement*
+
 An assignment statement can have a mathematical expression on the
 RHS (Right Hand Side):
 
@@ -105,7 +119,9 @@ RHS (Right Hand Side):
 VARIABLE = ITEM1 + ITEM2 - ITEM3;
 \end{lstlisting}
 
-*** Programs with arguments
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Programs with arguments*
+
 Programs that take in arguments have a =main= function that looks
 like this:
 
@@ -134,14 +150,19 @@ integers with =stoi= or floats with =stof=.
 int myNumber = stoi( args[1] );
 \end{lstlisting}
 
-*** Building the program
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Building the program*
+
 Go to *View > Terminal*. Type in =g++ sum.cpp -o Sum.exe=
 
-*** Running the program
-- After building, type in =./Sum.exe ARG1 ARG2= to run the program.
-  This program expects you to pass in two numbers to calculate.
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Running the program*
 
-** Instructions
+After building, type in =./Sum.exe ARG1 ARG2= to run the program.
+This program expects you to pass in two numbers to calculate.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
 When launching this program the user needs to provide two numbers.
 This program will then compute the sum of those two numbers and
@@ -157,11 +178,11 @@ store the result in the =result= variable.
 #+BEGIN_LATEX
 \textcolor{white}{~\\}
 #+END_LATEX
---------------------------------------------------------------------------------
+------------------------------------------------------------------
 
 * *Practice 3 - Order*
 
-** Example output
+** *Example output*
 
 \begin{lstlisting}[style=terminal]
 $ ./Order.exe
@@ -181,17 +202,22 @@ Total price: $8.97
 -- GOODBYE! --
 \end{lstlisting}
 
-** Reference
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
 
-*** Building the program
+*** *Building the program*
+
 Go to *View > Terminal*. Type in =g++ order.cpp -o Order.exe=
 
-*** Running the program
-- After building, type in =./Order.exe ARG1 ARG2 ARG3= to run the program.
-  This program expects you to give a food (string), a price (float),
-  and a quantity (integer).
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Running the program*
 
-** Instructions
+After building, type in =./Order.exe ARG1 ARG2 ARG3= to run the program.
+This program expects you to give a food (string), a price (float),
+and a quantity (integer).
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
 When launching this program the user needs to provide three
 arguments: 1. the name of a food (one word only), 2. the price of
@@ -208,14 +234,123 @@ Afterwards, use =cout= statements to display each of the following items:
 #+BEGIN_LATEX
 \textcolor{white}{~\\}
 #+END_LATEX
---------------------------------------------------------------------------------
+-------------------------------------------------------------------
 
-* Graded program - Apartment
+* *Practice 4 - Console input with >>*
 
-** Example output
+** *Example output*
 
 \begin{lstlisting}[style=terminal]
-  $ ./a.out
+./Recipe.exe
+-- RECIPE PROGRAM --
+How many batches of cookies do you want to make?
+(0.5 = half, 1 = normal, 2 = double):
+Choice: 0.5
+0.5 cups of butter
+0.25 cups of sugar
+1 cups of flour
+\end{lstlisting}
+
+** *Reference*
+
+*** *Reading in text to a variable with cin >>*
+
+We can read text from the user's keyboard into a variable using the
+=cin= (console-in) command and the input stream =>>= operator. We
+can use this to load integers, floats, booleans, doubles, strings,
+chars, etc.
+
+\begin{lstlisting}[style=form]
+  cin >> VARIABLE;
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Building the program*
+
+Go to *View > Terminal*. Type in =g++ cin.cpp -o Recipe.exe=
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Running the program*
+
+After building, run the program with =./Recipe.exe=
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+- This program has variables for the =batches= of cookies to make,
+  as well as measurement amounts for different ingredients:
+  =cups_of_butter=, =cups_of_sugar=, =cups_of_flour=.
+
+- After the "How many batches?" message, use the =cin= command to
+  get input from the keyboard and store it in the =batches= variable.
+
+- Afterwards each ingredient will be displayed, adjusted by the
+  batches amount.
+
+-------------------------------------------------------------------
+* *Practice 5 - Console input with getline*
+
+** *Example output*
+
+\begin{lstlisting}[style=terminal]
+./Address.exe
+-- ADDRESS PROGRAM --
+Enter street address 1: 4525 Oak Street
+Enter street address 2: Room 123
+Enter city: Kansas City
+Enter state: MO
+Enter zipcode: 64111-1818
+--------------------------------------------------------------------------------
+4525 Oak Street
+Room 123
+Kansas City, MO 64111-1818
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+*** *Reading in a line of text to a string*
+
+We can read in a whole line of text from the keyboard and store it in
+a *string* variable using the =getline= function. This only works
+for strings, but will allow you to enter a string with spaces in it.
+(=cin >> STR;= won't allow spaces!)
+
+\begin{lstlisting}[style=form]
+  getline( cin, VARIABLE );
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Building the program*
+
+Go to *View > Terminal*. Type in =g++ getline.cpp -o Address.exe=
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Running the program*
+
+After building, run the program with =./Address.exe=
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+- Street address variables have already been declared:
+  =street1=, =street2=, =city=, =state=, =zipcode=.
+
+- After each prompt (e.g., "Enter street address 1:"), use the
+  =getline= function to get the user's input adn store it in the
+  corresponding variable.
+
+- At the end of the program the address is written out.
+
+-------------------------------------------------------------------
+
+* *Graded program - Apartment*
+
+** *Example output*
+
+\begin{lstlisting}[style=terminal]
+  $ ./Apart.exe
   -- APARTMENT PROGRAM --
   Not enough arguments! Expected: ./a.out ROOM1NAME ROOM1WIDTH ROOM1LENGTH ROOM2NAME ROOM2WIDTH ROOM2LENGTH
 
@@ -235,31 +370,37 @@ Afterwards, use =cout= statements to display each of the following items:
   -- GOODBYE! --
 \end{lstlisting}
 
-** Reference
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
 
-*** Building the program
+*** *Building the program*
+
 Go to *View > Terminal*. Type in =g++ apartment.cpp -o Apartment.exe=
 
-*** Running the program
-- After building, type in
-  =./Apartment.exe NAME WIDTH LENGTH NAME WIDTH LENGTH=.
-  This program expects you to pass ih the name, width, and length
-  for two rooms.
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Running the program*
 
-** Instructions
+After building, type in
+=./Apartment.exe NAME WIDTH LENGTH NAME WIDTH LENGTH=.
+This program expects you to pass ih the name, width, and length
+for two rooms.
 
-In this program the user will pass in a *name, width, and length* for
-two rooms (so 6 arguments total).
-The program will calculate each room's *area*, display its *dimensions
-and area*, and also calculate the total area for both rooms together.
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
-*** Instructions
+- In this program the user will pass in a *name, width, and length*
+   for two rooms (so 6 arguments total).
 
-The arguments are saved in the various room variables in the starter code.
+- The program will calculate each room's *area*, display its
+  *dimensions and area*, and also calculate the total area for both
+   rooms together.
 
-The program will display both rooms' names and dimensions (as
-"WIDTH X LENGTH") and calculate the area, displaying it with "sqft"
-at the end.
+- The arguments are saved in the various room variables in the starter code.
 
-See the example output for what the program output should look like.
-(Doesn't have to match exactly.)
+- The program will display both rooms' names and dimensions (as
+  "WIDTH X LENGTH") and calculate the area, displaying it with "sqft"
+  at the end.
+
+- See the example output for what the program output should look like.
+  (Doesn't have to match exactly.)
+

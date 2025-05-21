@@ -10,8 +10,7 @@ using namespace std;
 */
 int main( int argCount, char* args[] )
 {
-    cout << string( 80, '-' ) << endl
-         << "-- SHOP CALCULATOR -- " << endl;
+    cout << "-- SHOP CALCULATOR -- " << endl;
     // Check to see if program was ran with enough arguments
     if ( argCount < 5 ) {
         cout << "Not enough arguments! Expected: "
@@ -32,10 +31,23 @@ int main( int argCount, char* args[] )
     cout << "Cost of item 3: $" << price3 << endl;
 
     // TODO: Implement subtracting from balance
-
+    float balance_after = current_money - price1 - price2 - price3; // SOLUTION
 
     // TODO: Implement balance afterward / "have enough money?" check
+    if ( balance_after < 0 )                                        // SOLUTION
+    {                                                               // SOLUTION
+        cout << "You don't have enough money! You are $"            // SOLUTION
+             << balance_after << " short!" << endl;                 // SOLUTION
+    }                                                               // SOLUTION
+    else if ( balance_after > 0 )                                   // SOLUTION
+    {                                                               // SOLUTION
+        cout << "You have enough money! You will have $"            // SOLUTION
+             << balance_after << " afterward!" << endl;             // SOLUTION
+    }                                                               // SOLUTION
+    else                                                            // SOLUTION
+    {                                                               // SOLUTION
+        cout << "You have exactly enough money!" << endl;           // SOLUTION
+    }                                                               // SOLUTION
 
-
-    cout << endl << "-- GOODBYE! --" << endl;
+    cout << endl;
 }

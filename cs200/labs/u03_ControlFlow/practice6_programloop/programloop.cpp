@@ -3,14 +3,14 @@ using namespace std;
 
 int main()
 {
-    cout << string( 80, '-' ) << endl
-         << "-- FAVORITES PROGRAM -- " << endl;
+    cout << "-- FAVORITES PROGRAM -- " << endl;
     int choice;
     bool running = true;
 
     // TODO: Surround the following menu in a while loop that keeps running
     //       while `running` is true.
-
+    while ( running )                                               // SOLUTION
+    {                                                               // SOLUTION
         // Display MENU
         cout << "-- MAIN MENU --" << endl;
         cout << "1. Display my favorite book" << endl;
@@ -39,14 +39,18 @@ int main()
             break;
 
         // TODO: Add case 4 check.
+        case 4:                                                     // SOLUTION
+            running = false;                                        // SOLUTION
+            break;                                                  // SOLUTION
 
         default:
             cout << "UNKNOWN COMMAND!" << endl;
         }
 
         cout << endl;
+    }                                                               // SOLUTION
+    // TODO: Put end of while loop here (closing curly brace })
 
-
-    cout << endl << "-- GOODBYE! --" << endl;
+    cout << endl;
     return 0;
 }

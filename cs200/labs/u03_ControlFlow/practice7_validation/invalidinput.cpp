@@ -3,8 +3,7 @@ using namespace std;
 
 int main()
 {
-    cout << string( 80, '-' ) << endl
-         << "-- INPUT VALIDATION PROGRAM -- " << endl;
+    cout << "-- INPUT VALIDATION PROGRAM -- " << endl;
     int min = 1;
     int max = 10;
     int choice;
@@ -17,10 +16,15 @@ int main()
     // TODO: 1. Display an error. Ask them to re-enter their selection.
     // TODO: 2. Use the cin command to store their response in the
     //          choice variable.
-
+    while ( choice < min || choice > max )                          // SOLUTION
+    {                                                               // SOLUTION
+        cout << "Invalid input" << endl;                            // SOLUTION
+        cout << "Enter a number within the range: ";                // SOLUTION
+        cin >> choice;                                              // SOLUTION
+    }                                                               // SOLUTION
 
     cout << "You entered: " << choice << endl;
 
-    cout << endl << "-- GOODBYE! --" << endl;
+    cout << endl;
     return 0;
 }

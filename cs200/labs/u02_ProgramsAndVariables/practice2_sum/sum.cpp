@@ -22,7 +22,7 @@ int main( int argCount, char* args[] )
 
     // TODO: Calcluate the sum of `number1` and `number2` and store
     //       the result in `result`.
-
+    result = number1 + number2;                                     // SOLUTION
 
     cout << number1 << " + " << number2 << " = " << result << endl;
 

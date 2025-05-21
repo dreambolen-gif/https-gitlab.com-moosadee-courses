@@ -1,0 +1,14 @@
+6:00 Wake up
+6:30 Eat breakfast
+7:30 Drive to work
+8:00 Check emails
+9:00 ???
+12:00 Eat lunch
+1:00 Afternoon meeting
+2:00 ???
+4:00 Leave work
+4:30 Get home
+5:00 Make dinner
+6:00 Eat dinner
+7:00 ???
+9:00 Go to sleep

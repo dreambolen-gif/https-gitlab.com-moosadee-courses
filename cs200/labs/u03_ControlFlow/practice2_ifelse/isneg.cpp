@@ -4,8 +4,7 @@ using namespace std;
 
 int main(int argCount, char *args[])
 {
-    cout << string( 80, '-' ) << endl
-         << "-- NEGATIVITY DETECTOR -- " << endl;
+    cout << "-- NEGATIVITY DETECTOR -- " << endl;
     if ( argCount < 2 )
     {
         cout << "NOT ENOUGH ARGUMENTS! Expected: "
@@ -15,9 +14,17 @@ int main(int argCount, char *args[])
 
     float number = stof(args[1]);
 
+    cout << number << " is ";
     // TODO: Implement negative check
+    if (number < 0)                                                 // SOLUTION
+    {                                                               // SOLUTION
+        cout << "NEGATIVE" << endl;                                 // SOLUTION
+    }                                                               // SOLUTION
+    else                                                            // SOLUTION
+    {                                                               // SOLUTION
+        cout << "POSITIVE OR ZERO" << endl;                         // SOLUTION
+    }                                                               // SOLUTION
 
-    
-    cout << endl << "-- GOODBYE! --" << endl;
+    cout << endl;
     return 0;
 }

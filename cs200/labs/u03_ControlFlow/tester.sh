@@ -1,4 +1,5 @@
-starterpath="/home/moose/courses-future/cs200/labs"
+starterpath="/home/moose/courses/cs200/labs"
+solutionpath="/home/moose/courses-private/cs200-current"
 studentpath=`pwd`
 thislab="u03_ControlFlow"
 outfile="report.org"
@@ -28,6 +29,11 @@ function CALL_PRINT_SOURCE() {
         diff -w "$programfolder/${sourcecode[$prog]}" "$starterpath/$thislab/$programfolder/${sourcecode[$prog]}" | grep -E "^" >> $outfile 2>&1
 
         echo "#+END_SRC" >> $outfile 2>&1
+
+        # Also print to the console
+        echo "--------------------------------------------------------------------- CODE DIFF"
+        echo "DIFF ${sourcecode[$prog]} ($changes):"
+        diff -w "$programfolder/${sourcecode[$prog]}" "$starterpath/$thislab/$programfolder/${sourcecode[$prog]}" | grep -E "^"
     done
 
     indent="*****"
@@ -42,16 +48,27 @@ function CALL_PRINT_SOURCE() {
         cat $programfolder/${sourcecode[$prog]} >> $outfile 2>&1
         echo "#+END_SRC" >> $outfile 2>&1
     done
+    echo ""
+}
+
+function CALL_RUN_PROGRAM() {
+    echo "echo \"$inputs\" | ./$programfolder.exe $args" >> $outfile 2>&1
+    echo $inputs | ./$programfolder.exe $args >> $outfile 2>&1
+    echo "echo \"$inputs\" | ./$programfolder.exe $args"
+    echo $inputs | ./$programfolder.exe $args
 }
 
 # Build report
+
+# inputs=""; args=""; CALL_RUN_PROGRAM
 
 echo "$thislab"
 echo "*** $thislab" > $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 1
 programfolder="practice1_if"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "bank.cpp" "bank-testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -61,9 +78,11 @@ CALL_PRINT_SOURCE
 CALL_BUILD_SOURCE
 
 # Run program
-echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 50 100 >> $outfile 2>&1
-./$programfolder.exe 25 10 >> $outfile 2>&1
+echo "***** Run program" >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="50 100"; CALL_RUN_PROGRAM
+inputs=""; args="25 10";  CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
@@ -71,7 +90,8 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 2
 programfolder="practice2_ifelse"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "isneg.cpp" "isneg-testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -81,10 +101,12 @@ CALL_PRINT_SOURCE
 CALL_BUILD_SOURCE
 
 # Run program
-echo "***** $programfolder.exe " >> $outfile 2>&1
-./$programfolder.exe 5  >> $outfile 2>&1
-./$programfolder.exe 0  >> $outfile 2>&1
-./$programfolder.exe -5 >> $outfile 2>&1
+echo "***** $programfolder.exe" >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="5";  CALL_RUN_PROGRAM
+inputs=""; args="0";  CALL_RUN_PROGRAM
+inputs=""; args="-5"; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
@@ -92,7 +114,8 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 3
 programfolder="practice3_ifelseif"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "grade.cpp" "grade-testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -103,11 +126,13 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 90 >> $outfile 2>&1
-./$programfolder.exe 80 >> $outfile 2>&1
-./$programfolder.exe 70 >> $outfile 2>&1
-./$programfolder.exe 60 >> $outfile 2>&1
-./$programfolder.exe 59 >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="90"; CALL_RUN_PROGRAM
+inputs=""; args="80"; CALL_RUN_PROGRAM
+inputs=""; args="70"; CALL_RUN_PROGRAM
+inputs=""; args="60"; CALL_RUN_PROGRAM
+inputs=""; args="59"; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
@@ -115,7 +140,8 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 4
 programfolder="practice4_switch"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "trans.cpp" "trans-testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -126,15 +152,22 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 90 >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="e"; CALL_RUN_PROGRAM
+inputs=""; args="s"; CALL_RUN_PROGRAM
+inputs=""; args="m"; CALL_RUN_PROGRAM
+inputs=""; args="h"; CALL_RUN_PROGRAM
+inputs=""; args="z"; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
-# ------------------------------------------------------------------- PRACTICE 4
+# ------------------------------------------------------------------- PRACTICE 5
 programfolder="practice5_compound"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "shop.cpp" "shop-testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -145,15 +178,21 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 90 >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="200 y"; CALL_RUN_PROGRAM
+inputs=""; args="200 n"; CALL_RUN_PROGRAM
+inputs=""; args="50 y";  CALL_RUN_PROGRAM
+inputs=""; args="50 n";  CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
-# ------------------------------------------------------------------- PRACTICE 4
+# ------------------------------------------------------------------- PRACTICE 6
 programfolder="practice6_programloop"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "programloop.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -164,17 +203,21 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-echo "1 2 3 4" |./$programfolder.exe >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs="1 2 3 4"; args=""; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
-# ------------------------------------------------------------------- PRACTICE 4
+# ------------------------------------------------------------------- PRACTICE 7
 programfolder="practice7_validation"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "invalidinput.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
+
 echo "**** $programfolder" >> $outfile 2>&1
 
 CALL_PRINT_SOURCE
@@ -183,15 +226,18 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-echo "-5 1000 5" |./$programfolder.exe >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs="-5 1000 5"; args=""; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
-# ------------------------------------------------------------------- PRACTICE 4
+# ------------------------------------------------------------------- PRACTICE 8
 programfolder="practice8_countup"
-echo "- $programfolder"
+echo "################################################################################"
+echo "# $programfolder #"
 sourcecode=( "countup.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -202,8 +248,10 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 5 15 >> $outfile 2>&1
-./$programfolder.exe 100 120 >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="5 15"; CALL_RUN_PROGRAM
+inputs=""; args="100 120"; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
@@ -211,7 +259,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 
 # -------------------------------------------------------------------- GRADED 1
 programfolder="graded_program1"
-echo "- $programfolder"
+echo "---------------------------------------------------------- $programfolder"
 sourcecode=( "shop.cpp" "testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
@@ -222,8 +270,10 @@ CALL_BUILD_SOURCE
 
 # Run program
 echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 3 7 9 >> $outfile 2>&1
-./$programfolder.exe 11 13 17 >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="200 3 7 9"; CALL_RUN_PROGRAM
+inputs=""; args="10 11 13 17"; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
@@ -231,8 +281,9 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 
 # -------------------------------------------------------------------- GRADED 2
 programfolder="graded_program2"
-echo "- $programfolder"
-sourcecode=( "mars.cpp" )
+echo "################################################################################"
+echo "# $programfolder #"
+sourcecode=( "raise.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 
@@ -241,9 +292,11 @@ CALL_PRINT_SOURCE
 CALL_BUILD_SOURCE
 
 # Run program
-echo "***** $programfolder.exe" >> $outfile 2>&1
-./$programfolder.exe 100 200 2 >> $outfile 2>&1
-./$programfolder.exe 300 100 3 >> $outfile 2>&1
+echo "***** Run program" >> $outfile 2>&1
+echo "--------------------------------------------------------------------------- RUN"
+
+inputs=""; args="20000 5 8"; CALL_RUN_PROGRAM
+inputs=""; args="60000 8 5"; CALL_RUN_PROGRAM
 
 # - Remove binary file
 rm "$programfolder.exe"
