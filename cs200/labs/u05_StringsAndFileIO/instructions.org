@@ -1,4 +1,4 @@
-* Practice 1 - Writing OUT to a text file
+* *Practice 1 - Writing OUT to a text file*
 
 ** *Example output*
 
@@ -30,6 +30,7 @@ HEIGHT: 24 - 36 inches
 SPREAD: 12 - 16 inches
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 To write out to a text file, first we need to create an output file stream variable:
@@ -56,6 +57,7 @@ Once we're done, we can close the file with its =close= function:
   FILEVARIABLE.close();
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
 1. After the declaration of the =outfile= variable, open the file
@@ -63,8 +65,8 @@ Once we're done, we can close the file with its =close= function:
 2. Within the if/else if the if/else if statements, change the =cout= command
    to =outfile= so that the information will be written to the text file instead.
 
--------------------------------------------------------------------# PRACTICE 2
-* Practice 2 - Reading IN from file with >>
+-------------------------------------------------------------------
+* *Practice 2 - Reading IN from file with >>*
 
 ** *Example output*
 
@@ -85,44 +87,52 @@ READ: beginning
 -- GOODBYE! --
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 To read in from a text file we need to create an input file stream variable:
 
 \begin{lstlisting}[style=form]
-  ifstream FILEVARIABLE;
+ifstream FILEVARIABLE;
 \end{lstlisting}
 
 We can then open a file using its =open= function:
 
 \begin{lstlisting}[style=form]
-  FILEVARIABLE.open( "file.txt" );
+FILEVARIABLE.open( "file.txt" );
 \end{lstlisting}
 
-For input files we should check to see if the =fail= function returns true... if it failed, that means the file wasn't found.
+For input files we should check to see if the =fail= function returns
+true... if it failed, that means the file wasn't found.
 
 \begin{lstlisting}[style=form]
-  if ( FILEVARIABLE.fail() )
-  {
-      cout << "ERROR: Couldn't find file!" << endl;
-      return 1;
-  }
+if ( FILEVARIABLE.fail() )
+{
+    cout << "ERROR: Couldn't find file!" << endl;
+    return 1;
+}
 \end{lstlisting}
 
-We can input data from the text files in the same manner as with =cin >> VARIABLE=:
+We can input data from the text files in the same manner as
+with =cin >> VARIABLE=:
 
 \begin{lstlisting}[style=form]
-  FILEVARIABLE >> OTHERVARIABLE;
+FILEVARIABLE >> OTHERVARIABLE;
 \end{lstlisting}
 
 Once we're done, we can close the file with its =close= function:
 
 \begin{lstlisting}[style=form]
-  FILEVARIABLE.close();
+FILEVARIABLE.close();
 \end{lstlisting}
 
--------------------------------------------------------------------# PRACTICE 3
-* Practice 3 - Reading IN from file with getline
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+TODO: Finish this
+
+-------------------------------------------------------------------
+* *Practice 3 - Reading IN from file with getline*
 
 ** *Example output*
 
@@ -143,18 +153,24 @@ READ: the book her sister was reading, but it had no pictures or
 -- GOODBYE! --
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-Once we have an input file variable we can also use the =getline= function to read in whole lines of text at a time, similar to with the =cin= command:
+Once we have an input file variable we can also use the =getline=
+function to read in whole lines of text at a time, similar to with
+the =cin= command:
 
 \begin{lstlisting}[style=form]
-  getline( FILEVARIABLE, STRINGVARIABLE );
+getline( FILEVARIABLE, STRINGVARIABLE );
 \end{lstlisting}
 
--------------------------------------------------------------------# PRACTICE 4
-* Practice 4 - Reading IN an entire file
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
-For this program we're going to put our =getline= function call within a =while= loop. This way, it will read every line of the file - one line at a time.
+TODO: Finish this
+
+------------------------------------------------------------------
+* *Practice 4 - Reading IN an entire file*
 
 ** *Example output*
 
@@ -175,19 +191,29 @@ Not enough arguments! Expected: ./a.out FILENAME
 -- GOODBYE! --
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Reading in an entire file's contents one line at a time:
 
 \begin{lstlisting}[style=form]
-  while ( getline( infile, VARIABLE ) )
-  {
-      // VARIABLE holds one line from the document
-  }
+while ( getline( infile, VARIABLE ) )
+{
+    // VARIABLE holds one line from the document
+}
 \end{lstlisting}
 
--------------------------------------------------------------------# PRACTICE 5
-* Practice 5 - String concatenation
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+For this program we're going to put our =getline= function call
+within a =while= loop. This way, it will read every line of the file
+ - one line at a time.
+
+TODO: Finish this
+
+-------------------------------------------------------------------
+* *Practice 5 - String concatenation*
 
 ** *Example output*
 
@@ -212,13 +238,15 @@ Reading file [file1.txt] and prepending line "[DONE]" to each line
 [DONE] 9:00 Go to sleep
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
--------------------------------------------------------------------# PRACTICE 6
+------------------------------------------------------------------
 
-* Practice 6 - String compare
+* *Practice 6 - String compare*
 
 ** *Example output*
 
@@ -227,23 +255,27 @@ Reading file [file1.txt] and prepending line "[DONE]" to each line
 -- STRING APPEND PROGRAM --
 Comparing file [file2.txt] to [file3.txt]
 
-LINE 0: File 1 28 characters     File 2 48 characters    Compare result: -20
-LINE 1: File 1 0 characters      File 2 0 characters     Compare result: 0
-LINE 2: File 1 70 characters     File 2 70 characters    Compare result: 0
-LINE 3: File 1 69 characters     File 2 69 characters    Compare result: 0
-LINE 4: File 1 68 characters     File 2 68 characters    Compare result: 0
-LINE 5: File 1 69 characters     File 2 79 characters    Compare result: -19
-LINE 6: File 1 46 characters     File 2 0 characters     Compare result: 46
-LINE 7: File 1 0 characters      File 2 21 characters    Compare result: -21
-LINE 8: File 1 18 characters     File 2 0 characters     Compare result: 18
+LINE 0: File 1 28 characters  File 2 48 characters  Result: -20
+LINE 1: File 1 0 characters   File 2 0 characters   Result: 0
+LINE 2: File 1 70 characters  File 2 70 characters  Result: 0
+LINE 3: File 1 69 characters  File 2 69 characters  Result: 0
+LINE 4: File 1 68 characters  File 2 68 characters  Result: 0
+LINE 5: File 1 69 characters  File 2 79 characters  Result: -19
+LINE 6: File 1 46 characters  File 2 0 characters   Result: 46
+LINE 7: File 1 0 characters   File 2 21 characters  Result: -21
+LINE 8: File 1 18 characters  File 2 0 characters   Result: 18
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
--------------------------------------------------------------------# GRADED 1
-* Graded program - String replace
+TODO: FINISH!
+
+-------------------------------------------------------------------
+* *Graded program - String replace*
 
 ** *Example output*
 
@@ -260,6 +292,10 @@ turned away, hiding her disappointment and saying: "The Grapes are sour,
 and not moldy as I thought."
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
+
+TODO: FINISH!

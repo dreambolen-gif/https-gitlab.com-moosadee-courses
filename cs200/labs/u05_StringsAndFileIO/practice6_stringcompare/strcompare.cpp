@@ -49,7 +49,7 @@ int main( int argCount, char* args[] )
         cout << "LINE " << total_lines << ": "
              << "File 1 " << line1.size() << " characters \t "
              << "File 2 " << line2.size() << " characters \t "
-             << "Compare result: " << result << endl;
+             << "Result: " << result << endl;
 
         total_lines++;
     }

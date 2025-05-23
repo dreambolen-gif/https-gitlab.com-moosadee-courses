@@ -1,0 +1,272 @@
+SEarchsort
+
+
+* *Practice 1 - Linear search*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+./search.exe mo_native_plants_a.txt aster
+369 data items loaded
+
+Found results: 9
+INDEX: 94, DATA: Herbaceous Perennials - Eastern Blazing Star
+INDEX: 95, DATA: Herbaceous Perennials - Eastern Blue Star
+INDEX: 96, DATA: Grasses / Sedges / Rushes - Eastern Gama Grass
+INDEX: 97, DATA: Trees - Eastern Hop Hornbeam
+INDEX: 98, DATA: Trees - Eastern Red Cedar
+INDEX: 99, DATA: Trees - Eastern Redbud
+INDEX: 100, DATA: Grasses / Sedges / Rushes - Eastern Star Sedge
+INDEX: 101, DATA: Grasses / Sedges / Rushes - Eastern Woodland Sedge; Common Wood Sedge
+INDEX: 238, DATA: Herbaceous Perennials - Rattlesnake Master
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+You may want to reference the following C++ library documentation:
+- [[https://cplusplus.com/reference/string/string/find/][string::find function documentation]]
+- [[https://cplusplus.com/reference/vector/vector/push_back/][vector::push back function documentation]]
+
+You will just need to implement the LinearSearch function here. While the
+usual implementation of a LinearSearch returns the first found index as soon
+as it finds it, this implementation is a little different - we have the
+=vector<size_t> indices=, where we are going to store all matching indices
+we find. This is also what is returned at the end of the function.
+
+To implement the rest of the linear search, do the following:
+
+1. Create a for loop using =i= and go from 0 (inclusive)
+   to =data.size()= (not inclusive), incrementing =i= by 1 each time.
+   Within the loop, do the following:
+   1. Use the string =find= function on the element we're currently
+      investigating (=data[i]=), we're looking for =findme=.
+      If the result of the find function is NOT =string::npos=, that means
+      a match was found.
+      1. If a match was found, then push =i= onto the =indices= vector.
+         (Otherwise there's nothing to do).
+
+# ------------------------------------------------------------------------------
+
+* *Practice 2  - Binary search*
+
+**  *Example output*
+
+#+BEGIN_SRC terminal
+./search.exe mo_native_plants_b.txt "Witch Hazel"
+369 data items loaded
+
+Found index: 357, DATA: Witch Hazel
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+* *Instructions*
+
+For the binary search we are going to return the index of the first item we
+find that we have a match for. At the end of the function currently, if no
+item is found during our loop, then =numeric_limits<size_t>::max()= is returned.
+This returns the largest possible =size_t= integer, which chances are we are
+/unlikely/ to be storing that many items in our array.
+
+Implement the binary search by doing the following:
+
+1. Create a =left= variable (=size_t= type), initialize to 0.
+2. Create a =right= variable, set it to the size of the =data= vector, minus 1.
+3. Create a while loop: While =left= is less than or equal to =right=, do:
+   1. Create a =mid= variable, set it equal to =(left+right)/2=.
+   2. If the =data= at the =mid= index is /less than/ =findme=, then:
+      - Set =left= to =mid + 1=.
+   3. Otherwise, if the =data= at the =mid= index is /greater than/ =findme=,
+      then:
+      - Set =right= to =mid - 1=.
+   4. Otherwise (the data matches):
+      - Return =mid=.
+
+
+# ------------------------------------------------------------------------------
+
+* *Practice 3 - Bubble sort*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+./bubblesort.exe test
+[PASS] BubbleSort( {
+        0 = "java"
+        1 = "c++"
+        2 = "javascript"
+        3 = "rust"
+        4 = "ada"
+        5 = "basic"
+} ) should result in {
+        0 = "ada"
+        1 = "basic"
+        2 = "c++"
+        3 = "java"
+        4 = "javascript"
+        5 = "rust"
+}
+[PASS] BubbleSort( {
+        0 = "Raytown"
+        1 = "Kansas City"
+        2 = "Olathe"
+        3 = "Shawnee"
+} ) should result in {
+        0 = "Kansas City"
+        1 = "Olathe"
+        2 = "Raytown"
+        3 = "Shawnee"
+}
+FINISHED (2 TESTS, 2 PASS, 0 FAIL)----------------------------------------------
+
+./bubblesort.exe unsorted.txt
+9 data items loaded
+
+ORIGINAL LIST: {
+        0 = "ACCT 131 Federal Income Taxes I"
+        1 = "WEB 294 Web Development and Digital Media"
+        2 = "SOC 125 Social Problems"
+        3 = "SAG 250 Sustainable Food Systems"
+        4 = "THEA 230 Acting II"
+        5 = "RC 146 Pediatric/Neonatal Respiratory Care"
+        6 = "RRT 120 History of Railroading"
+        7 = "PSYC 130 Intorduction to Psychology"
+        8 = "RRIT 160 Basic Welding"
+}
+
+RESULTS:       {
+        0 = "ACCT 131 Federal Income Taxes I"
+        1 = "PSYC 130 Intorduction to Psychology"
+        2 = "RC 146 Pediatric/Neonatal Respiratory Care"
+        3 = "RRIT 160 Basic Welding"
+        4 = "RRT 120 History of Railroading"
+        5 = "SAG 250 Sustainable Food Systems"
+        6 = "SOC 125 Social Problems"
+        7 = "THEA 230 Acting II"
+        8 = "WEB 294 Web Development and Digital Media"
+}#+END_SRC
+
+--------------------------------------------------------------------
+
+* *Practice 4 - Insertion sort*
+
+** Example output
+
+#+BEGIN_SRC terminal
+./insertionsort.exe test
+[PASS] InsertionSort( {
+        0 = "java"
+        1 = "c++"
+        2 = "javascript"
+        3 = "rust"
+        4 = "ada"
+        5 = "basic"
+} ) should result in {
+        0 = "ada"
+        1 = "basic"
+        2 = "c++"
+        3 = "java"
+        4 = "javascript"
+        5 = "rust"
+}
+[PASS] InsertionSort( {
+        0 = "Raytown"
+        1 = "Kansas City"
+        2 = "Olathe"
+        3 = "Shawnee"
+} ) should result in {
+        0 = "Kansas City"
+        1 = "Olathe"
+        2 = "Raytown"
+        3 = "Shawnee"
+}
+FINISHED (2 TESTS, 2 PASS, 0 FAIL)----------------------------------------------
+./insertionsort.exe unsorted.txt
+7 data items loaded
+
+ORIGINAL LIST: {
+        0 = "Rhonda"
+        1 = "Norma"
+        2 = "Noah"
+        3 = "David"
+        4 = "Norman"
+        5 = "Barbara"
+        6 = "Pat"
+}
+
+RESULTS:       {
+        0 = "Barbara"
+        1 = "David"
+        2 = "Noah"
+        3 = "Norma"
+        4 = "Norman"
+        5 = "Pat"
+        6 = "Rhonda"
+}
+#+END_SRC
+
+--------------------------------------------------------------------
+
+* *Practice 5 - Selection sort*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+./selectionsort.exe test
+[PASS] SelectionSort( {
+        0 = "java"
+        1 = "c++"
+        2 = "javascript"
+        3 = "rust"
+        4 = "ada"
+        5 = "basic"
+} ) should result in {
+        0 = "ada"
+        1 = "basic"
+        2 = "c++"
+        3 = "java"
+        4 = "javascript"
+        5 = "rust"
+}
+[PASS] SelectionSort( {
+        0 = "Raytown"
+        1 = "Kansas City"
+        2 = "Olathe"
+        3 = "Shawnee"
+} ) should result in {
+        0 = "Kansas City"
+        1 = "Olathe"
+        2 = "Raytown"
+        3 = "Shawnee"
+}
+FINISHED (2 TESTS, 2 PASS, 0 FAIL)----------------------------------------------
+./selectionsort.exe unsorted.txt
+9 data items loaded
+
+ORIGINAL LIST: {
+        0 = "Daisy"
+        1 = "Freya"
+        2 = "Buddy"
+        3 = "Cyrus"
+        4 = "Roger"
+        5 = "Kabe"
+        6 = "Luna"
+        7 = "Pixel"
+        8 = "Korra"
+}
+
+RESULTS:       {
+        0 = "Buddy"
+        1 = "Cyrus"
+        2 = "Daisy"
+        3 = "Freya"
+        4 = "Kabe"
+        5 = "Korra"
+        6 = "Luna"
+        7 = "Pixel"
+        8 = "Roger"
+}
+#+END_SRC
+
+
+TODO: Finish this!

@@ -1,14 +1,14 @@
 # -*- mode: org -*-
 
-# ------------------------------------------------------------------ PRACTICE 1
-* Practice 1 - Bus Stop struct
+# -----------------------------------------------------------------
+* *Practice 1 - Bus Stop struct*
 
 ** *Example output*
 
 \begin{lstlisting}[style=terminal]
 -- BUS STOP PROGRAM --
 ID        LATITUDE       LONGITUDE      STOP NAME
---------------------------------------------------------------------------------
+-------------------------------------------------------------------
 510192    38.95          -95.26         KU LAWRENCE - BECKER DRIVE #375
 25053     39.02          -94.57         ON TROOST AT 61ST SOUTHBOUND
 23515     39.06          -94.54         ON 35TH AT CLEVELAND WESTBOUND
@@ -16,6 +16,7 @@ ID        LATITUDE       LONGITUDE      STOP NAME
 -- GOODBYE! --
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaration of a struct:
@@ -44,6 +45,7 @@ Accessing members of the struct via the variable:
   cout << VARIABLENAME.FLOATVAR << endl;
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
 With this program the =BusStop= struct has already been declared above =main()=.
@@ -61,20 +63,20 @@ whose data types are =BusStop=. Set up each of the variables as follows:
 
 Further down, I've coded the header of a table:
 
-#+BEGIN_SRC cpp
-    cout << left
-         << setw( 10 ) << "ID"
-         << setw( 15 ) << "LATITUDE"
-         << setw( 15 ) << "LONGITUDE"
-         << setw( 50 ) << "STOP NAME"
-         << endl << string( 80, '-' ) << endl;
+\begin{lstlisting}[style=cpp]
+cout << left
+     << setw( 10 ) << "ID"
+     << setw( 15 ) << "LATITUDE"
+     << setw( 15 ) << "LONGITUDE"
+     << setw( 50 ) << "STOP NAME"
+     << endl << string( 80, '-' ) << endl;
 \end{lstlisting}
 
 When the program is run, it will look like this:
 
 \begin{lstlisting}[style=terminal]
 ID        LATITUDE       LONGITUDE      STOP NAME
---------------------------------------------------------------------------------
+-------------------------------------------------------------------
 \end{lstlisting}
 
 The =setw= function sets the column width of each field, and =left= sets it
@@ -83,9 +85,9 @@ follow the same cout statement style but instead of writing string literals
 like ="ID"=, ="LATITUDE"=, etc, write each BusStop variable's data, like
 =stop1.id=, =stop1.lat=, and so on.
 
--------------------------------------------------------------------# PRACTICE 2
+------------------------------------------------------------------
 
-* Practice 2 - Recipe and Ingredient structs
+* *Practice 2 - Recipe and Ingredient structs*
 
 ** *Example output*
 
@@ -103,6 +105,7 @@ INGREDIENTS (3.00 batches)
 -- GOODBYE! --
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Accessing a normal member variable of a struct-object:
@@ -117,6 +120,7 @@ Accessing a variable inside a struct-object inside a struct-object:
   MYSTRUCT.SUBSTRUCT.MYVAR = "Hello";
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
 In this program two structs are declared at the top. The =Ingredient= struct
@@ -143,9 +147,9 @@ Recipe name: Peanut butter cookies
 After setting up all of the data, display the recipe and its ingredients
 to the screen. See the example output below.
 
--------------------------------------------------------------------# GRADED 1
+------------------------------------------------------------------
 
-* Graded program - Movies
+* *Graded program - Movies*
 
 ** *Example output*
 
@@ -156,6 +160,7 @@ MOVIES:
 2. The Matrix, 1999 (R)
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Build the program with this command:
@@ -170,6 +175,7 @@ Run the program with this command:
 ./Movies.exe
 \end{lstlisting}
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
 *** Movie.h

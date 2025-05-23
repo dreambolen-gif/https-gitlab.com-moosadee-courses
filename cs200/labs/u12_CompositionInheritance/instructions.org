@@ -2,21 +2,7 @@
 
 * *Practice 1 - Inheritance*
 
-** Reference
-
-To have a child class inherit from a parent class, its declaration will look
-like this:
-
-\begin{lstlisting}[style=form]
-class CHILD : public PARENT
-{
-};
-\end{lstlisting}
-
-The *PARENT*'s *public* and *protected* member variables and functions will
-be inherited and availabe to the CHILD class.
-
-** Example output
+** *Example output*
 
 \begin{lstlisting}[style=terminal]
 --------------------------------------------------------------------------------
@@ -43,7 +29,23 @@ Transactions:
 0. $100.00
 \end{lstlisting}
 
-** Instructions
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+To have a child class inherit from a parent class, its declaration will look
+like this:
+
+\begin{lstlisting}[style=form]
+class CHILD : public PARENT
+{
+};
+\end{lstlisting}
+
+The *PARENT*'s *public* and *protected* member variables and functions will
+be inherited and availabe to the CHILD class.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
 Within *People.h* the =Person= base-class is declared
 and two child classes, =Employee= and =Customer=.
@@ -127,28 +129,12 @@ call the =AddTransaction= function several times to add multiple transactions.
 
 Afterwards in main each Person-family object will be Displayed.
 
-
-#+BEGIN_LATEX
-\textcolor{white}{~\\}
-#+END_LATEX
 ----------------------------------------------------------------------
 
 * *Practice 2 - Composition*
 
-** Reference
-
-A class can contain a second class as a member variable object; this is known
-as composition.
-
-\begin{lstlisting}[style=form]
-class CLASS1
-{
-  private:
-  CLASS2 obj;
-};
-\end{lstlisting}
-
-** Example output
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Example output*
 
 \begin{lstlisting}[style=terminal]
 ./quiche.exe 2
@@ -171,7 +157,21 @@ INGREDIENTS:
 - 1 cups of Milk
 \end{lstlisting}
 
-** Instructions
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+A class can contain a second class as a member variable object; this is known
+as composition.
+
+\begin{lstlisting}[style=form]
+class CLASS1
+{
+  private:
+  CLASS2 obj;
+};
+\end{lstlisting}
+
+** *Instructions*
 
 The =Ingredient= class is already declared,
 as is the =Recipe= class, which contains a vector of =Ingredient= objects.
@@ -226,7 +226,7 @@ and name (=GetName()=). Make sure to multiple the amount by the =batches= given.
 
 * *Graded program 1*
 
-** Example output
+** *Example output*
 
 Game output:
 
@@ -310,7 +310,8 @@ TESTS BEGIN (Character)---------------------------------------------------------
 FINISHED (14 TESTS, 14 PASS, 0 FAIL)--------------------------------------------
 \end{lstlisting}
 
-** Instructions
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
 The following classes have been declared.
 
@@ -398,6 +399,7 @@ objects as well as an =NPC= (enemy/monster) that can be in that location.
 You will be implementing the following functions, and check your work with
 the automated unit tests. After all the tests pass, the game should be playable.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Area.cpp*
 
 **** *=void Area::SetName( string newName )=*
@@ -436,6 +438,7 @@ pointer to the =areaPointer= given.
 
 Depending on the value of =direction= return the corresponding neighbor pointer.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Characters.cpp*
 
 **** *=void Character::SetName( string newName )=*

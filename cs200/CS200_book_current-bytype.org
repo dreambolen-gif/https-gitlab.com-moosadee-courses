@@ -157,7 +157,6 @@
 *** Unit 11 Intro: Object Oriented Programming
 #+INCLUDE:"intros/OOPandUML.org"
 
-
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 11 Intro: Classes
 #+INCLUDE:"intros/Classes.org"
@@ -187,27 +186,33 @@
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 6 Lab: Pointers
+#+INCLUDE: "labs/u06_Pointers/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 7 Lab: Arrays and vectors
+#+INCLUDE: "labs/u07_ArraysVectors/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 8 Lab: Functions
+#+INCLUDE: "labs/u08_Functions/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 9 Lab: Searching and sorting
+#+INCLUDE: "labs/u09_SearchingSorting/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 10 Lab: Recursion
+#+INCLUDE: "labs/u10_Recursion/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 11 Lab: Classes
+#+INCLUDE: "labs/u11_Classes/instructions.org"
 
 #+INCLUDE: "../latex/new-page.org"
 *** Unit 12 Lab: Composition and inheritance with classes
 #+INCLUDE:"labs/u12_CompositionInheritance/instructions.org"
 
-# ------------------------------------------------------------------ Project
+# ------------------------------------------------------------------ Tech literacy
 #+INCLUDE: "../latex/new-page.org"
 ** Tech literacy
 

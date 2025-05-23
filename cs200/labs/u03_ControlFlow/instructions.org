@@ -426,7 +426,7 @@ and how much they're spending.
 
 ------------------------------------------------------------------
 
-* Practice 6 - Program loop
+* *Practice 6 - Program loop*
 
 ** *Example output*
 
@@ -540,7 +540,7 @@ menu, until the user selects the Exit option.
 
 ------------------------------------------------------------------
 
-* Practice 7 - Validation loop
+* *Practice 7 - Validation loop*
 
 ** *Example output*
 
@@ -611,7 +611,7 @@ before allowing the program to continue.
 
 --------------------------------------------------------------------
 
-* Practice 8 - Count up
+* *Practice 8 - Count up*
 
 ** *Example output*
 
