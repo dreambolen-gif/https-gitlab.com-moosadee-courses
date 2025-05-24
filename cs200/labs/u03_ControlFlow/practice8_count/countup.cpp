@@ -18,21 +18,11 @@ int main( int argCount, char* args[] )
     cout << endl << "LOOPING WITH WHILE LOOP:" << endl;
     // TODO: Use a while loop to display numbers from low to high,
     //       going up by 2 each time.
-    counter = low;                                             // SOLUTION
-    while ( counter <= high )                                  // SOLUTION
-    {                                                          // SOLUTION
-        cout << counter << " ";                                // SOLUTION
-        counter += 2;                                          // SOLUTION
-    }                                                          // SOLUTION
     cout << endl;
 
     cout << endl << "LOOPING WITH FOR LOOP:" << endl;
     // TODO: Use a for loop to display numbers from low to high,
     //       going up by 2 each time.
-    for ( counter = low; counter <= high; counter += 2 )       // SOLUTION
-    {                                                          // SOLUTION
-        cout << counter << " ";                                // SOLUTION
-    }                                                          // SOLUTION
     cout << endl;
 
     cout << endl;

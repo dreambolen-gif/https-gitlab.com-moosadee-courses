@@ -30,24 +30,8 @@ int main( int argCount, char* args[] )
     cout << "Cost of item 2: $" << price2 << endl;
     cout << "Cost of item 3: $" << price3 << endl;
 
-    // TODO: Implement subtracting from balance
-    float balance_after = current_money - price1 - price2 - price3; // SOLUTION
+    // TODO: Finish program
 
-    // TODO: Implement balance afterward / "have enough money?" check
-    if ( balance_after < 0 )                                        // SOLUTION
-    {                                                               // SOLUTION
-        cout << "You don't have enough money! You are $"            // SOLUTION
-             << balance_after << " short!" << endl;                 // SOLUTION
-    }                                                               // SOLUTION
-    else if ( balance_after > 0 )                                   // SOLUTION
-    {                                                               // SOLUTION
-        cout << "You have enough money! You will have $"            // SOLUTION
-             << balance_after << " afterward!" << endl;             // SOLUTION
-    }                                                               // SOLUTION
-    else                                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << "You have exactly enough money!" << endl;           // SOLUTION
-    }                                                               // SOLUTION
 
-    cout << endl;
+    return 0;
 }

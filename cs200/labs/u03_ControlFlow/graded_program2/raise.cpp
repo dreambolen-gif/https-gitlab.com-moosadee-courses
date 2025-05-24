@@ -28,14 +28,8 @@ int main( int argCount, char* args[] )
 
     float current_salary = base_salary;
 
-    for ( int y = 1; y <= years; y++ )                              // SOLUTION
-    {                                                               // SOLUTION
-        float salary_increase = current_salary * raise;             // SOLUTION
-        current_salary += salary_increase;                          // SOLUTION
-                                                                    // SOLUTION
-        cout << "YEAR " << y << ": +$" << salary_increase           // SOLUTION
-             << " (now $" << current_salary << ")" << endl;         // SOLUTION
-    }                                                               // SOLUTION
+    // TODO: Implement salary increase calculation using a loop.
+
 
     return 0;
 }

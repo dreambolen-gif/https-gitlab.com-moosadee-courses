@@ -26,30 +26,6 @@ int main( int argCount, char* args[] )
     bool viable = true;
 
     // TODO: Implement simulation loop here.
-    while ( viable )                                                // SOLUTION
-    {                                                               // SOLUTION
-        days++;                                                     // SOLUTION
-        cout << "DAY " << days                                      // SOLUTION
-             << "\t FOOD: " << food                                 // SOLUTION
-             << "\t OXYGEN: " << oxygen                             // SOLUTION
-             << "\t PEOPLE: " << people                             // SOLUTION
-             << endl;                                               // SOLUTION
-        // 1 person breathes 1 oxygen                               // SOLUTION
-        oxygen -= people;                                           // SOLUTION
-        // 1 person eats 3 food every day                           // SOLUTION
-        food -= people * 3;                                         // SOLUTION
-        // Check values                                             // SOLUTION
-        if ( oxygen <= 0 )                                          // SOLUTION
-        {                                                           // SOLUTION
-            cout << "RAN OUT OF OXYGEN!" << endl;                   // SOLUTION
-            viable = false;                                         // SOLUTION
-        }                                                           // SOLUTION
-        if ( food <= 0 )                                            // SOLUTION
-        {                                                           // SOLUTION
-            cout << "RAN OUT OF FOOD!" << endl;                     // SOLUTION
-            viable = false;                                         // SOLUTION
-        }                                                           // SOLUTION
-    }                                                               // SOLUTION
 
     cout << endl << "EXPERIMENT ENDED AFTER " << days << " DAYS" << endl;
 

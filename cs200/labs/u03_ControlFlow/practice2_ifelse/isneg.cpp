@@ -16,14 +16,6 @@ int main(int argCount, char *args[])
 
     cout << number << " is ";
     // TODO: Implement negative check
-    if (number < 0)                                                 // SOLUTION
-    {                                                               // SOLUTION
-        cout << "NEGATIVE" << endl;                                 // SOLUTION
-    }                                                               // SOLUTION
-    else                                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << "POSITIVE OR ZERO" << endl;                         // SOLUTION
-    }                                                               // SOLUTION
 
     cout << endl;
     return 0;

@@ -53,7 +53,9 @@ function CALL_PRINT_SOURCE() {
 
 function CALL_RUN_PROGRAM() {
     echo "echo \"$inputs\" | ./$programfolder.exe $args" >> $outfile 2>&1
+    echo "#+BEGIN_SRC bash" >> $outfile 2>&1
     echo $inputs | ./$programfolder.exe $args >> $outfile 2>&1
+    echo "#+END_SRC" >> $outfile 2>&1
     echo "echo \"$inputs\" | ./$programfolder.exe $args"
     echo $inputs | ./$programfolder.exe $args
 }
@@ -69,7 +71,7 @@ echo "*** $thislab" > $outfile 2>&1
 programfolder="practice1_if"
 echo "################################################################################"
 echo "# $programfolder #"
-sourcecode=( "bank.cpp" "bank-testcases.txt" )
+sourcecode=( "bank.cpp" "testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 
@@ -92,7 +94,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 programfolder="practice2_ifelse"
 echo "################################################################################"
 echo "# $programfolder #"
-sourcecode=( "isneg.cpp" "isneg-testcases.txt" )
+sourcecode=( "isneg.cpp" "testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 
@@ -116,7 +118,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 programfolder="practice3_ifelseif"
 echo "################################################################################"
 echo "# $programfolder #"
-sourcecode=( "grade.cpp" "grade-testcases.txt" )
+sourcecode=( "grade.cpp" "testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 
@@ -142,7 +144,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 programfolder="practice4_switch"
 echo "################################################################################"
 echo "# $programfolder #"
-sourcecode=( "trans.cpp" "trans-testcases.txt" )
+sourcecode=( "trans.cpp" "testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 
@@ -168,7 +170,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 programfolder="practice5_compound"
 echo "################################################################################"
 echo "# $programfolder #"
-sourcecode=( "shop.cpp" "shop-testcases.txt" )
+sourcecode=( "shop.cpp" "testcases.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 
@@ -235,7 +237,7 @@ rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 8
-programfolder="practice8_countup"
+programfolder="practice8_count"
 echo "################################################################################"
 echo "# $programfolder #"
 sourcecode=( "countup.cpp" )

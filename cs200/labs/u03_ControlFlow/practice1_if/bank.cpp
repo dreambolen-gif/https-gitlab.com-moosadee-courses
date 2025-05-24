@@ -19,12 +19,6 @@ int main( int argCount, char* args[] )
     cout << fixed << setprecision( 2 ); // USD formatting
 
     // TODO: Implement withdrawal and balance check
-    remaining = balance - withdraw;                                 // SOLUTION
-    cout << "Balance: $" << remaining;                              // SOLUTION
-    if ( remaining < 0 )                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << " (OVERDRAWN)";                                     // SOLUTION
-    }                                                               // SOLUTION
     cout << endl;
 
     cout << endl;
