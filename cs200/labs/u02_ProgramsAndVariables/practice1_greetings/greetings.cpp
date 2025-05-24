@@ -12,18 +12,15 @@ int main()
     int year;
 
     // TODO: 1. Set values for these variables.
-    course_name = "CS 200";                                         // SOLUTION
-    season = "Summer";                                              // SOLUTION
-    year = 2025;                                                    // SOLUTION
+    course_name = "CS200";
+    season = "Summer";
+    year = 2025;
 
-    // TODO: Use `cout` to display the course name:
-    // TODO: Use `cout` to display the season and year:
-    cout << "Welcome to ";                                          // SOLUTION
-    cout << course_name;                                            // SOLUTION
+    // TODO: Use `cout` to display a label "Course:" and then the
+    //       value of the corresponding variable.
 
-    cout << ", Semester: ";                                         // SOLUTION
-    cout << season << " " << year << endl;                          // SOLUTION
+    // TODO: Use `cout` to display a label "Semester:" and then the
+    //       the value season and year variables.
 
-    cout << endl;
     return 0;
 }

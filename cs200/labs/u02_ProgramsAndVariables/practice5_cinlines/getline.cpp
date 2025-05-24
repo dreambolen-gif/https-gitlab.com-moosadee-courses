@@ -15,19 +15,19 @@ int main()
     //       Use the getline function.
 
     cout << "Enter street address 1: ";
-    getline( cin, street1 );                                        // SOLUTION
+    // Get input:
 
     cout << "Enter street address 2: ";
-    getline( cin, street2 );                                        // SOLUTION
+    // Get input:
 
     cout << "Enter city: ";
-    getline( cin, city );                                           // SOLUTION
+    // Get input:
 
     cout << "Enter state: ";
-    getline( cin, state );                                          // SOLUTION
+    // Get input:
 
     cout << "Enter zipcode: ";
-    getline( cin, zipcode );                                        // SOLUTION
+    // Get input:
 
     cout << string( 80, '-' ) << endl;
 

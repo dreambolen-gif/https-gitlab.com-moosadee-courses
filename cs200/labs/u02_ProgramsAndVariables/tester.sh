@@ -51,7 +51,9 @@ function CALL_PRINT_SOURCE() {
 
 function CALL_RUN_PROGRAM() {
     echo "echo \"$inputs\" | ./$programfolder.exe $args" >> $outfile 2>&1
+    echo "#+BEGIN_SRC bash" >> $outfile 2>&1
     echo $inputs | ./$programfolder.exe $args >> $outfile 2>&1
+    echo "#+END_SRC" >> $outfile 2>&1
     echo "echo \"$inputs\" | ./$programfolder.exe $args"
     echo $inputs | ./$programfolder.exe $args
 }
@@ -135,7 +137,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 
 
 # ------------------------------------------------------------------- PRACTICE 2
-programfolder="practice2_cinwords"
+programfolder="practice4_cinwords"
 echo "################################################################################"
 echo "# $programfolder #"
 sourcecode=( "cin.cpp" )
@@ -165,7 +167,7 @@ rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 3
-programfolder="practice3_cinlines"
+programfolder="practice5_cinlines"
 echo "################################################################################"
 echo "# $programfolder #"
 sourcecode=( "todo.cpp" )

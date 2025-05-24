@@ -16,9 +16,10 @@ int main()
     cout << "How many batches of cookies do you want to make?" << endl;
     cout << "(0.5 = half, 1 = normal, 2 = double):" << endl;
     cout << "Choice: ";
-    // TODO: Get the user's input, store it in the =batches= variable.
-    cin >> batches;                                                 // SOLUTION
 
+    // TODO: Get the user's input, store it in the batches variable.
+
+    // This displays the ingredient amounts, adjusted  by batches.
     cout << cups_of_butter * batches
          << " cups of butter" << endl;
     cout << cups_of_sugar * batches
