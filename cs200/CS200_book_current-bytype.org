@@ -432,3 +432,48 @@
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u05_StringsAndFileIO/graded_program/replacestr.cpp" src cpp
 #+END_FRAMED
+
+
+** u06 Pointers
+
+*** practice 1 - sizes
+**** sizes.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u06_Pointers/practice1_sizes/sizes.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - addresses
+**** addresses.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u06_Pointers/practice2_addresses/addresses.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - pointers
+**** pointers.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u06_Pointers/practice3_pointers/pointers.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - dereferencing
+**** dereferencing.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u06_Pointers/practice4_dereferencing/dereference.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - classptr
+**** classes.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u06_Pointers/practice5_classptr/classes.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - courses
+**** courses.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u06_Pointers/graded_program/courses.cpp" src cpp
+#+END_FRAMED

@@ -2,14 +2,14 @@
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 integer size:  4
 float size:    4
 double size:   8
 bool size:     1
 char size:     1
 string size:   32
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -17,10 +17,10 @@ string size:   32
 You can use the =sizeof= function to see how much space, in bytes, a data type
 takes up.
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
 cout << sizeof( VARIABLE );
 cout << sizeof( DATATYPE );
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -34,7 +34,7 @@ lines to display the size of float, double, bool, char, and string.
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 int1's address is: 0x7ffd2b5fa974
 int2's address is: 0x7ffd2b5fa978
 int3's address is: 0x7ffd2b5fa97c
@@ -46,7 +46,7 @@ bool2's address is: 0x7ffd2b5fa970
 bool3's address is: 0x7ffd2b5fa971
 bool4's address is: 0x7ffd2b5fa972
 bool5's address is: 0x7ffd2b5fa973
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -54,9 +54,9 @@ bool5's address is: 0x7ffd2b5fa973
 You can access the address of a declared variable by using the address-of
 operator =&=.
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
 cout << &VARIABLE;
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -71,7 +71,7 @@ int and bool variables.
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 studentA address: 0x61fef0, value: Luna
 studentB address: 0x61fed8, value: Kabe
 studentC address: 0x61fec0, value: Korra
@@ -80,10 +80,11 @@ ptrStudent is now pointing to: 0
 ptrStudent is now pointing to address: 0x61fef0
 ptrStudent is now pointing to address: 0x61fed8
 ptrStudent is now pointing to address: 0x61fec0
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
+
 A pointer-variable is another type of variable... except its VALUE isn't an
 integer or character or float, it's a memory address!
 
@@ -92,25 +93,24 @@ plus an asterisk to mark it as a pointer, then give it a name. The * can be
 attached to the data type or the variable name or neither, but I prefer the
 first way here:
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 int* integerPointer;
 float * floatPointer;
 string *stringPointer;
-#+END_SRC
+\end{lstlisting}
 
 To assign a pointer-variable the /address/ of a different variable, we prefix
 the variable's name with the `&` address-of operator:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
 integerPointer = &someInteger;
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
 At the start of this program the addresses and values of =studentA=, =studentB=,
 and =studentC= are displayed.
-
 I have one example written where I set =ptrStudent= to point at =studentA='s
 address, then it displays the location where =ptrStudent= is pointing.
 
@@ -123,7 +123,7 @@ and display the updated address stored in =ptrStudent= each time.
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ORIGINAL TABLE
 locationA address: 0x7fff050dde10, value: Luna
 locationB address: 0x7fff050dde30, value: Kabe
@@ -148,7 +148,7 @@ UPDATED TABLE
 locationA address: 0x7fff050dde10, value: Buddy
 locationB address: 0x7fff050dde30, value: Daisy
 locationC address: 0x7fff050dde50, value: Freya
-#+END_SRC
+\end{lstlisting}
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -157,18 +157,18 @@ locationC address: 0x7fff050dde50, value: Freya
 To assign a pointer-variable the /address/ of a different variable, we prefix
 the variable's name with the `&` address-of operator:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
 integerPointer = &someInteger;
-#+END_SRC
+\end{lstlisting}
 
 You can then *de-reference* a pointer to access the value at the address it's
 pointing to. You can display values, overwrite values, and more - indirectly,
 through the pointer.
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 *integerPointer = 1000;
 cout << "someInteger is now " << *integerPointer << endl;
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -182,11 +182,57 @@ Repeat the same for =locationB= and =locationC= beneath it.
 
 --------------------------------------------------------------------
 
+* *Practice 5 - Pointers and classes*
+
+** *Example output*
+
+\begin{lstlisting}[style=terminal]
+./a.out
+-- Courses --
+COURSE    HOURS
+--------------------
+CS 134    4
+CS 200    4
+CS 210    3
+CS 235    4
+\end{lstlisting}
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Dereference a pointer to an object AND access a member variable:
+
+\begin{lstlisting}[style=form]
+CLASSPTR->MEMBERVAR
+// Example:
+cout << CLASSPTR->MEMBERVAR << endl;
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+Set up =course2=, =course3=, and =course4=, setting each item's
+member variables to different values.
+
+Further down in the code, =ptrCourse= is being pointed to the
+address of =course1= and then its member variables are being
+displayed:
+
+\begin{lstlisting}[style=cpp]
+ptrCourse = &course1;
+cout << setw( 10 ) << ptrCourse->code
+     << setw( 10 ) << ptrCourse->hours << endl
+\end{lstlisting}
+
+Do the same for =course2=, =course3=, and =course4=.
+
+--------------------------------------------------------------------
+
 * *Graded program*
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 -- POINTERS TO COURSES --
 Current course: CS 134
 Current course: CS 200
@@ -194,7 +240,7 @@ Current course: CS 235
 Current course: CS 250
 
 -- GOODBYE! --
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -203,25 +249,25 @@ Dereferencing a pointer and access a member: If your pointer is pointing to an
 object variable, you can dereference the pointer and access a member variable
 or function using the =->= operator:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
 cout << ptrThing->name << endl;
-#+END_SRC
+\end{lstlisting}
 
 When pointers are not in use they should be set to =nullptr=, then you can use
 an if statement to tell whether that pointer is being used or not:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
 if ( ptrThing->anotherPointer != nullptr )
 {
     // Safe to do the thing
 }
-#+END_SRC
+\end{lstlisting}
 
 If a pointer contains another pointer, you can point it to its internal ptr:
 
-#+BEGIN_SRC form
-    myPtr = myPtr->next;
-#+END_SRC
+\begin{lstlisting}[style=form]
+myPtr = myPtr->next;
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -232,12 +278,12 @@ code (e.g., CS 200) and pointers to other Courses - a previous and a next.
 Within =main()=, four Course variables have been created. Beneath the
 =// TODO: Set each course's `ptrPrev` and `ptrNext`=, set each of the following:
 
-| Course  | ptrPrev  | ptrNext  |
-|---------+----------+----------|
-| course1 | nullptr  | &course2 |
-| course2 | &course1 | &course3 |
-| course3 | &course2 | &course4 |
-| course4 | &course3 | nullptr  |
+| *Course* | *ptrPrev | *ptrNext* |
+|----------+----------+-----------|
+| course1  | nullptr  | &course2  |
+| course2  | &course1 | &course3  |
+| course3  | &course2 | &course4  |
+| course4  | &course3 | nullptr   |
 
 Afterwards, I've created a =Course*= course pointer to point to the current
 class that we're looking at. It starts at the address of =&course1=. I've

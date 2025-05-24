@@ -140,6 +140,26 @@ inputs="WA OR ID"; args=""; CALL_RUN_PROGRAM
 rm "$programfolder.exe"
 echo "------------------------------------------------------" >> $outfile 2>&1
 
+# ------------------------------------------------------------------- PRACTICE 5
+programfolder="practice5_classptr"
+echo "################################################################################"
+echo "# $programfolder #"
+sourcecode=( "classes.cpp" )
+buildpath="$studentpath/$programfolder/*.cpp"
+echo "**** $programfolder" >> $outfile 2>&1
+
+CALL_PRINT_SOURCE
+
+CALL_BUILD_SOURCE
+
+echo "--------------------------------------------------------------------------- RUN"
+echo "***** Run program" >> $outfile 2>&1
+inputs=""; args=""; CALL_RUN_PROGRAM
+
+# - Remove binary file
+rm "$programfolder.exe"
+echo "------------------------------------------------------" >> $outfile 2>&1
+
 
 # -------------------------------------------------------------------- GRADED 1
 programfolder="graded_program"

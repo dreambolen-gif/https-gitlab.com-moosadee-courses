@@ -34,22 +34,22 @@ int main()
     cout << "ptrLocation is now pointing to address: " << ptrLocation << endl;
     // TODO: `cout` the pointed-to location with `*ptrLocation`,
     // the dereferenced pointer.
-    cout << "CURRENT VALUE: " << *ptrLocation << endl;              // SOLUTION
+
     cout << "Enter a new name: ";
     // TODO: Use a `cin>>` to overwrite `*ptrLocation`,
     // the dereferenced pointer.
-    cin >> *ptrLocation;        ;                                   // SOLUTION
+
     cout << endl;
 
     ptrLocation = &locationC;
     cout << "ptrLocation is now pointing to address: " << ptrLocation << endl;
     // TODO: `cout` the pointed-to location with `*ptrLocation`,
     // the dereferenced pointer.
-    cout << "CURRENT VALUE: " << *ptrLocation << endl;              // SOLUTION
+
     cout << "Enter a new name: ";
     // TODO: Use a `cin>>` to overwrite `*ptrLocation`,
     // the dereferenced pointer.
-    cin >> *ptrLocation;                                            // SOLUTION
+    
 
     cout << endl << endl << "UPDATED TABLE" << endl;
     cout << "locationA address: " << &locationA
