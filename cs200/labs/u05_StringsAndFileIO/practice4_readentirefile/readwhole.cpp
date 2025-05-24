@@ -37,11 +37,6 @@ int main( int argCount, char* args[] )
     //       using the getline function.
     //       Within the while loop, add 1 to line count.
     //       Display the line count and the `line` variable.
-    while ( getline( infile, line ) )                               // SOLUTION
-    {                                                               // SOLUTION
-        line_count++;                                               // SOLUTION
-        cout << line_count << ": " << line << endl;                 // SOLUTION
-    }                                                               // SOLUTION
 
     return 0;
 }

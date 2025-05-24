@@ -35,7 +35,6 @@ int main( int argCount, char* args[] )
 
     // TODO: Set the `new_account` boolean to true if
     //       `infile.fail()` happens
-    new_account = ( infile.fail() == true );                        // SOLUTION
 
     if ( new_account )
     {
@@ -43,15 +42,12 @@ int main( int argCount, char* args[] )
 
         cout << "Enter account type (checking/savings): ";
         // TODO: Get user's input and store in `account_name`.
-        cin >> account_name;                                        // SOLUTION
 
         cout << "Enter account number: ";
         // TODO: Get user's input and store in `account_number`.
-        cin >> account_number;                                      // SOLUTION
 
         cout << "Enter starting balance: ";
         // TODO: Get user's input and store in `account_balance`.
-        cin >> account_balance;                                     // SOLUTION
     }
     else
     {
@@ -61,9 +57,6 @@ int main( int argCount, char* args[] )
         // TODO: Get info from the file, store in `account_number`.
         // TODO: Get info from the file, store in `account_balance`.
 
-        infile >> account_name;                                     // SOLUTION
-        infile >> account_number;                                   // SOLUTION
-        infile >> account_balance;                                  // SOLUTION
     }
     infile.close();
 
@@ -76,7 +69,6 @@ int main( int argCount, char* args[] )
     cout << "Enter amount of money to deposit to account: $";
     // TODO: Have user enter their deposit amount, store in
     //       `deposit` variable.
-    cin >> deposit;                                                 // SOLUTION
 
     account_balance += deposit;
 
@@ -90,9 +82,6 @@ int main( int argCount, char* args[] )
     // TODO: Output the `account_number` to the file.
     // TODO: Output the `account_balance` to the file.
 
-    outfile << account_name << endl;                                // SOLUTION
-    outfile << account_number << endl;                              // SOLUTION
-    outfile << account_balance << endl;                             // SOLUTION
 
 
     outfile.close();

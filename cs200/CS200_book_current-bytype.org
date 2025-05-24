@@ -377,7 +377,58 @@
 #+INCLUDE: "labs/u04_Structs/graded_program/main.cpp" src cpp
 #+END_FRAMED
 
-**** Movie.hp
+**** Movie.h
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u04_Structs/graded_program/Movie.h" src cpp
+#+END_FRAMED
+
+** u05 Strings and file I/O
+
+*** practice 1 - outfile
+**** outfile.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/practice1_outfile/outfile.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - infile words
+**** readwords.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/practice2_infilewords/readwords.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - infile lines
+**** readlines.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/practice3_infilelines/readlines.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - read entire file
+**** readwhole.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/practice4_readentirefile/readwhole.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - string concatenate
+**** prepend.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/practice5_stringconcat/prepend.cpp" src cpp
+#+END_FRAMED
+
+*** practice 6 - string compare
+**** strcompare.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/practice6_stringcompare/strcompare.cpp" src cpp
+#+END_FRAMED
+
+*** graded - replace string
+**** replacestr.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u05_StringsAndFileIO/graded_program/replacestr.cpp" src cpp
 #+END_FRAMED

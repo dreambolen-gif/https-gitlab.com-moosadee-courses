@@ -33,8 +33,7 @@ int main( int argCount, char* args[] )
          << prepend << "\" to each line" << endl << endl;
     while ( getline( infile, readline ) )
     {
-        readline = prepend + " " + readline;
-        cout << readline << endl;
+        // TODO: Prepend the string and display the new line.
     }
 
     return 0;

@@ -24,7 +24,6 @@ int main( int argCount, char* args[] )
     ofstream outfile; // Creating an output file
 
     // TODO: Use the outfile's open function to open "flower-info.txt".
-    outfile.open( "flower-info.txt" );                              // SOLUTION
 
     // TODO: Change these from `cout` to `outfile`
     if ( flowerName == "coneflower" )
@@ -35,12 +34,6 @@ int main( int argCount, char* args[] )
         cout << "NATURE: Butterfly, pollinators" << endl;
         cout << "HEIGHT: 24 - 36 inches" << endl;
         cout << "SPREAD: 12 - 16 inches" << endl;
-        outfile << "PURPLE CONEFLOWER" << endl;                     // SOLUTION
-        outfile << "SUN:    Full" << endl;                          // SOLUTION
-        outfile << "SOIL:   Dry/moderate" << endl;                  // SOLUTION
-        outfile << "NATURE: Butterfly, pollinators" << endl;        // SOLUTION
-        outfile << "HEIGHT: 24 - 36 inches" << endl;                // SOLUTION
-        outfile << "SPREAD: 12 - 16 inches" << endl;                // SOLUTION
     }
     else if ( flowerName == "aster" )
     {
@@ -50,12 +43,6 @@ int main( int argCount, char* args[] )
         cout << "NATURE: Butterfly, pollinators" << endl;
         cout << "HEIGHT: 12 - 30 inches" << endl;
         cout << "SPREAD: 16 - 20 inches" << endl;
-        outfile << "AROMATIC ASTER" << endl;                        // SOLUTION
-        outfile << "SUN:    Full" << endl;                          // SOLUTION
-        outfile << "SOIL:   Dry/moderate" << endl;                  // SOLUTION
-        outfile << "NATURE: Butterfly, pollinators" << endl;        // SOLUTION
-        outfile << "HEIGHT: 12 - 30 inches" << endl;                // SOLUTION
-        outfile << "SPREAD: 16 - 20 inches" << endl;                // SOLUTION
     }
     else if ( flowerName == "phlox" )
     {
@@ -65,18 +52,11 @@ int main( int argCount, char* args[] )
         cout << "NATURE: Butterfly, moth" << endl;
         cout << "HEIGHT: 12 - 18 inches" << endl;
         cout << "SPREAD: 12 - 16 inches" << endl;
-        outfile << "DOWNY PHLOX" << endl;                           // SOLUTION
-        outfile << "SUN:    Full/medium" << endl;                   // SOLUTION
-        outfile << "SOIL:   Dry" << endl;                           // SOLUTION
-        outfile << "NATURE: Butterfly, moth" << endl;               // SOLUTION
-        outfile << "HEIGHT: 12 - 18 inches" << endl;                // SOLUTION
-        outfile << "SPREAD: 12 - 16 inches" << endl;                // SOLUTION
     }
 
     cout << "Plant information saved to flower-info.txt" << endl;
 
     // TODO: Close outfile with its close() function.
-    outfile.close();                                                // SOLUTION
 
     return 0;
 }

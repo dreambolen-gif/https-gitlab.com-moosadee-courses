@@ -40,11 +40,13 @@ int main( int argCount, char* args[] )
          << input_filename2 << "]" << endl << endl;
 
     int total_lines = 0;
+    int result;
     while ( getline( infile1, line1 ) )
     {
         getline( infile2, line2 );
 
-        int result = line1.compare( line2 );
+        // TODO: Compare the two lines
+        
 
         cout << "LINE " << total_lines << ": "
              << "File 1 " << line1.size() << " characters \t "

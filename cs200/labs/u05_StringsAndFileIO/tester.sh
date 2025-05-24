@@ -50,7 +50,9 @@ function CALL_PRINT_SOURCE() {
 
 function CALL_RUN_PROGRAM() {
     echo "echo \"$inputs\" | ./$programfolder.exe $args" >> $outfile 2>&1
+    echo "#+BEGIN_SRC bash" >> $outfile 2>&1
     echo $inputs | ./$programfolder.exe $args >> $outfile 2>&1
+    echo "#+END_SRC" >> $outfile 2>&1
     echo "echo \"$inputs\" | ./$programfolder.exe $args"
     echo $inputs | ./$programfolder.exe $args
 }
@@ -73,8 +75,8 @@ CALL_PRINT_SOURCE
 CALL_BUILD_SOURCE
 
 # Run program
-echo "***** Run program" >> $outfile 2>&1
 echo "--------------------------------------------------------------------------- RUN"
+echo "***** Run program" >> $outfile 2>&1
 inputs=""; args="coneflower"; CALL_RUN_PROGRAM
 inputs=""; args="aster"; CALL_RUN_PROGRAM
 inputs=""; args="phlox"; CALL_RUN_PROGRAM

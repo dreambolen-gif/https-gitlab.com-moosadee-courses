@@ -25,28 +25,18 @@ int main( int argCount, char* args[] )
     ifstream infile; // Creating an input file
 
     // TODO: Use the infile's open function to open the `filename`.
-    infile.open( filename );                                        // SOLUTION
 
     // TODO: If infile's `fail()` function returns `true` then
     //       display an error message and return 1.
-    if ( infile.fail() )                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << "ERROR: Could not find \"" << filename              // SOLUTION
-             << "\"!" << endl;                                      // SOLUTION
-        return 1;                                                   // SOLUTION
-    }                                                               // SOLUTION
 
     // TODO: Read one LINE from `infile` into `line`
     //       using the getline function.
-    getline( infile, line );                                        // SOLUTION
     cout << "READ: " << line << endl;
 
     // TODO: Read one LINE from `infile` into `line`
-    getline( infile, line );                                        // SOLUTION
     cout << "READ: " << line << endl;
 
     // TODO: Read one LINE from `infile` into `line`
-    getline( infile, line );                                        // SOLUTION
     cout << "READ: " << line << endl;
 
     return 0;

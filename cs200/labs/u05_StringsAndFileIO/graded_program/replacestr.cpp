@@ -36,15 +36,9 @@ int main( int argCount, char* args[] )
          << endl << endl;
     while ( getline( infile, readline ) )
     {
-        while ( readline.find( findme ) != string::npos )
-        {
-            // Replace the text
-            int start_pos = readline.find( findme );
-            int length = findme.size();
-            readline = readline.replace( start_pos, length, replacer );
-        }
+        // TODO: Replace all instances of `findme` with `replacer`.
 
-        // Add the text to the output file
+        // Display the result
         cout << readline << endl;
     }
 
