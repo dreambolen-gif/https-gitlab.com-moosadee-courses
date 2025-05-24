@@ -36,7 +36,7 @@ for ( int counter = 0; counter < 10; counter++ )
 ** *Form of a for loop*
 The for loop takes this form:
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 for ( INIT; CONDITION; UPDATE )
 \end{lstlisting}
 

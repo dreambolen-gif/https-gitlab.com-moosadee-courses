@@ -14,7 +14,7 @@ for conditions.
 
 A while loop takes this form:
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 cout << "Before loop" << endl;
 
 while ( CONDITION )
@@ -199,7 +199,7 @@ A do...while loop is just like a while loop, except the condition goes at the
 end of the code block, and the code within the code block is *always executed
 at least one time*.
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 do
 {
   // Do this at least once

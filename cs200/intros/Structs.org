@@ -6,14 +6,14 @@
   encapsulation, loose coupling, high cohesion, structs, members,
 - *New code:*
   - Creating a file guard in a .h file:
-    \begin{lstlisting}[style=cppform]
+    \begin{lstlisting}[style=form]
     #ifndef _LABEL
     #define _LABEL
     // code goes here
     #endif
     \end{lstlisting}
   - Declaring a struct:
-    \begin{lstlisting}[style=cppform]
+    \begin{lstlisting}[style=form]
     struct NAME
     {
         int MEMBERVAR1;

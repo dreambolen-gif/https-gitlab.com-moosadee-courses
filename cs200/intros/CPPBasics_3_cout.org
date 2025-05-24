@@ -147,7 +147,7 @@ We can use the =string= library to create a line of characters with
 some width, without having to type out all those characters ourselves.
 Its form looks like this:
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 cout << string( AMOUNT, CHAR ) << endl;
 \end{lstlisting}
 
@@ -314,7 +314,7 @@ data from the keyboard into the variable:
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Using =cin >>= for variables*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 cin >> VARIABLENAME;
 \end{lstlisting}
 
@@ -325,7 +325,7 @@ for multiple variables:
 *C++ source:* Inputting data into multiple variables at once
 (separated by spaces)
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
 \end{lstlisting}
 

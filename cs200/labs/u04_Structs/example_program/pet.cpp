@@ -36,11 +36,6 @@ int main()
     {
         cout << CYAN << string( 80, '-' ) << endl;
         // TODO: Display the pet's name, health, hunger, and happiness
-        cout << "PET: " << myPet.name << endl;                      // SOLUTION
-        cout << "Health: " << myPet.health << "% \t"                // SOLUTION
-             << "Happiness: " << myPet.happiness << "% \t"          // SOLUTION
-             << "Hunger: " << myPet.hunger << "%" << CLEAR          // SOLUTION
-             << endl << endl;                                       // SOLUTION
 
         // Choice menu
         cout << "OPTIONS:" << endl;
@@ -62,33 +57,18 @@ int main()
             random = rand() % 10 + 1;
             // TODO: Add the `random` value to the pet's happiness.
             // Also display a message to the screen.
-            cout << YELLOW << "You play with "                      // SOLUTION
-                 << myPet.name << CLEAR << endl;                    // SOLUTION
-            cout << GREEN << "+" << random                          // SOLUTION
-                 << " happiness!" << CLEAR << endl;                 // SOLUTION
-            myPet.happiness += random;                              // SOLUTION
         }
         else if ( choice == 2 )
         {
             random = rand() % 10 + 1;
             // TODO: Subtract the `random` value from pet's `hunger`.
             // Also display a message to the screen.
-            cout << YELLOW <<"You feed " << myPet.name              // SOLUTION
-                 << CLEAR << endl;                                  // SOLUTION
-            cout << GREEN << "-" << random                          // SOLUTION
-                 << " hunger!" << CLEAR << endl;                    // SOLUTION
-            myPet.hunger -= random;                                 // SOLUTION
         }
         else if ( choice == 3 )
         {
             random = rand() % 10 + 1;
             // TODO: Add the `random` value to pet's `health`.
             // Also display a message to the screen.
-            cout << YELLOW << "You give medicine to "               // SOLUTION
-                 << myPet.name << CLEAR << endl;                    // SOLUTION
-            cout << GREEN << "+" << random                          // SOLUTION
-                 << " health!" << CLEAR << endl;                    // SOLUTION
-            myPet.health += random;                                 // SOLUTION
         }
         else
         {
@@ -102,19 +82,8 @@ int main()
         // Warnings
         // TODO: If the pet's health is below 50, display a warning.
         // Also subtract a random amount from its happiness.
-        if ( myPet.health < 50 )                                    // SOLUTION
-        {                                                           // SOLUTION
-            cout << RED << "WARNING! Low health!" << endl;          // SOLUTION
-            myPet.happiness -= rand() % 5;                          // SOLUTION
-        }                                                           // SOLUTION
         // TODO: If the pet's hunger is above 50, display a warning.
         // Also subtract a random amount from health and happiness.
-        if ( myPet.hunger > 50 )                                    // SOLUTION
-        {                                                           // SOLUTION
-            cout << RED << "WARNING! High hunger!" << endl;         // SOLUTION
-            myPet.health -= rand() % 5;                             // SOLUTION
-            myPet.happiness -= rand() % 5;                          // SOLUTION
-        }                                                           // SOLUTION
 
         // Upper/lower bound stats
         if ( myPet.health < 0 )           { myPet.health = 0; }

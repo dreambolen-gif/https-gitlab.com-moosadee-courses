@@ -260,20 +260,101 @@
 #+END_FRAMED
 
 *** practice 3 - order
-**** order.cpp
 **** sum.cpp
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u02_ProgramsAndVariables/practice3_order/order.cpp" src cpp
 #+END_FRAMED
 
+*** practice 4 - cinwords
+**** cin.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice4_cinwords/cin.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - cinlines
+**** getline.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u02_ProgramsAndVariables/practice5_cinlines/getline.cpp" src cpp
+#+END_FRAMED
+
 *** graded program - apartment
 **** apartment.cpp
-**** sum.cpp
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u02_ProgramsAndVariables/graded_program/apartment.cpp" src cpp
 #+END_FRAMED
 
 
+** u03 Control Flow
+
+*** practice 1 - if
+
+**** bank.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice1_if/bank.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - if/else
+
+**** isneg.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice2_ifelse/isneg.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - if/else if
+
+**** grade.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice3_ifelseif/grade.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - switch
+
+**** trans.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice4_switch/trans.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - compound
+
+**** shop.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice5_compound/shop.cpp" src cpp
+#+END_FRAMED
+
+*** practice 6 - program loop
+
+**** programloop.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice6_programloop/programloop.cpp" src cpp
+#+END_FRAMED
+
+*** practice 7 - validation
+
+**** invalidinput.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice7_validation/invalidinput.cpp" src cpp
+#+END_FRAMED
+
+*** practice 8 - count
+
+**** countup.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/practice8_count/countup.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - shop
+
+**** shop.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/graded_program1/shop.cpp" src cpp
+#+END_FRAMED
+
+*** graded 2 - raise
+
+**** raise.cpp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u03_ControlFlow/graded_program2/raise.cpp" src cpp
+#+END_FRAMED
 
 ** u04 Structs
 
@@ -291,7 +372,12 @@
 #+END_FRAMED
 
 *** graded program
-**** pet.cpp
+**** main.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/graded_program/pet.cpp" src cpp
+#+INCLUDE: "labs/u04_Structs/graded_program/main.cpp" src cpp
+#+END_FRAMED
+
+**** Movie.hp
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u04_Structs/graded_program/Movie.h" src cpp
 #+END_FRAMED

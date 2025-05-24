@@ -274,7 +274,7 @@ Whenever you find yourself using a literal value in your assignment
 statements, you may want to think about whether you should replace it
 with a *named constant* instead.
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 const CONSTNAME = LITERAL;
 \end{lstlisting}
 

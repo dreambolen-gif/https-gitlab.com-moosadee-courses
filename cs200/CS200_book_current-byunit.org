@@ -384,7 +384,12 @@
 #+END_FRAMED
 
 *** graded program
-**** pet.cpp
+**** main.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/graded_program/pet.cpp" src cpp
+#+INCLUDE: "labs/u04_Structs/graded_program/main.cpp" src cpp
+#+END_FRAMED
+
+**** Movie.h
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u04_Structs/graded_program/Movie.h" src cpp
 #+END_FRAMED

@@ -30,7 +30,7 @@ choose to execute one set of code or another.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Form of an if/else statement:*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 // Do things 1
 
 if ( CONDITION )
@@ -84,7 +84,7 @@ the =result= variable.
 
 For a basic *if statement*, we use the syntax:
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 // Do things 1
 
 if ( CONDITION )
@@ -148,7 +148,7 @@ of the previous if / else if statements are true, then *else* gets
 executed instead. However, the else is not required.
 
 *Form of an if/else if/else statement*
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 // Do things 1
 if ( CONDITION1 )
 {
@@ -236,7 +236,7 @@ but not always.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *If you have a statement like this:*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 if ( conditionA )
 {
   if ( conditionB )
@@ -256,7 +256,7 @@ if ( conditionA )
 
 *It could be equivalently described like this:*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 if ( conditionA && conditionB )
 {
   Operation1();
@@ -285,7 +285,7 @@ logic operators:
 *If we have an if statement with two conditions combined with an AND*,
 *then the if statement is only executed if all sub-conditions are true:*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 if ( CONDITION1 && CONDITION2 )
     DoThingOne(); /* All conditions were true */
 else
@@ -296,7 +296,7 @@ else
 *If we have an if statement with two conditions combined with an OR,*
 *then the if statement is executed if at least one sub-condition is true:*
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 if ( CONDITION1 || CONDITION2 )
     DoThingOne(); /* One or more conditions were true */
 else

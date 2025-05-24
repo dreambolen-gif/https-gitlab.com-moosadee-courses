@@ -272,7 +272,7 @@ what makes them unique... their signature.
 
 The function signature takes this form:
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 RETURN_TYPE FUNCTION_NAME( PARAM1TYPE PARAM1NAME, PARAM2TYPE PARAM2NAME, ... )
 \end{lstlisting}
 
@@ -292,7 +292,7 @@ declaration and a function definition.
 The function declaration is the function signature and a ; at the
 end. Declarations should go in header (.h) files.
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 int Func( int a, int b );
 \end{lstlisting}
 
@@ -300,7 +300,7 @@ The definition includes the function signature but also a code
 block - denoted by opening and closing curly braces { }. Within this
 code block is where we define what the function does.
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 int Func( int a, int b )
 {
   return a * b + 1;
@@ -399,7 +399,7 @@ within main() (or, one function can call another function!)
 
 The function call is of this form:
 
-\begin{lstlisting}[style=cppform]
+\begin{lstlisting}[style=form]
 FunctionName( arg1, arg2, arg3 );
 \end{lstlisting}
 
