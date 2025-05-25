@@ -2,19 +2,38 @@
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+1. Add item          2. Checkout
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-#+BEGIN_SRC form
-#+END_SRC
+ Function definition, no inputs, no outputs:
+
+\begin{lstlisting}[style=form]
+void FUNCTIONNAME()
+{
+}
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
-TODO: Write this
+*Function:*
+Implement the =DisplayMenu= function definition below.
+This function has NO input parameters so its parentheses ( ) will be empty,
+and it has NO output return so its return type will be =void=.
+
+Within this function, display the numbered menu like in the example output
+above.
+
+*main:*
+
+Within =main()=, call the =DisplayMenu= function.
+The function call will just be the function name and empty parentheses,
+with a semicolon ; at the end.
+
 
 --------------------------------------------------------------------
 
@@ -22,17 +41,38 @@ TODO: Write this
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+Enter an amount of money: 5.3
+$5.30
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-#+BEGIN_SRC form
-#+END_SRC
+Function definition, yes inputs, no outputs:
+
+\begin{lstlisting}[style=form]
+void FUNCTIONNAME( TYPE1 VARIABLE1 )
+{
+}
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
+
+*Function:*
+Implement the DisplayTotal function definition. This function HAS input
+parameters so its parentheses ( ) will contain: =float price= and it has NO
+output return so its return type will be =void=.
+
+Within this function, set =cout << fixed << setprecision(2);=,
+and then use cout to display the =price= passed in as a dollar amount.
+
+*main:*
+Within =main()=, call the =DisplayTotal= function.
+The function call will just be the function name and the =user_money=
+variable passed in as an argument. The function call will have a
+semicolon ; at the end.
 
 --------------------------------------------------------------------
 
@@ -40,17 +80,35 @@ TODO: Write this
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+Tax rate is: 9.61
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-#+BEGIN_SRC form
-#+END_SRC
+\begin{lstlisting}[style=form]
+RETURNTYPE FUNCTIONNAME()
+{
+}
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
+
+*Function:*
+
+Implement the =GetTaxPercent= function.
+This function has NO input parameters so its parentheses ( ) will be empty
+and it has a float output RETURN so its return type is =float=.
+
+Within this function, return the number 9.61.
+
+*main:*
+Within =main()=, set the =taxRate= variable to the result from calling
+the =GetTaxPercent= function. Afterward the tax rate will be displayed to
+the screen.
+
 
 --------------------------------------------------------------------
 
@@ -58,14 +116,78 @@ TODO: Write this
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+Enter price: $3.5
+Enter tax: %9.58
+Updated price: $3.8353
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-#+BEGIN_SRC form
-#+END_SRC
+Function definition, yes inputs, yes outputs:
+
+\begin{lstlisting}[style=form]
+RETURNTYPE FUNCTIONNAME( TYPE1 VARIABLE1, TYPE2 VARIABLE2 )
+{
+}
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+*Function:*
+
+Implement the =CalculatePricePlusTax= function below.
+This function HAS input parameters so its parentheses ( ) will contain
+the following: =float original_price= and =float tax_percent=.
+The function has a float output RETURN so its return type is =float=.
+
+Within this function we need to calculate the following:
+1. Tax as a decimal: take =tax_percent / 100= and store it in a float variable.
+2. Add on price: take =original_price= and multiply it by the "tax as a
+   decimal" amount and store it in a float variable.
+3. New price: take =original_place= and add the "add on price". Return the
+   new price as the function result.
+
+*main:*
+
+Within =main()=, set the =updated_price= variable to the result from calling
+the =GetPricePlusTax= function. Afterwards the updated price will be displayed
+to the screen.
+
+--------------------------------------------------------------------
+
+* *Practice 5 - Pass-by-reference*
+
+** *Example output*
+
+\begin{lstlisting}[style=terminal]
+## BANK PRORGAM ################################################################
+
+New checking and saving accounts created for account #5000.
+New checking and saving accounts created for account #5001.
+
+-- VIEW ACCOUNTS ---------------------------------------------------------------
+
+MEM ID    TYPE           BALANCE
+-----------------------------------
+5000      CHECKING       865.00
+5000      SAVINGS        294.00
+-----------------------------------
+5001      CHECKING       846.00
+5001      SAVINGS        954.00
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+To build a program with .h and .cpp files, you can do that quickly
+with:
+
+\begin{lstlisting}[style=form]
+g++ *.h *.cpp
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -76,7 +198,7 @@ TODO: Write this
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 --------------------------------------------------------------------------------
 AUTOMATED TESTS
 
@@ -132,7 +254,7 @@ Favorite animal: Moose
 
 FUNCTION 9: DisplayClasses
 The classes I'm taking this semester are... CS 200, CS 235, CS 250
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
