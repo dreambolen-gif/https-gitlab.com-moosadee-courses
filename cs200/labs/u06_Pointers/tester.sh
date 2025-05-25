@@ -1,6 +1,6 @@
 starterpath="/home/moose/courses/cs200/labs/"
 studentpath=`pwd`
-thislab="wk06_Pointers"
+thislab="u06_Pointers"
 outfile="report.org"
 
 function CALL_BUILD_SOURCE() {

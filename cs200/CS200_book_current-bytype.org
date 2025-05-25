@@ -477,3 +477,55 @@
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u06_Pointers/graded_program/courses.cpp" src cpp
 #+END_FRAMED
+
+
+** u07 Arrays and vectors
+
+*** practice 1 - old array
+**** oldarray.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/practice1_oldArray/oldarray.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - dynamic array
+**** ptrarray.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/practice2_dynamicArray/ptrarray.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - vector
+**** stlvector.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/practice3_vector/stlvector.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - variable index
+**** shop.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/practice4_variableindex/shop.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - 2d array
+**** draw.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/practice5_2darray/draw.cpp" src cpp
+#+END_FRAMED
+
+*** practice 6 - structures and arrays
+**** employees.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/practice6_structureArray/employees.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - gpa
+**** gpa.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u07_ArraysVectors/graded_program/gpa.cpp" src cpp
+#+END_FRAMED
