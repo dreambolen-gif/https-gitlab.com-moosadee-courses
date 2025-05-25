@@ -1,4 +1,4 @@
-* Practice 1 - No inputs / No output
+* *Practice 1 - No inputs / No output*
 
 ** *Example output*
 
@@ -182,6 +182,8 @@ MEM ID    TYPE           BALANCE
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
+*** *Building multiple source file types*
+
 To build a program with .h and .cpp files, you can do that quickly
 with:
 
@@ -189,103 +191,309 @@ with:
 g++ *.h *.cpp
 \end{lstlisting}
 
+*** *Generating a random number*
+
+To generate a random integer between 0 and 999, you can use:
+
+\begin{lstlisting}[style=form]
+int randval = rand() % 1000;
+\end{lstlisting}
+
+
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
+Within the BankAccount.h the following struct is declared:
+
+\begin{lstlisting}[style=cpp]
+struct BankAccount
+{
+    int memberId;
+    float balance;
+};
+\end{lstlisting}
+
+Within the Functions.h file two functions are declared:
+
+\begin{lstlisting}[style=cpp]
+void NewAccount( int& lastAccount, BankAccount& checking, BankAccount& savings );
+void DisplayAccounts( const BankAccount& checking, const BankAccount& savings );
+\end{lstlisting}
+
+You will be working with these while implementing the functions for this
+program.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Functions.cpp - NewAccount*
+
+Within Functions.cpp you will be implementing the NewAccount function.
+
+| *Parameter* | *Type*          | *Description*                         |
+|-------------+-----------------+---------------------------------------|
+| lastAccount | int ref         | The last used account number          |
+| checking    | BankAccount ref | The checking account we're setting up |
+| savings     | BankAccount ref | The savings account we're setting up  |
+
+All three parameters are passed *by-reference*, denoted by the =&= after the
+data-type. That means that this function has direct access to the arguments
+that were passed in, so any changes within this function will also be
+preserved within =main()= with the original variables.
+
+Do the following:
+- Set the checking and savings account balances to random values.
+- Set the checking and savings member IDs to the =lastAccount= value.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Note - Functions.cpp - DisplayAccounts*
+
+You won't be implementing this function but note that the parameters are
+passed as *const pass-by-reference*. Passing by reference is more efficient
+for larger data-types (such as struct objects) than passing by-value (copy),
+but sometimes we don't want to allow changes to be made within the function.
+In this case, we use =const= to take advantage of the pass-by-reference
+efficiency AND also make sure that the values cannot be changed within the
+function.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *bank.cpp - main()*
+
+Back in the main() function, after the BankAccount accounts are created,
+make two separate calls to the =NewAccount= function, first passing in
+one pair (=myChecking=, =mySavings=), and then the second for the second
+function call (=yourChecking=, =yourSavings=).
+
+This will set up the accounts and use the =lastAccount= number so that the
+member IDs will be incremented by 1, so they don't have the same value.
+
 --------------------------------------------------------------------
 
-* *Graded program 1 - asdf*
+* *Graded program 1 - Grade calculator*
 
 ** *Example output*
 
+Running the program:
+
 \begin{lstlisting}[style=terminal]
+$ ./debug.exe
+COURSE    CATEGORY                      SCORE%    WEIGHT%   ADJUSTED
 --------------------------------------------------------------------------------
-AUTOMATED TESTS
-
-[PASS] f(x) test 1
-[PASS] f(x) test 2
-[PASS] GetArea test 1
-[PASS] GetArea test 2
-[PASS] GetVolume test 1
-[PASS] GetVolume test 2
-[PASS] GetPerimeter test 1
-[PASS] GetPerimeter test 2
-[PASS] GetFavoriteFood test
-[PASS] GetFavoriteMovie test
-[PASS] GetFavoriteAnimal test
-DisplayClasses() must be tested manually!
-
-AUTOMATED TESTS DONE!
+CS200     Mastery Check                 69        30.0      20.7
+CS200     Project                       53        30.0      15.9
+CS200     Labs                          79        20.0      15.8
+CS200     Concept intro                 55        10.0      5.5
+CS200     Updates                       56        5.0       2.8
+CS200     Tech literacy                 70        5.0       3.5
 --------------------------------------------------------------------------------
+CS210     Exams                         84        40.0      33.6
+CS210     Quizzes                       51        15.0      7.7
+CS210     Homework                      99        15.0      14.9
+CS210     Project                       71        30.0      21.3
 
-FUNCTION 1: y(x):
-Enter a value of x: 5
-Result: 13
+CS200 score: 64.2% (D)
+CS210 score: 77.4% (C)
 
-FUNCTION 2: GetArea
-Enter a width: 2
-Enter a length: 3
-Result: 6
+GPA: 1.5
+\end{lstlisting}
 
-FUNCTION 3: GetVolume
-Enter a width: 4
-Enter a length: 6
-Enter a height: 3
-Result: 72
+#+INCLUDE: "../../../latex/new-paragraph.org"
+Running the tests (not passing):
 
-FUNCTION 4: GetPerimeter
-Enter a width: 2
-Enter a length: 3
-Result: 10
+\begin{lstlisting}[style=terminal]
+  $ ./debug.exe test
+  Run tester...
 
-FUNCTION 5: GetPercentOf
-Enter a number: 10
-Enter a percentage: %60
-Result: 0.6
+  * [FAIL] Functions - All tests pass?
 
-FUNCTION 6: GetFavoriteFood
-Favorite food: Bibim bap
+  ** [FAIL] CalculateClassPercent({[50/60.000000],[50/40.000000]}) - Should be 50.000000
+            - EXPECTED: 50.000000                 - ACTUAL:   0.000000
 
-FUNCTION 7: GetFavoriteMovie
-Favorite movie: The Lost Skeleton of Cadavra
+  ** [FAIL] CalculateGPA({A,B,C}) - Should be grade 3.000000
+            - EXPECTED: 3.000000                  - ACTUAL:   0.000000
 
-FUNCTION 8: GetFavoriteAnimal
-Favorite animal: Moose
+  ** [FAIL] CalculateGPA({A,A}) - Should be grade 4.000000
+            - EXPECTED: 4.000000                  - ACTUAL:   0.000000
 
-FUNCTION 9: DisplayClasses
-The classes I'm taking this semester are... CS 200, CS 235, CS 250
+  ** [FAIL] CalculateGPA({B,C,D}) - Should be grade 2.000000
+            - EXPECTED: 2.000000                  - ACTUAL:   0.000000
+
+  ** [FAIL] ScoreToFinalGrade(89.500000) - Should be grade A
+            - EXPECTED: A                 - ACTUAL:   X
+
+  ** [FAIL] ScoreToFinalGrade(79.500000) - Should be grade B
+            - EXPECTED: B                 - ACTUAL:   X
+
+  ** [FAIL] ScoreToFinalGrade(69.500000) - Should be grade C
+            - EXPECTED: C                 - ACTUAL:   X
+
+  ** [FAIL] ScoreToFinalGrade(59.500000) - Should be grade D
+            - EXPECTED: D                 - ACTUAL:   X
+
+  ** [FAIL] ScoreToFinalGrade(50.000000) - Should be grade F
+            - EXPECTED: F                 - ACTUAL:   X
+
+  * RESULT
+  #----------------------------------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 9, PASS:  0, FAIL:  9
+  #----------------------------------------------------------------------------
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+Running the tests (all passing):
+
+\begin{lstlisting}[style=terminal]
+  $ ./debug.exe test
+  Run tester...
+         XYZ                          Exam       100        50        50
+         XYZ                      Homework       100        50        50
+         XYZ                          Exam        50        60        30
+         XYZ                      Homework        50        40        20
+  * [PASS] Functions - All tests pass?
+
+  * RESULT
+  #----------------------------------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 9, PASS:  9, FAIL:  0
+   ********************************   PERFECT!   *****************************
+  #----------------------------------------------------------------------------
+\end{lstlisting}
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*Note that you should see the SUMMARY at the end of the tests!* It is possible
+that a series of tests can PASS but then one crashes. If you DON'T see the
+summary at the end, then something is wrong!
+
+** *Reference*
+This program utilizes the cuTEST framework for unit tests. This makes the
+build command a little harder to write out manually, so I've provided a
+*Makefile*, which contains the instructions to build the program.
+
+To build the program, use the =make= command:
+
+\begin{lstlisting}[style=terminal]
+ $ make
+Please wait, now building...
+
+g++ -g *.h *.cpp ../../cutest/*.h ../../cutest/*.cpp  -std=c++17 -o debug.exe
+
+DONE! Program file: "debug.exe"!
+
+Once build is done you can run the program in one of these ways:
+  ./debug.exe                     Run the program
+  ./debug.exe test                Run the unit tests
+  gdb debug.exe                   Run program in the debugger
+                                  (lldb instead of gdb on Mac)
+\end{lstlisting}
+
+Afterwards you can run the program itself with:
+
+\begin{lstlisting}[style=terminal]
+./debug.exe
+\end{lstlisting}
+
+Or run the propgram's automated tests with:
+
+\begin{lstlisting}[style=terminal]
+./debug.exe test
 \end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
-*Functions.cpp:*
+*Build and run the tests before starting!* To build and run:
 
-Start with "Functions.cpp". You will implement these functions:
+\begin{lstlisting}[style=terminal]
+make
 
-- float f( float x )
-- float GetArea( float width, float length )
-- float GetVolume( float width, float length, float height )
-- float GetPerimeter( float width, float length )
-- float GetPercentOf( float original, float percent )
-- string GetFavoriteFood()
-- string GetFavoriteMovie()
-- string GetFavoriteAnimal()
-- void DisplayClasses()
+  (WAIT A MOMENT)
 
-Each function has comments in the code to describe what each function should
-do. For functions with a NON-VOID RETURN TYPE, make sure you have the =return=
-keyword returning data, such as the result of a math operation.
+./debug.exe test
+\end{lstlisting}
 
-NOTE: The functions with non-void return types have a placeholder return,
-like =return 0;=. Remove these placeholder lines of code after you implement
-the function.
 
-*main.cpp:*
+#+INCLUDE: "../../../latex/new-paragraph.org"
+Within the Assignment.h file the =AssignmentType= struct is declared:
 
-There are several regions marked throughout main.cpp where you will call each
-function and then use =cout= to display the result (except the last function).
+\begin{lstlisting}[style=cpp]
+struct AssignmentType
+{
+    string category;
+    int scorePercent;
+    float classWeightPercent;
+};
+\end{lstlisting}
 
-Follow along with the comments, making each function call as described, storing
-the result in the variable specified, then using a =cout= statement to display
-the result back to the screen for the user.
+Within the Functions.h file the functions are declared:
+
+\begin{lstlisting}[style=cpp]
+char ScoreToFinalGrade( float score );
+float CalculateGPA( vector<char> grades );
+float CalculateClassPercent( string course,
+                             vector<AssignmentType> assignments );
+void AssignmentTableHeader();
+int GetRandomGrade();
+\end{lstlisting}
+
+You will work with these in Functions.cpp.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Functions.cpp - ScoreToFinalGrade*
+
+| *Parameter* | *Type* | *Description*                 |
+|-------------+--------+-------------------------------|
+| score       | float  | The class score, from 0 - 100 |
+
+This function will read in the =score= and return a corresponding letter-grade.
+The grades are determined as such:
+
+- 89.5% and above: A
+- 79.5% and above: B
+- 69.5% and above: C
+- 59.5% and above: D
+- Below 59.5%: F
+
+Return the corresponding letter grade char.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Functions.cpp - CalculateGPA*
+
+| *Parameter* | *Type*       | *Description*             |
+|-------------+--------------+---------------------------|
+| grades      | vector<char> | A series of letter grades |
+
+For this function, iterate over all of the grades in the =grades= vector.
+For each one, you will add a value to the total, as follows:
+
+#+ATTR_LATEX: :mode table :align l | c | c | c | c | c 
+| *Grade* | A | B | C | D | F |
+|---------+---+---+---+---+---|
+| *Value* | 4 | 3 | 2 | 1 | 0 |
+
+At the end of the function the total sum of the grades will be divided by
+the amount of course grades to get the GPA.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Functions.cpp - CalculateClassPercent*
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type*                 | *Description*                    |
+|-------------+------------------------+----------------------------------|
+| course      | string                 | The course code (for displaying) |
+| assignments | vector<AssignmentType> | A list of assignment types, their weights, and scores earned. |
+
+For this function, iterate over all of the =assignments=. The different types
+of assignments each have a weight, such as 30% for exams, 20% for labs, etc.
+If you scored 100% on all labs, then you'd receive the full + 20% to your
+class grade.
+of the class grade. If you scored 50% on all labs, then you'd receive +10% to
+your class grade.
+
+The assignment score math will be: Assignment =scorePercent= times
+the assignment =classWeightPercent= divided by 100. This value should
+be stored in the =assignmentScore= variable so it can be displayed later,
+but  you should also add this value onto the =total=.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+main() is already set up with a program. Use the tester to verify your work
+and run the program to see the results. (Grades are set randomly, so each
+run will have a different set of scores.)

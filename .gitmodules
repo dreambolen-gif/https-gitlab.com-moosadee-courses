@@ -1,0 +1,3 @@
+[submodule "cs200/labs/cutest"]
+	path = cs200/labs/cutest
+	url = git@gitlab.com:RachelWilShaSingh/cutest.git

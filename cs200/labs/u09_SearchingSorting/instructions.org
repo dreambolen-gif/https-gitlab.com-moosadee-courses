@@ -1,25 +1,62 @@
-SEarchsort
-
-
 * *Practice 1 - Linear search*
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-./search.exe mo_native_plants_a.txt aster
-369 data items loaded
+Tests not passing:
 
-Found results: 9
-INDEX: 94, DATA: Herbaceous Perennials - Eastern Blazing Star
-INDEX: 95, DATA: Herbaceous Perennials - Eastern Blue Star
-INDEX: 96, DATA: Grasses / Sedges / Rushes - Eastern Gama Grass
-INDEX: 97, DATA: Trees - Eastern Hop Hornbeam
-INDEX: 98, DATA: Trees - Eastern Red Cedar
-INDEX: 99, DATA: Trees - Eastern Redbud
-INDEX: 100, DATA: Grasses / Sedges / Rushes - Eastern Star Sedge
-INDEX: 101, DATA: Grasses / Sedges / Rushes - Eastern Woodland Sedge; Common Wood Sedge
-INDEX: 238, DATA: Herbaceous Perennials - Rattlesnake Master
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+  Run tester...
+
+  * [FAIL] Functions - LinearSearch functionality
+
+  ** [FAIL] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},cat)
+            - Should return {0, 1, 3, 5}
+            - EXPECTED: {0, 1, 3, 5}              - ACTUAL:   {}
+
+  ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},CHICKEN)
+            - Should return {}
+
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 2, PASS:  1, FAIL:  1
+  #-------------------------------------------------
+\end{lstlisting}
+
+Tests passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+  * [PASS] Functions - LinearSearch functionality
+  ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},cat)
+            - Should return {0, 1, 3, 5}
+  ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},CHICKEN)
+            - Should return {}
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 2, PASS:  2, FAIL:  0
+ ****************   PERFECT!   *********************
+  #-------------------------------------------------
+\end{lstlisting}
+
+** *Reference*
+
+*** *Build the program:*
+
+\begin{lstlisting}[style=terminal]
+  make
+\end{lstlisting}
+
+*** *Run the tests:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe test
+\end{lstlisting}
+
+This practice program has no "program" portion, just the tests!
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -46,21 +83,71 @@ To implement the rest of the linear search, do the following:
       1. If a match was found, then push =i= onto the =indices= vector.
          (Otherwise there's nothing to do).
 
-# ------------------------------------------------------------------------------
+------------------------------------------------------------------------------
 
 * *Practice 2  - Binary search*
 
 **  *Example output*
 
-#+BEGIN_SRC terminal
-./search.exe mo_native_plants_b.txt "Witch Hazel"
-369 data items loaded
+Tests not passing:
 
-Found index: 357, DATA: Witch Hazel
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+  Run tester...
+
+  * [FAIL] Functions - BinarySearch functionality
+
+  ** [FAIL] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
+            - Should return 2
+            - EXPECTED: 2                 - ACTUAL:   2147483647
+
+  ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},CHICKEN)
+            - Should return 2147483647
+
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 2, PASS:  1, FAIL:  1
+  #-------------------------------------------------
+\end{lstlisting}
+
+Tests passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+  * [PASS] Functions   - BinarySearch functionality
+  ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
+            - Should return 2
+  ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},CHICKEN)
+            - Should return 2147483647
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 2, PASS:  2, FAIL:  0
+ ****************   PERFECT!   *********************
+  #-------------------------------------------------
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
-* *Instructions*
+** *Reference*
+
+*** *Build the program:*
+
+\begin{lstlisting}[style=terminal]
+  make
+\end{lstlisting}
+
+*** *Run the tests:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe test
+\end{lstlisting}
+
+This practice program has no "program" portion, just the tests!
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
 
 For the binary search we are going to return the index of the first item we
 find that we have a match for. At the end of the function currently, if no
@@ -82,128 +169,150 @@ Implement the binary search by doing the following:
    4. Otherwise (the data matches):
       - Return =mid=.
 
-
-# ------------------------------------------------------------------------------
+------------------------------------------------------------------------------
 
 * *Practice 3 - Bubble sort*
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-./bubblesort.exe test
-[PASS] BubbleSort( {
-        0 = "java"
-        1 = "c++"
-        2 = "javascript"
-        3 = "rust"
-        4 = "ada"
-        5 = "basic"
-} ) should result in {
-        0 = "ada"
-        1 = "basic"
-        2 = "c++"
-        3 = "java"
-        4 = "javascript"
-        5 = "rust"
-}
-[PASS] BubbleSort( {
-        0 = "Raytown"
-        1 = "Kansas City"
-        2 = "Olathe"
-        3 = "Shawnee"
-} ) should result in {
-        0 = "Kansas City"
-        1 = "Olathe"
-        2 = "Raytown"
-        3 = "Shawnee"
-}
-FINISHED (2 TESTS, 2 PASS, 0 FAIL)----------------------------------------------
+Tests not passing:
 
-./bubblesort.exe unsorted.txt
-9 data items loaded
+\begin{lstlisting}[style=terminal]
+  Run tester...
 
-ORIGINAL LIST: {
-        0 = "ACCT 131 Federal Income Taxes I"
-        1 = "WEB 294 Web Development and Digital Media"
-        2 = "SOC 125 Social Problems"
-        3 = "SAG 250 Sustainable Food Systems"
-        4 = "THEA 230 Acting II"
-        5 = "RC 146 Pediatric/Neonatal Respiratory Care"
-        6 = "RRT 120 History of Railroading"
-        7 = "PSYC 130 Intorduction to Psychology"
-        8 = "RRIT 160 Basic Welding"
-}
+  * [FAIL] Functions - BubbleSort functionality
 
-RESULTS:       {
-        0 = "ACCT 131 Federal Income Taxes I"
-        1 = "PSYC 130 Intorduction to Psychology"
-        2 = "RC 146 Pediatric/Neonatal Respiratory Care"
-        3 = "RRIT 160 Basic Welding"
-        4 = "RRT 120 History of Railroading"
-        5 = "SAG 250 Sustainable Food Systems"
-        6 = "SOC 125 Social Problems"
-        7 = "THEA 230 Acting II"
-        8 = "WEB 294 Web Development and Digital Media"
-}#+END_SRC
+  ** [FAIL] BubbleSort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
+            - EXPECTED: {c, h, i, l, l, y}
+            - ACTUAL:   {c, i, h, y, l, l}
+
+
+  ** [FAIL] BubbleSort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
+            - EXPECTED: {a, c, c, e, s, s}
+            - ACTUAL:   {s, c, e, c, s, a}
+
+
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 2, PASS:  0, FAIL:  2
+  #-------------------------------------------------
+\end{lstlisting}
+
+Tests passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+  * [PASS] Functions   - BubbleSort functionality
+  ** [PASS] BubbleSort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
+  ** [PASS] BubbleSort({s, c, e, c, s, a})   - Should return {a, c, c, e, s, s}
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 2, PASS:  2, FAIL:  0
+ ****************   PERFECT!   *********************
+  #-------------------------------------------------
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+*** *Build the program:*
+
+\begin{lstlisting}[style=terminal]
+  make
+\end{lstlisting}
+
+*** *Run the tests:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe test
+\end{lstlisting}
+
+This practice program has no "program" portion, just the tests!
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Implement Bubble Sort.
+You can reference the textbook or Wikipedia for general forms of these
+functions.
 
 --------------------------------------------------------------------
 
 * *Practice 4 - Insertion sort*
 
-** Example output
+** *Example output*
 
-#+BEGIN_SRC terminal
-./insertionsort.exe test
-[PASS] InsertionSort( {
-        0 = "java"
-        1 = "c++"
-        2 = "javascript"
-        3 = "rust"
-        4 = "ada"
-        5 = "basic"
-} ) should result in {
-        0 = "ada"
-        1 = "basic"
-        2 = "c++"
-        3 = "java"
-        4 = "javascript"
-        5 = "rust"
-}
-[PASS] InsertionSort( {
-        0 = "Raytown"
-        1 = "Kansas City"
-        2 = "Olathe"
-        3 = "Shawnee"
-} ) should result in {
-        0 = "Kansas City"
-        1 = "Olathe"
-        2 = "Raytown"
-        3 = "Shawnee"
-}
-FINISHED (2 TESTS, 2 PASS, 0 FAIL)----------------------------------------------
-./insertionsort.exe unsorted.txt
-7 data items loaded
+Tests not passing:
 
-ORIGINAL LIST: {
-        0 = "Rhonda"
-        1 = "Norma"
-        2 = "Noah"
-        3 = "David"
-        4 = "Norman"
-        5 = "Barbara"
-        6 = "Pat"
-}
+\begin{lstlisting}[style=terminal]
+  Run tester...
 
-RESULTS:       {
-        0 = "Barbara"
-        1 = "David"
-        2 = "Noah"
-        3 = "Norma"
-        4 = "Norman"
-        5 = "Pat"
-        6 = "Rhonda"
-}
-#+END_SRC
+  * [FAIL] Functions - InsertionSort functionality
+
+  ** [FAIL] InsertionSort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
+            - EXPECTED: {c, h, i, l, l, y}
+            - ACTUAL:   {c, i, h, y, l, l}
+
+
+  ** [FAIL] InsertionSort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
+            - EXPECTED: {a, c, c, e, s, s}
+            - ACTUAL:   {s, c, e, c, s, a}
+
+
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 2, PASS:  0, FAIL:  2
+  #-------------------------------------------------
+\end{lstlisting}
+
+Tests passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+  * [PASS] Functions   - InsertionSort functionality
+  ** [PASS] InsertionSort({c, i, h, y, l, l})
+            - Should return {c, h, i, l, l, y}
+  ** [PASS] InsertionSort({s, c, e, c, s, a})
+            - Should return {a, c, c, e, s, s}
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 2, PASS:  2, FAIL:  0
+ ****************   PERFECT!   *********************
+  #-------------------------------------------------
+\end{lstlisting}
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+*** *Build the program:*
+
+\begin{lstlisting}[style=terminal]
+  make
+\end{lstlisting}
+
+*** *Run the tests:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe test
+\end{lstlisting}
+
+This practice program has no "program" portion, just the tests!
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Implement Insertion Sort.
+You can reference the textbook or Wikipedia for general forms of these
+functions.
 
 --------------------------------------------------------------------
 
@@ -211,62 +320,228 @@ RESULTS:       {
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-./selectionsort.exe test
-[PASS] SelectionSort( {
-        0 = "java"
-        1 = "c++"
-        2 = "javascript"
-        3 = "rust"
-        4 = "ada"
-        5 = "basic"
-} ) should result in {
-        0 = "ada"
-        1 = "basic"
-        2 = "c++"
-        3 = "java"
-        4 = "javascript"
-        5 = "rust"
-}
-[PASS] SelectionSort( {
-        0 = "Raytown"
-        1 = "Kansas City"
-        2 = "Olathe"
-        3 = "Shawnee"
-} ) should result in {
-        0 = "Kansas City"
-        1 = "Olathe"
-        2 = "Raytown"
-        3 = "Shawnee"
-}
-FINISHED (2 TESTS, 2 PASS, 0 FAIL)----------------------------------------------
-./selectionsort.exe unsorted.txt
-9 data items loaded
+Tests not passing:
 
-ORIGINAL LIST: {
-        0 = "Daisy"
-        1 = "Freya"
-        2 = "Buddy"
-        3 = "Cyrus"
-        4 = "Roger"
-        5 = "Kabe"
-        6 = "Luna"
-        7 = "Pixel"
-        8 = "Korra"
-}
+\begin{lstlisting}[style=terminal]
+  Run tester...
 
-RESULTS:       {
-        0 = "Buddy"
-        1 = "Cyrus"
-        2 = "Daisy"
-        3 = "Freya"
-        4 = "Kabe"
-        5 = "Korra"
-        6 = "Luna"
-        7 = "Pixel"
-        8 = "Roger"
-}
-#+END_SRC
+  * [FAIL] Functions - SelectionSort functionality
+
+  ** [FAIL] SelectionSort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
+            - EXPECTED: {c, h, i, l, l, y}
+            - ACTUAL:   {c, i, h, y, l, l}
 
 
-TODO: Finish this!
+  ** [FAIL] SelectionSort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
+            - EXPECTED: {a, c, c, e, s, s}
+            - ACTUAL:   {s, c, e, c, s, a}
+
+
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 2, PASS:  0, FAIL:  2
+  #-------------------------------------------------
+\end{lstlisting}
+
+Tests passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+  * [PASS] Functions   - SelectionSort functionality
+  ** [PASS] SelectionSort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
+  ** [PASS] SelectionSort({s, c, e, c, s, a})   - Should return {a, c, c, e, s, s}
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 2, PASS:  2, FAIL:  0
+ ****************   PERFECT!   *********************
+  #-------------------------------------------------
+\end{lstlisting}
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+*** *Build the program:*
+
+\begin{lstlisting}[style=terminal]
+  make
+\end{lstlisting}
+
+*** *Run the tests:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe test
+\end{lstlisting}
+
+This practice program has no "program" portion, just the tests!
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Implement Insertion Sort.
+You can reference the textbook or Wikipedia for general forms of these
+functions.
+
+--------------------------------------------------------------------
+* *Graded program - MO native plants*
+
+** *Example output*
+
+Program output:
+
+\begin{lstlisting}[style=terminal]
+[...]
+366. Vines - Virginia Creeper
+367. Vines - Yellow Honeysuckle
+368. Vines - Yellow Passionflower
+
+SEARCH
+Enter a search term
+>> Trees - Red Oak
+
+ - Search data...
+   - RESULT INDEX:  333
+   - RESULT RECORD: Trees - Red Oak
+\end{lstlisting}
+
+Tests not passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+
+  * [FAIL] Functions - All functionality
+
+  ** [FAIL] Search({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog) -
+            Should return 2
+            - EXPECTED: 2                 - ACTUAL:   2147483647
+
+  ** [PASS] Search({catwalk, copycat, dog, dogpark, elephantrun, hotdog},CHICKEN) -
+             Should return 2147483647
+
+  ** [FAIL] Sort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
+            - EXPECTED: {c, h, i, l, l, y}
+            - ACTUAL:   {c, i, h, y, l, l}
+
+
+  ** [FAIL] Sort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
+            - EXPECTED: {a, c, c, e, s, s}
+            - ACTUAL:   {s, c, e, c, s, a}
+
+
+
+  * RESULT
+  #-------------------------------------------------
+   TESTING COMPLETE.
+   TOTAL TESTS: 4, PASS:  1, FAIL:  3
+  #-------------------------------------------------
+\end{lstlisting}
+
+Tests passing:
+
+\begin{lstlisting}[style=terminal]
+  Run tester...
+  * [PASS] Functions   - All functionality
+  ** [PASS] Search({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
+            - Should return 2
+  ** [PASS] Search({catwalk, copycat, dog, dogpark, elephantrun, hotdog},CHICKEN)
+            - Should return 2147483647
+  ** [PASS] Sort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
+  ** [PASS] Sort({s, c, e, c, s, a})   - Should return {a, c, c, e, s, s}
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 4, PASS:  4, FAIL:  0
+ ****************   PERFECT!   *********************
+  #-------------------------------------------------
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+*** *Build the program:*
+
+\begin{lstlisting}[style=terminal]
+  make
+\end{lstlisting}
+
+*** *Run the program:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe
+\end{lstlisting}
+
+*** *Run the tests:*
+
+\begin{lstlisting}[style=terminal]
+  ./debug.exe test
+\end{lstlisting}
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+You'll be implementing functions in the *Functions.cpp* file. The main program
+has already been written. The program will load in a list of native plants,
+then call the Sort function, Display, and Search.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *LoadFile*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type*             | *Description*                   |
+|-------------+--------------------+---------------------------------|
+| infile      | ifstream ref       | The input file to be read       |
+| splants     | vector<string> ref | The vector to store the data in |
+
+Read from =infile=, temporarily storing each line in the =buffer= variable.
+Save the line into the =plants= vector.
+
+\begin{lstlisting}[style=form]
+  while ( getline( INPUTFILE, BUFFERSTRING ) )
+  {
+    // Perform operation on this line of text
+  }
+\end{lstlisting}
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *GetUserInput*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter*   | *Type* | *Description*                        |
+|---------------+--------+--------------------------------------|
+| message       | string | A prompt message to show to the user |
+|---------------+--------+--------------------------------------|
+| *Return type* |        | *Description*                        |
+| string        |        | The user's input                     |
+
+Display the =message= to the screen, then get a whole line of text from the
+user via the keyboard. Return their input.
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Display*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type*                   | *Description*       |
+|-------------+--------------------------+---------------------|
+| data        | vector<string> const ref | The data to display |
+
+Write a loop that will iterate over all of the elements of the vector.
+Display each element's index and value.
+
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Search*
+
+Implement one of the searching algorithsm from the practice programs.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Sort*
+
+Implement one of the sorting algorithsm from the practice programs.

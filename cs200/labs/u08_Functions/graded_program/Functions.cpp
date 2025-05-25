@@ -20,6 +20,16 @@ float CalculateGPA( vector<char> grades )
 float CalculateClassPercent( string course, vector<AssignmentType> assignments )
 {
     float total = 0;
+    float assignmentScore = 0;
+
+    // Output this within your for loop!
+    //    cout << setw( 10 ) << course
+    //         << setw( 30 ) << asgn.category
+    //         << setw( 10 ) << asgn.scorePercent
+    //         << setw( 10 ) << asgn.classWeightPercent
+    //         << setw( 10 ) << assignmentScore
+    //         << endl;
+
     return total;
 }
 

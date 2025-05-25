@@ -529,3 +529,140 @@
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u07_ArraysVectors/graded_program/gpa.cpp" src cpp
 #+END_FRAMED
+
+** u08 Functions
+
+*** practice 1 - No in / No out
+**** menu.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice1_NoInNoOut/menu.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - Yes in / No out
+**** total.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice2_YesInNoOut/total.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - No in / Yes out
+**** tax.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice3_NoInYesOut/tax.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - Yes in / Yes out
+**** priceplustax.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice4_YesInYesOut/priceplustax.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - Pass-by-reference
+**** bank.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/bank.cpp" src cpp
+#+END_FRAMED
+
+**** BankAccount.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/BankAccount.h" src cpp
+#+END_FRAMED
+
+**** Functions.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/Functions.h" src cpp
+#+END_FRAMED
+
+**** Functions.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/Functions.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - grade calculator
+**** Assignment.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/graded_program/Assignment.h" src cpp
+#+END_FRAMED
+
+**** Functions.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/graded_program/Functions.h" src cpp
+#+END_FRAMED
+
+**** Functions.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/graded_program/Functions.cpp" src cpp
+#+END_FRAMED
+
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u08_Functions/graded_program/main.cpp" src cpp
+#+END_FRAMED
+
+** u09 Searching and sorting
+
+*** practice 1 -  Linear search
+**** linearsearch.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/practice1_linearsearch/linearsearch.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - Binary search
+**** binarysearch.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/practice2_binarysearch/binarysearch.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - Bubble sort
+**** bsort.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/practice3_bubblesort/bsort.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - Insertion sort
+**** isort.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/practice4_insertionsort/isort.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - Selection sort
+**** ssort.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/practice5_selectionsort/ssort.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - mo native plants
+
+**** Functions.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/graded_program/Functions.h" src cpp
+#+END_FRAMED
+
+**** Functions.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/graded_program/Functions.cpp" src cpp
+#+END_FRAMED
+
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u09_SearchingSorting/graded_program/main.cpp" src cpp
+#+END_FRAMED
