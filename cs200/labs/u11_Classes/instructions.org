@@ -2,28 +2,28 @@
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
--- MY PET --
-NAME:   Luna
-AGE:    5
-ANIMAL: Cat
-BREED:  Gremlin
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+  -- MY PET --
+  NAME:   Luna
+  AGE:    5
+  ANIMAL: Cat
+  BREED:  Gremlin
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaring a variable whose type is a class:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   CLASSNAME VARNAME;
-#+END_SRC
+\end{lstlisting}
 
 Calling a function that belongs to the class, via the object:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   VARNAME.FUNCNAME( ARGUMENTS );
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -39,20 +39,20 @@ You'll be modifying the main.cpp file. Within this file, do the following:
 
 --------------------------------------------------------------------
 
-** *Practice 2 - Ingredient*
+* *Practice 2 - Ingredient*
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-BREAD RECIPE
+\begin{lstlisting}[style=terminal]
+  BREAD RECIPE
 
-Ingredients
-* 4.5 Cups of Flour
-* 1 Tablespoons of Sugar
-* 2.25 Teaspoons of Instant Yeast
-* 1.66 Cups of Water
-* 2.5 Teaspoons of Table Salt
-#+END_SRC
+  Ingredients
+  * 4.5 Cups of Flour
+  * 1 Tablespoons of Sugar
+  * 2.25 Teaspoons of Instant Yeast
+  * 1.66 Cups of Water
+  * 2.5 Teaspoons of Table Salt
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -72,71 +72,71 @@ Display function.
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-$ ./a.out 1
-FILE MANAGER
-------------
+\begin{lstlisting}[style=terminal]
+  $ ./a.out 1
+  FILE MANAGER
+  ------------
 
-#    FILENAME            SIZE
-1.   new_file.txt        (0 Bytes)
-2.   Homework.cpp        (25 Bytes)
-3.   Homework.cpp (copy) (25 Bytes)
+  #    FILENAME            SIZE
+  1.   new_file.txt        (0 Bytes)
+  2.   Homework.cpp        (25 Bytes)
+  3.   Homework.cpp (copy) (25 Bytes)
 
-Opening file # 1...
+  Opening file # 1...
 
-new_file.txt (0B)
- -----------------------------------------------------------------------------
+  new_file.txt (0B)
+   ------------------------------------
 
- -----------------------------------------------------------------------------
+   ------------------------------------
 
-$ ./a.out 2
-FILE MANAGER
-------------
+  $ ./a.out 2
+  FILE MANAGER
+  ------------
 
-#    FILENAME            SIZE
-1.   new_file.txt        (0 Bytes)
-2.   Homework.cpp        (25 Bytes)
-3.   Homework.cpp (copy) (25 Bytes)
+  #    FILENAME            SIZE
+  1.   new_file.txt        (0 Bytes)
+  2.   Homework.cpp        (25 Bytes)
+  3.   Homework.cpp (copy) (25 Bytes)
 
-Opening file # 2...
+  Opening file # 2...
 
-Homework.cpp (25B)
- -----------------------------------------------------------------------------
-int main()
-{
-        return 0;
-}
- -----------------------------------------------------------------------------
+  Homework.cpp (25B)
+   ------------------------------------
+  int main()
+  {
+          return 0;
+  }
+   ------------------------------------
 
-$ ./a.out 3
-FILE MANAGER
-------------
+  $ ./a.out 3
+  FILE MANAGER
+  ------------
 
-#    FILENAME            SIZE
-1.   new_file.txt        (0 Bytes)
-2.   Homework.cpp        (25 Bytes)
-3.   Homework.cpp (copy) (25 Bytes)
+  #    FILENAME            SIZE
+  1.   new_file.txt        (0 Bytes)
+  2.   Homework.cpp        (25 Bytes)
+  3.   Homework.cpp (copy) (25 Bytes)
 
-Opening file # 3...
+  Opening file # 3...
 
-Homework.cpp (copy) (25B)
- -----------------------------------------------------------------------------
-int main()
-{
-        return 0;
-}
- -----------------------------------------------------------------------------
-#+END_SRC
+  Homework.cpp (copy) (25B)
+   ------------------------------------
+  int main()
+  {
+          return 0;
+  }
+   ------------------------------------
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Concatenate strings with the + operator:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   string1 + string2
   string1 + "literal"
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -169,29 +169,29 @@ Also call =SetContents=, and pass in =other.m_contents=.
 
 program output:
 
-#+BEGIN_SRC terminal
-$ ./a.out
-SmartFile constructor (notes.txt)
-SmartFile Write (Hello world!)
-SmartFile Write (Goodbye!)
-SmartFile destructor
-#+END_SRC
+\begin{lstlisting}[style=terminal]
+  $ ./a.out
+  SmartFile constructor (notes.txt)
+  SmartFile Write (Hello world!)
+  SmartFile Write (Goodbye!)
+  SmartFile destructor
+\end{lstlisting}
 
 notes.txt output:
 
-#+BEGIN_SRC file
-Hello world!
-Goodbye!
-#+END_SRC
+\begin{lstlisting}[style=file]
+  Hello world!
+  Goodbye!
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaration of a destructor (cannot be overloaded):
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   ~CLASSNAME();
-#+END_SRC
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -208,37 +208,105 @@ Declaration of a destructor (cannot be overloaded):
 
 ** *Example output*
 
-#+BEGIN_SRC terminal
-$ ./a.out 1 2 x 2 3
+\begin{lstlisting}[style=terminal]
+$ ./debug.exe 1 2 x 2 3
 1/2 x 2/3 = 2/6
 
-$ ./a.out 1 2 + 2 3
+$ ./debug.exe 1 2 + 2 3
 3/6 + 4/6 = 7/6
 
-$ ./a.out 1 2 / 2 3
+$ ./debug.exe 1 2 / 2 3
 1/2 / 2/3 = 3/4
 
-$ ./a.out 1 2 - 2 3
+$ ./debug.exe 1 2 - 2 3
 3/6 - 4/6 = -1/6
-#+END_SRC
+
+
+  ## [PASS] Fraction   - Test Fraction functionality
+  ### [PASS] Fraction::CommonDenom
+  #### [PASS] Scenario   - Call Fraction::CommonDenom, check return
+  ##### [PASS] m_num   - Correct value?
+  ##### [PASS] m_den   - Correct value?
+  #### [PASS] Scenario   - Call Fraction::CommonDenom, check return
+  ##### [PASS] m_num   - Correct value?
+  ##### [PASS] m_den   - Correct value?
+  ### [PASS] Fraction::Constructor
+  #### [PASS] Scenario   - Default ctor-Check values after instantiation
+  ##### [PASS] m_num   - Correct initial value?
+  ##### [PASS] m_den   - Correct initial value?
+  #### [PASS] Scenario   - Default ctor-Check values after instantiation
+  ##### [PASS] m_num   - Correct initial value?
+  ##### [PASS] m_den   - Correct initial value?
+  ### [PASS] Fraction::GetDecimal
+  #### [PASS] Scenario   - Set variables, call Fraction::GetDecimal, check return
+  ##### [PASS] GetDecimal()   - Correct value?
+  ##### [PASS] GetDecimal()   - Correct value?
+  #### [PASS] Scenario   - Set variables, call Fraction::GetDecimal, check return
+  ##### [PASS] GetDecimal()   - Correct value?
+  ##### [PASS] GetDecimal()   - Correct value?
+  ### [PASS] Fraction::GetDenom
+  #### [PASS] Scenario   - Set variable, call Fraction::GetDenom, check return
+  ##### [PASS] GetDenom()   - Correct value?
+  #### [PASS] Scenario   - Set variable, call Fraction::GetDenom, check return
+  ##### [PASS] GetDenom()   - Correct value?
+  ### [PASS] Fraction::GetNum
+  #### [PASS] Scenario   - Set variable, call Fraction::GetNum, check return
+  ##### [PASS] GetNum()   - Correct value?
+  #### [PASS] Scenario   - Set variable, call Fraction::GetNum, check return
+  ##### [PASS] GetNum()   - Correct value?
+  ### [PASS] Fraction::GetString
+  #### [PASS] Scenario   - Set variables, call Fraction::GetString, check return
+  ##### [PASS] GetString()   - Correct value?
+  ### [PASS] Fraction::SetDenom
+  #### [PASS] Scenario   - Call Fraction::SetDenom, check variable
+  ##### [PASS] m_den   - Correct value?
+  #### [PASS] Scenario   - Call Fraction::SetDenom, check variable
+  ##### [PASS] m_den   - Correct value?
+  #### [PASS] Scenario   - Call Fraction::SetDenom, don't overwrite with invalid value
+  ##### [PASS] m_den   - Correct value?
+  ### [PASS] SetNum
+  #### [PASS] Scenario   - Call Fraction::SetNum, check variable
+  ##### [PASS] m_num   - Correct value?
+  #### [PASS] Scenario   - Call Fraction::SetNum, check variable
+  ##### [PASS] m_num   - Correct value?
+  ### [PASS] Fraction::Setup
+  #### [PASS] Scenario   - Call Setup, check valid values
+  ##### [PASS] m_num   - Correct value?
+  ##### [PASS] m_den   - Correct value?
+  #### [PASS] Scenario   - Set denominator, don't overwrite with invalid denominator.
+  ##### [PASS] m_den   - Correct value?
+
+  # RESULT
+  #---------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 52, PASS:  52, FAIL:  0
+ #********************   PERFECT!   ********************
+  #---------------------------------------------
+\end{lstlisting}
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
+*** *Build and run the program*
+
+- Build the program with the =make= command.
+- Run the tests with =./debug.exe test=
+- Run the program with =./debug.exe NUM1 DENOM1 OPERATION NUM2 DENOM2=
+
 *** *Convert an int to a string:*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   string str = to_string( myInteger );
-#+END_SRC
+\end{lstlisting}
 
 *** *Convert an int to a float:*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   float fl = float( myInteger );
-#+END_SRC
+\end{lstlisting}
 
 *** *Class declaration (.h file):*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   class CLASSNAME
   {
   public:
@@ -247,15 +315,15 @@ $ ./a.out 1 2 - 2 3
   private:
     TYPE VARNAME;
   }; // DON'T FORGET THE SEMICOLON!
-#+END_SRC
+\end{lstlisting}
 
 *** *Class function definition (.cpp file):*
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=form]
   RETURN CLASSNAME::FUNCNAME( PARAMETERS )
   {
   }
-#+END_SRC
+\end{lstlisting}
 
 *** *UML reference:*
 - Top section: Class name
@@ -290,9 +358,9 @@ Create the declaration for the Fraction class according to this UML diagram:
 *NOTE:* Make sure to add this line of code to the bottom of the
 class declaration:
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 friend void Test_Fraction();
-#+END_SRC
+\end{lstlisting}
 
 This will make it so that the unit tests work properly with the Fraction class.
 
@@ -303,18 +371,25 @@ Within Fraction.cpp, implement each of the following functions:
 
 ***** *SetNum*
 
-#+ATTR_HTML: :class funcspecs
-| Return: void               |
-| Parameters: newNum, an int |
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|-------------+--------+----------------------------------------|
+| *Parameter* | *Type* | *Description*                          |
+|-------------+--------+----------------------------------------|
+| newNum      | int    | The new value to set the numerator to. |
+|-------------+--------+----------------------------------------|
 
 Assign the value of the numerator member variable to the value passed in as
 the =newNum= parameter.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *SetDenom*
 
-#+ATTR_HTML: :class funcspecs
-| Return: void                 |
-| Parameters: newDenom, an int |
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|-------------+--------+------------------------------------------|
+| *Parameter* | *Type* | *Description*                            |
+|-------------+--------+------------------------------------------|
+| newDenom    | int    | The new value to set the denominator to. |
+|-------------+--------+------------------------------------------|
 
 ERROR CHECK: Check to see if =newDenom= is an invalid value (i.e., 0). If so,
 display an error message and =return;= to leave the function early without
@@ -323,33 +398,53 @@ changing anything.
 Assign the value of the denominator member variable to the value passed in as
 the =newDenom= parameter.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *GetNum*
 
-#+ATTR_HTML: :class funcspecs
-| Return: int      |
-| Parameters: none |
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|---------------+---+---------------------------------|
+| *Return type* |   | *Description*                   |
+|---------------+---+---------------------------------|
+| int           |   | The numerator of the fraction |
+|---------------+---+---------------------------------|
 
 Return the value of the numerator member variable.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *GetDenom*
 
-#+ATTR_HTML: :class funcspecs
-| Return: int      |
-| Parameters: none |
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|---------------+---+---------------------------------|
+| *Return type* |   | *Description*                   |
+|---------------+---+---------------------------------|
+| int           |   | The denominator of the fraction |
+|---------------+---+---------------------------------|
 
 Return the value of the denominator member variable.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *GetDecimal*
 
-#+ATTR_HTML: :class funcspecs
-| Return: float    |
-| Parameters: none |
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|---------------+---+-------------------------|
+| *Return type* |   | *Description*           |
+|---------------+---+-------------------------|
+| float         |   | The result of num/denom |
+|---------------+---+-------------------------|
 
 Return the result of the numerator divided by the denominator. Note that you
 will need to convert at least one of these items into a float in order for
 the math to preserve the remainder.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *GetString*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|---------------+--------+----------------------------------------------|
+| *Return type* |        | *Description*                                |
+|---------------+--------+----------------------------------------------|
+| string        |        | The fraction in "n/d" format.                |
+|---------------+--------+----------------------------------------------|
 
 #+ATTR_HTML: :class funcspecs
 | Return: string   |
@@ -358,11 +453,15 @@ the math to preserve the remainder.
 Return a string that shows "numerator/denominator". You can use the =to_string=
 function to convert integers to strings.
 
+#+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *CommonDenom*
 
-#+ATTR_HTML: :class funcspecs
-| Return: void              |
-| Parameters: denom, an int |
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|---------------+--------+----------------------------------------------|
+| *Parameter*   | *Type* | *Description*                                |
+|---------------+--------+----------------------------------------------|
+| denom         | int    | The denoninator to adjust this fraction with |
+|---------------+--------+----------------------------------------------|
 
 For this function, multiply the numerator member variable by the =denom=
 parameter and update the numerator member.
@@ -377,136 +476,3 @@ Once you've implemented the Fraction class, uncomment out the code in the lower
 part of =main()= and test out the program.
 
 
-
---------------------------------------------------------------------
-
-* *Graded program 2 - Movie theater tickets*
-
-** *Example output*
-
-Program output:
-
-#+BEGIN_SRC terminal
--- MOVIE THEATER PROGRAM --
-
-1. Morning, $5.99
-2. Afternoon, $8.99
-3. Evening, $12.99
-Choose a ticket to purchase, or 0 to quit: 1
-Added "Morning" to purchase.
-1. Morning, $5.99
-2. Afternoon, $8.99
-3. Evening, $12.99
-Choose a ticket to purchase, or 0 to quit: 1
-Added "Morning" to purchase.
-1. Morning, $5.99
-2. Afternoon, $8.99
-3. Evening, $12.99
-Choose a ticket to purchase, or 0 to quit: 2
-Added "Afternoon" to purchase.
-1. Morning, $5.99
-2. Afternoon, $8.99
-3. Evening, $12.99
-Choose a ticket to purchase, or 0 to quit: 3
-Added "Evening" to purchase.
-1. Morning, $5.99
-2. Afternoon, $8.99
-3. Evening, $12.99
-Choose a ticket to purchase, or 0 to quit: 0
-
--- GOODBYE! --
-#+END_SRC
-
-receipt.txt output:
-
-#+BEGIN_SRC file
-1. Morning $5.99
-2. Morning $5.99
-3. Afternoon $8.99
-4. Evening $12.99
-
-TOTAL PRICE: $33.96
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
-
-Within this program the user can select multiple different movie
-tickets to purchase. When the program closes, it will write a
-"receipt.txt" file out.
-
-**** Classes
-
-The MovieTicket class declaration looks like this:
-
-#+BEGIN_SRC cpp
-class MovieTicket
-{
-public:
-    MovieTicket( string time, float price );
-    void Setup( string time, float price );
-    void Display() const;
-    string GetTime() const;
-    float GetPrice() const;
-
-private:
-    string time;
-    float price;
-};
-#+END_SRC
-
-The Receipt class declaration looks like this:
-
-#+BEGIN_SRC cpp
-class Receipt
-{
-public:
-    Receipt();
-    ~Receipt();
-    void AddToPurchase( MovieTicket ticket );
-
-private:
-    vector<MovieTicket> purchasedTickets;
-    ofstream file;
-};
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-**** Ticket.cpp
-
-Implement the following functions:
-
-***** *MovieTicket::MovieTicket( string time, float price )*
-
-Call the Setup function, passing in this function's parameters
-as arguments to the Setup function.
-
-***** *string MovieTicket::GetTime() const*
-
-Return the member variable =time=.
-
-***** *float MovieTicket::GetPrice() const*
-
-Return the member variable =price=.
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-**** Receipt.cpp
-
-Implement the following functions:
-
-***** *Receipt::Receipt() constructor*
-
-Within the constructor, use the =open= function on the =file=
-member variable to open "receipt.txt".
-
-***** *Receipt::~Receipt() destructor()*
-
-1. Within the destructor use a for loop to iterate over all of the
-   MovieTicket elements in the =purchasedTickets= vector. Within
-   the loop do the following:
-   1. Display purchased ticket =[i]='s time and price using
-      the appropriate Get functions.
-   2. Add the purchased ticket =[i]='s price to the =total=.
-2. After the loop is done make sure to write out the =total= price
-   to the receipt file.
-3. Call the close function on the =file=.

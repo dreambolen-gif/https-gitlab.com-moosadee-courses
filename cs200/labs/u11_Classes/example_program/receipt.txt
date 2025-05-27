@@ -1,0 +1,6 @@
+1. Morning $5.99
+2. Morning $5.99
+3. Afternoon $8.99
+4. Evening $12.99
+
+TOTAL PRICE: $33.96

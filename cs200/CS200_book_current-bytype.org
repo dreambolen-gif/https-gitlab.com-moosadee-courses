@@ -666,3 +666,125 @@
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u09_SearchingSorting/graded_program/main.cpp" src cpp
 #+END_FRAMED
+
+** u10 Recursion
+
+*** practice 1 -  ABC
+**** abc.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u10_Recursion/practice1_abc/abc.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 -  Factorial
+**** factorial.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u10_Recursion/practice2_factorial/factorial.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - Get first uppercase letter
+**** recursion.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u10_Recursion/graded_program/recursion.cpp" src cpp
+#+END_FRAMED
+
+** u11 Classes
+
+*** practice 1 -  Pet
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice1_pet/main.cpp" src cpp
+#+END_FRAMED
+
+**** Pet.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice1_pet/Pet.h" src cpp
+#+END_FRAMED
+
+**** Pet.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice1_pet/Pet.cpp" src cpp
+#+END_FRAMED
+
+
+*** practice 2 -  Ingredient
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice2_ingredient/main.cpp" src cpp
+#+END_FRAMED
+
+**** Ingredient.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice2_ingredient/Ingredient.h" src cpp
+#+END_FRAMED
+
+**** Ingredient.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice2_ingredient/Ingredient.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 -  Constructors
+**** filemanager.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice3_constructors/filemanager.cpp" src cpp
+#+END_FRAMED
+
+**** File.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice3_constructors/File.h" src cpp
+#+END_FRAMED
+
+**** File.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice3_constructors/File.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 -  Destructors
+**** program.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice4_destructor/program.cpp" src cpp
+#+END_FRAMED
+
+**** SmartFile.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice4_destructor/SmartFile.h" src cpp
+#+END_FRAMED
+
+**** SmartFile.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/practice4_destructor/SmartFile.cpp" src cpp
+#+END_FRAMED
+
+
+*** graded 1 - Fractions
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/graded_program/main.cpp" src cpp
+#+END_FRAMED
+
+**** Fraction.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/graded_program/Fraction.h" src cpp
+#+END_FRAMED
+
+**** Fraction.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u11_Classes/graded_program/Fraction.cpp" src cpp
+#+END_FRAMED
