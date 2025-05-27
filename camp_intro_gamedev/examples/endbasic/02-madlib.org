@@ -1,0 +1,58 @@
+#+TITLE: Program 2 - MadLib for EndBASIC
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{basiclatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:02-madlib.png]]
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*EndBASIC link:* [[https://repl.endbasic.dev/]]
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Getting set up:* ::
+  In the EndBASIC screen, type in =EDIT= and hit ENTER.
+  This will open up the place where you can edit your code.
+
+- *Writing the program:* ::
+
+
+\begin{lstlisting}[style=basic]
+  print "----- MAD LIB -----"
+  input "enter an object"; object$
+  input "enter a verb (-ed)"; verb$
+  input "enter something you 'run'"; thingy$
+  print ""
+  print "---- MY STORY ----"
+  print "Once upon a time"
+  print "there was a "; object$
+  print "It ran the wrong "; thingy
+  print "and it "; $verb
+  print ""
+  print "THE END"
+\end{lstlisting}
+
+
+  - You can store text and numbers in =VARIABLES=, which you give a name to.
+    Text (string) variables must end with a dollar sign =$=, but numbers
+    don't need to.
+
+  - You can use the =INPUT= command to ask the user to enter some information,
+    and then store it in a variable to use later.
+
+  - You can write out a variable's value with the =PRINT= command, or if you use
+    a semicolon =;= after a =PRINT "..."= statement, you can append the
+    variable to the end.
+
+- *Running the program:* ::
+  Press the ESCAPE key to go back to the command line. From here,
+  you can type =LIST= to view your program code, or type =RUN=
+  to start it.

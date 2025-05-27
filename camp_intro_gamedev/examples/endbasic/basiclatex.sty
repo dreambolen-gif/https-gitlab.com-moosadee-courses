@@ -1,0 +1,50 @@
+\usepackage{listings}           % source code listings
+\usepackage{mdframed}           % frames
+\usepackage{color}              % colors
+
+
+% STYLED CODE OUTPUT EXAMPLE ---------------------------------------------------
+
+\definecolor{basictxt}{rgb}{0.54, 0.27, 0.07}
+\definecolor{basiccom}{rgb}{0,0.02,0.6}
+\definecolor{basickey}{rgb}{0.69,0.18, 0.36}
+\definecolor{basicbg}{rgb}{1.0, 0.98, 0.90}
+
+\lstdefinestyle{basic}{
+  language=BASIC,
+  showspaces=false,
+  showstringspaces=false,
+  tabsize=2,
+  basicstyle=\ttfamily\small\color{basictxt},
+  commentstyle=\ttfamily\color{basiccom},
+  keywordstyle=\ttfamily\color{basickey},
+  backgroundcolor=\color{basicbg},
+  breakatwhitespace=false,
+  frame=single,
+  keepspaces=true,
+  breaklines=true,
+  stepnumber=1,
+  numbers=left,
+}
+
+\definecolor{termtxt}{rgb}{1, 1, 1}
+\definecolor{termcom}{rgb}{0.8, 0.8, 0.8}
+\definecolor{termkey}{rgb}{1, 1, 0.8}
+\definecolor{termbg}{rgb}{0.33, 0.33, 0.33}
+
+\lstdefinestyle{terminal}{
+  language=bash,
+  showspaces=false,
+  showstringspaces=false,
+  tabsize=2,
+  basicstyle=\ttfamily\small\color{termtxt},
+  commentstyle=\ttfamily\color{termcom},
+  keywordstyle=\ttfamily\color{termkey},
+  backgroundcolor=\color{termbg},
+  breakatwhitespace=false,
+  frame=single,
+  keepspaces=true,
+  breaklines=true,
+  stepnumber=1,
+  numbers=left,
+}

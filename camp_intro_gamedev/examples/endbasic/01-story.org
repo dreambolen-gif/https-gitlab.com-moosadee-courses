@@ -1,0 +1,50 @@
+#+TITLE: Program 1 - Story for EndBASIC
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{basiclatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:01-story.png]]
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*EndBASIC link:* [[https://repl.endbasic.dev/]]
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Getting set up:* ::
+  In the EndBASIC screen, type in =EDIT= and hit ENTER.
+  This will open up the place where you can edit your code.
+
+- *Writing the program:* ::
+  You can use the =PRINT= command to display text to the screen.
+  Make sure your text is written within double quotes "".
+
+\begin{lstlisting}[style=basic]
+  print "---- MY STORY ----"
+  print "Once upon a time"
+  print "there was a computer."
+  print "It ran the wrong program"
+  print "and then it exploded."
+  print ""
+  print "THE END"
+\end{lstlisting}
+
+Customize your program by writing whatever story you want!
+
+- *Running the program:* ::
+
+
+  - Press the ESCAPE key to go back to the command line. From here,
+     you can type =LIST= to view your program code, or type =RUN=
+     to start it.
+
+  - You can also type in =CLS= to clear the screen before you =RUN=
+    your program.

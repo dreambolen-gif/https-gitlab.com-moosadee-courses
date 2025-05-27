@@ -18,15 +18,24 @@ Ice breakers:
 - Kahoot? Those say up to 10 players...
 
 - SQUEAK:
-
   - Players: [[https://rachel.likespizza.com/web-games/squeak/]]
   - Present: [[https://rachel.likespizza.com/web-games/squeak/present.php]]
   - Admin: [[https://rachel.likespizza.com/web-games/squeak/admin.php]]
 
 ** *Part 1: History of computers and game development*
 
-- [[https://www.masswerk.at/spacewar/][Spacewar! - 1962]]
-- [[https://www.pcjs.org/software/pcx86/game/infocom/zork1/][Zork - 1977]]
+- *Class note:* Mention that we're starting with old computers
+  and will be "evolving" each day to better graphics and coding.
+
+- Quick summary of old computers...
+  - PDP1: [[https://www.youtube.com/watch?v=7bzWnaH-0sg]]
+  - [[https://www.masswerk.at/spacewar/][Spacewar! - 1962]]
+- 1970s, 1980s Personal Computers...
+  - [[https://www.pcjs.org/software/pcx86/game/infocom/zork1/][Zork - 1977]]
+  - Type-in games:
+    - [[https://archive.org/details/1983-09-compute-magazine]]
+    - [[https://archive.org/details/how-to-create-adventure-games]]
+    - [[https://archive.org/details/micro-adventure-4-time-trap]]
 
 
 ** *Part 2: Step-by-step: Logo/Turtle coding*

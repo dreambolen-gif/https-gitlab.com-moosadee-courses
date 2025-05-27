@@ -11,10 +11,12 @@
 
 * 🖥️ Getting Started with Game Development - Summer 2025
 
+- Quick link to this page: [[https://bit.ly/gamedev-summer2025]]
 - Instructor: R.W. "Moose" Singh
 - [[https://www.jccc.edu/academics/ce/summer-youth-ce/][JCCC Youth Enrichment]]
 - Grades 7-9: June 2nd - June 5th, 2025, 8:00 am - 12:00 pm, RC 380
 - Grades 4-6: June 2nd - June 5th, 2025, 1:00 pm - 4:00 pm, RC 380
+
 
 ** Day 1 (June 2nd)
 
@@ -41,6 +43,24 @@
 
 *** *Part 3: Just the BASICs!*
 - [[https://repl.endbasic.dev/][EndBASIC]]
+
+*Lessons*
+
+1. [[file:examples/endbasic/01-story.pdf][Program 1: Story]]
+2. [[file:examples/endbasic/02-madlib.pdf][Program 2: Mad Lib]]
+
+*Type-in games and activities*
+
+| Compute! Magazine         | Micro Adventrue            | Other books                     |
+| [[file:assets/compute.jpg]]   | [[file:assets/microadv04.jpg]] | [[file:assets/adventure.jpg]]       |
+| [[https://archive.org/details/1983-09-compute-magazine][Compute! Magazine 1983-09]] | [[https://archive.org/details/tibook_micro-adventure-one-space-attack][ Space Attack]]              | [[https://archive.org/details/how-to-create-adventure-games][How to create adventure games]]   |
+| [[https://archive.org/details/1982-03-compute-magazine][Compute! Magazine 1982-03]] | [[https://archive.org/details/micro-adventure-4-time-trap][ Time Trap]]                 | [[https://archive.org/details/UsborneGuide/mode/2up][Usborne Guide to Computer Games]] |
+| [[https://archive.org/details/1983-02-compute-magazine][Compute! Magazine 1983-02]] | [[https://archive.org/details/tibook_micro-adventure-five-mind-benders][ Mindbenders]]               |                                 |
+|                           | [[https://archive.org/details/micro-adventure-8-the-big-freeze][ The Big Freeze]]            |                                 |
+
+
+
+
 
 
 
