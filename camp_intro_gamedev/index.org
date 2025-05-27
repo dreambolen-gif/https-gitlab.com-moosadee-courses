@@ -1,0 +1,64 @@
+# -*- mode: org -*-
+
+#+TITLE: Getting Started with Game Development
+#+AUTHOR: Rachel Wil Sha Singh
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../css/style.css" />
+#+HTML_HEAD: <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+* 🖥️ Getting Started with Game Development - Summer 2025
+
+- Instructor: R.W. "Moose" Singh
+- [[https://www.jccc.edu/academics/ce/summer-youth-ce/][JCCC Youth Enrichment]]
+- Grades 7-9: June 2nd - June 5th, 2025, 8:00 am - 12:00 pm, RC 380
+- Grades 4-6: June 2nd - June 5th, 2025, 1:00 pm - 4:00 pm, RC 380
+
+** Day 1 (June 2nd)
+
+*** *Part 0: Introductions and welcome!*
+
+- [[https://www.youtube.com/watch?v=szdbKz5CyhA&list=PLZLb1U9SO6PaI9g-POa5CduAMdTSCvYJb][While we wait for everyone - Old computing videos]]
+
+*Introductions!*
+
+- What's your name?
+- What school do you go to?
+- What's your favorite video game?
+
+*Ice breaker: Squeak!*
+- Player view: [[https://rachel.likespizza.com/web-games/squeak/]]
+
+*** *Part 1: History of computers and game development*
+
+- [[https://www.masswerk.at/spacewar/][Spacewar! - 1962]]
+- [[https://www.pcjs.org/software/pcx86/game/infocom/zork1/][Zork - 1977]]
+
+*** *Part 2: Step-by-step: Logo/Turtle coding*
+- [[https://www.calormen.com/jslogo/][Logo (Turtle)]]
+
+*** *Part 3: Just the BASICs!*
+- [[https://repl.endbasic.dev/][EndBASIC]]
+
+
+
+
+** Day 2 (June 3rd)
+
+*** *Part 0: Ice breakers*
+
+*** *Part 1: Computer graphics and (x,y) coordinates*
+
+*** *Part 2: Tic80 - coding, art, and games*
+
+** Day 3 (June 4th)
+
+*** *Part 0:*
+
+*** *Part 1: Lua and Love2D*
+
+** Day 4 (June 5th)
+
+*** *Game Jam!*

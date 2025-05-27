@@ -1,0 +1,38 @@
+
+* Day 1 (June 2nd)
+
+** *Part 0: Introductions and welcome!*
+- [[https://www.youtube.com/watch?v=szdbKz5CyhA&list=PLZLb1U9SO6PaI9g-POa5CduAMdTSCvYJb][While we wait for everyone - Old computing videos]]
+
+Introductions:
+- Maybe run my Commodore 64 emulator and set student names
+  as different variables (=A$=, =B$=, etc.) as we take
+  attendance?
+- Name, school, favorite video game?
+
+Ice breakers:
+- Could play a round of QuipLash as the ice breaker. They can
+  "log in" to the game from the lab computer.
+  QuipLash is 8 players only.
+  - My "Squeak" implementation instead?
+- Kahoot? Those say up to 10 players...
+
+- SQUEAK:
+
+  - Players: [[https://rachel.likespizza.com/web-games/squeak/]]
+  - Present: [[https://rachel.likespizza.com/web-games/squeak/present.php]]
+  - Admin: [[https://rachel.likespizza.com/web-games/squeak/admin.php]]
+
+** *Part 1: History of computers and game development*
+
+- [[https://www.masswerk.at/spacewar/][Spacewar! - 1962]]
+- [[https://www.pcjs.org/software/pcx86/game/infocom/zork1/][Zork - 1977]]
+
+
+** *Part 2: Step-by-step: Logo/Turtle coding*
+- [[https://www.calormen.com/jslogo/][Logo (Turtle)]]
+
+** *Part 3: Just the BASICs!*
+- EndBASIC has some example games and programs here:
+  https://www.endbasic.dev/gallery.html
+  - Documentation: https://www.endbasic.dev/docs.html

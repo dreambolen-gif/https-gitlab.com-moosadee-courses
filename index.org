@@ -68,13 +68,15 @@ Other classes: CS 134, CS 210, CS 211
 
 * Small lessons / stuff for events
 
-- *Intro to Game Development for Teens (grades 7 - 9)*:
-  Includes lesson plan for teacher and printable instructions
-  for students.
-  - [[file:kids/intro-gamedev-for-teens/teacher-guide.pdf][Teacher's guide]]
-  - [[file:kids/intro-gamedev-for-teens/student-instructions.pdf][Student's instructions]]
-  - [[file:kids/intro-gamedev-for-teens/quick-reference.pdf][Quick reference page]]
-  - [[https://gitlab.com/moosadee/courses/-/blob/main/kids/intro-gamedev-for-teens/README.org?ref_type=heads][Links navigation page]]
+- [[file:camp_intro_gamedev/index.org][Getting Started with Game Development - Summer 2025]]
+
+# - *Intro to Game Development for Teens (grades 7 - 9)*:
+#   Includes lesson plan for teacher and printable instructions
+#   for students.
+#   - [[file:kids/intro-gamedev-for-teens/teacher-guide.pdf][Teacher's guide]]
+#   - [[file:kids/intro-gamedev-for-teens/student-instructions.pdf][Student's instructions]]
+#   - [[file:kids/intro-gamedev-for-teens/quick-reference.pdf][Quick reference page]]
+#   - [[https://gitlab.com/moosadee/courses/-/blob/main/kids/intro-gamedev-for-teens/README.org?ref_type=heads][Links navigation page]]
 
 # - [[file:kids/index.html][CompSci for Kids and Beginners]]
 
