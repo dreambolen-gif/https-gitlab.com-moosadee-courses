@@ -11,7 +11,6 @@ void Recipe::SetName( string newName )
 
 void Recipe::AddIngredient( Ingredient newIngredient )
 {
-    m_ingredients.push_back( newIngredient );                       // SOLUTION
 }
 
 string Recipe::GetName() const
@@ -25,11 +24,4 @@ void Recipe::Display( float batches ) const
          << " (" << batches << " batches)" << endl << endl;
     cout << "INGREDIENTS:" << endl;
 
-    for ( size_t i = 0; i < m_ingredients.size(); i++ )             // SOLUTION
-    {                                                               // SOLUTION
-        cout << "- " << m_ingredients[i].GetAmount() * batches      // SOLUTION
-             << " "                                                 // SOLUTION
-             << m_ingredients[i].GetUnit() << " of "                // SOLUTION
-             << m_ingredients[i].GetName() << endl;                 // SOLUTION
-    }                                                               // SOLUTION
 }

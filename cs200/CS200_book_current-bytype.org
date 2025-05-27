@@ -788,3 +788,96 @@
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u11_Classes/graded_program/Fraction.cpp" src cpp
 #+END_FRAMED
+
+** u12 Composition and inheritance
+
+*** practice 1 -  Inheritance
+**** store.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice1_inheritance/store.cpp" src cpp
+#+END_FRAMED
+
+**** People.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice1_inheritance/People.h" src cpp
+#+END_FRAMED
+
+
+**** People.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice1_inheritance/People.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - Composition
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/main.cpp" src cpp
+#+END_FRAMED
+
+**** Ingredient.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Ingredient.h" src cpp
+#+END_FRAMED
+
+
+**** Ingredient.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Ingredient.cpp" src cpp
+#+END_FRAMED
+
+**** Recipe.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Recipe.h" src cpp
+#+END_FRAMED
+
+**** Recipe.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Recipe.cpp" src cpp
+#+END_FRAMED
+
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/main.cpp" src cpp
+#+END_FRAMED
+
+*** graded 1 - Products
+
+**** main.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/main.cpp" src cpp
+#+END_FRAMED
+
+**** ProductFamily.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductFamily.h" src cpp
+#+END_FRAMED
+
+**** ProductFamily.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductFamily.cpp" src cpp
+#+END_FRAMED
+
+**** ProductManager.h
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductManager.h" src cpp
+#+END_FRAMED
+
+**** ProductManager.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductManager.cpp" src cpp
+#+END_FRAMED
+ 

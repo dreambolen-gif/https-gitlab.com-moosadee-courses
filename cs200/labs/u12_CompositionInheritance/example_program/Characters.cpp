@@ -30,78 +30,78 @@ void Character::Setup( string newName, int newHealth,
 void Character::SetName( string newName )
 {
     // TODO: Implement me!
-    m_name = newName;                                               // SOLUTION
+    m_name = newName;
 }
 
 void Character::SetAttackPower( int newAttackPower )
 {
     // TODO: Implement me!
-    m_attackPower = newAttackPower;                                 // SOLUTION
+    m_attackPower = newAttackPower;
 }
 
 void Character::SetHealPower( int newHealPower )
 {
     // TODO: Implement me!
-    m_healPower = newHealPower;                                     // SOLUTION
+    m_healPower = newHealPower;
 }
 
 string Character::GetName() const
 {
     // TODO: Implement me!
     return ""; // TODO: Remove this line!
-    return m_name;                                                  // SOLUTION
+    return m_name;
 }
 
 int Character::GetHealth() const
 {
     // TODO: Implement me!
     return -1; // TODO: Remove this line!
-    return m_health;                                                // SOLUTION
+    return m_health;
 }
 
 int Character::GetMaxHealth() const
 {
     // TODO: Implement me!
     return -1; // TODO: Remove this line!
-    return m_maxHealth;                                             // SOLUTION
+    return m_maxHealth;
 }
 
 int Character::GetAttackPower() const
 {
     // TODO: Implement me!
     return -1; // TODO: Remove this line!
-    return m_attackPower;                                           // SOLUTION
+    return m_attackPower;
 }
 
 int Character::GetHealPower() const
 {
     // TODO: Implement me!
     return -1; // TODO: Remove this line!
-    return m_healPower;                                             // SOLUTION
+    return m_healPower;
 }
 
 void Character::SetHealth( int newHealth )
 {
     // TODO: Implement me!
-    m_health = newHealth;                                           // SOLUTION
-    m_maxHealth = newHealth;                                        // SOLUTION
+    m_health = newHealth;
+    m_maxHealth = newHealth;
 }
 
 void Character::TakeDamage( int damage )
 {
     // TODO: Implement me!
-    m_health -= damage;                                             // SOLUTION
-    if ( m_health < 0 ) { m_health = 0; }                           // SOLUTION
+    m_health -= damage;
+    if ( m_health < 0 ) { m_health = 0; }
 }
 
 void Character::HealSelf()
 {
     // TODO: Implement me!
-    m_health += m_healPower;                                        // SOLUTION
-    if ( m_health > m_maxHealth )                                   // SOLUTION
-    {                                                               // SOLUTION
-        m_health = m_maxHealth;                                     // SOLUTION
-    }                                                               // SOLUTION
+    m_health += m_healPower;
+    if ( m_health > m_maxHealth )
+    {
+        m_health = m_maxHealth;
+    }
 }
 
 void Character::Display() const
@@ -133,15 +133,15 @@ Player::Player( string newName, int newHealth,
 string Player::DecideAction() const
 {
     // TODO: Implement me!
-    vector<string> choices = { "ATTACK", "HEAL" };                  // SOLUTION
-    for ( size_t i = 0; i < choices.size(); i++ )                   // SOLUTION
-    {                                                               // SOLUTION
-        cout << i+1 << ". " << choices[i] << endl;                  // SOLUTION
-    }                                                               // SOLUTION
-    cout << endl << "Your choice: ";                                // SOLUTION
-    int choice;                                                     // SOLUTION
-    cin >> choice;                                                  // SOLUTION
-    return choices[ choice-1 ];                                     // SOLUTION
+    vector<string> choices = { "ATTACK", "HEAL" };
+    for ( size_t i = 0; i < choices.size(); i++ )
+    {
+        cout << i+1 << ". " << choices[i] << endl;
+    }
+    cout << endl << "Your choice: ";
+    int choice;
+    cin >> choice;
+    return choices[ choice-1 ];
 }
 
 // ------------------------------------------------------------------------ NPC

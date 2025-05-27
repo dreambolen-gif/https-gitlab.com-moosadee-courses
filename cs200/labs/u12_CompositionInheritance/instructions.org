@@ -228,275 +228,134 @@ and name (=GetName()=). Make sure to multiple the amount by the =batches= given.
 
 ** *Example output*
 
-Game output:
-
 \begin{lstlisting}[style=terminal]
-./game.exe
+$ ./debug.exe
+-- PRODUCT MANAGER --
 
+TYPE           NAME           PRICE     CALORIES  BRAND     YEAR      RATING
 --------------------------------------------------------------------------------
-ADVENTURE - not the one from 1977
---------------------------------------------------------------------------------
-Enter your character's name: Bob
-Which class are you?
-1. Warrior
-2. Sorcerer
-3. Red Mage
-1
+GENERIC        Ballpoint Pen  1.25
+GENERIC        Notebook       2.50
+FOOD           Burrito        2.59      300       Yum!
+FOOD           Chicken        5.79      600       Yum!
+MOVIE          Bambi          29.99                         1942      G
+MOVIE          The Matrix     29.99                         1999      R
 
---------------------------------------------------------------------------------
-LOCATION: Forest edge
-You are standing at the end of a forest.
+$ ./debug.exe test
+Run tester...
+    [PASS] Functions   - All tests pass?
 
-There is a Giant Mosquito here!
-You cannot leave until you defeat them!
+     [PASS] FoodProduct
+      [PASS] obj.m_calories = 222; obj.GetCalories() = 222?
+      [PASS] obj.m_calories = 555; obj.GetCalories() = 555?
+      [PASS] FoodProduct obj; obj.SetBrand("qwerty"); obj.m_brand = qwerty?
+      [PASS] FoodProduct obj; obj.SetBrand("cheese"); obj.m_brand = cheesse?
+      [PASS] FoodProduct obj; obj.SetCalories(123); obj.m_calories = 123?
+      [PASS] FoodProduct obj; obj.SetCalories(345); obj.m_calories = 345?
+      [PASS] FoodProduct obj();
+       [PASS] m_name   - Is it UNSET?
+       [PASS] m_price   - Is it 0.000000?
+       [PASS] m_calories   - Is it 0?
+       [PASS] m_brand   - Is it UNSET?
+      [PASS] FoodProduct obj( "aaa", 111, 22, "bbb");
+       [PASS] m_name   - Is it aaa?
+       [PASS] m_price   - Is it 111.000000?
+       [PASS] m_calories   - Is it 22?
+       [PASS] m_brand   - Is it bbb?
 
-COMMANDS: ATTACK / HEAL
+     [PASS] GenericProduct
+      [PASS] obj.m_name = "hello"; obj.GetName() = hello?
+      [PASS] obj.m_name = "meow"; obj.GetName() = meow?
+      [PASS] obj.m_price = 12.35; obj.GetPrice() = 12.35?
+      [PASS] obj.m_price = 7.65; obj.GetPrice() = 7.65?
+      [PASS] GenericProduct obj; obj.SetName(qwerty)
+      [PASS] GenericProduct obj; obj.SetName(cheese)
+      [PASS] GenericProduct obj; obj.SetPrice(9.950000)
+      [PASS] GenericProduct obj();
+       [PASS] m_name   - Is it UNSET?
+       [PASS] m_price   - Is it 0.000000?
+      [PASS] GenericProduct obj(asdf,123.449997);
+       [PASS] m_name   - Is it asdf?
+       [PASS] m_price   - Is it 123.449997?
 
-What do you want to do?
-NAME: Bob                               HEALTH: 50/50
-NAME: Giant Mosquito                    HEALTH: 10/10
-1. ATTACK
-2. HEAL
+     [PASS] MovieProduct
+      [PASS] obj.m_year = 222; obj.GetYear() = 222?
+      [PASS] obj.m_year = 555; obj.GetYear() = 555?
+      [PASS] MovieProduct obj; obj.SetRating("qwerty"); obj.m_rating = qwerty?
+      [PASS] MovieProduct obj; obj.SetRating("cheese"); obj.m_rating = cheesse?
+      [PASS] MovieProduct obj; obj.SetYear(123); obj.m_year = 123?
+      [PASS] MovieProduct obj; obj.SetYear(345); obj.m_year = 345?
+      [PASS] MovieProduct obj();
+       [PASS] m_name   - Is it UNSET?
+       [PASS] m_price   - Is it 0.000000?
+       [PASS] m_year   - Is it 0?
+       [PASS] m_rating   - Is it UNSET?
+      [PASS] MovieProduct obj( "aaa", 111, "bbb", 22);
+       [PASS] m_name   - Is it aaa?
+       [PASS] m_price   - Is it 111.000000?
+       [PASS] m_year   - Is it 22?
+       [PASS] m_rating   - Is it bbb?
 
-Your choice: 1
-Bob performs "attack"...
-Bob hits Giant Mosquito for 20 damage!
-Giant Mosquito performs "attack"...
-Giant Mosquito hits Bob for 2 damage!
+     [PASS] ProductManager
+      [PASS] ProductManager man; man.AddProduct("TEST", 123); is item added?
+       [PASS] man.m_genericProducts.size() = 1?
+       [PASS] man.m_genericProducts[0].m_name = TEST?
+       [PASS] man.m_genericProducts[0].m_price = 123?
+      [PASS] ProductManager man; man.AddProduct("TEST", 123); is item added?
+       [PASS] man.m_foodProducts.size() = 1?
+       [PASS] man.m_foodProducts[0].m_name = TEST?
+       [PASS] man.m_foodProducts[0].m_price = 123?
+       [PASS] man.m_foodProducts[0].m_calories = 45?
+       [PASS] man.m_foodProducts[0].m_brand = 123?
+      [PASS] ProductManager man; man.AddProduct("TEST", 123); is item added?
+       [PASS] man.m_movieProducts.size() = 1?
+       [PASS] man.m_movieProducts[0].m_name = TEST?
+       [PASS] man.m_movieProducts[0].m_price = 123?
+       [PASS] man.m_movieProducts[0].m_year = 45?
+       [PASS] man.m_movieProducts[0].m_rating = 123?
+
+  #---------------------------------------------
+  # TESTING COMPLETE.
+  # TOTAL TESTS: 65, PASS:  65, FAIL:  0
+  #***************   PERFECT!   ***************
+  #---------------------------------------------
 \end{lstlisting}
 
-Test output:
+** *Reference*
 
-\begin{lstlisting}[style=terminal]
-./game.exe test
-TESTS BEGIN (Area)--------------------------------------------------------------
-[PASS] Area - Default constructor should set pointers to nullptr
-[PASS] Area - Param. ctor should set pointers to nullptr and set name/description
-[PASS] Area - Call Setup function, check values
-[PASS] Area - Call SetName function, check value
-[PASS] Area - Call SetDescription function, check value
-[PASS] Area - Call SetNeighbor function, check value
-[PASS] Area - Call SetNeighbor function, check value
-[PASS] Area - Call SetNeighbor function, check value
-[PASS] Area - Call SetNeighbor function, check value
-[PASS] Area - Call SetEnemy, check value
-[PASS] Area - Set m_name, check GetName()
-[PASS] Area - Set m_description, check GetDescription()
-[PASS] Area - Set m_ptrNorth, check GetNeighbor
-[PASS] Area - Set m_ptrSouth, check GetNeighbor
-[PASS] Area - Set m_ptrEast, check GetNeighbor
-[PASS] Area - Set m_ptrWest, check GetNeighbor
-[PASS] Area - Set m_enemy, check GetEnemyRef
-[NOTE] Area Display() should be tested manually!
-FINISHED (17 TESTS, 17 PASS, 0 FAIL)--------------------------------------------
-
-TESTS BEGIN (Character)---------------------------------------------------------
-[PASS] Character - Parameterized constructor should set member variables
-[PASS] Character - Parameterized constructor should set member variables
-[PASS] Character - Call Setup, check values
-[PASS] Character - Call SetName function, check value
-[PASS] Character - Call SetHealth, check values
-[PASS] Character - Call SetAttackPower function, check value
-[PASS] Character - Call SetHealPower function, check value
-[PASS] Character - Set m_name, check GetName()
-[PASS] Character - Set m_health, call GetHealth()
-[PASS] Character - Set m_maxHealth, call GetMaxHealth()
-[PASS] Character - Set m_attackPower, call GetAttackPower()
-[PASS] Character - Set m_healPower, call GetHealPower()
-[PASS] Character - Setup character, call HealSelf, check values
-[PASS] Character - Setup character, call TakeDamage, check values
-[NOTE] Player/NPC DecideAction() should be tested manually!
-[NOTE] Character Display() should be tested manually!
-FINISHED (14 TESTS, 14 PASS, 0 FAIL)--------------------------------------------
-\end{lstlisting}
+- Build the program with the =make= command.
+- Run the tests with =./debug.exe test=
+- Run the program with =./debug.exe=
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
-The following classes have been declared.
+Within the *ProductFamily.h* file you'll find declarations for a GenericProduct
+class and a FoodProduct class. You will implement the MovieProduct class,
+which should inherit from GenericProduct and add a couple of additional
+fields:
 
 
 #+ATTR_LATEX: :mode table :align | l |
-|---------------------------------------------------------------|
-| *Area*                                                        |
-|---------------------------------------------------------------|
-| - =m_name= : string                                           |
-| - =m_description= : string                                    |
-| - =m_ptrNorth= : Area*                                        |
-| - =m_ptrSouth= : Area*                                        |
-| - =m_ptrEast= : Area*                                         |
-| - =m_ptrWest= : Area*                                         |
-| - =m_enemy= : NPC                                             |
-|---------------------------------------------------------------|
-| + Area()                                                      |
-| + Area( newName : string, newDescription : string )           |
-| + Setup( newName : string, newDescription : string ) : void   |
-| + SetName( newName : string ) : void                          |
-| + SetDescription( newDescription : string ) : void            |
-| + SetNeighbor( direction : char, areaPointer : Area* ) : void |
-| + SetEnemy( newEnemy : NPC ) : void                           |
-| + GetName() const : string                                    |
-| + GetDescription() const : string                             |
-| + GetNeighbor( direction : char ) : Area*                     |
-| + GetEnemyRef() : NPC&                                        |
-| + Display() const : void                                      |
-|---------------------------------------------------------------|
+|----------------------------------------------------|
+| *MovieProduct* inherits GenericProduct             |
+|----------------------------------------------------|
+| - =m_rating= : string                              |
+| - =m_year= : int                                   |
+|----------------------------------------------------|
+| + MovieProduct()                                   |
+| + MovieProduct( newName : string, newPrice : float |
+| newRating : string, newYear : int )                |
+|                                                    |
+| + SetRating( newRating : string ) : void           |
+| + SetYear( newYear : int ) : void                  |
+| + GetRating() const : string                       |
+| + GetYear() const : int                            |
+|----------------------------------------------------|
 
-One location in the game. It contains pointers to other =Area=
-objects as well as an =NPC= (enemy/monster) that can be in that location.
+*Make sure you also include this line within the class declaration:*
+=friend class FunctionTester;=
 
-#+ATTR_LATEX: :mode table :align | l |
-|------------------------------------------------------------|
-| *Character*                                                |
-|------------------------------------------------------------|
-| - =m_name= : string                                        |
-| - =m_health= : int                                         |
-| - =m_maxHealth= : int                                      |
-| - =m_attackPower= : int                                    |
-| - =m_healPower= : int                                      |
-|------------------------------------------------------------|
-| + Character()                                              |
-| + Character( newName : string, newHealth : int,            |
-| ........... newAttackPower : int, newHealPower : int )     |
-| + Setup( newName : string, newHealth : int,                |
-| ........ newAttackPower : int, newHealPower : int ) : void |
-| + SetName( newName : string ) : void                       |
-| + GetName() const : string                                 |
-| + SetHealth( newHealth : int ) : void                      |
-| + GetHealth() const : int                                  |
-| + GetMaxHealth() const : int                               |
-| + SetAttackPower( newAttackPower : int ) : void            |
-| + GetAttackPower() const : int                             |
-| + SetHealPower( newHealPower : int ) : void                |
-| + GetHealPower() const : int                               |
-| + TakeDamage( damage : int ) : void                        |
-| + HealSelf() : void                                        |
-| + DecideAction() const : string                            |
-| + Display() const : void                                   |
-|------------------------------------------------------------|
-
-#+ATTR_LATEX: :mode table :align | l |
-|------------------------------------------------------|
-| *Player* (inherits Character)                        |
-|------------------------------------------------------|
-| + Player()                                           |
-| + Player( newName : string, newHealth : int          |
-| ......... newAttackPower : int, newHealPower : int ) |
-| + DecideAction() const : string                      |
-|------------------------------------------------------|
-
-#+ATTR_LATEX: :mode table :align | l |
-|---------------------------------------------------|
-| *NPC* (inherits Character)                        |
-|---------------------------------------------------|
-| + NPC()                                           |
-| + NPC( newName : string, newHealth : int,         |
-| ...... newAttackPower : int, newHealPower : int ) |
-| + DecideAction() const : string                   |
-|---------------------------------------------------|
-
-
-You will be implementing the following functions, and check your work with
-the automated unit tests. After all the tests pass, the game should be playable.
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-*** *Area.cpp*
-
-**** *=void Area::SetName( string newName )=*
-
-Set the corresponding member variable to the value passed in as a parameter.
-
-**** *=void Area::SetDescription( string newDescription )=*
-
-Set the corresponding member variable to the value passed in as a parameter.
-
-**** *=void Area::SetEnemy( NPC newEnemy )=*
-
-Set the corresponding member variable to the value passed in as a parameter.
-
-**** *=string Area::GetName() const=*
-
-Return the corresponding member variable.
-
-**** *=string Area::GetDescription() const=*
-
-Return the corresponding member variable.
-
-**** =void Area::SetNeighbor( char direction, Area* areaPointer )=
-
-Check the =direction= parameter given, and then set the corresponding neighbor
-pointer to the =areaPointer= given.
-
-| Direction | Neighbor pointer |
-|-----------+------------------|
-| ='N'=     | =m_ptrNorth=     |
-| ='S'=     | =m_ptrSouth=     |
-| ='E'=     | =m_ptrEast=      |
-| ='W'=     | =m_ptrWest=      |
-
-**** =Area* Area::GetNeighbor( char direction )=
-
-Depending on the value of =direction= return the corresponding neighbor pointer.
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-*** *Characters.cpp*
-
-**** *=void Character::SetName( string newName )=*
-
-Set the corresponding member variable to the value passed in as a parameter.
-
-**** *=void Character::SetAttackPower( int newAttackPower )=*
-
-Set the corresponding member variable to the value passed in as a parameter.
-
-**** *=void Character::SetHealPower( int newHealPower )=*
-
-Set the corresponding member variable to the value passed in as a parameter.
-
-**** *=string Character::GetName() const=*
-
-Return the corresponding member variable.
-
-**** *=int Character::GetHealth() const=*
-
-Return the corresponding member variable.
-
-**** *=int Character::GetMaxHealth() const=*
-
-Return the corresponding member variable.
-
-**** *=int Character::GetAttackPower() const=*
-
-Return the corresponding member variable.
-
-**** *=int Character::GetHealPower() const=*
-
-Return the corresponding member variable.
-
-**** *=void Character::SetHealth( int newHealth )=*
-
-Set the =m_health= and =m_maxHealth= member variables to the value passed
-in as a parameter.
-
-**** *=void Character::TakeDamage( int damage )=*
-
-Subtract the damage from the =m_health=.
-If =m_health= is less than 0, set it to 0.
-
-**** *=void Character::HealSelf()=*
-
-Add the =m_healPower= value to the =m_health= for the character.
-
-If =m_health= is greater than =m_maxHealth=, then set =m_health= to the
-max value.
-
-**** *=string Player::DecideAction() const=*
-
-Display a list of choices to the player: ATTACK or HEAL.
-
-Have the player enter their selection.
-
-This function should return either "ATTACK" or "HEAL" based on the user
-  response.
-
-
+You will want to go into FractionTester.cpp as well and un-comment-out
+the tests in the =void FunctionTester::Test_MovieProduct()= and
+=void FunctionTester::Test_ProductManager()= functions.

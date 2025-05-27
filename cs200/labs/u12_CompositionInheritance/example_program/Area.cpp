@@ -26,59 +26,59 @@ void Area::Setup( string newName, string newDescription )
 void Area::SetName( string newName )
 {
     // TODO: Implement me!
-    m_name = newName;                                               // SOLUTION
+    m_name = newName;
 }
 
 void Area::SetDescription( string newDescription )
 {
     // TODO: Implement me!
-    m_description = newDescription;                                 // SOLUTION
+    m_description = newDescription;
 }
 
 void Area::SetEnemy( NPC newEnemy )
 {
     // TODO: Implement me!
-    m_enemy = newEnemy;                                             // SOLUTION
+    m_enemy = newEnemy;
 }
 
 string Area::GetName() const
 {
     // TODO: Implement me!
     return ""; // TODO: Remove this line!
-    return m_name;                                                  // SOLUTION
+    return m_name;
 }
 
 string Area::GetDescription() const
 {
     // TODO: Implement me!
     return ""; // TODO: Remove this line!
-    return m_description;                                           // SOLUTION
+    return m_description;
 }
 
 void Area::SetNeighbor( char direction, Area* areaPointer )
 {
     // TODO: Implement me!
-    switch ( direction )                                            // SOLUTION
-    {                                                               // SOLUTION
-    case 'N': m_ptrNorth = areaPointer; break;                      // SOLUTION
-    case 'S': m_ptrSouth = areaPointer; break;                      // SOLUTION
-    case 'E': m_ptrEast = areaPointer; break;                       // SOLUTION
-    case 'W': m_ptrWest = areaPointer; break;                       // SOLUTION
-    default: cerr << "ERROR: Unknown direction!" << endl;           // SOLUTION
-    }                                                               // SOLUTION
+    switch ( direction )
+    {
+    case 'N': m_ptrNorth = areaPointer; break;
+    case 'S': m_ptrSouth = areaPointer; break;
+    case 'E': m_ptrEast = areaPointer; break;
+    case 'W': m_ptrWest = areaPointer; break;
+    default: cerr << "ERROR: Unknown direction!" << endl;
+    }
 }
 
 Area* Area::GetNeighbor( char direction )
 {
     // TODO: Implement me!
-    switch( direction )                                             // SOLUTION
-    {                                                               // SOLUTION
-    case 'N': return m_ptrNorth; break;                             // SOLUTION
-    case 'S': return m_ptrSouth; break;                             // SOLUTION
-    case 'E': return m_ptrEast; break;                              // SOLUTION
-    case 'W': return m_ptrWest; break;                              // SOLUTION
-    default: return nullptr;                                        // SOLUTION
-    }                                                               // SOLUTION
+    switch( direction )
+    {
+    case 'N': return m_ptrNorth; break;
+    case 'S': return m_ptrSouth; break;
+    case 'E': return m_ptrEast; break;
+    case 'W': return m_ptrWest; break;
+    default: return nullptr;
+    }
 }
 
 NPC& Area::GetEnemyRef()
