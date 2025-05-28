@@ -1,0 +1,257 @@
+#+TITLE: Cookbook: Pickin' Sticks for Tic-80
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{lualatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:02-pickinsticks.png]]
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*Tic-80 link:* [[https://tic80.com/]] (Downloading it is recommended!)
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Getting set up:* :: From the command line, type in =NEW LUA=, then
+  =SAVE PickinSticks=. You can now go into the editors with the F1-5
+  keys.
+
+- *Map tiles (F2):* :: For the MAP TILES you'll need at least one background
+  tile for the game, though you can add more decoration if you'd like.
+  I just did a basic green for a grassy background.
+  The map editor will have this background tile as the full map
+  by default, but you can create a custom map from the F3 Map Editor.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:02-pickinsticks-tiles.png]]
+
+
+- *Character sprites (F2):* :: You will need at least two character
+  sprites: The player-character, and the collectable item. I usually
+  make the collectable a stick.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:02-pickinsticks-sprites.png]]
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+- *Code (F1):* :: We're going to step through the code a little at
+  a time, since there will be several features. It's better to implement
+  one feature and test before moving on.
+
+
+
+  *New projects start with some default code. You can delete the code.*
+  You do need the TIC() function, though:
+
+\begin{lstlisting}[style=lua]
+function TIC()
+end
+\end{lstlisting}
+
+** Drawing the map and sprites
+
+We're going to begin by drawing our map and our sprites. Each map,
+tile, and sprite has its own number, which you can see in the editor.
+
+\begin{lstlisting}[style=lua]
+function TIC()
+map(1)
+spr(256, 10, 20)
+spr(257, 10, 10)
+print( "HI", 5, 5 )
+end
+\end{lstlisting}
+
+You can then press =CTRL+R= to quickly run the game and test it out.
+The two sprites and the "HI" text should show up.
+
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:02-pickinsticks-test1.png]]
+
+** Creating variables for our objects
+
+We're going to need variables to keep track of our player's (x,y)
+coordinates as well as the collectable item's (x,y) coordinates.
+Create these variables /before/ the TIC() function, like this:
+
+\begin{lstlisting}[style=lua]
+playerX = 20
+playerY = 20
+playerScore = 0
+collectX = math.random(0,230)
+collectY = math.random(0,126)
+
+function TIC()
+map(1)
+spr(256, playerX, playerY)
+spr(257, collectX, collectY)
+print( "HI", 5, 5 )
+end
+\end{lstlisting}
+
+Now when you run the game, each time you reset the stick will be at
+a new /random/ position each time. The screen resolution of the Tic-80
+is 240 pixels wide by 136 pixels tall.
+
+** Adding keyboard movement
+
+We can detect button presses in the Tic-80 game with =btn= function.
+Player 1's buttons are as follows:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c | c | c | c |
+|----+------+------+-------+---+---+---+---|
+| UP | DOWN | LEFT | RIGHT | A | B | X | Y |
+|  0 |    1 |    2 |     3 | 4 | 5 | 6 | 7 |
+|----+------+------+-------+---+---+---+---|
+
+Based on the player's movement, we can move their (x,y) coordinates:
+
+\begin{lstlisting}[style=lua]
+[...]
+
+function TIC()
+        map(1)
+        spr(256, playerX, playerY)
+        spr(257, collectX, collectY)
+        print( "HI", 5, 5 )
+
+        if     btn(0) then playerY=playerY-1
+        elseif btn(1) then playerY=playerY+1
+        elseif btn(2) then playerX=playerX-1
+        elseif btn(3) then playerX=playerX+1
+        end
+end
+\end{lstlisting}
+
+Test the program by hitting =CTRL+R= and tapping the arrow keys
+to move around. You can hit =ESCAPE= then F1 to go back to the code
+editor.
+
+** Distance formula!
+
+In math, we can find the distance between two points with:
+
+$$ d = \sqrt{ (x_{2}-x{1})^2 + (y_{2}-y{1})^2 } $$
+
+We can write this function in code as well. This function needs to go
+/above and outside of the/ =function TIC()= part.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Before =function TIC()=:
+\begin{lstlisting}[style=lua]
+function Distance( x1,y1, x2,y2 )
+  return math.sqrt( (x2-x1)^2 + (y2-y1)^2 )
+end
+\end{lstlisting}
+
+
+We can then add an *if statement* to see if the two objects are close
+to each other. If they are, we add to the player's score and move
+the collectable elseware!
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Within =function TIC()=:
+
+\begin{lstlisting}[style=lua]
+if Distance( playerX, playerY, collectX, collectY ) < 8 then
+  playerScore = playerScore+1
+  collectX = math.random(0,230)
+  collectY = math.random(0,126)
+end
+\end{lstlisting}
+
+If you set up sound effects you can also play the sound within this
+if statement: =sfx(0, 5, 5)=. You can see the specifics of the sfx
+function in the documentation:
+[[https://github.com/nesbox/TIC-80/wiki/sfx]]
+
+** Displaying the score and ending the game
+
+We have our variable to store the player's score, =playerScore=.
+Let's replace the text within the =print= function to show the score.
+This goes within the =function TIC()= function.
+
+\begin{lstlisting}[style=lua]
+print( "Score: " .. playerScore, 5, 5 )
+\end{lstlisting}
+
+We should also have a "You win!" screen, maybe once the player has
+collected 5 items.
+
+\begin{lstlisting}[style=lua]
+if ( playerScore >= 1 ) then
+  print( "YOU WIN!", 240/2, 136/2 )
+end
+\end{lstlisting}
+
+** Full code
+
+Here is the entire program code for reference!
+
+\begin{lstlisting}[style=lua]
+-- title:   Pickin' Sticks
+-- author:  RWSS
+-- license: MIT License (change this to your license of choice)
+-- version: 0.1
+-- script:  lua
+
+playerX = 20
+playerY = 20
+playerScore = 0
+collectX = math.random(0,230)
+collectY = math.random(0,126)
+
+function Distance( x1,y1, x2,y2 )
+  return math.sqrt( (x2-x1)^2 + (y2-y1)^2 )
+end
+
+function TIC()
+  map(1)
+  spr(256, playerX, playerY)
+  spr(257, collectX, collectY)
+  print( "Score: " .. playerScore, 5, 5 )
+
+  if ( playerScore >= 5 ) then
+    print( "YOU WIN!", 100, 68 )
+  end
+
+  if     btn(0) then playerY=playerY-1
+  elseif btn(1) then playerY=playerY+1
+  elseif btn(2) then playerX=playerX-1
+  elseif btn(3) then playerX=playerX+1
+  end
+
+  if Distance( playerX, playerY, collectX, collectY ) < 8 then
+    playerScore = playerScore+1
+    collectX = math.random(0,230)
+    collectY = math.random(0,126)
+    sfx(0, 5, 5)
+  end
+end
+\end{lstlisting}
+
+** Documentation
+
+These pages explain how the different functions in Tic-80 work!
+
+- Printing text: [[https://github.com/nesbox/TIC-80/wiki/print]]
+- Drawing a sprite: [[https://github.com/nesbox/TIC-80/wiki/spr]]
+- Drawing a map: [[https://github.com/nesbox/TIC-80/wiki/map]]
+- Playing sound: [[https://github.com/nesbox/TIC-80/wiki/sfx]]
+- Playing music: [[https://github.com/nesbox/TIC-80/wiki/music]]

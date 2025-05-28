@@ -1,0 +1,85 @@
+#+TITLE: Introduction to Tic-80
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{lualatex}
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*Tic-80 link:* [[https://tic80.com/]] (Downloading it is recommended!)
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Getting set up:* ::
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:01-intro-startup.png]]
+
+When you start the program it will have a command prompt. Start a new project
+with =new lua= (Tic-80 also supports other languages like javascript and
+python). Also make a save of your new project by typing =save PROJECTNAME=,
+whatever project name you want.
+
+
+- *Editors:* ::
+  After you create your project you can use the following keys to navigate:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------------+---------------+------------+--------------+--------------|
+| F1          | F2            | F3         | F4           | F5           |
+| Code editor | Sprite editor | Map editor | Sound editor | Music editor |
+|-------------+---------------+------------+--------------+--------------|
+
+When you want to test out your game, you can hit =ESCAPE= to return to the
+command prompt and type =RUN= to start. =ESCAPE= while the game is running
+will take you to a menu, and then you can use the F1-F5 keys to go to another
+screen.
+
+
+- *Code editor (F1):* ::
+  The code editor uses most of your basic keyboard commands like CTRL+C for
+  copy, CTRL+V for paste, etc. We'll get back to coding later.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:01-intro-code.png]]
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+- *Graphics editor (F2):* ::
+  In the sprite editor you can switch between MAP TILES
+  and CHARACTER SPRITES with the =TAB= key, or by clicking on the tabs.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:01-intro-sprites.png]]
+
+
+- *Map editor (F3):* ::
+  Click the eyeball to move to another region of the map, or use the arrow
+  keys to scroll.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:01-intro-map.png]]
+
+
+Hold =SHIFT= to view your palette of MAP TILES. Select one and then draw it
+  onto your map.
+
+- *Sound editor (F4) and Music editor (F5):* ::
+  You can experiment with these audio editors on your own or look up some
+  examples on YouTube! We're going to focus more on graphics and code for now.
+
+
+
+- *Saving your files long-term:* ::
+  You can quick-save your entire project by tapping =CTRL+S=.
+  From the command prompt (press =ESCAPE=), type in =FOLDER= and it will pop up
+  the folder where the Tic-80 projects are saved. You can copy this file to a
+  flash drive or email it to yourself.
