@@ -41,6 +41,10 @@
 *** *Part 2: Step-by-step: Logo/Turtle coding*
 - [[https://www.calormen.com/jslogo/][Logo (Turtle)]]
 
+*Lessons*
+
+1. [[file:examples/logo/01-basics.pdf][Program 1: Logo basics]]
+
 *** *Part 3: Just the BASICs!*
 - [[https://repl.endbasic.dev/][EndBASIC]]
 

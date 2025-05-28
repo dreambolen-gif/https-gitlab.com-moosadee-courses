@@ -1,0 +1,114 @@
+#+TITLE: Program 1 - Basic drawing in Logo
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{logolatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.3\textwidth
+
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*Logo Interpreter link:* [[https://www.calormen.com/jslogo/]]
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Getting set up:* ::
+  Open up the webpage. At the bottom of the screen is a text box to type
+  in commands, then the *"Run"* button will make the turtle follow the
+  instructions!
+
+
+- *Turtle commands* ::
+
+
+#+ATTR_LATEX: :mode table :align | p{0.3\textwidth} | p{0.3\textwidth} | p{0.3\textwidth} |
+|------------------------------+------------------------------+----------------------------------|
+| =forward NUM=                | =right ANGLE=                | =left ANGLE=                     |
+| Move forward by some amount. | Rotate right by some angle.  | Rotate left by some angle.       |
+|------------------------------+------------------------------+----------------------------------|
+| =setx NUM=                   | =sety NUM=                   | =setheading ANGLE=               |
+| Set the turtle's X position. | Set the turtle's Y position. | Point turtle in given direction. |
+|------------------------------+------------------------------+----------------------------------|
+| =setpencolor NUM=            | =setpensize NUM=             | =(random 1 6)=                   |
+| Set color of drawing pen,    | Set size of drawing pen      | Get a random number between      |
+| from 0 to 15.                |                              | the two given.                   |
+|------------------------------+------------------------------+----------------------------------|
+| =setlabelheight NUM=         | =label "Hello!=              | =clearscreen=                    |
+| Set size of text output.     | Write text to the screen.    | Resets the screen                |
+|------------------------------+------------------------------+----------------------------------|
+
+
+
+- *Draw a line:* ::
+
+
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:01-basics-line.png]]
+
+\begin{lstlisting}[style=logo]
+clearscreen
+forward 50   right 45   forward 50
+\end{lstlisting}
+
+
+
+- *Draw a square:* ::
+
+
+
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:01-basics-square.png]]
+
+\begin{lstlisting}[style=logo]
+clearscreen
+forward 50   right 90   forward 50   right 90
+forward 50   right 90   forward 50
+\end{lstlisting}
+
+
+- *Draw a heart:* ::
+
+
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:01-basics-heart.png]]
+
+
+
+\begin{lstlisting}[style=logo]
+clearscreen
+setpencolor 5
+setpensize 5
+left 45   forward 20
+left 45   forward 20
+left 45   forward 20
+left 45   forward 20
+left 45   forward 70
+left 90   forward 70
+left 45   forward 20
+left 45   forward 20
+left 45   forward 20
+left 45   forward 20
+\end{lstlisting}
+
+
+
+- *Draw text:* ::
+
+
+#+ATTR_LATEX: :width 0.2\textwidth
+[[file:01-basics-text.png]]
+
+\begin{lstlisting}[style=logo]
+clearscreen
+setpencolor 2
+right 90   setlabelheight 80   label "Hello!
+right 45   setlabelheight 40   label "Hello!
+right 45   setlabelheight 20   label "Hello!
+\end{lstlisting}
