@@ -1,0 +1,48 @@
+#+TITLE: Program 6 - Keyboard movement in EndBASIC
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{basiclatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:06-keymove.png]]
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*EndBASIC link:* [[https://repl.endbasic.dev/]]
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Writing the program:* ::
+
+
+\begin{lstlisting}[style=basic]
+  key$ = ""
+  x = 10: y = 10
+
+  while key$ <> "ESC"
+    key$ = INKEY
+
+    if     key$ = "w" then: y = y + 5
+    elseif key$ = "s" then: y = y - 5
+    elseif key$ = "a" then: x = x - 5
+    elseif key$ = "d" then: x = x + 5
+    end if
+
+    color 11
+    gfx_circlef x, y, 10
+  wend
+\end{lstlisting}
+
+
+- The =key$ = INKEY= line allows the program to look at key-presses,
+  such as holding down W, A, S, or D for movement.
+- If you put =cls= within the while loop, then the screen will clear before
+  drawing the next frame, so your circle will remain a circle.
+- Subtracting from =x= moves LEFT. Adding to =x= moves RIGHT. Subtracting
+  from =y= moves UP. Adding to =y= moves DOWN.

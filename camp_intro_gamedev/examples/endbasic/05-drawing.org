@@ -1,0 +1,60 @@
+#+TITLE: Program 5 - Drawing in EndBASIC
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{basiclatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:05-drawing.png]]
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*EndBASIC link:* [[https://repl.endbasic.dev/]]
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Writing the program:* :: This program draws shapes to the screen.
+  Try experimenting and making your own art!
+
+
+\begin{lstlisting}[style=basic]
+  cls
+  color 11
+  gfx_circlef 200, 200, 100
+  color 16
+  gfx_circlef 150, 150, 10
+  gfx_circlef 250, 150, 10
+  color 9
+  gfx_line 175, 200, 200, 250
+  gfx_line 225, 200, 200, 250
+  color 14, 6
+  print "Hello, world!"
+\end{lstlisting}
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c | c | c | c | c | c |
+|---------+--------+-------+---------+------+---------+------+--------+-------|
+| *Code*  |      1 |     2 |       3 |    4 |       5 |    6 |      7 |     8 |
+|---------+--------+-------+---------+------+---------+------+--------+-------|
+| *Color* | Maroon | Green | Mustard | Navy |  Purple | Teal | Silver |  Gray |
+|---------+--------+-------+---------+------+---------+------+--------+-------|
+|---------+--------+-------+---------+------+---------+------+--------+-------|
+| *Code*  |      9 |    10 |      11 |   12 |      13 |   14 |     15 |    16 |
+|---------+--------+-------+---------+------+---------+------+--------+-------|
+| *Color* |    Red |  Lime |  Yellow | Blue | Magenta | Cyan |  White | Black |
+|---------+--------+-------+---------+------+---------+------+--------+-------|
+
+#+ATTR_LATEX: :mode table :align | p{0.3\textwidth} | p{0.3\textwidth} | p{0.3\textwidth} |
+|-------------------------------------------+----------------------------------------------------------------+-----------------------------------------------------|
+| =COLOR fg, bg=                            | =GFX_PIXEL x, y=                                               | =GFX_LINE x1, y1, x2, y2=                           |
+| Specify a foreground and background color | Specify an (x,y) coordinate                                    | Specify two points, (x_{1},y_{1}) and (x_{2},y_{2}) |
+|-------------------------------------------+----------------------------------------------------------------+-----------------------------------------------------|
+| =GFX_CIRCLE x, y, r=                      | =GFX_RECT x1, y1, x2, y2=                                      | =CLS=                                               |
+| =GFX_CIRCLEF x, y, r=                     | =GFX_RECTF x1, y1, x2, y2=                                     | Clear the screen                                    |
+| Draw a circle ("F" for FILL)              | Draw a rectangle                                               |                                                     |
+| Specify (x,y) coordinate and radius       | Specify top-left  (x_{1},y_{1}) and bottom-right (x_{2},y_{2}) |                                                     |
+|-------------------------------------------+----------------------------------------------------------------+-----------------------------------------------------|

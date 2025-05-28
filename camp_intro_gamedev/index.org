@@ -50,6 +50,10 @@
 2. [[file:examples/endbasic/02-madlib.pdf][Program 2: Mad Lib]]
 3. [[file:examples/endbasic/03-numberguess1.pdf][Program 3: Number Guesser (part 1)]]
 4. [[file:examples/endbasic/04-numberguess2.pdf][Program 4: Number Guesser (part 2)]]
+5. [[file:examples/endbasic/05-drawing.pdf][Program 5: Drawing shapes]]
+6. [[file:examples/endbasic/06-keymove.pdf][Program 6: Keyboard movement]]
+
+*Experiments*
 
 *Type-in games and activities*
 

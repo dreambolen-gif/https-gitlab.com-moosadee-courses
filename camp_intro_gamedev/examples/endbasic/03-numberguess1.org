@@ -33,9 +33,12 @@
   print "I'm thinking of a number between 1-10..."
   input "What's your guess?"; guess
 
-  if guess > secret then       print "lower!"
-  elseif guess < secret then   print "higher!"
-  else                         print "you guessed correctly!"
+  if guess > secret then:
+    print "lower!"
+  elseif guess < secret then
+    print "higher!"
+  else
+    print "you guessed correctly!"
   end if
 \end{lstlisting}
 

@@ -35,10 +35,9 @@
 
   while guess <> secret
     input "What's your guess?"; guess
-    if guess > secret then       print "lower!"
-    elseif guess < secret then   print "higher!"
-    else                         print "you guessed correctly!"
-    end if
+    if guess > secret then:     print "lower!"
+    elseif guess < secret then: print "higher!"
+    else:                       print "you guessed correctly!"
   wend
 \end{lstlisting}
 
@@ -51,6 +50,8 @@
     It will stop running once the user has guessed the secret number!
   - Note that in EndBASIC the =WHILE= loop ends with =WEND=. In many other
     versions of BASIC we just use =END= instead.
+  - You can put multiple commands on one line by using a colon =:= between
+    those commands. This can save on space!
 
 
 
