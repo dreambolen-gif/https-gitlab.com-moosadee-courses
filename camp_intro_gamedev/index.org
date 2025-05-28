@@ -48,6 +48,8 @@
 
 1. [[file:examples/endbasic/01-story.pdf][Program 1: Story]]
 2. [[file:examples/endbasic/02-madlib.pdf][Program 2: Mad Lib]]
+3. [[file:examples/endbasic/03-numberguess1.pdf][Program 3: Number Guesser (part 1)]]
+4. [[file:examples/endbasic/04-numberguess2.pdf][Program 4: Number Guesser (part 2)]]
 
 *Type-in games and activities*
 

@@ -1,0 +1,61 @@
+#+TITLE: Program 4 - Number Guess part 2 for EndBASIC
+#+AUTHOR: Rachel Wil Sha Singh
+
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+#+OPTIONS: html-postamble:nil
+#+OPTIONS: num:nil # Nil for unit pages
+#+OPTIONS: toc:nil date:nil
+#+LATEX_HEADER: \usepackage{basiclatex}
+
+# SCREENSHOT -------------------------------------------------
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:04-numberguess2.png]]
+
+# LINK TO INTERPRETER ----------------------------------------
+#+BEGIN_CENTER
+*EndBASIC link:* [[https://repl.endbasic.dev/]]
+#+END_CENTER
+
+--------------------------------------------------------------
+
+- *Getting set up:* ::
+  In the EndBASIC screen, type in =EDIT= and hit ENTER.
+  This will open up the place where you can edit your code.
+
+- *Writing the program:* ::
+
+
+\begin{lstlisting}[style=basic]
+  secret = int( rnd(1) * 10 ) + 1
+  guess = 0
+
+  print "---- NUMBER GUESSER ----"
+  print ""
+  print "I'm thinking of a number between 1-10..."
+
+  while guess <> secret
+    input "What's your guess?"; guess
+    if guess > secret then       print "lower!"
+    elseif guess < secret then   print "higher!"
+    else                         print "you guessed correctly!"
+    end if
+  wend
+\end{lstlisting}
+
+
+  - To ask if one number is NOT EQUAL to another, we use angle bracketss =<>=
+    in BASIC. (This is because there's no $\neq$ key on the keyboard!)
+  - We can create a =WHILE= loop to say, "continue running this code WHILE
+    this question is true..." - in this program's case, it's "while the
+    player's guess IS NOT the secret", then the game will keep running.
+    It will stop running once the user has guessed the secret number!
+  - Note that in EndBASIC the =WHILE= loop ends with =WEND=. In many other
+    versions of BASIC we just use =END= instead.
+
+
+
+
+- *Running the program:* ::
+  Press the ESCAPE key to go back to the command line. From here,
+  you can type =LIST= to view your program code, or type =RUN=
+  to start it.
