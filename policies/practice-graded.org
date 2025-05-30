@@ -1,0 +1,7 @@
+* Lab: Practice programs and graded programs
+- A lab will consist of several *practice programs* and one or more *graded programs*.
+- The *practice programs* together will make up 10% of the lab grade.
+  - These are meant to help you practice the new topics.
+  - Credit is given as "completion"; I skim the code but I may not catch errors, I just mark it "done".
+- The *graded programs* will be worth 90% of the lab grade.
+  - I will build and run the program, run tests, and examine the code to give feedback.

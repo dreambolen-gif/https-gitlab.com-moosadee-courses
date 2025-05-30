@@ -1,0 +1,98 @@
+* How is my grade calculated?
+
+Assessment types are given a certain weight in the overall class.
+Breakdown percentages are based off the course catalog requirements.
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Final letter grade:* JCCC uses whole letter grades for final course
+grades: F, D, C, B, and A. The way I break down what your receive at
+the end of the semester is as follows:
+
+#+ATTR_LATEX: :mode table :align | l | c |
+|------------------------+----------------|
+| *Total score*          | *Letter grade* |
+|------------------------+----------------|
+| 89.5% <= grade <= 100% | A              |
+|------------------------+----------------|
+| 79.5% <= grade < 89.5% | B              |
+|------------------------+----------------|
+| 69.5% <= grade < 79.5% | C              |
+|------------------------+----------------|
+| 59.5% <= grade < 69.5% | D              |
+|------------------------+----------------|
+| 0% <= grade < 59.5%    | F              |
+|------------------------+----------------|
+
+* What kind of assignments are there?
+
+*Grading style:* All assignments begin at 0% at the start of the
+semester. As you work through course content, your grade will grow
+and will not go down. Toward the end of the semester the score you
+have reflects your final grade in the course, so you will be working
+towards the grade you want.
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Assignment types:*
+
+#+ATTR_LATEX: :mode table :align | c | l | p{0.7\textwidth} |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| *%* | *Type*           | *Description*                                                                          |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 40% | *Exams*          | Two exams; conceptual worth 70%, coding and anaylsis worth 30%.                        |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 20% | *Project*        | One semester project at the end of the semester that combines knowledge of all topics. |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 20% | *Labs*           | Weekly programming labs to practice new topics.                                        |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 10% | *Concept intros* | Weekly reading and review quiz material                                                |
+|-----+------------------+----------------------------------------------------------------------------------------|
+|  5% | *Tech literacy*  | Discussion boards to expand learning of tech topics.                                   |
+|-----+------------------+----------------------------------------------------------------------------------------|
+|  5% | *Status updates* | Weekly status update on how you're doing in the course.                                |
+|-----+------------------+----------------------------------------------------------------------------------------|
+
+
+* When are assignments due?
+
+- *Due dates* are set as a guide for when you /should/ have your
+   assignments in by.
+  - A *late penalty* of -1% of the total assignment grade is applied per day
+    for assignments turned in (the first time) after the due date.
+    (See *"resubmissions for labs"* for more).
+- *End dates/available until dates* are a hard-stop for when an
+   assignment can be turned in.
+  - If you need extra time beyond that you will need to email me.
+    A few days may be permitted as long as you're contacting me
+    close to the assignment's availability and not like two months
+    later.
+
+
+* Can I resubmit assignments?
+
+- *Resubmissions* to some assignments are permitted:
+  - *Labs* are manually graded but you can turn in fixes after receiving
+     feedback from the instructor.
+  - *Concept Introductions* are auto-graded and you can resubmit them
+     as much as you'd like, with the highest score being saved.
+  - *Projects* are usually semester-long so as you update your project
+    throughout the semester the grade will increase as it becomes more
+    complete.
+  - *Exams* are built via a pool of questions and you can re-take the
+    cumulative course exam periodically throughout the semester.
+
+
+*Resubmissions for labs*
+
+If you are stuck on a lab assignment, while you /could/ email me with
+a question you also could just turn in what you have to the lab on
+Canvas. I will then:
+- Grade the assignment as-is.
+- Give feedback on what is not working and where (possibly add comments
+  to your code for directions.)
+- Set the "available until" date a little further if you need additional
+  time to fix the errors.
+
+You can then fix the assignment and re-submit it. Even if you turn in
+your fixes after the due date, if you at least submitted the original
+item /before/ the due date I will remove any late penalties (as long
+as your first try was an honest effort).

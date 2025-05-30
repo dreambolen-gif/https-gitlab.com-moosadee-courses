@@ -1,0 +1,55 @@
+* About the Mastery Check assignment, CS 235
+
+** Overview
+
+- Assessments can be taken an unlimited amount of times. Highest score is saved.
+  There is a 7 day "cooldown time" between attempts.
+- Time limit is 6 hours, but taking the exam shouldn't take this long. The
+  time limit is set so that you finish the exam /in the same day you start/.
+  - Note that if you close the assignment you can come back to it later, but
+    the timer won't stop.
+- Questions in assessments are built from pools of questions, giving you a
+  unique test each time.
+- Assessment must be done solo, no help from other people or AI.
+- Assessment is open-book, open-note, open-IDE.
+- Take the assignment throughout the semester to gauge your progress in the
+  course.
+
+** Questions
+
+- Total questions: About *WIP*
+- Question types: Multiple choice, fill-in-the-blank/word bank, "essay" (manually graded coding)
+
+Questions are split up into 3 tiers:
+- The first tier is easier questions and they count for getting up to a C
+  grade (70%). If you reference *Bloom's Taxonomy*, this would be the
+  *Remembering*, *Understanding*, and *Applying* tier.
+- The second tier is a little more in-depth and they count for up to a 90%
+  grade. From *Bloom's Taxonomy*, this would be the *Analyze* and *Evaluate* tier.
+- The third tier combines multiple topics together and doesn't hold your hand
+  beyond giving the requirements to implement. From *Bloom's Taxonomy*, this
+  would be the *Create* tier.
+
+*** Question breakdown
+
+| Tier             | Topic                     | Question count |
+|------------------+---------------------------+----------------|
+| Tier 1 (0-70%)   | Templates                 | 2 questions    |
+| Tier 1 (0-70%)   | Friends                   | 2 questions    |
+| Tier 1 (0-70%)   | STL                       | 2 questions    |
+| Tier 1 (0-70%)   | Exceptions                | 4 questions    |
+| Tier 1 (0-70%)   | Polymorphism              | 3 questions    |
+| Tier 1 (0-70%)   | Dynamic arrays            | 1 question     |
+| Tier 1 (0-70%)   | Overloading               | 1 question     |
+| Tier 1 (0-70%)   | Algorithm efficiency      | 1 question     |
+| Tier 1 (0-70%)   | Recursion                 | 2 questions    |
+| Tier 1 (0-70%)   | Data structures           | 12 questions   |
+|------------------+---------------------------+----------------|
+| Tier 2 (70-90%)  | Data structures, general  | 1 question     |
+| Tier 2 (70-90%)  | Linked Lists              | 3 questions    |
+| Tier 2 (70-90%)  | Stacks/Queues             | 1 question     |
+| Tier 2 (70-90%)  | Binary Search Tree        | 3 questions    |
+| Tier 2 (70-90%)  | Hash Table                | 1 question     |
+|------------------+---------------------------+----------------|
+| Tier 3 (90-100%) | std::list and std::map    | 1 question     |
+| Tier 3 (90-100%) | std::stack and std::queue | 1 question     |

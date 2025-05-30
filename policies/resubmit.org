@@ -1,0 +1,5 @@
+* Resubmitting assignments
+- You can *resubmit* an assignment like a lab as long as it is still open.
+- I will grade the assignment and give feedback if I find any problems.
+- You can fix the issues and resubmit the assignment (Sync on GitLab, AND re-post on Canvas), I will regrade and update your score.
+- If you gave a good-faith effort the first time then any subsequent fixes will not have additional late penalty applied.

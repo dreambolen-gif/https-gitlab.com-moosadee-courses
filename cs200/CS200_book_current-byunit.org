@@ -42,171 +42,127 @@
 #+INCLUDE: "../latex/new-paragraph.org"
 *Unit links:*
 
-*** Unit 1 Intro: Welcome to the course!
+*** Intro: Welcome to the course!
 #+INCLUDE:"../share/intros/RWCourse.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** Unit 1 Intro: Ethics and Academic Honesty
+*** Intro: Ethics and Academic Honesty
 #+INCLUDE:"../share/intros/AcademicHonesty.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** Unit 1 Intro: Setup
+*** Intro: Setup
 #+INCLUDE:"../share/intros/Setup.org"
 
 # ------------------------------------------------------------------ Unit 2
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 2: Programs and variables
 
-*** 🆕 Intro: main() - Structure of a C++ program
+*** Intro: main() - Structure of a C++ program
 #+INCLUDE:"intros/CPPBasics_1_main.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Variables and data types
+*** Intro: Variables and data types
 #+INCLUDE:"intros/CPPBasics_2_Variables.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: cout - Console output
+*** Intro: cout - Console output
 #+INCLUDE:"intros/CPPBasics_3_cout.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: cin - Console input
+*** Intro: cin - Console input
 #+INCLUDE:"intros/CPPBasics_3_cin.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Program arguments
+*** Intro: Program arguments
 #+INCLUDE:"intros/ProgramArguments.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Programs and Variables
+*** Lab: Programs and Variables
 #+INCLUDE: "labs/u02_ProgramsAndVariables/instructions.org"
 
 # ------------------------------------------------------------------ Unit 3
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 3: Control flow
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968377][🆕 Intro: Boolean logic (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968388][🆕 Intro: If/else if/else statements (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968410][🆕 Intro: switch statements (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968404][🆕 Intro: While loops (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968385][🆕 Intro: For loops (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968416][💾 Lab: Control flow (Canvas link)]]
-
-*** 🆕 Intro: Boolean logic
+*** Intro: Boolean logic
 #+INCLUDE:"intros/BooleanLogic.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: If/else if/else statements
+***  Intro: If/else if/else statements
 #+INCLUDE:"intros/IfStatements.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: switch statements
+***  Intro: switch statements
 #+INCLUDE:"intros/SwitchStatements.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: While loops
+***  Intro: While loops
 #+INCLUDE:"intros/WhileLoops.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: For loops
+***  Intro: For loops
 #+INCLUDE:"intros/ForLoops.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Control flow
+***  Lab: Control flow
 
 ------------------------------------------------------------------ Unit 4
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 4: Structs
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968399][🆕 Intro: Structs (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968422][💾 Lab: Structs (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968434][🙆 Status update (Week 2/8) (Canvas link)]]
-
 # Put review questions here instead of within "intro" ??
 
-*** 🆕 Intro: Structs
+***  Intro: Structs
 #+INCLUDE:"intros/Structs.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Structs
+***  Lab: Structs
 #+INCLUDE: "labs/u04_Structs/instructions.org"
 
 # ------------------------------------------------------------------ Unit 5
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 5: File I/O
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968398][🆕 Intro: Strings (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968409][🆕 Intro: ofstream - Saving to text files with ofstream (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968407][🆕 Intro: ifstream - Loading text from files (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968421][💾 Lab: Strings and File I/O (Canvas link)]]
-
-*** 🆕 Intro: Strings
+***  Intro: Strings
 #+INCLUDE:"intros/Strings.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: File input/output with ifstream and ofstream
+***  Intro: File input/output with ifstream and ofstream
 #+INCLUDE:"intros/FileIO.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Strings and File I/O
-
+***  Lab: Strings and File I/O
 
 # ------------------------------------------------------------------ Unit 6
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 6: Pointers and memory
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- INTRO: DEBUGGING??? (Canvas link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968391][🆕 Intro: Pointers and memory (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968418][💾 Lab: Pointers (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968435][🙆 Status update (Week 3/8) (Canvas link)]]
-
-*** INTRO: DEBUGGING???
+# *** INTRO: DEBUGGING???
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Pointers and memory
+***  Intro: Pointers and memory
 #+INCLUDE:"../share/intros/PointerBasics.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Pointers
+***  Lab: Pointers
 
 # ------------------------------------------------------------------ Unit 7
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 7: Arrays and vectors
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968376][🆕 Intro: Arrays and storing lists of data (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968394][🆕 Intro: STL Array and STL Vector (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968384][🆕 Intro: Dynamic arrays (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968411][💾 Lab: Arrays and vectors (Canvas link)]]
-- 🧠 Tech Literacy: Jobs in tech (Canvas link)
-
-*** 🆕 Intro: Arrays and storing lists of data
+***  Intro: Arrays and storing lists of data
 #+INCLUDE:"intros/TraditionalArrays.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: STL Array and STL Vector
+***  Intro: STL Array and STL Vector
 #+INCLUDE:"intros/STLArraysVectors.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Dynamic arrays
+***  Intro: Dynamic arrays
 #+INCLUDE:"intros/DynamicArrays.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Arrays and vectors
+***  Lab: Arrays and vectors
 
 #+INCLUDE: "../latex/new-page.org"
 *** 🧠 Tech Literacy: Jobs in tech
@@ -215,106 +171,64 @@
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 8: Functions
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968386][🆕 Intro: Functions (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968375][🆕 Intro: Additional info - Functions with structs (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968374][🆕 Intro: Additional info - Functions with arrays (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968415][💾 Lab: Functions (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968436][🙆 Status update (Week 4/8) (Canvas link)]]
-
-*** 🆕 Intro: Functions
+***  Intro: Functions
 #+INCLUDE:"intros/Functions.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Functions
+***  Lab: Functions
 
 # ------------------------------------------------------------------ Unit 9
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 9: Searching and sorting
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968395][🆕 Intro: Searching algorithms (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968396][🆕 Intro: Sorting algorithms (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968420][💾 Lab: Searching and sorting (Canvas link)]]
-
-*** 🆕 Intro: Searching algorithms
+***  Intro: Searching algorithms
 #+INCLUDE:"intros/Search.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Sorting algorithms
+***  Intro: Sorting algorithms
 #+INCLUDE:"intros/Sort.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Searching and sorting
+***  Lab: Searching and sorting
 
 # ------------------------------------------------------------------ Unit 10
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 10: Recursion
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1971072][🆕 Intro: Recursion (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968419][💾 Lab: Recursion (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968437][🙆 Status update (Week 5/8) (Canvas link)]]
-
-*** 🆕 Intro: Recursion
+***  Intro: Recursion
 #+INCLUDE:"../share/intros/RecursionBasics.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Recursion
+***  Lab: Recursion
 
 # ------------------------------------------------------------------ Unit 11
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 11: Classes
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968390][🆕 Intro: Object Oriented Programming (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968378][🆕 Intro: Classes (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968389][🆕 Intro: More class features (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968413][💾 Lab: Classes (Canvas link)]]
-
-*** 🆕 Intro: Object Oriented Programming
+***  Intro: Object Oriented Programming
 #+INCLUDE:"intros/OOPandUML.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 🆕 Intro: Classes
+***  Intro: Classes
 #+INCLUDE:"intros/Classes.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Classes
+***  Lab: Classes
 
 # ------------------------------------------------------------------ Unit 12
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 12: Inheritance
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-- 🎥 Lecture: ASDFASDF (Link)
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968379/][🆕 Intro: Composition and inheritance with classes (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968414][💾 Lab: Composition and inheritance with classes (Canvas link)]]
-- [[https://canvas.jccc.edu/courses/77797/assignments/1968438][🙆 Status update (Week 6/8) (Canvas link)]]
-
-*** 🆕 Intro: Composition and inheritance with classes
+***  Intro: Composition and inheritance with classes
 #+INCLUDE:"intros/Inheritance.org"
 
 #+INCLUDE: "../latex/new-page.org"
-*** 💾 Lab: Composition and inheritance with classes
+***  Lab: Composition and inheritance with classes
 #+INCLUDE:"labs/u12_CompositionInheritance/instructions.org"
 
 # ------------------------------------------------------------------ Unit 13
 #+INCLUDE: "../latex/new-page.org"
 ** Unit 13: Semester project
-
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
 
 # ------------------------------------------------------------------ Additional
 #+INCLUDE: "../latex/new-page.org"
@@ -339,57 +253,3 @@
 # ------------------------------------------------------------------ Appendix
 #+INCLUDE: "../latex/new-page.org"
 * Appendix: Lab starter code
-** u02 Programs and Variables
-*** practice 1 - greetings
-**** greetings.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice1_greetings/greetings.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - sum
-**** sum.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice2_sum/sum.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - order
-**** order.cpp
-**** sum.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice3_order/order.cpp" src cpp
-#+END_FRAMED
-
-*** graded program - apartment
-**** apartment.cpp
-**** sum.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/graded_program/apartment.cpp" src cpp
-#+END_FRAMED
-
-
-
-** u04 Structs
-
-*** practice 1 - struct
-**** bus.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/practice1_struct/bus.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - struct 2
-**** recipe.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/practice2_struct2/recipe.cpp" src cpp
-#+END_FRAMED
-
-*** graded program
-**** main.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/graded_program/main.cpp" src cpp
-#+END_FRAMED
-
-**** Movie.h
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/graded_program/Movie.h" src cpp
-#+END_FRAMED

@@ -1,0 +1,7 @@
+* Lab: Turn in procedure
+1. Take a screenshot of your program running. Save it into your lab folder (e.g., wkXY_SoAndSo).
+2. Make sure your changes have been COMMITTED and PUSHED/SYNCED. Double-check that the changes show up on your GitLab page.
+3. In Canvas locate the *Assignment* then click *Start Assignment*.
+   1. Upload the screenshot of your program running.
+   2. In the comments, add the URL to your repository.
+   3. Some assignments may require additional information or files, make sure to double-check the instructions.

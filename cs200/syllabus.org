@@ -5,15 +5,15 @@
 
 * What is this course?
 
-| College      | Johnson County Community College                          |                    |
-| Division     | CSIT (Computer Science/Information Technology)            |                    |
-| Instructor   | R.W. Singh (they/them)                                    |                    |
-| Semester     | Spring 2025 (1/27/2025 - 5/19/2025)                       |                    |
-| Course       | CS 200: Concepts of Programming with C++ (4 credit hours) |                    |
-| Section      | Section XYZ / CRN XYZ / HyFlex Online                     | # UPDATE THIS LINE |
-| Schedule     | XYZ                                                       | # UPDATE THIS LINE |
-| Room         | Regnier center, room XYZ                                  | # UPDATE THIS LINE |
-| Office hours | Mondays, 3:30 - 5:30 pm; Tuesdays 9:30 - 10:30 am;        | # UPDATE THIS LINE |
+| College      | Johnson County Community College                          |
+| Division     | CSIT (Computer Science/Information Technology)            |
+| Instructor   | R.W. Singh (they/them)                                    |
+| Semester     | Summer 2025 (June 2, 2025 - July 24, 2025)                |
+| Course       | CS 200: Concepts of Programming with C++ (4 credit hours) |
+| Section      | Section  300  / CRN 60526 / Online                        |
+| Schedule     | N/A                                                       |
+| Room         | N/A                                                       |
+| Office hours | By appointment                                            |
 
 - Course description :: This course emphasizes problem solving
    using a high-level programming language and the software
@@ -63,23 +63,30 @@
    receiving your message.
 - *Course announcements* - I will periodically post Announcements on
    Canvas, which may have assignment fixes, course news, etc. Please
-   make sure to keep an eye on it. 
+   make sure to keep an eye on it.
 
-** Course delivery (HyFlex)                                           # UPDATE THIS EACH SEMESTER
+# UPDATE THIS EACH SEMESTER
+# ** Course delivery (HyFlex)
 
-This course is set up as a *HyFlex* course. This means the following:
-- Courses have a scheduled "in-class" time each week.
-- Students can choose to attend class in one of three ways:
-  1. In person in the classroom during class time.
-  2. Remotely via Zoom during class time.
-  3. Watch the archived Zoom lecture /after/ class time.
-     *If you do not attend the class section*, I expect that you
-     will watch the archived class video afterward so that you
-      stay up-to-date on course news.
-- A Zoom link will be available for each class session. Please see
-   the Canvas page, under "Zoom", for the link.
-- Class sessions will be recorded and you can view them afterwards.
-   They will be posted to the Canvas main page once available.
+# This course is set up as a *HyFlex* course. This means the following:
+# - Courses have a scheduled "in-class" time each week.
+# - Students can choose to attend class in one of three ways:
+#   1. In person in the classroom during class time.
+#   2. Remotely via Zoom during class time.
+#   3. Watch the archived Zoom lecture /after/ class time.
+#      *If you do not attend the class section*, I expect that you
+#      will watch the archived class video afterward so that you
+#       stay up-to-date on course news.
+# - A Zoom link will be available for each class session. Please see
+#    the Canvas page, under "Zoom", for the link.
+# - Class sessions will be recorded and you can view them afterwards.
+#    They will be posted to the Canvas main page once available.
+
+** Course delivery (Online)
+
+This course is an *Online* asynchronous course. We do not have a scheduled
+meeting time though you can email me (via Canvas Inbox) to let me know if
+you'd like to meet via Zoom and what times work best for you.
 
 To see more about JCCC course delivery options, please visit:
 https://www.jccc.edu/student-resources/course-delivery-methods.html
@@ -88,12 +95,15 @@ https://www.jccc.edu/student-resources/course-delivery-methods.html
 
 ** Student drop-in times (office hours)
 
-Office hours for *Spring 2025* are:                                   # UPDATE THIS EACH SEMESTER
+# UPDATE THIS EACH SEMESTER
+# Office hours for *Summer 2025* are:
+#
+# I will be available on campus or via Zoom. Zoom link will be posted on
+# Canvas under "office hours". Office hours are time for you to drop in
+# whenever and ask questions as needed.
 
-
-I will be available on campus or via Zoom. Zoom link will be posted on
-Canvas under "office hours". Office hours are time for you to drop in
-whenever and ask questions as needed.
+For Summer semesters I don't have regular office hours, but you can send me
+an email and we can schedule a time to meet via Zoom.
 
 # ----------------------------------------------------------
 
@@ -170,63 +180,122 @@ first week of class, but students can be reinstated.
 See https://www.jccc.edu/admissions/enrollment/reinstatement.html
 for more details.
 
+*First week attendance counts as completing these assignments:*
+1. 🛠️ Setup - IDE, Source Control, and Dev Tools install
+   (There is a Windows, Linux, and Mac version, you just need to do ONE!)
+2. 🛠️ All Setup - Git and GitLab
 
-*HyFlex classes:* The following three scenarios count as student
-attendance for my classes:
-1. Attending class in person during the class times, or
-2. Attending class remotely via Zoom during class times, or
-3. Watching the recorded Zoom class afterwards. *If you do not
-    attend the class session I will expect you to watch the archived
-     class video so that you keep up-to-date on class news and topics.*
+# *HyFlex classes:* The following three scenarios count as student
+# attendance for my classes:
+# 1. Attending class in person during the class times, or
+# 2. Attending class remotely via Zoom during class times, or
+# 3. Watching the recorded Zoom class afterwards. *If you do not
+#     attend the class session I will expect you to watch the archived
+#      class video so that you keep up-to-date on class news and topics.*
 
 *Online classes:* Attendance is counted as completion of assignments
 for a given week.
 
+
 * How is my grade calculated?
 
-# #+INCLUDE: "../policies/grading.org"
+Assessment types are given a certain weight in the overall class.
+Breakdown percentages are based off the course catalog requirements.
 
-* What are we planning to cover each week?
-                                                                      # UPDATE THIS EACH SEMESTER
+#+INCLUDE: "../latex/new-paragraph.org"
+*Final letter grade:* JCCC uses whole letter grades for final course
+grades: F, D, C, B, and A. The way I break down what your receive at
+the end of the semester is as follows:
 
-#+ATTR_LATEX: :mode table :align c | p{1.2cm} | p{5cm}
-| Week # | Monday | Recommended topics                                           |
-|--------+--------+--------------------------------------------------------------|
-|      1 | Jan 27 | Course policies, tools setup, computer history, C++ programs |
-|--------+--------+--------------------------------------------------------------|
-|      2 | Feb 3  | Branching, testing                                           |
-|--------+--------+--------------------------------------------------------------|
-|      3 | Feb 10 | Looping, debugging                                           |
-|--------+--------+--------------------------------------------------------------|
-|      4 | Feb 17 | Strings, console I/O, file I/O                               |
-|--------+--------+--------------------------------------------------------------|
-|      5 | Feb 24 | Structs                                                      |
-|--------+--------+--------------------------------------------------------------|
-|      6 | Mar 3  | Pointers and memory                                          |
-|--------+--------+--------------------------------------------------------------|
-|      7 | Mar 10 | Arrays, Vectors, and dynamic arrays                          |
-|--------+--------+--------------------------------------------------------------|
-|        |        | Mar 17 - Mar 23 - Spring Break                               |
-|--------+--------+--------------------------------------------------------------|
-|      8 | Mar 24 | Functions, searching algorithms                              |
-|--------+--------+--------------------------------------------------------------|
-|      9 | Mar 31 | Class basics                                                 |
-|--------+--------+--------------------------------------------------------------|
-|     10 | Apr 7  | More class features                                          |
-|--------+--------+--------------------------------------------------------------|
-|     11 | Apr 14 | Composition and inheritance                                  |
-|--------+--------+--------------------------------------------------------------|
-|     12 | Apr 21 | Recursion, sorting algorithms                                |
-|--------+--------+--------------------------------------------------------------|
-|     13 | Apr 28 | Catch-up / Project time                                      |
-|--------+--------+--------------------------------------------------------------|
-|     14 | May 5  | Catch-up / Project time                                      |
-|--------+--------+--------------------------------------------------------------|
-|     15 | May 12 | Finals week (See JCCC finals schedule)                       |
+#+ATTR_LATEX: :mode table :align | l | c |
+|------------------------+----------------|
+| *Total score*          | *Letter grade* |
+|------------------------+----------------|
+| 89.5% <= grade <= 100% | A              |
+|------------------------+----------------|
+| 79.5% <= grade < 89.5% | B              |
+|------------------------+----------------|
+| 69.5% <= grade < 79.5% | C              |
+|------------------------+----------------|
+| 59.5% <= grade < 69.5% | D              |
+|------------------------+----------------|
+| 0% <= grade < 59.5%    | F              |
+|------------------------+----------------|
 
-#+BEGIN_LATEX
-\newpage
-#+END_LATEX
+* What kind of assignments are there?
+
+*Grading style:* All assignments begin at 0% at the start of the
+semester. As you work through course content, your grade will grow
+and will not go down. Toward the end of the semester the score you
+have reflects your final grade in the course, so you will be working
+towards the grade you want.
+
+#+INCLUDE: "../latex/new-paragraph.org"
+*Assignment types:*
+
+#+ATTR_LATEX: :mode table :align | c | l | p{0.7\textwidth} |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| *%* | *Type*           | *Description*                                                                          |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 40% | *Exams*          | Two exams; conceptual worth 70%, coding and anaylsis worth 30%.                        |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 20% | *Project*        | One semester project at the end of the semester that combines knowledge of all topics. |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 20% | *Labs*           | Weekly programming labs to practice new topics.                                        |
+|-----+------------------+----------------------------------------------------------------------------------------|
+| 10% | *Concept intros* | Weekly reading and review quiz material                                                |
+|-----+------------------+----------------------------------------------------------------------------------------|
+|  5% | *Tech literacy*  | Discussion boards to expand learning of tech topics.                                   |
+|-----+------------------+----------------------------------------------------------------------------------------|
+|  5% | *Status updates* | Weekly status update on how you're doing in the course.                                |
+|-----+------------------+----------------------------------------------------------------------------------------|
+
+
+* When are assignments due?
+
+- *Due dates* are set as a guide for when you /should/ have your
+   assignments in by.
+  - A *late penalty* of -1% of the total assignment grade is applied per day
+    for assignments turned in (the first time) after the due date.
+    (See *"resubmissions for labs"* for more).
+- *End dates/available until dates* are a hard-stop for when an
+   assignment can be turned in.
+  - If you need extra time beyond that you will need to email me.
+    A few days may be permitted as long as you're contacting me
+    close to the assignment's availability and not like two months
+    later.
+
+
+* Can I resubmit assignments?
+
+- *Resubmissions* to some assignments are permitted:
+  - *Labs* are manually graded but you can turn in fixes after receiving
+     feedback from the instructor.
+  - *Concept Introductions* are auto-graded and you can resubmit them
+     as much as you'd like, with the highest score being saved.
+  - *Projects* are usually semester-long so as you update your project
+    throughout the semester the grade will increase as it becomes more
+    complete.
+  - *Exams* are built via a pool of questions and you can re-take the
+    cumulative course exam periodically throughout the semester.
+
+
+*Resubmissions for labs*
+
+If you are stuck on a lab assignment, while you /could/ email me with
+a question you also could just turn in what you have to the lab on
+Canvas. I will then:
+- Grade the assignment as-is.
+- Give feedback on what is not working and where (possibly add comments
+  to your code for directions.)
+- Set the "available until" date a little further if you need additional
+  time to fix the errors.
+
+You can then fix the assignment and re-submit it. Even if you turn in
+your fixes after the due date, if you at least submitted the original
+item /before/ the due date I will remove any late penalties (as long
+as your first try was an honest effort).
+
 
 * What do I do in the course each week?
 
@@ -242,9 +311,10 @@ Class times for this course are better used for students to get hands-on
 experience with the new topics while having the instructor available
 to answer questions and make clarifications.
 
+#+INCLUDE: "../latex/new-page.org"
 *Grade scoring:*
 
-# [[file:images/score.png]]
+[[file:../images/coursenav/example-grade-breakdown.png]]
 
 
 - All assignment scores begin at *0%* at the start of the semester,
@@ -260,7 +330,86 @@ to answer questions and make clarifications.
    (https://www.jccc.edu/modules/calendar/academic-calendar.html) if needed.
 
 
-* Can I turn things in late?
+#+INCLUDE: "../latex/new-page.org"
+
+# UPDATE THIS EACH SEMESTER
+* What are we planning to cover each week?
+
+The recommended course pace is as follows. I have due dates set up, with a late
+penalty of -1% per day so that it's not too punishing and gives you some
+flexbility, but you shouldn't wait to do all the course content the last few
+weeks of the semester.
+
+*Let me know ahead of time if you foresee any issues with meeting due dates!*
+I can be flexible but I need to know ahead of time, not at the end of the
+semester!
+
+#+ATTR_LATEX: :mode table :align | c | p{0.8\textwidth} |
+|----------+--------------------------------|
+| *Week #* | *Recommended topics*           |
+|----------+--------------------------------|
+|        1 | Unit 1: Welcom eand setup      |
+|          | Unit 2: Programs and variables |
+|----------+--------------------------------|
+|        2 | Unit 3: Control flow           |
+|          | Unit 4: Structs                |
+|----------+--------------------------------|
+|        3 | Unit 5: File I/O               |
+|          | Unit 6: Pointers and memory    |
+|----------+--------------------------------|
+|        4 | Unit 7: Arrays and vectors     |
+|          | Unit 8: Functions              |
+|----------+--------------------------------|
+|        5 | Unit 9: Searching and sorting  |
+|          | Unit 10: Recursion             |
+|----------+--------------------------------|
+|        6 | Unit 11: Classes               |
+|          | Unit 12: Inheritance           |
+|----------+--------------------------------|
+|        7 | Unit 13: Semester project      |
+|----------+--------------------------------|
+|        8 | Unit 13: Semester project      |
+|----------+--------------------------------|
+
+# #+ATTR_LATEX: :mode table :align c | p{1.2cm} | p{5cm}
+# | Week # | Recommended topics                                           |
+# |--------+--------------------------------------------------------------|
+# |      1 | Course policies, tools setup, computer history, C++ programs |
+# |--------+--------------------------------------------------------------|
+# |      2 | Branching, testing                                           |
+# |--------+--------------------------------------------------------------|
+# |      3 | Looping, debugging                                           |
+# |--------+--------------------------------------------------------------|
+# |      4 | Strings, console I/O, file I/O                               |
+# |--------+--------------------------------------------------------------|
+# |      5 | Structs                                                      |
+# |--------+--------------------------------------------------------------|
+# |      6 | Pointers and memory                                          |
+# |--------+--------------------------------------------------------------|
+# |      7 | Arrays, Vectors, and dynamic arrays                          |
+# |--------+--------------------------------------------------------------|
+# |        | Mar 17 - Mar 23 - Spring Break                               |
+# |--------+--------------------------------------------------------------|
+# |      8 | Functions, searching algorithms                              |
+# |--------+--------------------------------------------------------------|
+# |      9 | Class basics                                                 |
+# |--------+--------------------------------------------------------------|
+# |     10 | More class features                                          |
+# |--------+--------------------------------------------------------------|
+# |     11 | Composition and inheritance                                  |
+# |--------+--------------------------------------------------------------|
+# |     12 | Recursion, sorting algorithms                                |
+# |--------+--------------------------------------------------------------|
+# |     13 | Catch-up / Project time                                      |
+# |--------+--------------------------------------------------------------|
+# |     14 | Catch-up / Project time                                      |
+# |--------+--------------------------------------------------------------|
+# |     15 | Finals week (See JCCC finals schedule)                       |
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
 
 * How do I remain academically honest?
 

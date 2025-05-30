@@ -1,6 +1,4 @@
 # -*- mode: org -*-
-
-
 #+TITLE: CS 200: Concepts of Programming using C++ (Summer 2025)
 #+AUTHOR: Rachel Wil Sha Singh
 
@@ -212,31 +210,39 @@
 *** Unit 12 Lab: Composition and inheritance with classes
 #+INCLUDE:"labs/u12_CompositionInheritance/instructions.org"
 
-# ------------------------------------------------------------------ Tech literacy
+# ---------------------------------------------------------------- Tech literacy
 #+INCLUDE: "../latex/new-page.org"
 ** Tech literacy
 
+Work in progress
+
 # ------------------------------------------------------------------ Project
-#+INCLUDE: "../latex/new-page.org"
+# #+INCLUDE: "../latex/new-page.org"
 ** Semester project
 
-
+Work in progress
 
 
 # ------------------------------------------------------------------ Additional
-#+INCLUDE: "../latex/new-page.org"
+# #+INCLUDE: "../latex/new-page.org"
 * Additional resources
+
+Work in progress
+
+# ------------------------------------------------------------------ Reference
+# #+INCLUDE: "../latex/new-page.org"
+** Reference pages
+*** VS Code
+Work in progress
+
+*** Git and GitLab
+
+Work in progress
 
 # ------------------------------------------------------------------ Errors
 #+INCLUDE: "../latex/new-page.org"
 ** Common errors
 #+INCLUDE: "../reference/errors_common.org"
-
-# ------------------------------------------------------------------ Reference
-#+INCLUDE: "../latex/new-page.org"
-** Reference pages
-*** VS Code
-*** Git and GitLab
 
 # ------------------------------------------------------------------ Syllabus
 #+INCLUDE: "../latex/new-page.org"
@@ -880,4 +886,4 @@
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductManager.cpp" src cpp
 #+END_FRAMED
- 
+
