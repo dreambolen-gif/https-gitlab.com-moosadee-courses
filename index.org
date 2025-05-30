@@ -40,8 +40,7 @@
 *** (CS 200) Course 2: Core C++
 
 - *Course content:* (Currently making updates for Summer 2025)
-  - [[file:cs200/CS200_book_current-byunit.pdf][Book organized by unit]]
-  - [[file:cs200/CS200_book_current-bytype.pdf][Book organized by assignment type]]
+  - [[file:cs200/CS200_book_current-byunit.pdf][Book organized by assignment type]]
 
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
