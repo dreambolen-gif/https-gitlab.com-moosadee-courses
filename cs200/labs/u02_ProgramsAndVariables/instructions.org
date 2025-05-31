@@ -15,6 +15,14 @@ Welcome to CS 200, Semester: Summer 2025
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
+*** *Getting started*
+In VS Codium or VS Code, go to the *File* dropdown menu and then choose
+*Open Folder*. Each lab has several sub-programs, so for this one you will
+open the =practice1_greetings= folder, which is inside the
+=u02_ProgramsAnd Variables= folder. Each subprogram you work on you will
+need to do *Open Folder* to begin.
+
+
 *** *Variable declaration*
 
 Variable declarations require a data-type and a name. Variable names
