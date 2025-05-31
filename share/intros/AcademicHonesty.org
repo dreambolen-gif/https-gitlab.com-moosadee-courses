@@ -39,18 +39,18 @@ you don't feel the need to resort to plagiarizing in this class.
 
 So, basically:
 
-    ❌ *DON'T:* copy/paste test coding questions into an AI and have
+- ❌ *DON'T:* copy/paste test coding questions into an AI and have
     it spit out the "solution" for you, to paste back in as your own
     work. - Even if you lose points on an exam, your overall grade
     will probably be fine, or we can come up with new tasks to earn
     some of those points back.
-    ❌ *DON'T:* copy/paste lab and project code from other people,
+- ❌ *DON'T:* copy/paste lab and project code from other people,
     AI, forums online, homework reference websites, etc. You're going
     to learn the best by trying to work on it, and asking for guidance
     from me or a tutor or even brainstorming with classmates.
-    ✅ *OK:* Referencing code and using it to learn from is fine.
+- ✅ *OK:* Referencing code and using it to learn from is fine.
     But you need to make sure you understand what you're reading.
-    ✅ *OK:* If you're going to copy/paste a bit of code (i.e., a line
+- ✅ *OK:* If you're going to copy/paste a bit of code (i.e., a line
     of code or two) from elseware, please "cite" your source by pasting
     a link to the code in a comment nearby.
 

@@ -39,9 +39,6 @@
 # ------------------------------------------------------------------ Unit 1
 ** Unit 1: Welcome and setup
 
-#+INCLUDE: "../latex/new-paragraph.org"
-*Unit links:*
-
 *** Intro: Welcome to the course!
 #+INCLUDE:"../share/intros/RWCourse.org"
 
