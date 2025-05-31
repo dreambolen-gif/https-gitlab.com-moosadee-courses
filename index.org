@@ -10,29 +10,6 @@
 #+HTML_HEAD: <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
 
-* 
-
-** Upcoming semester information
-
-- I teach *Online* and *HyFlex* courses. For more information about
-  these styles, you can visit the college's
-  [[https://www.jccc.edu/student-resources/course-delivery-methods.html][Course Delivery Methods]] informational page.
-
-*Continuing Education - Youth Enrichment* ([[https://www.jccc.edu/academics/ce/summer-youth-ce/][JCCC Youth Enrichment]])
-- Getting Started with Game Development - Grades 4-6 (June 2nd - June 5th)
-- Getting Started with Game Development - Grades 7-9 (June 2nd - June 5th)
-- Creative Computer Coding - Grades 7-9 (July 28th - July 30th)
-- Creative Computer Coding - Grades 4-6 (July 28th - July 30th)
-
-*Summer 2025*
-- CS 200, Section 300, CRN 60526, Online-only
-
-*Fall 2025*
-- CS 200, Section 400, CRN 81880, HyFlex - Tues/Thurs, 11:00 am - 12:15 pm
-- CS 235, Section 300, CRN 81917, Online
-- CS 235, Section 400, CRN 81918, HyFlex - Tuesdays, 6:00 - 8:50 pm
-- CS 250, Section 400, CRN 81920, HyFlex - Mondays, 6:00 - 8:50 pm
-
 * My college courses
 
 ** Current semester
@@ -40,7 +17,8 @@
 *** (CS 200) Course 2: Core C++
 
 - *Course content:* (Currently making updates for Summer 2025)
-  - [[file:cs200/CS200_book_current-byunit.pdf][Book organized by assignment type]]
+  - [[file:cs200/CS200_book_current-bytype.pdf][Book organized by assignment type]]
+  - [[file:cs200/CS200_book_current-byunit.pdf][Book organized by unit]]
 
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
@@ -79,6 +57,29 @@ Other classes: CS 134, CS 210, CS 211
 
 # - [[file:kids/index.html][CompSci for Kids and Beginners]]
 
+
+* Schedule info
+
+** Additional/future courses
+
+- I teach *Online* and *HyFlex* courses. For more information about
+  these styles, you can visit the college's
+  [[https://www.jccc.edu/student-resources/course-delivery-methods.html][Course Delivery Methods]] informational page.
+
+*Continuing Education - Youth Enrichment* ([[https://www.jccc.edu/academics/ce/summer-youth-ce/][JCCC Youth Enrichment]])
+- Getting Started with Game Development - Grades 4-6 (June 2nd - June 5th)
+- Getting Started with Game Development - Grades 7-9 (June 2nd - June 5th)
+- Creative Computer Coding - Grades 7-9 (July 28th - July 30th)
+- Creative Computer Coding - Grades 4-6 (July 28th - July 30th)
+
+*Summer 2025*
+- CS 200, Section 300, CRN 60526, Online-only
+
+*Fall 2025*
+- CS 200, Section 400, CRN 81880, HyFlex - Tues/Thurs, 11:00 am - 12:15 pm
+- CS 235, Section 300, CRN 81917, Online
+- CS 235, Section 400, CRN 81918, HyFlex - Tuesdays, 6:00 - 8:50 pm
+- CS 250, Section 400, CRN 81920, HyFlex - Mondays, 6:00 - 8:50 pm
 
 * Links
 ** My teaching links

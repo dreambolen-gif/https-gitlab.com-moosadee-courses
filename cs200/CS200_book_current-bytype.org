@@ -210,11 +210,11 @@
 *** Unit 12 Lab: Composition and inheritance with classes
 #+INCLUDE:"labs/u12_CompositionInheritance/instructions.org"
 
-# ---------------------------------------------------------------- Tech literacy
-#+INCLUDE: "../latex/new-page.org"
-** Tech literacy
+# # ---------------------------------------------------------------- Tech literacy
+# #+INCLUDE: "../latex/new-page.org"
+# ** Tech literacy
 
-Work in progress
+# Work in progress
 
 # ------------------------------------------------------------------ Project
 # #+INCLUDE: "../latex/new-page.org"
