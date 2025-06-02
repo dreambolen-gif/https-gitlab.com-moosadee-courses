@@ -33,6 +33,9 @@
 *Ice breaker: Squeak!*
 - Player view: [[https://rachel.likespizza.com/web-games/squeak/]]
 
+*Random game idea generator*
+- [[https://utility-game-idea-generator-6a9b28.gitlab.io/]]
+
 *** *Part 1: History of computers and game development*
 
 - [[https://www.masswerk.at/spacewar/][Spacewar! - 1962]]
