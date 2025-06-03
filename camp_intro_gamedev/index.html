@@ -31,6 +31,7 @@
           .underline { text-decoration: underline; }
           #postamble p, #preamble p { font-size: 90%; margin: .2em; }
           p.verse { margin-left: 3%; }
+          table tr { padding: 10px 0; }
     </style>
     <link rel="stylesheet" type="text/css" href="../css/style.css" />
     <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
@@ -42,10 +43,13 @@
         <div id="outline-container-org7db4c5e" class="outline-2">
             <h2 id="org7db4c5e">🖥️ Getting Started with Game Development - Summer 2025</h2>
             <div class="outline-text-2" id="text-org7db4c5e">
-                <div style="text-align:center;"><p style="font-size:20pt;">Quick link to this page: <a href="https://bit.ly/gamedev-summer2025">bit.ly/gamedev-summer2025</a></p></div>
+                <div style="text-align:center;"><p style="font-size:20pt;">
+                    <a href="https://bit.ly/gamedev-summer2025">🔗 bit.ly/gamedev-summer2025</a> | 
+                    <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">🖼️ Student gallery</a> |
+                    <a href="https://www.jccc.edu/academics/ce/summer-youth-ce/">🔗 JCCC Youth Enrichment</a>
+                </p></div>
                 <ul class="org-ul">
                     <li>Instructor: R.W. "Moose" Singh</li>
-                    <li><a href="https://www.jccc.edu/academics/ce/summer-youth-ce/">JCCC Youth Enrichment</a></li>
                     <li>Grades 7-9: June 2nd - June 5th, 2025, 8:00 am - 12:00 pm, RC 253</li>
                     <li>Grades 4-6: June 2nd - June 5th, 2025, 1:00 pm - 4:00 pm, RC 253</li>
                 </ul>
@@ -158,11 +162,33 @@
                                 <li class="org-left"><a href="examples/tic80/02-pickinsticks.pdf" target="_blank">Cookbook: Pickin' Sticks game</a></li>
                             </ul>
                         </div>
-                        <div style="float:left; width:32%;">
-                            &nbsp;
+                        <div style="float:left; width:42%;">
+                            <h3> Tic-80 How To </h3>
+                            <div style="text-align:left;">
+                                <p><strong>Clear screen (<a href="https://github.com/nesbox/TIC-80/wiki/cls">cls</a>)</strong><br><code>cls( COLOR# )</code></p>
+                                <p><strong>Draw a map (<a href="https://github.com/nesbox/TIC-80/wiki/map">map</a>)</strong><br><code>map( X, Y )</code></p>
+                                <p><strong>Draw sprite to the screen (<a href="https://github.com/nesbox/TIC-80/wiki/spr">spr</a>)</strong><br><code>spr( SPRITE#, X, Y )</code></p>
+                                <p><strong>Play a sound (<a href="https://github.com/nesbox/TIC-80/wiki/sfx">sfx</a>)</strong><br><code>sfx( SOUND#, NOTE, DURATION, CHANNEL, VOLUME, SPEED )</code></p>
+                                <p><strong>Play music (<a href="https://github.com/nesbox/TIC-80/wiki/music">music</a>)</strong><br><code>music( TRACK# )</code></p>
+                                <p><strong>Check for button (<a href="https://github.com/nesbox/TIC-80/wiki/btn">btn</a>)</strong><br><code>if ( btn( BTN# ) ) then [...] end</code></p>
+                                <p><strong>Print text (<a href="https://github.com/nesbox/TIC-80/wiki/print">print</a>)</strong><br><code>print( TEXT, X, Y, COLOR# )</code></p>
+                                <hr>
+                                <p><strong>Distance formula</strong>
+<pre><code>function getDistance( x1, y1, x2, y2 )
+  return math.sqrt( ( x2 - x1 )^2 + ( y2 - y1 )^2 )
+end</code></pre>
+                                </p>
+                                <p><strong>Random number:</strong> <code>variablename = math.random( min, max )</code></p>
+                            </div>
                         </div>
-                        <div style="float:left; width:32%;">
+                        <div style="float:left; width:20%;">
                             <h3>Links</h3>
+                            <p>Student project gallery</p>
+                            <ul>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Upload your work here!</a></li>
+                            </ul>
+                            
+                            <br>
                             
                             <p>Moos-a-dee</p>
                             <ul>
@@ -176,6 +202,14 @@
                         </div>
                         <div style="clear:both;"></div>
                     </div>
+                    
+                    <hr>
+                    
+                    <p><strong>Help:</strong>
+                    <a href="https://github.com/nesbox/TIC-80/wiki/Sprite-editor">Sprite editor</a> |
+                    <a href="https://github.com/nesbox/TIC-80/wiki/Map-editor">Map editor</a> |
+                    <a href="https://github.com/nesbox/TIC-80/wiki/SFX-editor">SFX editor</a> | 
+                    <a href="https://github.com/nesbox/TIC-80/wiki/Music-editor">Music editor</a></p>
                 </div>
             </div>
             
