@@ -151,7 +151,7 @@
             
             <div id="outline-container-orgadbca20" class="outline-3">
                 <div id="outline-container-org92b2404" class="outline-4" style="font-size:1.2em;">
-                    <h2>Day 2 (June 3rd)</h2>
+                    <h2>Day 2 (June 3rd) and Day 3 (June 4th)</h2>
                     
                     <div style="text-align:center;">
                         <div style="float:left; width:32%;">
@@ -172,25 +172,62 @@
                                 <p><strong>Draw sprite to the screen (<a href="https://github.com/nesbox/TIC-80/wiki/spr">spr</a>)</strong><br><code>spr( SPRITE#, X, Y )</code></p>
                                 <p><strong>Play a sound (<a href="https://github.com/nesbox/TIC-80/wiki/sfx">sfx</a>)</strong><br><code>sfx( SOUND#, NOTE, DURATION, CHANNEL, VOLUME, SPEED )</code></p>
                                 <p><strong>Play music (<a href="https://github.com/nesbox/TIC-80/wiki/music">music</a>)</strong><br><code>music( TRACK# )</code></p>
-                                <p><strong>Check for button (<a href="https://github.com/nesbox/TIC-80/wiki/btn">btn</a>)</strong><br><code>if ( btn( BTN# ) ) then [...] end</code></p>
+                                
                                 <p><strong>Print text (<a href="https://github.com/nesbox/TIC-80/wiki/print">print</a>)</strong><br><code>print( TEXT, X, Y, COLOR# )</code></p>
-                                <hr>
                                 <p><strong>Distance formula</strong>
 <pre><code>function getDistance( x1, y1, x2, y2 )
   return math.sqrt( ( x2 - x1 )^2 + ( y2 - y1 )^2 )
 end</code></pre>
                                 </p>
                                 <p><strong>Random number:</strong> <code>variablename = math.random( min, max )</code></p>
+                                <p><strong>Check for button (<a href="https://github.com/nesbox/TIC-80/wiki/btn">btn</a>)</strong>
+<pre><code>if ( btn( BTN# ) ) then 
+    (commands to do)
+end</code></pre></p>
+                                <table style="width:100%;">
+                                    <tr><th>UP</th><th>DOWN</th><th>LEFT</th><th>RIGHT</th></tr>
+                                    <tr><td>btn(0)</td><td>btn(1)</td><td>btn(2)</td><td>btn(3)</td></tr>
+                                    <tr><td colspan="4">&nbsp;</td></tr>
+                                    <tr><th>Z</th><th>X</th><th>A</th><th>S</th></tr>
+                                    <tr><td>btn(4)</td><td>btn(5)</td><td>btn(6)</td><td>btn(7)</td></tr>
+                                </table>
                             </div>
                         </div>
                                 <div style="float:left; width:20%;">
                                   <h3>Tic-80 How To</h3>
                                   <div style="text-align:left;">
+                                      
+                                    <p> <strong>Create a new project:</strong> </p>
+                                    <ol>
+                                        <li> Type <code>new lua</code> to begin a new project with Lua code. </li>
+                                        <li> You can also type <code>help new</code> to see all supported languages, like Python. </li>
+                                        <li> I'd recommend saving immediately as well - <code>save PROJECTNAME.lua</code> </li>
+                                    </ol>
+                                      
+                                    <p> <strong>Save and backup your game file:</strong> </p>
+                                    <ol>
+                                        <li> Press CTRL+S in the editor, or from the prompt enter "save". </li>
+                                        <li> If you are saving for the first time, use <code>save PROJECTNAME.lua</code>. </li>
+                                        <li> From the prompt, type <code>folder</code>, which will open the location where your
+                                             game file(s) are saved. </li>
+                                        <li> Locate the PROJECTNAME file, you can then upload this or back it up somewhere. </li>
+                                    </ol>
                                     
-                                  <p>Type <code>surf</code> to browse games in Tic-80.</p>
-                                  <p>Type <code>folder</code> to show your saved items.</p>
-                                  <p>Type <code>new lua</code> to start a new project.</p>
-                                  <p>Type <code>save NAME.lua</code> to save your project.</p>
+                                    <p> <strong>Restore and load your game file:</strong> </p>
+                                    <ol>
+                                        <li> From the Tic-80 prompt, type <code>folder</code>. </li>
+                                        <li> If you have a game file elseware, you can copy/paste it into the folder that pops up. </li>
+                                        <li> Back in Tic-80, type <code>load PROJECTNAME.lua</code> to open the project and continue
+                                             editing it or playing it.</li>
+                                    </ol>
+                                    
+                                    <p> <strong>Browse Tic-80 games by others:</strong> </p>
+                                    <ol>
+                                        <li> From the Tic-80 prompt, type <code>surf</code>. </li>
+                                        <li> Navigate to <code>[tic80.com]</code>, then <code>[Play]</code>, then <code>[Games]</code>.</li>
+                                        <li> Scroll through the games with the UP AND DOWN ARROW KEYS then press ENTER to select something. </li>
+                                        <li> Default action buttons are Z and X on your keyboard. </li>
+                                    </ol>
 
                                     </div>
                                   <hr>
@@ -202,15 +239,6 @@ end</code></pre>
                             
                             <br>
                             
-                            <p>Moos-a-dee</p>
-                            <ul>
-                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/ChristmasHorse.zip">Christmas Horse</a></li>
-                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/FinNKit.zip">Fin 'N' Kit</a></li>
-                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/GiftGrab.zip">Gift Grab</a></li>
-                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/Lenxion.zip">Lenxion</a></li>
-                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/RawrRinth.zip">Rawr Rinth</a></li>
-                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/ToiletPaper.zip">Toilet Paper</a></li>
-                            </ul>
                         </div>
                         <div style="clear:both;"></div>
                     </div>
@@ -227,24 +255,25 @@ end</code></pre>
             
             <div id="outline-container-orgadbca20" class="outline-3">
                 <div id="outline-container-org92b2404" class="outline-4" style="font-size:1.2em;">
-                    <h2>Day 3 (June 4th)</h2>
-                    
-                    <div style="text-align:center;">
-                        <div style="float:left; width:32%;">
-                            <p>Coming soon...</p>
-                        </div>
-                        <div style="clear:both;"></div>
-                    </div>
-                </div>
-            </div>
-            
-            <div id="outline-container-orgadbca20" class="outline-3">
-                <div id="outline-container-org92b2404" class="outline-4" style="font-size:1.2em;">
                     <h2>Day 4 (June 5th)</h2>
                     
                     <div style="text-align:center;">
                         <div style="float:left; width:32%;">
                             <p>Coming soon...</p>
+                        </div>
+                        <div style="float:left; width:32%;">
+                            <p>Coming soon...</p>
+                        </div>
+                        <div style="float:left; width:32%;">
+                            <p>Moos-a-dee</p>
+                            <ul>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/ChristmasHorse.zip">Christmas Horse</a></li>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/FinNKit.zip">Fin 'N' Kit</a></li>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/GiftGrab.zip">Gift Grab</a></li>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/Lenxion.zip">Lenxion</a></li>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/RawrRinth.zip">Rawr Rinth</a></li>
+                                <li class="org-left"><a href="https://rachel.likespizza.com/dump/moose/ToiletPaper.zip">Toilet Paper</a></li>
+                            </ul>
                         </div>
                         <div style="clear:both;"></div>
                     </div>
