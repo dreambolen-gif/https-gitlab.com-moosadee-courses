@@ -170,7 +170,7 @@ echo "------------------------------------------------------" >> $outfile 2>&1
 programfolder="practice5_cinlines"
 echo "################################################################################"
 echo "# $programfolder #"
-sourcecode=( "todo.cpp" )
+sourcecode=( "getline.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
 echo "**** $programfolder" >> $outfile 2>&1
 

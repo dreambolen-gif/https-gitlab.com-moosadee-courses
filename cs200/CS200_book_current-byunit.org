@@ -102,6 +102,7 @@
 
 #+INCLUDE: "../latex/new-page.org"
 ***  Lab: Control flow
+#+INCLUDE: "labs/u03_ControlFlow/instructions.org"
 
 ------------------------------------------------------------------ Unit 4
 #+INCLUDE: "../latex/new-page.org"
