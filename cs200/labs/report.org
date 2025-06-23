@@ -1,0 +1,3003 @@
+* Report
+*** u02_ProgramsAndVariables
+**** practice1_greetings
+***** DIFF greetings.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL greetings.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+int main()
+{
+    cout << "-- GREETINGS PROGRAM --" << endl;
+
+    // Variable declarations
+    string course_name;
+    string season;
+    int year;
+
+    // TODO: 1. Set values for these variables.
+    course_name = "CS200";
+    season = "Summer";
+    year = 2025;
+
+    // TODO: Use `cout` to display a label "Course:" and then the
+    //       value of the corresponding variable.
+
+    // TODO: Use `cout` to display a label "Semester:" and then the
+    //       the value season and year variables.
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice1_greetings.exe Rebekah Fall 2025
+#+BEGIN_SRC bash
+-- GREETINGS PROGRAM --
+#+END_SRC
+echo "" | ./practice1_greetings.exe Rai Spring 2025
+#+BEGIN_SRC bash
+-- GREETINGS PROGRAM --
+#+END_SRC
+------------------------------------------------------
+**** practice2_sum
+***** DIFF sum.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL sum.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+/** greetings program
+    argument 1: number 1
+    argument 2: number 2
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- SUM PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 3 ) { cout << "Not enough arguments! Expected: "
+                               << args[0] << " NUMBER1 NUMBER2" << endl;
+        return 1;
+    }
+
+    // Converting arguments to variables
+    float number1 = stof( args[1] );
+    float number2 = stof( args[2] );
+    float result;
+
+    // TODO: Calcluate the sum of `number1` and `number2` and store
+    //       the result in `result`.
+
+    cout << number1 << " + " << number2 << " = " << result << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice2_sum.exe 1 2
+#+BEGIN_SRC bash
+-- SUM PROGRAM --
+1 + 2 = 4.58155e-41
+#+END_SRC
+echo "" | ./practice2_sum.exe 2.5 3.2
+#+BEGIN_SRC bash
+-- SUM PROGRAM --
+2.5 + 3.2 = 4.57552e-41
+#+END_SRC
+------------------------------------------------------
+**** practice3_order
+***** DIFF order.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL order.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <iomanip>    // Special output formatting
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+/** greetings program
+    argument 1: food name
+    argument 2: price
+    argument 3: quantity to order
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- ORDER PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 4 ) { cout << "Not enough arguments! Expected: "
+                               << args[0] << " FOOD PRICE AMOUNT"
+                               << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 ); // Set up for USD formatting
+
+    // Converting arguments to variables
+    string food = string( args[1] );
+    float price = stof( args[2] );
+    int amount = stoi( args[3] );
+    float total_cost = 0;
+
+    // TODO: Calculate the total price of the order by multiplying
+    //       `price` and `amount` then display the food, price,
+    //       amount, and total price.
+
+
+    cout << "Total price: $" << total_cost << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice3_order.exe burrito 2.25 3
+#+BEGIN_SRC bash
+-- ORDER PROGRAM --
+Total price: $0.00
+#+END_SRC
+echo "" | ./practice3_order.exe taco 1.50 5
+#+BEGIN_SRC bash
+-- ORDER PROGRAM --
+Total price: $0.00
+#+END_SRC
+------------------------------------------------------
+**** practice4_cinwords
+***** DIFF cin.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL cin.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+/** Recipe program, no arguments
+*/
+int main()
+{
+    float batches;
+    float cups_of_butter = 1.0;
+    float cups_of_sugar  = 0.5;
+    float cups_of_flour  = 2.0;
+
+    cout << "-- RECIPE PROGRAM --" << endl;
+
+    cout << "How many batches of cookies do you want to make?" << endl;
+    cout << "(0.5 = half, 1 = normal, 2 = double):" << endl;
+    cout << "Choice: ";
+
+    // TODO: Get the user's input, store it in the batches variable.
+
+    // This displays the ingredient amounts, adjusted  by batches.
+    cout << cups_of_butter * batches
+         << " cups of butter" << endl;
+    cout << cups_of_sugar * batches
+         << " cups of sugar" << endl;
+    cout << cups_of_flour * batches
+         << " cups of flour" << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+****** practice4_cinwords.exe (eastern blazing star)
+-- RECIPE PROGRAM --
+How many batches of cookies do you want to make?
+(0.5 = half, 1 = normal, 2 = double):
+Choice: 4.58323e-41 cups of butter
+2.29168e-41 cups of sugar
+9.16645e-41 cups of flour
+****** flower-info.txt:
+cat: flower-info.txt: No such file or directory
+****** practice4_cinwords.exe (bee balm)
+-- RECIPE PROGRAM --
+How many batches of cookies do you want to make?
+(0.5 = half, 1 = normal, 2 = double):
+Choice: 4.56095e-41 cups of butter
+2.28047e-41 cups of sugar
+9.12189e-41 cups of flour
+****** flower-info.txt:
+cat: flower-info.txt: No such file or directory
+****** practice4_cinwords.exe (butterfly milkweed)
+-- RECIPE PROGRAM --
+How many batches of cookies do you want to make?
+(0.5 = half, 1 = normal, 2 = double):
+Choice: 4.58687e-41 cups of butter
+2.29337e-41 cups of sugar
+9.17374e-41 cups of flour
+****** flower-info.txt:
+cat: flower-info.txt: No such file or directory
+------------------------------------------------------
+**** practice5_cinlines
+***** DIFF getline.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL getline.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+/**
+*/
+
+int main()
+{
+    cout << "-- ADDRESS PROGRAM --" << endl;
+
+    string street1, street2, city, state, zipcode;
+
+    // TODO: Have the user enter information for each of the variables.
+    //       Use the getline function.
+
+    cout << "Enter street address 1: ";
+    // Get input:
+
+    cout << "Enter street address 2: ";
+    // Get input:
+
+    cout << "Enter city: ";
+    // Get input:
+
+    cout << "Enter state: ";
+    // Get input:
+
+    cout << "Enter zipcode: ";
+    // Get input:
+
+    cout << string( 80, '-' ) << endl;
+
+    cout << street1
+         << endl << street2
+         << endl << city << ", " << state << " " << zipcode
+         << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+MUST BE RUN MANUALLY DUE TO GETLINE!
+------------------------------------------------------
+**** graded_program
+***** DIFF apartment.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL apartment.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+/** apartment program
+    argument 1: room 1 name
+    argument 2: room 1 width
+    argument 3: room 1 length
+    argument 3: room 2 name
+    argument 4: room 2 width
+    argument 5: room 2 length
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- APARTMENT PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 6 ) { cout << "Not enough arguments! Expected: "
+                               << args[0] << " ROOM1NAME ROOM1WIDTH ROOM1LENGTH"
+                               << " ROOM2NAME ROOM2WIDTH ROOM2LENGTH" << endl;
+      return 1;
+    }
+
+    // Converting arguments to variables
+    string room1_name   = string( args[1] );
+    float  room1_width  = stof( args[2] );
+    float  room1_length = stof( args[3] );
+    float  room1_area   = 0;
+
+    string room2_name   = string( args[4] );
+    float  room2_width  = stof( args[5] );
+    float  room2_length = stof( args[6] );
+    float  room2_area   = 0;
+
+    float  total_area   = 0;
+
+    // TODO: Write code here
+
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./graded_program.exe room1 2 3 room2 3 5
+#+BEGIN_SRC bash
+-- APARTMENT PROGRAM --
+#+END_SRC
+echo "" | ./graded_program.exe room3 7 9 room3 11 13
+#+BEGIN_SRC bash
+-- APARTMENT PROGRAM --
+#+END_SRC
+------------------------------------------------------
+*** u03_ControlFlow
+**** practice1_if
+***** Source (diff)
+****** DIFF bank.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF testcases.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL bank.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main( int argCount, char* args[] )
+{
+    cout << "-- BANK BALANCE PROGRAM -- " << endl;
+    if ( argCount < 3 )
+    {
+        cout << "NOT ENOUGH ARGUMENTS! Expected: "
+             << args[0] << " withdraw balance" << endl;
+        return 1;
+    }
+
+    float withdraw = stof( args[1] );
+    float balance = stof( args[2] );
+    float remaining = 0;
+
+    cout << fixed << setprecision( 2 ); // USD formatting
+
+    // TODO: Implement withdrawal and balance check
+    cout << endl;
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+****** FULL testcases.txt:
+#+BEGIN_SRC cpp
+TEST CASES
+
+TEST    INPUTS                       EXPECTED OUTPUT                PASSES?
+1.      ./bank.exe 50 100            Balance: $50
+2.      ./bank.exe 25 10             Balance: $-15 (OVERDRAWN)
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice1_if.exe 50 100
+#+BEGIN_SRC bash
+-- BANK BALANCE PROGRAM -- 
+
+
+#+END_SRC
+echo "" | ./practice1_if.exe 25 10
+#+BEGIN_SRC bash
+-- BANK BALANCE PROGRAM -- 
+
+
+#+END_SRC
+------------------------------------------------------
+**** practice2_ifelse
+***** Source (diff)
+****** DIFF isneg.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF testcases.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL isneg.cpp:
+#+BEGIN_SRC cpp
+#include <iomanip>
+#include <iostream>
+using namespace std;
+
+int main(int argCount, char *args[])
+{
+    cout << "-- NEGATIVITY DETECTOR -- " << endl;
+    if ( argCount < 2 )
+    {
+        cout << "NOT ENOUGH ARGUMENTS! Expected: "
+             << args[0] << " number" << endl;
+        return 1;
+    }
+
+    float number = stof(args[1]);
+
+    cout << number << " is ";
+    // TODO: Implement negative check
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+****** FULL testcases.txt:
+#+BEGIN_SRC cpp
+TEST CASES
+
+TEST    INPUTS                       EXPECTED OUTPUT          PASSES?
+1.      ./isneg.exe 5                POSITIVE OR ZERO
+2.      ./isneg.exe 0                POSITIVE OR ZERO
+3.      ./isneg.exe -5               NEGATIVE
+#+END_SRC
+Build success
+***** practice2_ifelse.exe
+echo "" | ./practice2_ifelse.exe 5
+#+BEGIN_SRC bash
+-- NEGATIVITY DETECTOR -- 
+5 is 
+#+END_SRC
+echo "" | ./practice2_ifelse.exe 0
+#+BEGIN_SRC bash
+-- NEGATIVITY DETECTOR -- 
+0 is 
+#+END_SRC
+echo "" | ./practice2_ifelse.exe -5
+#+BEGIN_SRC bash
+-- NEGATIVITY DETECTOR -- 
+-5 is 
+#+END_SRC
+------------------------------------------------------
+**** practice3_ifelseif
+***** Source (diff)
+****** DIFF grade.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF testcases.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL grade.cpp:
+#+BEGIN_SRC cpp
+#include <iomanip>
+#include <iostream>
+using namespace std;
+
+int main(int argCount, char *args[])
+{
+    cout << "-- GRADING PROGRAM -- " << endl;
+    if ( argCount < 2 )
+    {
+        cout << "NOT ENOUGH ARGUMENTS! Expected: "
+             << args[0] << " scorepercent" << endl;
+        return 1;
+    }
+
+    float grade = stof(args[1]);
+
+    // TODO: Implement grade check
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+****** FULL testcases.txt:
+#+BEGIN_SRC cpp
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./grade 90               Grade: A
+2.      ./grade 85               Grade: B
+3.      ./grade 74               Grade: C
+4.      ./grade 60               Grade: D
+5.      ./grade 59               Grade: F
+#+END_SRC
+Build success
+***** practice3_ifelseif.exe
+echo "" | ./practice3_ifelseif.exe 90
+#+BEGIN_SRC bash
+-- GRADING PROGRAM -- 
+
+#+END_SRC
+echo "" | ./practice3_ifelseif.exe 80
+#+BEGIN_SRC bash
+-- GRADING PROGRAM -- 
+
+#+END_SRC
+echo "" | ./practice3_ifelseif.exe 70
+#+BEGIN_SRC bash
+-- GRADING PROGRAM -- 
+
+#+END_SRC
+echo "" | ./practice3_ifelseif.exe 60
+#+BEGIN_SRC bash
+-- GRADING PROGRAM -- 
+
+#+END_SRC
+echo "" | ./practice3_ifelseif.exe 59
+#+BEGIN_SRC bash
+-- GRADING PROGRAM -- 
+
+#+END_SRC
+------------------------------------------------------
+**** practice4_switch
+***** Source (diff)
+****** DIFF trans.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF testcases.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL trans.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main(int argCount, char *args[])
+{
+    cout << "-- TRANSLATION PROGRAM -- " << endl;
+    if (argCount < 2) {
+        cout << "NOT ENOUGH ARGUMENTS! Expected: "
+             << args[0] << " language" << endl;
+        cout << "e = esperanto, s = spanish, m = mandarin, h = hindi" << endl;
+        return 1;
+    }
+
+    char language = args[1][0];
+
+    string english = "cat";
+    string translated = "";
+    string languageName = "";
+
+    // TODO: Implement language check with a switch statement.
+
+    cout << "English: " << english << ", "
+         << languageName << ": "
+         << translated << endl;
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+****** FULL testcases.txt:
+#+BEGIN_SRC cpp
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT                                    PASSES?
+1.      ./trans e                English: cat, Esperanto: kato
+2.      ./trans s                English: cat, Spanish: gato
+3.      ./trans m                English: cat, Mandarin: mao
+4.      ./trans h                English: cat, Hindi: billee
+5.      ./trans q                English: cat, UNKNOWN: ??
+#+END_SRC
+Build success
+***** practice4_switch.exe
+echo "" | ./practice4_switch.exe e
+#+BEGIN_SRC bash
+-- TRANSLATION PROGRAM -- 
+English: cat, : 
+
+#+END_SRC
+echo "" | ./practice4_switch.exe s
+#+BEGIN_SRC bash
+-- TRANSLATION PROGRAM -- 
+English: cat, : 
+
+#+END_SRC
+echo "" | ./practice4_switch.exe m
+#+BEGIN_SRC bash
+-- TRANSLATION PROGRAM -- 
+English: cat, : 
+
+#+END_SRC
+echo "" | ./practice4_switch.exe h
+#+BEGIN_SRC bash
+-- TRANSLATION PROGRAM -- 
+English: cat, : 
+
+#+END_SRC
+echo "" | ./practice4_switch.exe z
+#+BEGIN_SRC bash
+-- TRANSLATION PROGRAM -- 
+English: cat, : 
+
+#+END_SRC
+------------------------------------------------------
+**** practice5_compound
+***** Source (diff)
+****** DIFF shop.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF testcases.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL shop.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main( int argCount, char* args[] )
+{
+    cout << "-- SHOP DISCOUNT PROGRAM -- " << endl;
+    if ( argCount < 3 )
+    {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " price ismember " << endl;
+        cout << " ismember should be y or n." << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 ); // Format for USD
+
+    // Converting arguments to variables
+    float price    = stof( args[1] );
+    char member = args[2][0];
+
+    float discount = 0;
+    float dollarsOff = 0;
+    float finalPrice = 0;
+
+    // TODO: Implement member discount check.
+
+    cout << "You will pay: $" << finalPrice << endl;
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+****** FULL testcases.txt:
+#+BEGIN_SRC cpp
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./shop 30 y              final price is $27
+2.      ./shop 150 y             final price is 127.50
+3.      ./shop 150 n             final price is 150.00
+#+END_SRC
+Build success
+***** practice5_compound.exe
+echo "" | ./practice5_compound.exe 200 y
+#+BEGIN_SRC bash
+-- SHOP DISCOUNT PROGRAM -- 
+You will pay: $0.00
+
+#+END_SRC
+echo "" | ./practice5_compound.exe 200 n
+#+BEGIN_SRC bash
+-- SHOP DISCOUNT PROGRAM -- 
+You will pay: $0.00
+
+#+END_SRC
+echo "" | ./practice5_compound.exe 50 y
+#+BEGIN_SRC bash
+-- SHOP DISCOUNT PROGRAM -- 
+You will pay: $0.00
+
+#+END_SRC
+echo "" | ./practice5_compound.exe 50 n
+#+BEGIN_SRC bash
+-- SHOP DISCOUNT PROGRAM -- 
+You will pay: $0.00
+
+#+END_SRC
+------------------------------------------------------
+**** practice6_programloop
+***** DIFF programloop.cpp (3):
+#+BEGIN_SRC cpp
+39,41c39
+<         case 4:
+<             running = false;
+<             break;
+---
+>         // TODO: Add case 4 check.
+#+END_SRC
+***** FULL programloop.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "-- FAVORITES PROGRAM -- " << endl;
+    int choice;
+    bool running = true;
+
+    // TODO: Surround the following menu in a while loop that keeps running
+    //       while `running` is true.
+        // Display MENU
+        cout << "-- MAIN MENU --" << endl;
+        cout << "1. Display my favorite book" << endl;
+        cout << "2. Display my favorite movie" << endl;
+        cout << "3. Display my favorite game" << endl;
+        cout << "4. Exit program" << endl << endl;
+
+        // GET USER SELECTION
+        cout << "SELECTION: ";
+        cin >> choice;
+        cout << "You chose " << choice << endl;
+
+        // PERFORM OPERATION
+        switch( choice )
+        {
+        case 1:
+            cout << "Masters of Doom" << endl;
+            break;
+
+        case 2:
+            cout << "The Lost Skeleton of Cadavra" << endl;
+            break;
+
+        case 3:
+            cout << "Divinity Original Sin 2" << endl;
+            break;
+
+        case 4:
+            running = false;
+            break;
+
+        default:
+            cout << "UNKNOWN COMMAND!" << endl;
+        }
+
+        cout << endl;
+    // TODO: Put end of while loop here (closing curly brace })
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+Build success
+***** practice6_programloop.exe
+echo "1 2 3 4" | ./practice6_programloop.exe 
+#+BEGIN_SRC bash
+-- FAVORITES PROGRAM -- 
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: You chose 1
+Masters of Doom
+
+
+#+END_SRC
+------------------------------------------------------
+**** practice7_validation
+***** DIFF invalidinput.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL invalidinput.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "-- INPUT VALIDATION PROGRAM -- " << endl;
+    int min = 1;
+    int max = 10;
+    int choice;
+
+    cout << "min: " << min << ", max: " << max << endl;
+    cout << "Enter a number within the range: ";
+    cin >> choice;
+
+    // TODO: Add a while loop. While the user's input is invalid, then:
+    // TODO: 1. Display an error. Ask them to re-enter their selection.
+    // TODO: 2. Use the cin command to store their response in the
+    //          choice variable.
+
+    cout << "You entered: " << choice << endl;
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+Build success
+***** practice7_validation.exe
+echo "-5 1000 5" | ./practice7_validation.exe 
+#+BEGIN_SRC bash
+-- INPUT VALIDATION PROGRAM -- 
+min: 1, max: 10
+Enter a number within the range: You entered: -5
+
+#+END_SRC
+------------------------------------------------------
+**** practice8_count
+***** DIFF countup.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL countup.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+using namespace std;
+
+int main( int argCount, char* args[] )
+{
+    cout << "-- COUNTING PROGRAM --" << endl;
+    if ( argCount < 3 )
+    {
+        cout << "NOT ENOUGH ARGUMENTS! Expected: "
+             << args[0] << " low high" << endl;
+        return 1;
+    }
+
+    int low = stoi( args[1] );
+    int high = stoi( args[2] );
+    int counter;
+
+    cout << endl << "LOOPING WITH WHILE LOOP:" << endl;
+    // TODO: Use a while loop to display numbers from low to high,
+    //       going up by 2 each time.
+    cout << endl;
+
+    cout << endl << "LOOPING WITH FOR LOOP:" << endl;
+    // TODO: Use a for loop to display numbers from low to high,
+    //       going up by 2 each time.
+    cout << endl;
+
+    cout << endl;
+    return 0;
+}
+#+END_SRC
+Build success
+***** practice8_count.exe
+echo "" | ./practice8_count.exe 5 15
+#+BEGIN_SRC bash
+-- COUNTING PROGRAM --
+
+LOOPING WITH WHILE LOOP:
+
+
+LOOPING WITH FOR LOOP:
+
+
+#+END_SRC
+echo "" | ./practice8_count.exe 100 120
+#+BEGIN_SRC bash
+-- COUNTING PROGRAM --
+
+LOOPING WITH WHILE LOOP:
+
+
+LOOPING WITH FOR LOOP:
+
+
+#+END_SRC
+------------------------------------------------------
+**** graded_program1
+***** Source (diff)
+****** DIFF shop.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF testcases.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL shop.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+/** shop program
+    argument 1: how much money you have
+    argument 2: price 1
+    argument 3: price 2
+    argument 4: price 3
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- SHOP CALCULATOR -- " << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 5 ) {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " CURRENT_MONEY PRICE1 PRICE2 PRICE3" << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 );
+
+    // Converting arguments to variables
+    float current_money  = stof( args[1] );
+    float price1         = stof( args[2] );
+    float price2         = stof( args[3] );
+    float price3         = stof( args[4] );
+
+    cout << "Current money:  $" << current_money << endl;
+    cout << "Cost of item 1: $" << price1 << endl;
+    cout << "Cost of item 2: $" << price2 << endl;
+    cout << "Cost of item 3: $" << price3 << endl;
+
+    // TODO: Finish program
+
+
+    return 0;
+}
+#+END_SRC
+****** FULL testcases.txt:
+#+BEGIN_SRC cpp
+TEST CASES
+Add your testcases in here.
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+
+#+END_SRC
+Build success
+***** graded_program1.exe
+echo "" | ./graded_program1.exe 200 3 7 9
+#+BEGIN_SRC bash
+-- SHOP CALCULATOR -- 
+Current money:  $200.00
+Cost of item 1: $3.00
+Cost of item 2: $7.00
+Cost of item 3: $9.00
+#+END_SRC
+echo "" | ./graded_program1.exe 10 11 13 17
+#+BEGIN_SRC bash
+-- SHOP CALCULATOR -- 
+Current money:  $10.00
+Cost of item 1: $11.00
+Cost of item 2: $13.00
+Cost of item 3: $17.00
+#+END_SRC
+------------------------------------------------------
+**** graded_program2
+***** DIFF raise.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL raise.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+/** raise program
+    argument 1: base salary
+    argument 2: raise % per year
+    argument 3: total amount of years
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- RAISE CALCULATOR --" << endl;
+    // Check to see if progrma was ran with enough arguments
+    if ( argCount < 4 ) {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " SALARY RAISEPERCENT YEARS" << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 );
+
+    float base_salary = stof( args[1] );
+    float raise       = stof( args[2] ) / 100;
+    int   years       = stoi( args[3] );
+
+    cout << "STARTING SALARY: $" << base_salary << endl;
+    cout << "RAISE:           %" << (raise * 100) << endl;
+    cout << endl;
+
+    float current_salary = base_salary;
+
+    // TODO: Implement salary increase calculation using a loop.
+
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./graded_program2.exe 20000 5 8
+#+BEGIN_SRC bash
+-- RAISE CALCULATOR --
+STARTING SALARY: $20000.00
+RAISE:           %5.00
+
+#+END_SRC
+echo "" | ./graded_program2.exe 60000 8 5
+#+BEGIN_SRC bash
+-- RAISE CALCULATOR --
+STARTING SALARY: $60000.00
+RAISE:           %8.00
+
+#+END_SRC
+------------------------------------------------------
+*** u04_Structs
+**** practice1_struct
+***** DIFF bus.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL bus.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+#include <string>
+using namespace std;
+
+struct BusStop
+{
+    int id;
+    string name;
+    float lat;
+    float lon;
+};
+
+int main()
+{
+    cout << endl << "-- BUS STOP PROGRAM -- " << endl;
+    cout << fixed << setprecision( 2 );
+
+    // TODO: Create BusStop variables
+
+    // Table header:
+    cout << left
+         << setw( 10 ) << "ID"        << setw( 15 ) << "LATITUDE"
+         << setw( 15 ) << "LONGITUDE" << setw( 50 ) << "STOP NAME"
+         << endl << string( 80, '-' ) << endl;
+    // TODO: Display BusStop variables in table format.
+
+    cout << endl;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice1_struct.exe 
+
+-- BUS STOP PROGRAM -- 
+ID        LATITUDE       LONGITUDE      STOP NAME                                         
+--------------------------------------------------------------------------------
+
+------------------------------------------------------
+**** practice2_struct2
+***** DIFF recipe.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL recipe.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+struct Ingredient
+{
+    string name;
+    float amount;
+    string unit;
+};
+
+struct Recipe
+{
+    string name;
+
+    Ingredient ing1;
+    Ingredient ing2;
+    Ingredient ing3;
+};
+
+int main( int argCount, char* args[] )
+{
+    cout << endl << "-- COOKIE PROGRAM -- " << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 2 ) { cout << "Not enough arguments!"
+        << "Expected: " << args[0] << " batches" << endl; return 1; }
+
+    float batches = stof( args[1] );
+    cout << fixed << setprecision( 2 );
+
+    // TODO: Declare a Recipe variable, then set up its member variables.
+
+
+
+
+    // TODO: Display the recipe's name and all of its ingredients.
+
+    cout << endl;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice2_struct2.exe 5
+
+-- COOKIE PROGRAM -- 
+
+echo "" | ./practice2_struct2.exe 0.5
+
+-- COOKIE PROGRAM -- 
+
+------------------------------------------------------
+**** graded_program
+***** Source (diff)
+****** DIFF Movie.h (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF main.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL Movie.h:
+#+BEGIN_SRC cpp
+#ifndef _MOVIE
+#define _MOVIE
+
+#include <string>
+using namespace std;
+
+// TODO: Declare Movie struct here.
+
+#endif
+#+END_SRC
+****** FULL main.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+#include "Movie.h"
+
+int main()
+{
+    // TODO: Declare movie 1 and set its member variables
+
+    // TODO: Declare movie 2 and set its member variables
+
+    cout << "MOVIES:" << endl;
+    // TODO: Display both movies' information
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./graded_program.exe 
+MOVIES:
+------------------------------------------------------
+*** u05_StringsAndFileIO
+**** practice1_outfile
+***** Source (diff)
+****** DIFF outfile.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+****** DIFF ../flower-info.txt (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** Source (full)
+****** FULL outfile.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+/** Plant program
+    argument 1: flower name
+*/
+// Plant info is from grownative.org/native-plant-database
+int main( int argCount, char* args[] )
+{
+    cout <<"-- NATIVE FLOWERS v1 --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 2 )
+    {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " FLOWERNAME" << endl;
+        cout << "Flowers are coneflower, aster, phlox" << endl;
+        return 1;
+    }
+
+    // Converting arguments to variables
+    string flowerName = string( args[1] );
+
+    ofstream outfile; // Creating an output file
+
+    // TODO: Use the outfile's open function to open "flower-info.txt".
+
+    // TODO: Change these from `cout` to `outfile`
+    if ( flowerName == "coneflower" )
+    {
+        cout << "PURPLE CONEFLOWER" << endl;
+        cout << "SUN:    Full" << endl;
+        cout << "SOIL:   Dry/moderate" << endl;
+        cout << "NATURE: Butterfly, pollinators" << endl;
+        cout << "HEIGHT: 24 - 36 inches" << endl;
+        cout << "SPREAD: 12 - 16 inches" << endl;
+    }
+    else if ( flowerName == "aster" )
+    {
+        cout << "AROMATIC ASTER" << endl;
+        cout << "SUN:    Full" << endl;
+        cout << "SOIL:   Dry/moderate" << endl;
+        cout << "NATURE: Butterfly, pollinators" << endl;
+        cout << "HEIGHT: 12 - 30 inches" << endl;
+        cout << "SPREAD: 16 - 20 inches" << endl;
+    }
+    else if ( flowerName == "phlox" )
+    {
+        cout << "DOWNY PHLOX" << endl;
+        cout << "SUN:    Full/medium" << endl;
+        cout << "SOIL:   Dry" << endl;
+        cout << "NATURE: Butterfly, moth" << endl;
+        cout << "HEIGHT: 12 - 18 inches" << endl;
+        cout << "SPREAD: 12 - 16 inches" << endl;
+    }
+
+    cout << "Plant information saved to flower-info.txt" << endl;
+
+    // TODO: Close outfile with its close() function.
+
+    return 0;
+}
+#+END_SRC
+****** FULL ../flower-info.txt:
+#+BEGIN_SRC cpp
+cat: practice1_outfile/../flower-info.txt: No such file or directory
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice1_outfile.exe coneflower
+#+BEGIN_SRC bash
+-- NATIVE FLOWERS v1 --
+PURPLE CONEFLOWER
+SUN:    Full
+SOIL:   Dry/moderate
+NATURE: Butterfly, pollinators
+HEIGHT: 24 - 36 inches
+SPREAD: 12 - 16 inches
+Plant information saved to flower-info.txt
+#+END_SRC
+echo "" | ./practice1_outfile.exe aster
+#+BEGIN_SRC bash
+-- NATIVE FLOWERS v1 --
+AROMATIC ASTER
+SUN:    Full
+SOIL:   Dry/moderate
+NATURE: Butterfly, pollinators
+HEIGHT: 12 - 30 inches
+SPREAD: 16 - 20 inches
+Plant information saved to flower-info.txt
+#+END_SRC
+echo "" | ./practice1_outfile.exe phlox
+#+BEGIN_SRC bash
+-- NATIVE FLOWERS v1 --
+DOWNY PHLOX
+SUN:    Full/medium
+SOIL:   Dry
+NATURE: Butterfly, moth
+HEIGHT: 12 - 18 inches
+SPREAD: 12 - 16 inches
+Plant information saved to flower-info.txt
+#+END_SRC
+------------------------------------------------------
+**** practice2_infilewords
+***** DIFF readwords.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL readwords.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <iomanip>
+using namespace std;
+
+/** read words program
+    argument 1: filename
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- READ WORDS PROGRAM -- " << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 2 )
+    {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " FILENAME" << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 );
+
+    // Converting arguments to variables
+    string filename = string( args[1] );
+
+    string word;
+
+    ifstream infile; // Creating an input file
+
+    // TODO: Use the infile's open function to open the `filename`.
+
+    // TODO: If infile's `fail()` function returns `true`
+    //       then display an error message and return 1.
+
+    // TODO: Read one word from `infile` into `word`
+    //       using the >> operator.
+    cout << "READ: " << word << endl;
+
+    // TODO: Read one word from `infile` into `word`
+    cout << "READ: " << word << endl;
+
+    // TODO: Read one word from `infile` into `word`
+    cout << "READ: " << word << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice2_infilewords.exe practice2_infilewords/alice.txt
+#+BEGIN_SRC bash
+-- READ WORDS PROGRAM -- 
+READ: 
+READ: 
+READ: 
+#+END_SRC
+------------------------------------------------------
+**** practice3_infilelines
+***** DIFF readlines.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL readlines.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <iomanip>
+using namespace std;
+
+/** read lines program
+    argument 1: filename
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- READ LINES PROGRAM -- " << endl;
+    if ( argCount < 2 ) // Check for required arguments
+    {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " FILENAME" << endl; // Give instructions
+        return 1; // Exit early
+    }
+    cout << fixed << setprecision( 2 );
+
+    // Converting arguments to variables
+    string filename = string( args[1] );
+
+    string line;
+
+    ifstream infile; // Creating an input file
+
+    // TODO: Use the infile's open function to open the `filename`.
+
+    // TODO: If infile's `fail()` function returns `true` then
+    //       display an error message and return 1.
+
+    // TODO: Read one LINE from `infile` into `line`
+    //       using the getline function.
+    cout << "READ: " << line << endl;
+
+    // TODO: Read one LINE from `infile` into `line`
+    cout << "READ: " << line << endl;
+
+    // TODO: Read one LINE from `infile` into `line`
+    cout << "READ: " << line << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice3_infilelines.exe practice3_infilelines/alice.txt
+#+BEGIN_SRC bash
+-- READ LINES PROGRAM -- 
+READ: 
+READ: 
+READ: 
+#+END_SRC
+------------------------------------------------------
+**** practice4_readentirefile
+***** DIFF readwhole.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL readwhole.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <iomanip>
+using namespace std;
+
+/** read whole file program
+    argument 1: filename
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- READ WHOLE FILE PROGRAM -- " << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 2 )
+    {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " FILENAME" << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 );
+
+    // Converting arguments to variables
+    string filename = string( args[1] );
+
+    string line;
+
+    ifstream infile;
+    infile.open( filename );
+
+    if ( infile.fail() )
+    {
+        cout << "ERROR: Could not find \"" << filename << "\"!" << endl;
+        return 1;
+    }
+
+    int line_count = 0;
+    // TODO: Use a while loop, read in from `infile` to `line`
+    //       using the getline function.
+    //       Within the while loop, add 1 to line count.
+    //       Display the line count and the `line` variable.
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice4_readentirefile.exe practice4_readentirefile/alice.txt
+#+BEGIN_SRC bash
+-- READ WHOLE FILE PROGRAM -- 
+#+END_SRC
+------------------------------------------------------
+**** practice5_stringconcat
+***** DIFF prepend.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL prepend.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <string>
+using namespace std;
+
+/** string replace program
+    argument 1: input file
+    argument 2: text to prepend to each line
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- STRING PREPEND PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 3 ) {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " INFILE PREPEND" << endl;
+        return 1;
+    }
+
+    string input_filename  = string( args[1] );
+    string prepend          = string( args[2] );
+
+    ifstream infile( input_filename );
+
+    if ( infile.fail() )
+    {
+        cout << "Could not find file!" << endl;
+        return 2;
+    }
+
+    string readline;
+    cout << "Reading file [" << input_filename << "] and prepending line \""
+         << prepend << "\" to each line" << endl << endl;
+    while ( getline( infile, readline ) )
+    {
+        // TODO: Prepend the string and display the new line.
+    }
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice5_stringconcat.exe practice5_stringconcat/file1.txt [x]
+#+BEGIN_SRC bash
+-- STRING PREPEND PROGRAM --
+Reading file [practice5_stringconcat/file1.txt] and prepending line "[x]" to each line
+
+#+END_SRC
+echo "" | ./practice5_stringconcat.exe practice5_stringconcat/file1.txt (TODO)
+#+BEGIN_SRC bash
+-- STRING PREPEND PROGRAM --
+Reading file [practice5_stringconcat/file1.txt] and prepending line "(TODO)" to each line
+
+#+END_SRC
+------------------------------------------------------
+**** practice6_stringcompare
+***** DIFF strcompare.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL strcompare.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <string>
+using namespace std;
+
+/** string replace program
+    argument 1: input file 1
+    argument 2: input file 2
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- STRING APPEND PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 3 ) {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " INFILE1 INFILE2" << endl;
+        return 1;
+    }
+
+    string input_filename1 = string( args[1] );
+    string input_filename2 = string( args[2] );
+
+    ifstream infile1( input_filename1 );
+    ifstream infile2( input_filename2 );
+
+    if ( infile1.fail() )
+    {
+        cout << "Could not find file \"" << input_filename1 << "\"!" << endl;
+        return 2;
+    }
+
+    if ( infile2.fail() )
+    {
+        cout << "Could not find file \"" << input_filename2 << "\"!" << endl;
+        return 3;
+    }
+
+    string line1, line2;
+    cout << "Comparing file [" << input_filename1 << "] to ["
+         << input_filename2 << "]" << endl << endl;
+
+    int total_lines = 0;
+    int result;
+    while ( getline( infile1, line1 ) )
+    {
+        getline( infile2, line2 );
+
+        // TODO: Compare the two lines
+        
+
+        cout << "LINE " << total_lines << ": "
+             << "File 1 " << line1.size() << " characters \t "
+             << "File 2 " << line2.size() << " characters \t "
+             << "Result: " << result << endl;
+
+        total_lines++;
+    }
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice6_stringcompare.exe practice6_stringcompare/file1.txt practice6_stringcompare/file2.txt
+#+BEGIN_SRC bash
+-- STRING APPEND PROGRAM --
+Comparing file [practice6_stringcompare/file1.txt] to [practice6_stringcompare/file2.txt]
+
+LINE 0: File 1 21 characters 	 File 2 28 characters 	 Result: 32516
+LINE 1: File 1 0 characters 	 File 2 0 characters 	 Result: 32516
+LINE 2: File 1 70 characters 	 File 2 70 characters 	 Result: 32516
+LINE 3: File 1 72 characters 	 File 2 69 characters 	 Result: 32516
+LINE 4: File 1 71 characters 	 File 2 68 characters 	 Result: 32516
+LINE 5: File 1 72 characters 	 File 2 69 characters 	 Result: 32516
+LINE 6: File 1 70 characters 	 File 2 46 characters 	 Result: 32516
+LINE 7: File 1 47 characters 	 File 2 0 characters 	 Result: 32516
+#+END_SRC
+echo "" | ./practice6_stringcompare.exe practice6_stringcompare/file2.txt practice6_stringcompare/file3.txt
+#+BEGIN_SRC bash
+-- STRING APPEND PROGRAM --
+Comparing file [practice6_stringcompare/file2.txt] to [practice6_stringcompare/file3.txt]
+
+LINE 0: File 1 28 characters 	 File 2 48 characters 	 Result: 32540
+LINE 1: File 1 0 characters 	 File 2 0 characters 	 Result: 32540
+LINE 2: File 1 70 characters 	 File 2 70 characters 	 Result: 32540
+LINE 3: File 1 69 characters 	 File 2 69 characters 	 Result: 32540
+LINE 4: File 1 68 characters 	 File 2 68 characters 	 Result: 32540
+LINE 5: File 1 69 characters 	 File 2 79 characters 	 Result: 32540
+LINE 6: File 1 46 characters 	 File 2 0 characters 	 Result: 32540
+LINE 7: File 1 0 characters 	 File 2 21 characters 	 Result: 32540
+LINE 8: File 1 18 characters 	 File 2 0 characters 	 Result: 32540
+#+END_SRC
+------------------------------------------------------
+**** graded_program
+***** DIFF replacestr.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL replacestr.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <string>
+using namespace std;
+
+/** string replace program
+    argument 1: input file
+    argument 2: search word
+    argument 3: replace word
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- STRING REPLACE PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 4 ) {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " INFILE SEARCH REPLACE" << endl;
+        return 1;
+    }
+
+    string input_filename  = string( args[1] );
+    string findme          = string( args[2] );
+    string replacer        = string( args[3] );
+
+    ifstream infile( input_filename );
+
+    if ( infile.fail() )
+    {
+        cout << "Could not find file!" << endl;
+        return 2;
+    }
+
+    string readline;
+    cout << "Searching for \"" << findme << "\" and replacing with \""
+         << replacer << "\" in file [" << input_filename << "]"
+         << endl << endl;
+    while ( getline( infile, readline ) )
+    {
+        // TODO: Replace all instances of `findme` with `replacer`.
+
+        // Display the result
+        cout << readline << endl;
+    }
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./graded_program.exe graded_program/filein.txt ripe moldy
+#+BEGIN_SRC bash
+-- STRING REPLACE PROGRAM --
+Searching for "ripe" and replacing with "moldy" in file [graded_program/filein.txt]
+
+THE FOX AND THE GRAPES
+A FAMISHED FOX saw some clusters of ripe black grapes hanging from
+a trellised vine. She resorted to all her tricks to get at them, but
+wearied herself in vain, for she could not reach them. At last she
+turned away, hiding her disappointment and saying: "The Grapes are sour,
+and not ripe as I thought."
+#+END_SRC
+echo "" | ./graded_program.exe graded_program/filein.txt she SHE
+#+BEGIN_SRC bash
+-- STRING REPLACE PROGRAM --
+Searching for "she" and replacing with "SHE" in file [graded_program/filein.txt]
+
+THE FOX AND THE GRAPES
+A FAMISHED FOX saw some clusters of ripe black grapes hanging from
+a trellised vine. She resorted to all her tricks to get at them, but
+wearied herself in vain, for she could not reach them. At last she
+turned away, hiding her disappointment and saying: "The Grapes are sour,
+and not ripe as I thought."
+#+END_SRC
+------------------------------------------------------
+*** u06_Pointers
+**** practice1_sizes
+***** DIFF sizes.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL sizes.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice with getting variable sizes
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- TYPE SIZES PROGRAM -- " << endl;
+    cout << "integer size:  " << sizeof( int ) << endl;
+
+    // TODO: Use the sizeof(...) function on int, float, double, bool,
+    // char, and string
+    // Use cout statements to display each type's size.
+
+    cout << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice1_sizes.exe 
+-- TYPE SIZES PROGRAM -- 
+integer size:  4
+
+------------------------------------------------------
+**** practice2_addresses
+***** DIFF addresses.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL addresses.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice with accessing variable's memory address
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- ADDRESS PROGRAM -- " << endl;
+    bool bool1, bool2, bool3, bool4, bool5;
+    int int1, int2, int3, int4, int5;
+
+    cout << "int1's address is: " << &int1 << endl;
+    // TODO: Display the address of each int variable
+
+    cout << endl;
+
+    cout << "bool1's address is: " << &bool1 << endl;
+    // TODO: Display the address of each bool variable
+
+    cout << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice2_addresses.exe 
+-- ADDRESS PROGRAM -- 
+int1's address is: 0x7ffd6278e934
+
+bool1's address is: 0x7ffd6278e933
+
+------------------------------------------------------
+**** practice3_pointers
+***** DIFF pointers.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL pointers.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice pointing to memory addresses
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- STUDENT POINTER PROGRAM PROGRAM -- " << endl;
+    string studentA = "Luna", studentB = "Kabe", studentC = "Korra";
+    cout << "studentA address: " << &studentA
+         << ", value: " << studentA << endl;
+    cout << "studentB address: " << &studentB
+         << ", value: " << studentB << endl;
+    cout << "studentC address: " << &studentC
+         << ", value: " << studentC << endl;
+    cout << endl;
+
+    string* ptrStudent = nullptr;
+    cout << "ptrStudent is now pointing to: " << ptrStudent << endl;
+
+    ptrStudent = &studentA;
+    cout << "ptrStudent is now pointing to address: " << ptrStudent << endl;
+
+    // TODO: Assign ptrStudent to `studentB`'s address.
+
+    cout << "ptrStudent is now pointing to address: " << ptrStudent << endl;
+
+    // TODO: Assign ptrStudent to `studentC`'s address.
+    
+    cout << "ptrStudent is now pointing to address: " << ptrStudent << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice3_pointers.exe 
+-- STUDENT POINTER PROGRAM PROGRAM -- 
+studentA address: 0x7fff27c387d0, value: Luna
+studentB address: 0x7fff27c387f0, value: Kabe
+studentC address: 0x7fff27c38810, value: Korra
+
+ptrStudent is now pointing to: 0
+ptrStudent is now pointing to address: 0x7fff27c387d0
+ptrStudent is now pointing to address: 0x7fff27c387d0
+ptrStudent is now pointing to address: 0x7fff27c387d0
+------------------------------------------------------
+**** practice4_dereferencing
+***** DIFF dereference.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL dereference.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice dereferencing pointers
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- LOCATION POINTER PROGRAM -- " << endl;
+    string locationA = "KS", locationB = "MO", locationC = "OK";
+
+    cout << endl << "ORIGINAL TABLE" << endl;
+    cout << "locationA address: " << &locationA
+         << ", value: " << locationA << endl;
+    cout << "locationB address: " << &locationB
+         << ", value: " << locationB << endl;
+    cout << "locationC address: " << &locationC
+         << ", value: " << locationC << endl;
+    cout << endl;
+
+    string* ptrLocation = nullptr;
+    cout << "ptrLocation is pointing to address: " << ptrLocation << endl << endl;
+
+    ptrLocation = &locationA;
+    cout << "ptrLocation is now pointing to address: " << ptrLocation << endl;
+    // Assign the pointer to point to locationA's address
+    cout << "CURRENT VALUE: " << *ptrLocation << endl;
+    cout << "Enter a new name: ";
+    // Overwrite locationA's name, via the pointer
+    cin >> *ptrLocation;
+    cout << endl;
+
+    ptrLocation = &locationB;
+    cout << "ptrLocation is now pointing to address: " << ptrLocation << endl;
+    // TODO: `cout` the pointed-to location with `*ptrLocation`,
+    // the dereferenced pointer.
+
+    cout << "Enter a new name: ";
+    // TODO: Use a `cin>>` to overwrite `*ptrLocation`,
+    // the dereferenced pointer.
+
+    cout << endl;
+
+    ptrLocation = &locationC;
+    cout << "ptrLocation is now pointing to address: " << ptrLocation << endl;
+    // TODO: `cout` the pointed-to location with `*ptrLocation`,
+    // the dereferenced pointer.
+
+    cout << "Enter a new name: ";
+    // TODO: Use a `cin>>` to overwrite `*ptrLocation`,
+    // the dereferenced pointer.
+    
+
+    cout << endl << endl << "UPDATED TABLE" << endl;
+    cout << "locationA address: " << &locationA
+         << ", value: " << locationA << endl;
+    cout << "locationB address: " << &locationB
+         << ", value: " << locationB << endl;
+    cout << "locationC address: " << &locationC
+         << ", value: " << locationC << endl;
+    cout << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "WA OR ID" | ./practice4_dereferencing.exe 
+-- LOCATION POINTER PROGRAM -- 
+
+ORIGINAL TABLE
+locationA address: 0x7ffc40964410, value: KS
+locationB address: 0x7ffc40964430, value: MO
+locationC address: 0x7ffc40964450, value: OK
+
+ptrLocation is pointing to address: 0
+
+ptrLocation is now pointing to address: 0x7ffc40964410
+CURRENT VALUE: KS
+Enter a new name: 
+ptrLocation is now pointing to address: 0x7ffc40964430
+Enter a new name: 
+ptrLocation is now pointing to address: 0x7ffc40964450
+Enter a new name: 
+
+UPDATED TABLE
+locationA address: 0x7ffc40964410, value: WA
+locationB address: 0x7ffc40964430, value: MO
+locationC address: 0x7ffc40964450, value: OK
+
+------------------------------------------------------
+**** practice5_classptr
+***** DIFF classes.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL classes.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+#include <string>
+using namespace std;
+
+struct Course
+{
+    string code;
+    int hours;
+};
+
+int main()
+{
+    cout << "-- Courses -- " << endl;
+    cout << left;
+
+    Course course1, course2, course3, course4;
+    Course* ptrCourse = nullptr;
+
+    course1.code = "CS 134"; course1.hours = 4;
+    // TODO: Set up course2, course3, and course 4.
+
+
+    cout << setw( 10 ) << "COURSE"
+         << setw( 10 ) << "HOURS"
+         << endl << string( 20, '-' ) << endl;
+
+    ptrCourse = &course1;
+    cout << setw( 10 ) << ptrCourse->code
+         << setw( 10 ) << ptrCourse->hours << endl;
+
+    // TODO: Point ptrCourse to course2, display member variables
+
+
+    // TODO: Point ptrCourse to course3, display member variables
+
+
+    // TODO: Point ptrCourse to course4, display member variables
+
+
+
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice5_classptr.exe 
+-- Courses -- 
+COURSE    HOURS     
+--------------------
+CS 134    4         
+------------------------------------------------------
+**** graded_program
+***** DIFF courses.cpp (1):
+#+BEGIN_SRC cpp
+31c31
+<         ptrCurrent = nullptr; // TODO: REMOVE THIS LINE!!
+---
+> 
+#+END_SRC
+***** FULL courses.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+struct Course
+{
+    string code;
+    Course* ptrPrev;
+    Course* ptrNext;
+};
+
+int main()
+{
+    cout << "-- POINTERS TO COURSES -- " << endl;
+
+    Course course1, course2, course3, course4;
+    course1.code = "CS 134";
+    course2.code = "CS 200";
+    course3.code = "CS 235";
+    course4.code = "CS 250";
+
+    // TODO: Set each course's `ptrPrev` and `ptrNext`.
+
+
+    Course* ptrCurrent = &course1; // Point to the first course
+    while ( ptrCurrent != nullptr ) // Keep looping until we run out of courses
+    {
+        cout << "Current course: "
+             << ptrCurrent->code << endl;
+        // TODO: Set `ptrCurrent` equal to its own `ptrNext`.
+        ptrCurrent = nullptr; // TODO: REMOVE THIS LINE!!
+    }
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./graded_program.exe 
+-- POINTERS TO COURSES -- 
+Current course: CS 134
+------------------------------------------------------
+*** u07_ArraysVectors
+**** practice1_oldArray
+***** DIFF oldarray.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL oldarray.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice using the C style array
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- MY CLASSES v1 -- " << endl;
+    const size_t ARRAY_SIZE = 5;
+
+    // 1. TODO: Declare an array of strings, use `ARRAY_SIZE` as the size.
+
+    cout << "Getting input:" << endl;
+    for ( size_t i = 0; i < ARRAY_SIZE; i++ )
+    {
+        cout << "Enter class #" << i << ": ";
+
+        // 2. TODO: Get the user's input, store it in the array at position `i`.
+    }
+
+    cout << endl << "Resulting array:" << endl;
+    // 3. TODO: Write a for loop that starts at `i` = 0,
+    // loops while `i` is less than `ARRAY_SIZE`,
+    // and increments `i` by 1 each iteration.
+    // Within the array, display the value of `i` and
+    // the element of the array at position `i`.
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "1 2 3 4 5" | ./practice1_oldArray.exe 
+#+BEGIN_SRC bash
+-- MY CLASSES v1 -- 
+Getting input:
+Enter class #0: Enter class #1: Enter class #2: Enter class #3: Enter class #4: 
+Resulting array:
+#+END_SRC
+echo "11 22 33 44 55" | ./practice1_oldArray.exe 
+#+BEGIN_SRC bash
+-- MY CLASSES v1 -- 
+Getting input:
+Enter class #0: Enter class #1: Enter class #2: Enter class #3: Enter class #4: 
+Resulting array:
+#+END_SRC
+------------------------------------------------------
+**** practice2_dynamicArray
+***** DIFF ptrarray.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL ptrarray.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice creating a dynamic array using a pointer
+#include <iostream>
+#include <array>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- MY CLASSES v2 -- " << endl;
+    size_t total_classes;
+
+    cout << "How many classes do you have? ";
+    cin >> total_classes;
+    cin.ignore();
+
+    // 1. TODO: Create a new dynamic array of strings, use `total_classes`
+    // as the size.
+
+    cout << endl << "Getting input:" << endl;
+    // 2. TODO: Loop over all the indices of the array. Within the for loop,
+    // display "Enter class #" and the value of `i`. Afterwards,
+    // get the user's input and store it in the array at position `[i]`.
+
+    cout << endl << "Resulting array:" << endl;
+
+    for ( size_t i = 0; i < total_classes; i++ )
+    {
+        // 3. TODO: Display the index `i` and the element `ARRAYNAME[i]`.
+    }
+
+    // 4. TODO: Free the array's memory
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "3 cs134 cs200 cs210" | ./practice2_dynamicArray.exe 
+#+BEGIN_SRC bash
+-- MY CLASSES v2 -- 
+How many classes do you have? 
+Getting input:
+
+Resulting array:
+#+END_SRC
+------------------------------------------------------
+**** practice3_vector
+***** DIFF stlvector.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL stlvector.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice using the STL vector
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+int main()
+{
+    cout << "-- MY CLASSES v3 -- " << endl;
+
+    string new_class;
+    char again = 'Y';
+
+    // 1. TODO: Declare a vector of strings named my_classes.
+
+    do
+    {
+        cout << "Enter class #" << my_classes.size() << ": ";
+        getline( cin, new_class );
+
+        // 2. TODO: Push the `new_class` variable into the `my_classes` vector.
+
+        cout << "Enter another? (Y/N): ";
+        cin >> again;
+        again = toupper( again );
+        cin.ignore();
+        cout << endl;
+    } while ( again == 'Y' );
+
+    cout << endl << "Resulting array:" << endl;
+    // 3. TODO: Create a for loop that iterates over all the elements of
+    // `my_classes`.
+    // Within the loop, display the index and the element.
+
+    return 0;
+}
+#+END_SRC
+***** Build error!
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u07_ArraysVectors/practice3_vector/stlvector.cpp: In function ‘int main()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u07_ArraysVectors/practice3_vector/stlvector.cpp:18:36: error: ‘my_classes’ was not declared in this scope
+   18 |         cout << "Enter class #" << my_classes.size() << ": ";
+      |                                    ^~~~~~~~~~
+***** Run program (MUST BE TESTED MANUALLY)
+------------------------------------------------------
+**** practice4_variableindex
+***** DIFF shop.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL shop.cpp:
+#+BEGIN_SRC cpp
+// PROGRAM: Practice using the STL vector
+#include <iostream>
+#include <iomanip>
+#include <vector>
+#include <string>
+using namespace std;
+
+struct Product
+{
+    string name;
+    float price;
+};
+
+int main()
+{
+    cout << "-- TACO PLACE -- " << endl;
+    cout << fixed << setprecision(2);
+
+    // Set up the data
+    vector<Product> product_list(3);
+
+    product_list[0].name = "Bean Burrito";
+    product_list[0].price = 1.99;
+
+    product_list[1].name = "Crunchy Taco";
+    product_list[1].price = 1.79;
+
+    product_list[2].name = "Baja Blast";
+    product_list[2].price = 1.29;
+
+    // Display the data
+    cout << "MENU" << endl;
+    for ( size_t i = 0; i < product_list.size(); i++ )
+    {
+        cout << i << ". " << product_list[i].name
+             << " ($" << product_list[i].price << ")" << endl;
+    }
+
+    int index;
+
+    cout << endl << "What do you want to eat? ";
+    cin >> index;
+
+    cout << endl << "You chose:" << endl;
+
+    cout << endl << "Product: ";
+    // 1. TODO: Display the product at `index`'s name.
+
+    cout << endl << "Cost: $";
+    // 2. TODO: Display the product at `index`'s price.
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "0" | ./practice4_variableindex.exe 
+#+BEGIN_SRC bash
+-- TACO PLACE -- 
+MENU
+0. Bean Burrito ($1.99)
+1. Crunchy Taco ($1.79)
+2. Baja Blast ($1.29)
+
+What do you want to eat? 
+You chose:
+
+Product: 
+Cost: $#+END_SRC
+echo "1" | ./practice4_variableindex.exe 
+#+BEGIN_SRC bash
+-- TACO PLACE -- 
+MENU
+0. Bean Burrito ($1.99)
+1. Crunchy Taco ($1.79)
+2. Baja Blast ($1.29)
+
+What do you want to eat? 
+You chose:
+
+Product: 
+Cost: $#+END_SRC
+echo "2" | ./practice4_variableindex.exe 
+#+BEGIN_SRC bash
+-- TACO PLACE -- 
+MENU
+0. Bean Burrito ($1.99)
+1. Crunchy Taco ($1.79)
+2. Baja Blast ($1.29)
+
+What do you want to eat? 
+You chose:
+
+Product: 
+Cost: $#+END_SRC
+------------------------------------------------------
+**** practice5_2darray
+***** DIFF draw.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL draw.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+#include <string>
+using namespace std;
+
+int main( int argCount, char* args[] )
+{
+    cout << "-- IMAGE DRAWER -- " << endl;
+    if ( argCount < 2 ) // Check for required arguments
+    {
+        cout << "Not enough arguments! Expected: "
+             << args[0] << " FILENAME" << endl; // Give instructions
+        return 1; // Exit early
+    }
+
+    ifstream input;
+    input.open( string( args[1] ) );
+    if ( input.fail() )
+    {
+        cout << "ERROR: Could not find file!" << endl;
+        return 2; // Exit early
+    }
+
+    const int HEIGHT = 5;
+    const int WIDTH = 5;
+    // TODO: Declare a 2D array of chars named `image` with [HEIGHT][WIDTH]
+
+    // Read all the text into the array
+    int x = 0, y = 0;
+    while ( input >> image[y][x] )
+    {
+        x++;
+        if ( x >= WIDTH )
+        {
+            x = 0;
+            y++;
+        }
+    }
+
+    // Display the image
+    // TODO: Create a for loop, starting from y = 0 while y < HEIGHT.
+    // Within that for loop, put another: starting from x = 0 while x < WIDTH.
+    // Within the inner loop, `cout` the value of `image` at [y][x].
+    // After the inner loop but before the end of the outer loop, cout endl.
+
+    return 0;
+}
+#+END_SRC
+***** Build error!
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u07_ArraysVectors/practice5_2darray/draw.cpp: In function ‘int main(int, char**)’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u07_ArraysVectors/practice5_2darray/draw.cpp:30:22: error: ‘image’ was not declared in this scope
+   30 |     while ( input >> image[y][x] )
+      |                      ^~~~~
+***** Run program
+echo "practice5_2darray/image1.txt" | ./practice5_2darray.exe 
+#+BEGIN_SRC bash
+./tester.sh: line 64: ./practice5_2darray.exe: No such file or directory
+#+END_SRC
+echo "practice5_2darray/image2.txt" | ./practice5_2darray.exe 
+#+BEGIN_SRC bash
+./tester.sh: line 64: ./practice5_2darray.exe: No such file or directory
+#+END_SRC
+------------------------------------------------------
+**** practice6_structureArray
+***** DIFF employees.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL employees.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+#include <vector>
+#include <string>
+using namespace std;
+
+struct Employee
+{
+    int year;
+    string name;
+    string title;
+    float wage;
+};
+
+int main()
+{
+    cout << "-- SALARY PROGRAM -- " << endl;
+    cout << left;
+
+    vector<Employee> employees = {
+        { 2023, "Droo Crown", "President", 391567 },
+        { 2023, "Barry Cirrus", "VP/Academic Affairs", 202022 },
+        { 2023, "Flan Lute", "Associate Professor", 141140 },
+        { 2023, "Zebra Welder", "Assistant Dean", 115973 },
+        { 2023, "Berra Veabre", "Associate Professor", 103906 },
+        { 2023, "Arrdub Singin", "Associate Professor", 85835 },
+        { 2023, "Mauren Mimble", "Associate Professor", 81470 }
+    };
+
+    cout
+        << setw( 10 ) << "YEAR"
+        << setw( 20 ) << "NAME"
+        << setw( 30 ) << "POSITION"
+        << setw( 20 ) << "SALARY"
+        << endl;
+    cout << string( 80, '-' ) << endl;
+
+    // TODO: Write a for loop to display each employee's year, name, title,
+    // and wage, in table format using the column sizes above.
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice6_structureArray.exe 
+#+BEGIN_SRC bash
+-- SALARY PROGRAM -- 
+YEAR      NAME                POSITION                      SALARY              
+--------------------------------------------------------------------------------
+#+END_SRC
+------------------------------------------------------
+**** graded_program
+***** DIFF gpa.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL gpa.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Library that contains `cout` commands
+#include <string>     // Library that contains `string` types
+#include <vector>     // Library that contains `vector`
+#include <iomanip>    // Library for formatting; `setprecision`
+using namespace std;  // Using the C++ STanDard libraries
+
+int main()
+{
+    cout << "GPA CALCULATOR" << endl << endl;
+
+    vector<float> course_grades;
+    float this_grade;
+    char choice;
+
+    cout << "A = 4.0 \t B = 3.0 \t C = 2.0"
+         << "\t D = 1.0 \t F = 0.0" << endl << endl;
+
+    // GRADE ENTRY -------------------------------------------------------------
+    while ( choice != 'N' )
+    {
+        cout << "Enter a grade: ";
+        cin >> this_grade;
+
+        // TODO: Push `this_grade` into the `grades` vector.
+
+        cout << "Enter another? (Y/N): ";
+        cin >> choice;
+        choice = toupper( choice );
+        cout << endl;
+    }
+
+    // CALCULATE GPA -----------------------------------------------------------
+    float total = 0;
+    float result_gpa = 0;
+
+    // TODO: Use a for loop to iterate over all the grades
+    // in the `course_grades` vector.
+    // Within the loop, add each grade element to the `total`.
+
+    // TODO: Calculate the average (total divided by
+    // the amount of elements, use vector's size function.)
+
+    cout << "RESULT: " << result_gpa << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "4 y 3 y 2 n" | ./graded_program.exe 
+#+BEGIN_SRC bash
+GPA CALCULATOR
+
+A = 4.0 	 B = 3.0 	 C = 2.0	 D = 1.0 	 F = 0.0
+
+Enter a grade: Enter another? (Y/N): 
+Enter a grade: Enter another? (Y/N): 
+Enter a grade: Enter another? (Y/N): 
+RESULT: 0
+#+END_SRC
+------------------------------------------------------
+------------------------------------------------------
+*** u08_Functions
+**** practice1_NoInNoOut
+***** DIFF menu.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL menu.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+/**
+   DisplayMenu function
+   NO input parameters / NO output return
+   This function displays a numbered menu to the screen.
+*/
+// TODO: Add DisplayMenu function
+
+int main()
+{
+    // TODO: Call DisplayMenu function
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice1_NoInNoOut.exe 
+#+BEGIN_SRC bash
+#+END_SRC
+------------------------------------------------------
+**** practice2_YesInNoOut
+***** DIFF total.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL total.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+/**
+   DisplayFormattedUSD function
+   YES input parameters / NO output return
+   @param price    The price to display to the screen
+   Set up cout to have fixed and setprecision(2) formatting.
+   Then, use cout to display the `price` parameter.
+*/
+// TODO: Implement DisplayFormattedUSD function
+
+int main()
+{
+    float user_money;
+    cout << "Enter an amount of money: ";
+    cin >> user_money;
+
+    // TODO: Call DisplayFormattedUSD
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "12.3" | ./practice2_YesInNoOut.exe 
+#+BEGIN_SRC bash
+Enter an amount of money: #+END_SRC
+------------------------------------------------------
+**** practice3_NoInYesOut
+***** DIFF tax.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL tax.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+/**
+   GetTaxPercent function
+   NO input parameters / YES output return
+   @return   The tax percent is returned.
+   The tax rate is 9.61.
+*/
+// TODO: Define the GetTaxPercent function here
+
+int main()
+{
+    float taxRate;
+
+    // TODO: Call the GetTaxPercent function
+
+    cout << "Tax rate is: " << taxRate;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice3_NoInYesOut.exe 
+#+BEGIN_SRC bash
+Tax rate is: 4.56683e-41#+END_SRC
+------------------------------------------------------
+**** practice4_YesInYesOut
+***** DIFF priceplustax.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL priceplustax.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+/**
+   CalculatePricePlusTax function
+   NO input parameters / YES output return
+   @param   original_price    The original price of an item (before tax)
+   @param   tax_percent       The tax rate, in % form
+   @return  float             The new price after tax is applied
+   Calculates the price plus the additional price to due tax and returns
+   the value.
+*/
+// TODO: Define the CalculatePricePlusTax function here
+
+int main()
+{
+    float price, tax, updated_price;
+
+    cout << "Enter price: $";
+    cin >> price;
+    cout << "Enter tax: %";
+    cin >> tax;
+
+    // TODO: Call the GetPricePlusTax function,
+
+    cout << "Updated price: $" << updated_price << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "100 0.09" | ./practice4_YesInYesOut.exe 
+#+BEGIN_SRC bash
+Enter price: $Enter tax: %Updated price: $4.57776e-41
+#+END_SRC
+echo "10 0.05" | ./practice4_YesInYesOut.exe 
+#+BEGIN_SRC bash
+Enter price: $Enter tax: %Updated price: $4.58617e-41
+#+END_SRC
+------------------------------------------------------
+**** practice5_PassByReference
+***** DIFF Functions.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL Functions.cpp:
+#+BEGIN_SRC cpp
+#include "Functions.h"
+
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+// FUNCTION DEFINITIONS
+
+// These are pass-by-reference, so the parameters have access to
+// the actual arguments in main(). Any changes made in this function
+// will be reflected back in main().
+void NewAccount( int& lastAccount, BankAccount& checking, BankAccount& savings )
+{
+
+    cout << "New checking and saving accounts created "
+        "for account #" << checking.memberId << "."
+         << endl;
+    lastAccount++; // Next new account will be at a new ID
+}
+
+// These are const pass-by-reference so the information can't be
+// overwritten inside the function, but passing the arguments is
+// still more efficient than a copy.
+void DisplayAccounts( const BankAccount& checking, const BankAccount& savings )
+{
+    cout << setw( 10 ) << checking.memberId
+         << setw( 15 ) << "CHECKING"
+         << setw( 10 ) << checking.balance
+         << endl;
+    cout << setw( 10 ) << savings.memberId
+         << setw( 15 ) << "SAVINGS"
+         << setw( 10 ) << savings.balance
+         << endl;
+}
+#+END_SRC
+Build success
+***** Run program
+echo "" | ./practice5_PassByReference.exe 
+#+BEGIN_SRC bash
+
+## BANK PRORGAM ################################################################
+
+
+-- VIEW ACCOUNTS ---------------------------------------------------------------
+
+MEM ID    TYPE           BALANCE   
+-----------------------------------
+-1946387232CHECKING       0.00      
+-1945402457SAVINGS        0.00      
+-----------------------------------
+-1943933304CHECKING       0.00      
+-1943933304SAVINGS        0.00      
+#+END_SRC
+------------------------------------------------------
+**** graded_program
+***** DIFF Functions.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL Functions.cpp:
+#+BEGIN_SRC cpp
+#include "Functions.h" // Include our other file
+#include "Assignment.h"
+
+#include <iostream>
+#include <iomanip>
+#include <cstdlib>
+using namespace std;
+
+char ScoreToFinalGrade( float score )
+{
+    return 'X'; // REMOVE THIS LINE!
+}
+
+float CalculateGPA( vector<char> grades )
+{
+    float total = 0;
+    return total / grades.size();
+}
+
+float CalculateClassPercent( string course, vector<AssignmentType> assignments )
+{
+    float total = 0;
+    float assignmentScore = 0;
+
+    // Output this within your for loop!
+    //    cout << setw( 10 ) << course
+    //         << setw( 30 ) << asgn.category
+    //         << setw( 10 ) << asgn.scorePercent
+    //         << setw( 10 ) << asgn.classWeightPercent
+    //         << setw( 10 ) << assignmentScore
+    //         << endl;
+
+    return total;
+}
+
+void AssignmentTableHeader()
+{
+    cout << setw( 10 ) << "COURSE"
+         << setw( 30 ) << "CATEGORY"
+         << setw( 10 ) << "SCORE%"
+         << setw( 10 ) <<"WEIGHT%"
+         << setw( 10 ) << "ADJUSTED"
+         << endl << string( 80, '-' ) << endl;
+}
+
+int GetRandomGrade()
+{
+    return rand() % 50 + 50;
+}
+#+END_SRC
+*** u09_SearchingSorting
+**** practice1_NoInNoOut
+***** DIFF program1.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL program1.cpp:
+#+BEGIN_SRC cpp
+cat: practice1_NoInNoOut/program1.cpp: No such file or directory
+#+END_SRC
+***** Build error!
+make: *** No targets specified and no makefile found.  Stop.
+------------------------------------------------------
+*** wk09_Classes
+**** practice1_pet
+***** DIFF main.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL main.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+#include "Pet.h"
+
+int main()
+{
+    // TODO: Declare a Pet object.
+
+    // TODO: Set up the Pet object using the setter functions.
+
+    // TODO: Call the Pet's Display function.
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+------------------------------------------------------
+**** practice2_ingredient
+***** DIFF main.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL main.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <string>
+using namespace std;
+
+#include "Ingredient.h"
+
+int main()
+{
+    // TODO: Update this program to use the Ingredient class.
+    // Assign values to each ingredient using its Setup function.
+
+    string ingredient1_name = "Flour";
+    string ingredient1_unit = "Cups";
+    float  ingredient1_amount = 4.5;
+
+    string ingredient2_name = "Sugar";
+    string ingredient2_unit = "Tablespoons";
+    float  ingredient2_amount = 1;
+
+    string ingredient3_name = "Instant Yeast";
+    string ingredient3_unit = "Teaspoons";
+    float  ingredient3_amount = 2.25;
+
+    string ingredient4_name = "Water";
+    string ingredient4_unit = "Cups";
+    float  ingredient4_amount = 1.66;
+
+    string ingredient5_name = "Table Salt";
+    string ingredient5_unit = "Teaspoons";
+    float  ingredient5_amount = 2.5;
+
+
+    cout << "BREAD RECIPE" << endl << endl;
+
+    // TODO: Use each ingredient's Display() function here instead of the
+    // separate `cout` statements for each.
+    cout << "Ingredients" << endl;
+
+    cout << "- " << ingredient1_amount << " " << ingredient1_unit << " of "
+         << ingredient1_name << endl;
+
+    cout << "- " << ingredient2_amount << " " << ingredient2_unit << " of "
+         << ingredient2_name << endl;
+
+    cout << "- " << ingredient3_amount << " " << ingredient3_unit << " of "
+         << ingredient3_name << endl;
+
+    cout << "- " << ingredient4_amount << " " << ingredient4_unit << " of "
+         << ingredient4_name << endl;
+
+    cout << "- " << ingredient5_amount << " " << ingredient5_unit << " of "
+         << ingredient5_name << endl;
+
+    return 0;
+}
+#+END_SRC
+Build success
+***** Run program
+BREAD RECIPE
+
+Ingredients
+- 4.5 Cups of Flour
+- 1 Tablespoons of Sugar
+- 2.25 Teaspoons of Instant Yeast
+- 1.66 Cups of Water
+- 2.5 Teaspoons of Table Salt
+------------------------------------------------------
+**** graded_program
+***** DIFF Fraction.cpp (0):
+#+BEGIN_SRC cpp
+#+END_SRC
+***** FULL Fraction.cpp:
+#+BEGIN_SRC cpp
+#include "Fraction.h"
+
+#include <iostream>
+using namespace std;
+
+// TODO: Define the Fraction member functions
+
+
+
+
+
+
+
+#+END_SRC
+***** Build error!
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_Constructors()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:34:9: error: ‘Fraction’ was not declared in this scope
+   34 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:38:59: error: ‘obj’ was not declared in this scope
+   38 |         test.subtests["A"].Result(to_string(1), to_string(obj.m_num));
+      |                                                           ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:50:9: error: ‘Fraction’ was not declared in this scope
+   50 |         Fraction obj(3, 4);
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:54:59: error: ‘obj’ was not declared in this scope
+   54 |         test.subtests["A"].Result(to_string(3), to_string(obj.m_num));
+      |                                                           ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_Setup()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:73:9: error: ‘Fraction’ was not declared in this scope
+   73 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:74:9: error: ‘obj’ was not declared in this scope
+   74 |         obj.Setup(3, 4);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:90:9: error: ‘Fraction’ was not declared in this scope
+   90 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:91:9: error: ‘obj’ was not declared in this scope
+   91 |         obj.m_den = 2;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_SetNum()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:112:9: error: ‘Fraction’ was not declared in this scope
+  112 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:113:9: error: ‘obj’ was not declared in this scope
+  113 |         obj.SetNum(2);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:125:9: error: ‘Fraction’ was not declared in this scope
+  125 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:126:9: error: ‘obj’ was not declared in this scope
+  126 |         obj.SetNum(-5);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_SetDenom()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:146:9: error: ‘Fraction’ was not declared in this scope
+  146 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:147:9: error: ‘obj’ was not declared in this scope
+  147 |         obj.SetDenom(1);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:159:9: error: ‘Fraction’ was not declared in this scope
+  159 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:160:9: error: ‘obj’ was not declared in this scope
+  160 |         obj.SetDenom(-5);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:172:9: error: ‘Fraction’ was not declared in this scope
+  172 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:173:9: error: ‘obj’ was not declared in this scope
+  173 |         obj.m_den = 5;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_CommonDenom()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:194:9: error: ‘Fraction’ was not declared in this scope
+  194 |         Fraction obj(1,2);
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:195:9: error: ‘obj’ was not declared in this scope
+  195 |         obj.CommonDenom(3);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:211:9: error: ‘Fraction’ was not declared in this scope
+  211 |         Fraction obj(-2,3);
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:212:9: error: ‘obj’ was not declared in this scope
+  212 |         obj.CommonDenom(5);
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_GetNum()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:236:9: error: ‘Fraction’ was not declared in this scope
+  236 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:237:9: error: ‘obj’ was not declared in this scope
+  237 |         obj.m_num = 2;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:249:9: error: ‘Fraction’ was not declared in this scope
+  249 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:250:9: error: ‘obj’ was not declared in this scope
+  250 |         obj.m_num = -5;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_GetDenom()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:270:9: error: ‘Fraction’ was not declared in this scope
+  270 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:271:9: error: ‘obj’ was not declared in this scope
+  271 |         obj.m_den = 2;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:283:9: error: ‘Fraction’ was not declared in this scope
+  283 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:284:9: error: ‘obj’ was not declared in this scope
+  284 |         obj.m_den = -5;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_GetDecimal()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:304:9: error: ‘Fraction’ was not declared in this scope
+  304 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:305:9: error: ‘obj’ was not declared in this scope
+  305 |         obj.m_num = 1;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:324:9: error: ‘Fraction’ was not declared in this scope
+  324 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:325:9: error: ‘obj’ was not declared in this scope
+  325 |         obj.m_num = 3;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp: In member function ‘void FractionTester::Test_Fraction_GetString()’:
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:352:9: error: ‘Fraction’ was not declared in this scope
+  352 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:353:9: error: ‘obj’ was not declared in this scope
+  353 |         obj.m_num = 1;
+      |         ^~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:366:9: error: ‘Fraction’ was not declared in this scope
+  366 |         Fraction obj;
+      |         ^~~~~~~~
+/media/rachelwil/RachelsSSD1/TEACHING/courses/cs200/labs/u11_Classes/graded_program/FractionTester.cpp:367:9: error: ‘obj’ was not declared in this scope
+  367 |         obj.m_num = 3;
+      |         ^~~
+***** Run program
+****** graded_program.exe
+./tester.sh: line 118: ./graded_program.exe: No such file or directory
+------------------------------------------------------
