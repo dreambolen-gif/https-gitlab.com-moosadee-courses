@@ -36,7 +36,9 @@ int main()
             cout << "Divinity Original Sin 2" << endl;
             break;
 
-        // TODO: Add case 4 check.
+        case 4:
+            running = false;
+            break;
 
         default:
             cout << "UNKNOWN COMMAND!" << endl;

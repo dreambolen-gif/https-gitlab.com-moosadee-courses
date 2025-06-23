@@ -1,72 +1,7 @@
 *** u03_ControlFlow
-**** practice1_if
-***** Source (diff)
-****** DIFF bank.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-****** DIFF testcases.txt (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** Source (full)
-****** FULL bank.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-#include <iomanip>
-using namespace std;
-
-int main( int argCount, char* args[] )
-{
-    cout << "-- BANK BALANCE PROGRAM -- " << endl;
-    if ( argCount < 3 )
-    {
-        cout << "NOT ENOUGH ARGUMENTS! Expected: "
-             << args[0] << " withdraw balance" << endl;
-        return 1;
-    }
-
-    float withdraw = stof( args[1] );
-    float balance = stof( args[2] );
-    float remaining = 0;
-
-    cout << fixed << setprecision( 2 ); // USD formatting
-
-    // TODO: Implement withdrawal and balance check
-    remaining = balance - withdraw;                                 // SOLUTION
-    cout << "Balance: $" << remaining;                              // SOLUTION
-    if ( remaining < 0 )                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << " (OVERDRAWN)";                                     // SOLUTION
-    }                                                               // SOLUTION
-    cout << endl;
-
-    cout << endl;
-    return 0;
-}
-#+END_SRC
-****** FULL testcases.txt:
-#+BEGIN_SRC cpp
-TEST CASES
-
-TEST    INPUTS                       EXPECTED OUTPUT                PASSES?
-1.      ./bank.exe 50 100            Balance: $50
-2.      ./bank.exe 25 10             Balance: $-15 (OVERDRAWN)
-#+END_SRC
-Build success
-***** Run program
-echo "" | ./practice1_if.exe 50 100
-#+BEGIN_SRC bash
--- BANK BALANCE PROGRAM -- 
-Balance: $50.00
-
-#+END_SRC
-echo "" | ./practice1_if.exe 25 10
-#+BEGIN_SRC bash
--- BANK BALANCE PROGRAM -- 
-Balance: $-15.00 (OVERDRAWN)
-
-#+END_SRC
-------------------------------------------------------
-**** practice2_ifelse
+**** =practice1_if= (no changes)
+Starter code; no changes
+**** =practice2_ifelse=
 ***** Source (diff)
 ****** DIFF isneg.cpp (0):
 #+BEGIN_SRC cpp
@@ -95,14 +30,6 @@ int main(int argCount, char *args[])
 
     cout << number << " is ";
     // TODO: Implement negative check
-    if (number < 0)                                                 // SOLUTION
-    {                                                               // SOLUTION
-        cout << "NEGATIVE" << endl;                                 // SOLUTION
-    }                                                               // SOLUTION
-    else                                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << "POSITIVE OR ZERO" << endl;                         // SOLUTION
-    }                                                               // SOLUTION
 
     cout << endl;
     return 0;
@@ -118,321 +45,38 @@ TEST    INPUTS                       EXPECTED OUTPUT          PASSES?
 3.      ./isneg.exe -5               NEGATIVE
 #+END_SRC
 Build success
-***** practice2_ifelse.exe
-echo "" | ./practice2_ifelse.exe 5
+***** Run program
+=echo "" | ./practice2_ifelse.exe 5=
 #+BEGIN_SRC bash
 -- NEGATIVITY DETECTOR -- 
-5 is POSITIVE OR ZERO
-
+5 is 
 #+END_SRC
-echo "" | ./practice2_ifelse.exe 0
+=echo "" | ./practice2_ifelse.exe 0=
 #+BEGIN_SRC bash
 -- NEGATIVITY DETECTOR -- 
-0 is POSITIVE OR ZERO
-
+0 is 
 #+END_SRC
-echo "" | ./practice2_ifelse.exe -5
+=echo "" | ./practice2_ifelse.exe -5=
 #+BEGIN_SRC bash
 -- NEGATIVITY DETECTOR -- 
--5 is NEGATIVE
-
+-5 is 
 #+END_SRC
 ------------------------------------------------------
-**** practice3_ifelseif
-***** Source (diff)
-****** DIFF grade.cpp (0):
+**** =practice3_ifelseif= (no changes)
+Starter code; no changes
+**** =practice4_switch= (no changes)
+Starter code; no changes
+**** =practice5_compound= (no changes)
+Starter code; no changes
+**** =practice6_programloop=
+***** DIFF programloop.cpp (3):
 #+BEGIN_SRC cpp
-#+END_SRC
-****** DIFF testcases.txt (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** Source (full)
-****** FULL grade.cpp:
-#+BEGIN_SRC cpp
-#include <iomanip>
-#include <iostream>
-using namespace std;
-
-int main(int argCount, char *args[])
-{
-    cout << "-- GRADING PROGRAM -- " << endl;
-    if ( argCount < 2 )
-    {
-        cout << "NOT ENOUGH ARGUMENTS! Expected: "
-             << args[0] << " scorepercent" << endl;
-        return 1;
-    }
-
-    float grade = stof(args[1]);
-
-    // TODO: Implement grade check
-    cout << "Grade: " << grade << " is: ";                          // SOLUTION
-    if      ( grade >= 90 ) { cout << "A" << endl; }                // SOLUTION
-    else if ( grade >= 80 ) { cout << "B" << endl; }                // SOLUTION
-    else if ( grade >= 70 ) { cout << "C" << endl; }                // SOLUTION
-    else if ( grade >= 60 ) { cout << "D" << endl; }                // SOLUTION
-    else                    { cout << "F" << endl; }                // SOLUTION
-
-    cout << endl;
-    return 0;
-}
-#+END_SRC
-****** FULL testcases.txt:
-#+BEGIN_SRC cpp
-TEST CASES
-
-TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
-1.      ./grade 90               Grade: A
-2.      ./grade 85               Grade: B
-3.      ./grade 74               Grade: C
-4.      ./grade 60               Grade: D
-5.      ./grade 59               Grade: F
-#+END_SRC
-Build success
-***** practice3_ifelseif.exe
-echo "" | ./practice3_ifelseif.exe 90
-#+BEGIN_SRC bash
--- GRADING PROGRAM -- 
-Grade: 90 is: A
-
-#+END_SRC
-echo "" | ./practice3_ifelseif.exe 80
-#+BEGIN_SRC bash
--- GRADING PROGRAM -- 
-Grade: 80 is: B
-
-#+END_SRC
-echo "" | ./practice3_ifelseif.exe 70
-#+BEGIN_SRC bash
--- GRADING PROGRAM -- 
-Grade: 70 is: C
-
-#+END_SRC
-echo "" | ./practice3_ifelseif.exe 60
-#+BEGIN_SRC bash
--- GRADING PROGRAM -- 
-Grade: 60 is: D
-
-#+END_SRC
-echo "" | ./practice3_ifelseif.exe 59
-#+BEGIN_SRC bash
--- GRADING PROGRAM -- 
-Grade: 59 is: F
-
-#+END_SRC
-------------------------------------------------------
-**** practice4_switch
-***** Source (diff)
-****** DIFF trans.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-****** DIFF testcases.txt (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** Source (full)
-****** FULL trans.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-#include <string>
-using namespace std;
-
-int main(int argCount, char *args[])
-{
-    cout << "-- TRANSLATION PROGRAM -- " << endl;
-    if (argCount < 2) {
-        cout << "NOT ENOUGH ARGUMENTS! Expected: "
-             << args[0] << " language" << endl;
-        cout << "e = esperanto, s = spanish, m = mandarin, h = hindi" << endl;
-        return 1;
-    }
-
-    char language = args[1][0];
-
-    string english = "cat";
-    string translated = "";
-    string languageName = "";
-
-    // TODO: Implement language check with a switch statement.
-    switch (language) {                                             // SOLUTION
-    case 'e':                                                       // SOLUTION
-        translated = "kato";                                        // SOLUTION
-        languageName = "Esperanto";                                 // SOLUTION
-        break;                                                      // SOLUTION
-                                                                    // SOLUTION
-    case 's':                                                       // SOLUTION
-        translated = "gato";                                        // SOLUTION
-        languageName = "Spanish";                                   // SOLUTION
-        break;                                                      // SOLUTION
-                                                                    // SOLUTION
-    case 'm':                                                       // SOLUTION
-        translated = "mao";                                         // SOLUTION
-        languageName = "Mandarin";                                  // SOLUTION
-        break;                                                      // SOLUTION
-                                                                    // SOLUTION
-    case 'h':                                                       // SOLUTION
-        translated = "billee";                                      // SOLUTION
-        languageName = "Hindi";                                     // SOLUTION
-        break;                                                      // SOLUTION
-                                                                    // SOLUTION
-    default:                                                        // SOLUTION
-        translated = "?";                                           // SOLUTION
-        languageName = "UNKNOWN";                                   // SOLUTION
-    }                                                               // SOLUTION
-
-    cout << "English: " << english << ", "
-         << languageName << ": "
-         << translated << endl;
-
-    cout << endl;
-    return 0;
-}
-#+END_SRC
-****** FULL testcases.txt:
-#+BEGIN_SRC cpp
-TEST CASES
-
-TEST    INPUTS                   EXPECTED OUTPUT                                    PASSES?
-1.      ./trans e                English: cat, Esperanto: kato
-2.      ./trans s                English: cat, Spanish: gato
-3.      ./trans m                English: cat, Mandarin: mao
-4.      ./trans h                English: cat, Hindi: billee
-5.      ./trans q                English: cat, UNKNOWN: ??
-#+END_SRC
-Build success
-***** practice4_switch.exe
-echo "" | ./practice4_switch.exe e
-#+BEGIN_SRC bash
--- TRANSLATION PROGRAM -- 
-English: cat, Esperanto: kato
-
-#+END_SRC
-echo "" | ./practice4_switch.exe s
-#+BEGIN_SRC bash
--- TRANSLATION PROGRAM -- 
-English: cat, Spanish: gato
-
-#+END_SRC
-echo "" | ./practice4_switch.exe m
-#+BEGIN_SRC bash
--- TRANSLATION PROGRAM -- 
-English: cat, Mandarin: mao
-
-#+END_SRC
-echo "" | ./practice4_switch.exe h
-#+BEGIN_SRC bash
--- TRANSLATION PROGRAM -- 
-English: cat, Hindi: billee
-
-#+END_SRC
-echo "" | ./practice4_switch.exe z
-#+BEGIN_SRC bash
--- TRANSLATION PROGRAM -- 
-English: cat, UNKNOWN: ?
-
-#+END_SRC
-------------------------------------------------------
-**** practice5_compound
-***** Source (diff)
-****** DIFF shop.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-****** DIFF testcases.txt (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** Source (full)
-****** FULL shop.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-#include <iomanip>
-using namespace std;
-
-int main( int argCount, char* args[] )
-{
-    cout << "-- SHOP DISCOUNT PROGRAM -- " << endl;
-    if ( argCount < 3 )
-    {
-        cout << "Not enough arguments! Expected: "
-             << args[0] << " price ismember " << endl;
-        cout << " ismember should be y or n." << endl;
-        return 1;
-    }
-    cout << fixed << setprecision( 2 ); // Format for USD
-
-    // Converting arguments to variables
-    float price    = stof( args[1] );
-    char member = args[2][0];
-
-    float discount = 0;
-    float dollarsOff = 0;
-    float finalPrice = 0;
-
-    // TODO: Implement member discount check.
-    if ( member )                                                   // SOLUTION
-    {                                                               // SOLUTION
-        if ( price > 100 )                                          // SOLUTION
-        {                                                           // SOLUTION
-           cout << "MEMBER DISCOUNT,"                               // SOLUTION
-                 << "PURCHASE OVER $100: 15% OFF!" << endl;         // SOLUTION
-            discount = 0.15;                                        // SOLUTION
-        }                                                           // SOLUTION
-        else                                                        // SOLUTION
-        {                                                           // SOLUTION
-            cout << "MEMBER DISCOUNT: 10% OFF!" << endl;            // SOLUTION
-            discount = 0.10;                                        // SOLUTION
-        }                                                           // SOLUTION
-    }                                                               // SOLUTION
-    dollarsOff = price * discount;                                  // SOLUTION
-    finalPrice = price - dollarsOff;                                // SOLUTION
-
-    cout << "You will pay: $" << finalPrice << endl;
-
-    cout << endl;
-    return 0;
-}
-#+END_SRC
-****** FULL testcases.txt:
-#+BEGIN_SRC cpp
-TEST CASES
-
-TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
-1.      ./shop 30 y              final price is $27
-2.      ./shop 150 y             final price is 127.50
-3.      ./shop 150 n             final price is 150.00
-#+END_SRC
-Build success
-***** practice5_compound.exe
-echo "" | ./practice5_compound.exe 200 y
-#+BEGIN_SRC bash
--- SHOP DISCOUNT PROGRAM -- 
-MEMBER DISCOUNT,PURCHASE OVER $100: 15% OFF!
-You will pay: $170.00
-
-#+END_SRC
-echo "" | ./practice5_compound.exe 200 n
-#+BEGIN_SRC bash
--- SHOP DISCOUNT PROGRAM -- 
-MEMBER DISCOUNT,PURCHASE OVER $100: 15% OFF!
-You will pay: $170.00
-
-#+END_SRC
-echo "" | ./practice5_compound.exe 50 y
-#+BEGIN_SRC bash
--- SHOP DISCOUNT PROGRAM -- 
-MEMBER DISCOUNT: 10% OFF!
-You will pay: $45.00
-
-#+END_SRC
-echo "" | ./practice5_compound.exe 50 n
-#+BEGIN_SRC bash
--- SHOP DISCOUNT PROGRAM -- 
-MEMBER DISCOUNT: 10% OFF!
-You will pay: $45.00
-
-#+END_SRC
-------------------------------------------------------
-**** practice6_programloop
-***** DIFF programloop.cpp (0):
-#+BEGIN_SRC cpp
+39,41c39
+<         case 4:
+<             running = false;
+<             break;
+---
+>         // TODO: Add case 4 check.
 #+END_SRC
 ***** FULL programloop.cpp:
 #+BEGIN_SRC cpp
@@ -447,8 +91,6 @@ int main()
 
     // TODO: Surround the following menu in a while loop that keeps running
     //       while `running` is true.
-    while ( running )                                               // SOLUTION
-    {                                                               // SOLUTION
         // Display MENU
         cout << "-- MAIN MENU --" << endl;
         cout << "1. Display my favorite book" << endl;
@@ -476,17 +118,15 @@ int main()
             cout << "Divinity Original Sin 2" << endl;
             break;
 
-        // TODO: Add case 4 check.
-        case 4:                                                     // SOLUTION
-            running = false;                                        // SOLUTION
-            break;                                                  // SOLUTION
+        case 4:
+            running = false;
+            break;
 
         default:
             cout << "UNKNOWN COMMAND!" << endl;
         }
 
         cout << endl;
-    }                                                               // SOLUTION
     // TODO: Put end of while loop here (closing curly brace })
 
     cout << endl;
@@ -494,8 +134,8 @@ int main()
 }
 #+END_SRC
 Build success
-***** practice6_programloop.exe
-echo "1 2 3 4" | ./practice6_programloop.exe 
+***** Run program
+=echo "1 2 3 4" | ./practice6_programloop.exe =
 #+BEGIN_SRC bash
 -- FAVORITES PROGRAM -- 
 -- MAIN MENU --
@@ -507,329 +147,14 @@ echo "1 2 3 4" | ./practice6_programloop.exe
 SELECTION: You chose 1
 Masters of Doom
 
--- MAIN MENU --
-1. Display my favorite book
-2. Display my favorite movie
-3. Display my favorite game
-4. Exit program
-
-SELECTION: You chose 2
-The Lost Skeleton of Cadavra
-
--- MAIN MENU --
-1. Display my favorite book
-2. Display my favorite movie
-3. Display my favorite game
-4. Exit program
-
-SELECTION: You chose 3
-Divinity Original Sin 2
-
--- MAIN MENU --
-1. Display my favorite book
-2. Display my favorite movie
-3. Display my favorite game
-4. Exit program
-
-SELECTION: You chose 4
-
 
 #+END_SRC
 ------------------------------------------------------
-**** practice7_validation
-***** DIFF invalidinput.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** FULL invalidinput.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-using namespace std;
-
-int main()
-{
-    cout << "-- INPUT VALIDATION PROGRAM -- " << endl;
-    int min = 1;
-    int max = 10;
-    int choice;
-
-    cout << "min: " << min << ", max: " << max << endl;
-    cout << "Enter a number within the range: ";
-    cin >> choice;
-
-    // TODO: Add a while loop. While the user's input is invalid, then:
-    // TODO: 1. Display an error. Ask them to re-enter their selection.
-    // TODO: 2. Use the cin command to store their response in the
-    //          choice variable.
-    while ( choice < min || choice > max )                          // SOLUTION
-    {                                                               // SOLUTION
-        cout << "Invalid input" << endl;                            // SOLUTION
-        cout << "Enter a number within the range: ";                // SOLUTION
-        cin >> choice;                                              // SOLUTION
-    }                                                               // SOLUTION
-
-    cout << "You entered: " << choice << endl;
-
-    cout << endl;
-    return 0;
-}
-#+END_SRC
-Build success
-***** practice7_validation.exe
-echo "-5 1000 5" | ./practice7_validation.exe 
-#+BEGIN_SRC bash
--- INPUT VALIDATION PROGRAM -- 
-min: 1, max: 10
-Enter a number within the range: Invalid input
-Enter a number within the range: Invalid input
-Enter a number within the range: You entered: 5
-
-#+END_SRC
-------------------------------------------------------
-**** practice8_count
-***** DIFF countup.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** FULL countup.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-using namespace std;
-
-int main( int argCount, char* args[] )
-{
-    cout << "-- COUNTING PROGRAM --" << endl;
-    if ( argCount < 3 )
-    {
-        cout << "NOT ENOUGH ARGUMENTS! Expected: "
-             << args[0] << " low high" << endl;
-        return 1;
-    }
-
-    int low = stoi( args[1] );
-    int high = stoi( args[2] );
-    int counter;
-
-    cout << endl << "LOOPING WITH WHILE LOOP:" << endl;
-    // TODO: Use a while loop to display numbers from low to high,
-    //       going up by 2 each time.
-    counter = low;                                             // SOLUTION
-    while ( counter <= high )                                  // SOLUTION
-    {                                                          // SOLUTION
-        cout << counter << " ";                                // SOLUTION
-        counter += 2;                                          // SOLUTION
-    }                                                          // SOLUTION
-    cout << endl;
-
-    cout << endl << "LOOPING WITH FOR LOOP:" << endl;
-    // TODO: Use a for loop to display numbers from low to high,
-    //       going up by 2 each time.
-    for ( counter = low; counter <= high; counter += 2 )       // SOLUTION
-    {                                                          // SOLUTION
-        cout << counter << " ";                                // SOLUTION
-    }                                                          // SOLUTION
-    cout << endl;
-
-    cout << endl;
-    return 0;
-}
-#+END_SRC
-Build success
-***** practice8_count.exe
-echo "" | ./practice8_count.exe 5 15
-#+BEGIN_SRC bash
--- COUNTING PROGRAM --
-
-LOOPING WITH WHILE LOOP:
-5 7 9 11 13 15 
-
-LOOPING WITH FOR LOOP:
-5 7 9 11 13 15 
-
-#+END_SRC
-echo "" | ./practice8_count.exe 100 120
-#+BEGIN_SRC bash
--- COUNTING PROGRAM --
-
-LOOPING WITH WHILE LOOP:
-100 102 104 106 108 110 112 114 116 118 120 
-
-LOOPING WITH FOR LOOP:
-100 102 104 106 108 110 112 114 116 118 120 
-
-#+END_SRC
-------------------------------------------------------
-**** graded_program1
-***** Source (diff)
-****** DIFF shop.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-****** DIFF testcases.txt (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** Source (full)
-****** FULL shop.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-#include <iomanip>
-using namespace std;
-
-/** shop program
-    argument 1: how much money you have
-    argument 2: price 1
-    argument 3: price 2
-    argument 4: price 3
-*/
-int main( int argCount, char* args[] )
-{
-    cout << "-- SHOP CALCULATOR -- " << endl;
-    // Check to see if program was ran with enough arguments
-    if ( argCount < 5 ) {
-        cout << "Not enough arguments! Expected: "
-             << args[0] << " CURRENT_MONEY PRICE1 PRICE2 PRICE3" << endl;
-        return 1;
-    }
-    cout << fixed << setprecision( 2 );
-
-    // Converting arguments to variables
-    float current_money  = stof( args[1] );
-    float price1         = stof( args[2] );
-    float price2         = stof( args[3] );
-    float price3         = stof( args[4] );
-
-    cout << "Current money:  $" << current_money << endl;
-    cout << "Cost of item 1: $" << price1 << endl;
-    cout << "Cost of item 2: $" << price2 << endl;
-    cout << "Cost of item 3: $" << price3 << endl;
-
-    // TODO: Implement subtracting from balance
-    float balance_after = current_money - price1 - price2 - price3; // SOLUTION
-
-    // TODO: Implement balance afterward / "have enough money?" check
-    if ( balance_after < 0 )                                        // SOLUTION
-    {                                                               // SOLUTION
-        cout << "You don't have enough money! You are $"            // SOLUTION
-             << balance_after << " short!" << endl;                 // SOLUTION
-    }                                                               // SOLUTION
-    else if ( balance_after > 0 )                                   // SOLUTION
-    {                                                               // SOLUTION
-        cout << "You have enough money! You will have $"            // SOLUTION
-             << balance_after << " afterward!" << endl;             // SOLUTION
-    }                                                               // SOLUTION
-    else                                                            // SOLUTION
-    {                                                               // SOLUTION
-        cout << "You have exactly enough money!" << endl;           // SOLUTION
-    }                                                               // SOLUTION
-
-    cout << endl;
-}
-#+END_SRC
-****** FULL testcases.txt:
-#+BEGIN_SRC cpp
-TEST CASES
-Add your testcases in here.
-
-TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
-
-#+END_SRC
-Build success
-***** graded_program1.exe
-echo "" | ./graded_program1.exe 200 3 7 9
-#+BEGIN_SRC bash
--- SHOP CALCULATOR -- 
-Current money:  $200.00
-Cost of item 1: $3.00
-Cost of item 2: $7.00
-Cost of item 3: $9.00
-You have enough money! You will have $181.00 afterward!
-
-#+END_SRC
-echo "" | ./graded_program1.exe 10 11 13 17
-#+BEGIN_SRC bash
--- SHOP CALCULATOR -- 
-Current money:  $10.00
-Cost of item 1: $11.00
-Cost of item 2: $13.00
-Cost of item 3: $17.00
-You don't have enough money! You are $-31.00 short!
-
-#+END_SRC
-------------------------------------------------------
-**** graded_program2
-***** DIFF raise.cpp (0):
-#+BEGIN_SRC cpp
-#+END_SRC
-***** FULL raise.cpp:
-#+BEGIN_SRC cpp
-#include <iostream>
-#include <iomanip>
-using namespace std;
-
-/** raise program
-    argument 1: base salary
-    argument 2: raise % per year
-    argument 3: total amount of years
-*/
-int main( int argCount, char* args[] )
-{
-    cout << "-- RAISE CALCULATOR --" << endl;
-    // Check to see if progrma was ran with enough arguments
-    if ( argCount < 4 ) {
-        cout << "Not enough arguments! Expected: "
-             << args[0] << " SALARY RAISEPERCENT YEARS" << endl;
-        return 1;
-    }
-    cout << fixed << setprecision( 2 );
-
-    float base_salary = stof( args[1] );
-    float raise       = stof( args[2] ) / 100;
-    int   years       = stoi( args[3] );
-
-    cout << "STARTING SALARY: $" << base_salary << endl;
-    cout << "RAISE:           %" << (raise * 100) << endl;
-    cout << endl;
-
-    float current_salary = base_salary;
-
-    // TODO: Implement salary increase calculation using a loop.
-
-    for ( int y = 1; y <= years; y++ )                              // SOLUTION
-    {                                                               // SOLUTION
-        float salary_increase = current_salary * raise;             // SOLUTION
-        current_salary += salary_increase;                          // SOLUTION
-                                                                    // SOLUTION
-        cout << "YEAR " << y << ": +$" << salary_increase           // SOLUTION
-             << " (now $" << current_salary << ")" << endl;         // SOLUTION
-    }                                                               // SOLUTION
-
-    return 0;
-}
-#+END_SRC
-Build success
-***** Run program
-echo "" | ./graded_program2.exe 20000 5 8
-#+BEGIN_SRC bash
--- RAISE CALCULATOR --
-STARTING SALARY: $20000.00
-RAISE:           %5.00
-
-YEAR 1: +$1000.00 (now $21000.00)
-YEAR 2: +$1050.00 (now $22050.00)
-YEAR 3: +$1102.50 (now $23152.50)
-YEAR 4: +$1157.62 (now $24310.12)
-YEAR 5: +$1215.51 (now $25525.63)
-YEAR 6: +$1276.28 (now $26801.91)
-YEAR 7: +$1340.10 (now $28142.01)
-YEAR 8: +$1407.10 (now $29549.11)
-#+END_SRC
-echo "" | ./graded_program2.exe 60000 8 5
-#+BEGIN_SRC bash
--- RAISE CALCULATOR --
-STARTING SALARY: $60000.00
-RAISE:           %8.00
-
-YEAR 1: +$4800.00 (now $64800.00)
-YEAR 2: +$5184.00 (now $69984.00)
-YEAR 3: +$5598.72 (now $75582.72)
-YEAR 4: +$6046.62 (now $81629.34)
-YEAR 5: +$6530.35 (now $88159.68)
-#+END_SRC
-------------------------------------------------------
+**** =practice7_validation= (no changes)
+Starter code; no changes
+**** =practice8_count= (no changes)
+Starter code; no changes
+**** =graded_program1= (no changes)
+Starter code; no changes
+**** =graded_program2= (no changes)
+Starter code; no changes

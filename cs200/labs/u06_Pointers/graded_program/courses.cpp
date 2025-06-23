@@ -28,7 +28,7 @@ int main()
         cout << "Current course: "
              << ptrCurrent->code << endl;
         // TODO: Set `ptrCurrent` equal to its own `ptrNext`.
-
+        ptrCurrent = nullptr; // TODO: REMOVE THIS LINE!!
     }
 
     return 0;

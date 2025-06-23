@@ -13,6 +13,14 @@ function CALL_BUILD_SOURCE() {
     fi
 }
 
+function CALL_DIFF_SOURCE() {
+    for prog in "${!sourcecode[@]}"
+    do
+        thesechanges=$(diff -y --suppress-common-lines  "$programfolder/${sourcecode[$prog]}" "$starterpath/$thislab/$programfolder/${sourcecode[$prog]}" | wc -l)
+        changes=$(($changes+$thesechanges))
+    done
+}
+
 function CALL_PRINT_SOURCE() {
     indent="*****"
     if [ ${#sourcecode[@]} -gt 1 ]; then
@@ -28,10 +36,6 @@ function CALL_PRINT_SOURCE() {
         diff -w "$programfolder/${sourcecode[$prog]}" "$starterpath/$thislab/$programfolder/${sourcecode[$prog]}" | grep -E "^" >> $outfile 2>&1
 
         echo "#+END_SRC" >> $outfile 2>&1
-        # Also print to the console
-        echo "--------------------------------------------------------------------- CODE DIFF"
-        echo "DIFF ${sourcecode[$prog]} ($changes):"
-        diff -w "$programfolder/${sourcecode[$prog]}" "$starterpath/$thislab/$programfolder/${sourcecode[$prog]}" | grep -E "^"
     done
 
     indent="*****"
@@ -49,12 +53,10 @@ function CALL_PRINT_SOURCE() {
 }
 
 function CALL_RUN_PROGRAM() {
-    echo "echo \"$inputs\" | ./$programfolder.exe $args" >> $outfile 2>&1
+    echo "=echo \"$inputs\" | ./$programfolder.exe $args=" >> $outfile 2>&1
     echo "#+BEGIN_SRC bash" >> $outfile 2>&1
     echo $inputs | ./$programfolder.exe $args >> $outfile 2>&1
     echo "#+END_SRC" >> $outfile 2>&1
-    echo "echo \"$inputs\" | ./$programfolder.exe $args"
-    echo $inputs | ./$programfolder.exe $args
 }
 
 # Build report
@@ -64,147 +66,203 @@ echo "*** $thislab" > $outfile 2>&1
 
 # ------------------------------------------------------------------- PRACTICE 1
 programfolder="practice1_outfile"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "outfile.cpp" "../flower-info.txt" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-# Run program
-echo "--------------------------------------------------------------------------- RUN"
-echo "***** Run program" >> $outfile 2>&1
-inputs=""; args="coneflower"; CALL_RUN_PROGRAM
-inputs=""; args="aster"; CALL_RUN_PROGRAM
-inputs=""; args="phlox"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    # Run program
+    echo "--------------------------------------------------------------------------- RUN"
+    echo "***** Run program" >> $outfile 2>&1
+    inputs=""; args="coneflower"; CALL_RUN_PROGRAM
+    inputs=""; args="aster"; CALL_RUN_PROGRAM
+    inputs=""; args="phlox"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi
 
 # ------------------------------------------------------------------- PRACTICE 2
 programfolder="practice2_infilewords"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "readwords.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-echo "***** Run program" >> $outfile 2>&1
-echo "--------------------------------------------------------------------------- RUN"
-inputs=""; args="$programfolder/alice.txt"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    echo "***** Run program" >> $outfile 2>&1
+    echo "--------------------------------------------------------------------------- RUN"
+    inputs=""; args="$programfolder/alice.txt"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi
 
 # ------------------------------------------------------------------- PRACTICE 3
 programfolder="practice3_infilelines"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "readlines.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-echo "***** Run program" >> $outfile 2>&1
-echo "--------------------------------------------------------------------------- RUN"
-inputs=""; args="$programfolder/alice.txt"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    echo "***** Run program" >> $outfile 2>&1
+    echo "--------------------------------------------------------------------------- RUN"
+    inputs=""; args="$programfolder/alice.txt"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi
 
 # ------------------------------------------------------------------- PRACTICE 4
 programfolder="practice4_readentirefile"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "readwhole.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-echo "***** Run program" >> $outfile 2>&1
-echo "--------------------------------------------------------------------------- RUN"
-inputs=""; args="$programfolder/alice.txt"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    echo "***** Run program" >> $outfile 2>&1
+    echo "--------------------------------------------------------------------------- RUN"
+    inputs=""; args="$programfolder/alice.txt"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi
 
 # ------------------------------------------------------------------- PRACTICE 5
 programfolder="practice5_stringconcat"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "prepend.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-echo "***** Run program" >> $outfile 2>&1
-echo "--------------------------------------------------------------------------- RUN"
-inputs=""; args="$programfolder/file1.txt [x]"; CALL_RUN_PROGRAM
-inputs=""; args="$programfolder/file1.txt (TODO)"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    echo "***** Run program" >> $outfile 2>&1
+    echo "--------------------------------------------------------------------------- RUN"
+    inputs=""; args="$programfolder/file1.txt [x]"; CALL_RUN_PROGRAM
+    inputs=""; args="$programfolder/file1.txt (TODO)"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi
 
 # ------------------------------------------------------------------- PRACTICE 5
 programfolder="practice6_stringcompare"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "strcompare.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-echo "***** Run program" >> $outfile 2>&1
-echo "--------------------------------------------------------------------------- RUN"
-inputs=""; args="$programfolder/file1.txt $programfolder/file2.txt"; CALL_RUN_PROGRAM
-inputs=""; args="$programfolder/file2.txt $programfolder/file3.txt"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    echo "***** Run program" >> $outfile 2>&1
+    echo "--------------------------------------------------------------------------- RUN"
+    inputs=""; args="$programfolder/file1.txt $programfolder/file2.txt"; CALL_RUN_PROGRAM
+    inputs=""; args="$programfolder/file2.txt $programfolder/file3.txt"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi
 
 
 # --------------------------------------------------------------------- GRADED 1
 programfolder="graded_program"
-echo "################################################################################"
-echo "# $programfolder #"
+echo "####################################################### $programfolder"
+
 sourcecode=( "replacestr.cpp" )
 buildpath="$studentpath/$programfolder/*.cpp"
-echo "**** $programfolder" >> $outfile 2>&1
+changes=0; CALL_DIFF_SOURCE
 
-CALL_PRINT_SOURCE
+if [[ $changes -gt 0 ]]; then
+    echo "**** =$programfolder=" >> $outfile 2>&1
 
-CALL_BUILD_SOURCE
+    CALL_PRINT_SOURCE
 
-echo "***** Run program" >> $outfile 2>&1
-echo "--------------------------------------------------------------------------- RUN"
-inputs=""; args="$programfolder/filein.txt ripe moldy"; CALL_RUN_PROGRAM
-inputs=""; args="$programfolder/filein.txt she SHE"; CALL_RUN_PROGRAM
+    CALL_BUILD_SOURCE
 
-# - Remove binary file
-rm "$programfolder.exe"
-echo "------------------------------------------------------" >> $outfile 2>&1
+    echo "***** Run program" >> $outfile 2>&1
+    echo "--------------------------------------------------------------------------- RUN"
+    inputs=""; args="$programfolder/filein.txt ripe moldy"; CALL_RUN_PROGRAM
+    inputs=""; args="$programfolder/filein.txt she SHE"; CALL_RUN_PROGRAM
+
+    # - Remove binary file
+    rm "$programfolder.exe"
+    echo "------------------------------------------------------" >> $outfile 2>&1
+
+else
+    echo "**** =$programfolder= (no changes)" >> $outfile 2>&1
+    echo "Starter code; no changes" >> $outfile 2>&1
+fi

@@ -1,6 +1,8 @@
-* Report
+# -*- mode: org -*-
+#+OPTIONS: toc:4
+#+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
 *** u02_ProgramsAndVariables
-**** practice1_greetings
+**** =practice1_greetings=
 ***** DIFF greetings.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -35,65 +37,26 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice1_greetings.exe Rebekah Fall 2025
-#+BEGIN_SRC bash
--- GREETINGS PROGRAM --
-#+END_SRC
-echo "" | ./practice1_greetings.exe Rai Spring 2025
-#+BEGIN_SRC bash
--- GREETINGS PROGRAM --
-#+END_SRC
-------------------------------------------------------
-**** practice2_sum
+**** =practice1_greetings=
 ***** DIFF sum.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
 ***** FULL sum.cpp:
 #+BEGIN_SRC cpp
-#include <iostream>   // Console input and output
-#include <string>     // String data type
-using namespace std;  // Using the STanDard C++ library
-
-/** greetings program
-    argument 1: number 1
-    argument 2: number 2
-*/
-int main( int argCount, char* args[] )
-{
-    cout << "-- SUM PROGRAM --" << endl;
-    // Check to see if program was ran with enough arguments
-    if ( argCount < 3 ) { cout << "Not enough arguments! Expected: "
-                               << args[0] << " NUMBER1 NUMBER2" << endl;
-        return 1;
-    }
-
-    // Converting arguments to variables
-    float number1 = stof( args[1] );
-    float number2 = stof( args[2] );
-    float result;
-
-    // TODO: Calcluate the sum of `number1` and `number2` and store
-    //       the result in `result`.
-
-    cout << number1 << " + " << number2 << " = " << result << endl;
-
-    return 0;
-}
+cat: practice1_greetings/sum.cpp: No such file or directory
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice2_sum.exe 1 2
+echo "" | ./practice1_greetings.exe 1 2
 #+BEGIN_SRC bash
--- SUM PROGRAM --
-1 + 2 = 4.58155e-41
+-- GREETINGS PROGRAM --
 #+END_SRC
-echo "" | ./practice2_sum.exe 2.5 3.2
+echo "" | ./practice1_greetings.exe 2.5 3.2
 #+BEGIN_SRC bash
--- SUM PROGRAM --
-2.5 + 3.2 = 4.57552e-41
+-- GREETINGS PROGRAM --
 #+END_SRC
 ------------------------------------------------------
-**** practice3_order
+**** =practice3_order=
 ***** DIFF order.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -149,7 +112,7 @@ echo "" | ./practice3_order.exe taco 1.50 5
 Total price: $0.00
 #+END_SRC
 ------------------------------------------------------
-**** practice4_cinwords
+**** =practice4_cinwords=
 ***** DIFF cin.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -193,31 +156,31 @@ Build success
 -- RECIPE PROGRAM --
 How many batches of cookies do you want to make?
 (0.5 = half, 1 = normal, 2 = double):
-Choice: 4.58323e-41 cups of butter
-2.29168e-41 cups of sugar
-9.16645e-41 cups of flour
+Choice: 4.5594e-41 cups of butter
+2.27963e-41 cups of sugar
+9.11881e-41 cups of flour
 ****** flower-info.txt:
 cat: flower-info.txt: No such file or directory
 ****** practice4_cinwords.exe (bee balm)
 -- RECIPE PROGRAM --
 How many batches of cookies do you want to make?
 (0.5 = half, 1 = normal, 2 = double):
-Choice: 4.56095e-41 cups of butter
-2.28047e-41 cups of sugar
-9.12189e-41 cups of flour
+Choice: 4.58084e-41 cups of butter
+2.29042e-41 cups of sugar
+9.16169e-41 cups of flour
 ****** flower-info.txt:
 cat: flower-info.txt: No such file or directory
 ****** practice4_cinwords.exe (butterfly milkweed)
 -- RECIPE PROGRAM --
 How many batches of cookies do you want to make?
 (0.5 = half, 1 = normal, 2 = double):
-Choice: 4.58687e-41 cups of butter
-2.29337e-41 cups of sugar
-9.17374e-41 cups of flour
+Choice: 4.56907e-41 cups of butter
+2.28454e-41 cups of sugar
+9.13815e-41 cups of flour
 ****** flower-info.txt:
 cat: flower-info.txt: No such file or directory
 ------------------------------------------------------
-**** practice5_cinlines
+**** =practice5_cinlines=
 ***** DIFF getline.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -268,7 +231,7 @@ Build success
 ***** Run program
 MUST BE RUN MANUALLY DUE TO GETLINE!
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** DIFF apartment.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -327,7 +290,7 @@ echo "" | ./graded_program.exe room3 7 9 room3 11 13
 #+END_SRC
 ------------------------------------------------------
 *** u03_ControlFlow
-**** practice1_if
+**** =practice1_if=
 ***** Source (diff)
 ****** DIFF bank.cpp (0):
 #+BEGIN_SRC cpp
@@ -375,20 +338,20 @@ TEST    INPUTS                       EXPECTED OUTPUT                PASSES?
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice1_if.exe 50 100
+=echo "" | ./practice1_if.exe 50 100=
 #+BEGIN_SRC bash
 -- BANK BALANCE PROGRAM -- 
 
 
 #+END_SRC
-echo "" | ./practice1_if.exe 25 10
+=echo "" | ./practice1_if.exe 25 10=
 #+BEGIN_SRC bash
 -- BANK BALANCE PROGRAM -- 
 
 
 #+END_SRC
 ------------------------------------------------------
-**** practice2_ifelse
+**** =practice2_ifelse=
 ***** Source (diff)
 ****** DIFF isneg.cpp (0):
 #+BEGIN_SRC cpp
@@ -433,23 +396,23 @@ TEST    INPUTS                       EXPECTED OUTPUT          PASSES?
 #+END_SRC
 Build success
 ***** practice2_ifelse.exe
-echo "" | ./practice2_ifelse.exe 5
+=echo "" | ./practice2_ifelse.exe 5=
 #+BEGIN_SRC bash
 -- NEGATIVITY DETECTOR -- 
 5 is 
 #+END_SRC
-echo "" | ./practice2_ifelse.exe 0
+=echo "" | ./practice2_ifelse.exe 0=
 #+BEGIN_SRC bash
 -- NEGATIVITY DETECTOR -- 
 0 is 
 #+END_SRC
-echo "" | ./practice2_ifelse.exe -5
+=echo "" | ./practice2_ifelse.exe -5=
 #+BEGIN_SRC bash
 -- NEGATIVITY DETECTOR -- 
 -5 is 
 #+END_SRC
 ------------------------------------------------------
-**** practice3_ifelseif
+**** =practice3_ifelseif=
 ***** Source (diff)
 ****** DIFF grade.cpp (0):
 #+BEGIN_SRC cpp
@@ -495,33 +458,33 @@ TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 #+END_SRC
 Build success
 ***** practice3_ifelseif.exe
-echo "" | ./practice3_ifelseif.exe 90
+=echo "" | ./practice3_ifelseif.exe 90=
 #+BEGIN_SRC bash
 -- GRADING PROGRAM -- 
 
 #+END_SRC
-echo "" | ./practice3_ifelseif.exe 80
+=echo "" | ./practice3_ifelseif.exe 80=
 #+BEGIN_SRC bash
 -- GRADING PROGRAM -- 
 
 #+END_SRC
-echo "" | ./practice3_ifelseif.exe 70
+=echo "" | ./practice3_ifelseif.exe 70=
 #+BEGIN_SRC bash
 -- GRADING PROGRAM -- 
 
 #+END_SRC
-echo "" | ./practice3_ifelseif.exe 60
+=echo "" | ./practice3_ifelseif.exe 60=
 #+BEGIN_SRC bash
 -- GRADING PROGRAM -- 
 
 #+END_SRC
-echo "" | ./practice3_ifelseif.exe 59
+=echo "" | ./practice3_ifelseif.exe 59=
 #+BEGIN_SRC bash
 -- GRADING PROGRAM -- 
 
 #+END_SRC
 ------------------------------------------------------
-**** practice4_switch
+**** =practice4_switch=
 ***** Source (diff)
 ****** DIFF trans.cpp (0):
 #+BEGIN_SRC cpp
@@ -575,38 +538,38 @@ TEST    INPUTS                   EXPECTED OUTPUT                                
 #+END_SRC
 Build success
 ***** practice4_switch.exe
-echo "" | ./practice4_switch.exe e
+=echo "" | ./practice4_switch.exe e=
 #+BEGIN_SRC bash
 -- TRANSLATION PROGRAM -- 
 English: cat, : 
 
 #+END_SRC
-echo "" | ./practice4_switch.exe s
+=echo "" | ./practice4_switch.exe s=
 #+BEGIN_SRC bash
 -- TRANSLATION PROGRAM -- 
 English: cat, : 
 
 #+END_SRC
-echo "" | ./practice4_switch.exe m
+=echo "" | ./practice4_switch.exe m=
 #+BEGIN_SRC bash
 -- TRANSLATION PROGRAM -- 
 English: cat, : 
 
 #+END_SRC
-echo "" | ./practice4_switch.exe h
+=echo "" | ./practice4_switch.exe h=
 #+BEGIN_SRC bash
 -- TRANSLATION PROGRAM -- 
 English: cat, : 
 
 #+END_SRC
-echo "" | ./practice4_switch.exe z
+=echo "" | ./practice4_switch.exe z=
 #+BEGIN_SRC bash
 -- TRANSLATION PROGRAM -- 
 English: cat, : 
 
 #+END_SRC
 ------------------------------------------------------
-**** practice5_compound
+**** =practice5_compound=
 ***** Source (diff)
 ****** DIFF shop.cpp (0):
 #+BEGIN_SRC cpp
@@ -660,32 +623,32 @@ TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 #+END_SRC
 Build success
 ***** practice5_compound.exe
-echo "" | ./practice5_compound.exe 200 y
+=echo "" | ./practice5_compound.exe 200 y=
 #+BEGIN_SRC bash
 -- SHOP DISCOUNT PROGRAM -- 
 You will pay: $0.00
 
 #+END_SRC
-echo "" | ./practice5_compound.exe 200 n
+=echo "" | ./practice5_compound.exe 200 n=
 #+BEGIN_SRC bash
 -- SHOP DISCOUNT PROGRAM -- 
 You will pay: $0.00
 
 #+END_SRC
-echo "" | ./practice5_compound.exe 50 y
+=echo "" | ./practice5_compound.exe 50 y=
 #+BEGIN_SRC bash
 -- SHOP DISCOUNT PROGRAM -- 
 You will pay: $0.00
 
 #+END_SRC
-echo "" | ./practice5_compound.exe 50 n
+=echo "" | ./practice5_compound.exe 50 n=
 #+BEGIN_SRC bash
 -- SHOP DISCOUNT PROGRAM -- 
 You will pay: $0.00
 
 #+END_SRC
 ------------------------------------------------------
-**** practice6_programloop
+**** =practice6_programloop=
 ***** DIFF programloop.cpp (3):
 #+BEGIN_SRC cpp
 39,41c39
@@ -752,7 +715,7 @@ int main()
 #+END_SRC
 Build success
 ***** practice6_programloop.exe
-echo "1 2 3 4" | ./practice6_programloop.exe 
+=echo "1 2 3 4" | ./practice6_programloop.exe =
 #+BEGIN_SRC bash
 -- FAVORITES PROGRAM -- 
 -- MAIN MENU --
@@ -767,7 +730,7 @@ Masters of Doom
 
 #+END_SRC
 ------------------------------------------------------
-**** practice7_validation
+**** =practice7_validation=
 ***** DIFF invalidinput.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -800,7 +763,7 @@ int main()
 #+END_SRC
 Build success
 ***** practice7_validation.exe
-echo "-5 1000 5" | ./practice7_validation.exe 
+=echo "-5 1000 5" | ./practice7_validation.exe =
 #+BEGIN_SRC bash
 -- INPUT VALIDATION PROGRAM -- 
 min: 1, max: 10
@@ -808,7 +771,7 @@ Enter a number within the range: You entered: -5
 
 #+END_SRC
 ------------------------------------------------------
-**** practice8_count
+**** =practice8_count=
 ***** DIFF countup.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -847,7 +810,7 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** practice8_count.exe
-echo "" | ./practice8_count.exe 5 15
+=echo "" | ./practice8_count.exe 5 15=
 #+BEGIN_SRC bash
 -- COUNTING PROGRAM --
 
@@ -858,7 +821,7 @@ LOOPING WITH FOR LOOP:
 
 
 #+END_SRC
-echo "" | ./practice8_count.exe 100 120
+=echo "" | ./practice8_count.exe 100 120=
 #+BEGIN_SRC bash
 -- COUNTING PROGRAM --
 
@@ -870,7 +833,7 @@ LOOPING WITH FOR LOOP:
 
 #+END_SRC
 ------------------------------------------------------
-**** graded_program1
+**** =graded_program1=
 ***** Source (diff)
 ****** DIFF shop.cpp (0):
 #+BEGIN_SRC cpp
@@ -929,7 +892,7 @@ TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 #+END_SRC
 Build success
 ***** graded_program1.exe
-echo "" | ./graded_program1.exe 200 3 7 9
+=echo "" | ./graded_program1.exe 200 3 7 9=
 #+BEGIN_SRC bash
 -- SHOP CALCULATOR -- 
 Current money:  $200.00
@@ -937,7 +900,7 @@ Cost of item 1: $3.00
 Cost of item 2: $7.00
 Cost of item 3: $9.00
 #+END_SRC
-echo "" | ./graded_program1.exe 10 11 13 17
+=echo "" | ./graded_program1.exe 10 11 13 17=
 #+BEGIN_SRC bash
 -- SHOP CALCULATOR -- 
 Current money:  $10.00
@@ -946,7 +909,7 @@ Cost of item 2: $13.00
 Cost of item 3: $17.00
 #+END_SRC
 ------------------------------------------------------
-**** graded_program2
+**** =graded_program2=
 ***** DIFF raise.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -990,14 +953,14 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./graded_program2.exe 20000 5 8
+=echo "" | ./graded_program2.exe 20000 5 8=
 #+BEGIN_SRC bash
 -- RAISE CALCULATOR --
 STARTING SALARY: $20000.00
 RAISE:           %5.00
 
 #+END_SRC
-echo "" | ./graded_program2.exe 60000 8 5
+=echo "" | ./graded_program2.exe 60000 8 5=
 #+BEGIN_SRC bash
 -- RAISE CALCULATOR --
 STARTING SALARY: $60000.00
@@ -1006,7 +969,7 @@ RAISE:           %8.00
 #+END_SRC
 ------------------------------------------------------
 *** u04_Structs
-**** practice1_struct
+**** =practice1_struct=
 ***** DIFF bus.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1044,14 +1007,14 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice1_struct.exe 
+=echo "" | ./practice1_struct.exe =
 
 -- BUS STOP PROGRAM -- 
 ID        LATITUDE       LONGITUDE      STOP NAME                                         
 --------------------------------------------------------------------------------
 
 ------------------------------------------------------
-**** practice2_struct2
+**** =practice2_struct2=
 ***** DIFF recipe.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1099,16 +1062,16 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice2_struct2.exe 5
+=echo "" | ./practice2_struct2.exe 5=
 
 -- COOKIE PROGRAM -- 
 
-echo "" | ./practice2_struct2.exe 0.5
+=echo "" | ./practice2_struct2.exe 0.5=
 
 -- COOKIE PROGRAM -- 
 
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** Source (diff)
 ****** DIFF Movie.h (0):
 #+BEGIN_SRC cpp
@@ -1151,11 +1114,11 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./graded_program.exe 
+=echo "" | ./graded_program.exe =
 MOVIES:
 ------------------------------------------------------
 *** u05_StringsAndFileIO
-**** practice1_outfile
+**** =practice1_outfile=
 ***** Source (diff)
 ****** DIFF outfile.cpp (0):
 #+BEGIN_SRC cpp
@@ -1235,7 +1198,7 @@ cat: practice1_outfile/../flower-info.txt: No such file or directory
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice1_outfile.exe coneflower
+=echo "" | ./practice1_outfile.exe coneflower=
 #+BEGIN_SRC bash
 -- NATIVE FLOWERS v1 --
 PURPLE CONEFLOWER
@@ -1246,7 +1209,7 @@ HEIGHT: 24 - 36 inches
 SPREAD: 12 - 16 inches
 Plant information saved to flower-info.txt
 #+END_SRC
-echo "" | ./practice1_outfile.exe aster
+=echo "" | ./practice1_outfile.exe aster=
 #+BEGIN_SRC bash
 -- NATIVE FLOWERS v1 --
 AROMATIC ASTER
@@ -1257,7 +1220,7 @@ HEIGHT: 12 - 30 inches
 SPREAD: 16 - 20 inches
 Plant information saved to flower-info.txt
 #+END_SRC
-echo "" | ./practice1_outfile.exe phlox
+=echo "" | ./practice1_outfile.exe phlox=
 #+BEGIN_SRC bash
 -- NATIVE FLOWERS v1 --
 DOWNY PHLOX
@@ -1269,7 +1232,7 @@ SPREAD: 12 - 16 inches
 Plant information saved to flower-info.txt
 #+END_SRC
 ------------------------------------------------------
-**** practice2_infilewords
+**** =practice2_infilewords=
 ***** DIFF readwords.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1322,7 +1285,7 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice2_infilewords.exe practice2_infilewords/alice.txt
+=echo "" | ./practice2_infilewords.exe practice2_infilewords/alice.txt=
 #+BEGIN_SRC bash
 -- READ WORDS PROGRAM -- 
 READ: 
@@ -1330,7 +1293,7 @@ READ:
 READ: 
 #+END_SRC
 ------------------------------------------------------
-**** practice3_infilelines
+**** =practice3_infilelines=
 ***** DIFF readlines.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1382,7 +1345,7 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice3_infilelines.exe practice3_infilelines/alice.txt
+=echo "" | ./practice3_infilelines.exe practice3_infilelines/alice.txt=
 #+BEGIN_SRC bash
 -- READ LINES PROGRAM -- 
 READ: 
@@ -1390,7 +1353,7 @@ READ:
 READ: 
 #+END_SRC
 ------------------------------------------------------
-**** practice4_readentirefile
+**** =practice4_readentirefile=
 ***** DIFF readwhole.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1441,12 +1404,12 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice4_readentirefile.exe practice4_readentirefile/alice.txt
+=echo "" | ./practice4_readentirefile.exe practice4_readentirefile/alice.txt=
 #+BEGIN_SRC bash
 -- READ WHOLE FILE PROGRAM -- 
 #+END_SRC
 ------------------------------------------------------
-**** practice5_stringconcat
+**** =practice5_stringconcat=
 ***** DIFF prepend.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1495,20 +1458,20 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice5_stringconcat.exe practice5_stringconcat/file1.txt [x]
+=echo "" | ./practice5_stringconcat.exe practice5_stringconcat/file1.txt [x]=
 #+BEGIN_SRC bash
 -- STRING PREPEND PROGRAM --
 Reading file [practice5_stringconcat/file1.txt] and prepending line "[x]" to each line
 
 #+END_SRC
-echo "" | ./practice5_stringconcat.exe practice5_stringconcat/file1.txt (TODO)
+=echo "" | ./practice5_stringconcat.exe practice5_stringconcat/file1.txt (TODO)=
 #+BEGIN_SRC bash
 -- STRING PREPEND PROGRAM --
 Reading file [practice5_stringconcat/file1.txt] and prepending line "(TODO)" to each line
 
 #+END_SRC
 ------------------------------------------------------
-**** practice6_stringcompare
+**** =practice6_stringcompare=
 ***** DIFF strcompare.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1577,37 +1540,37 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice6_stringcompare.exe practice6_stringcompare/file1.txt practice6_stringcompare/file2.txt
+=echo "" | ./practice6_stringcompare.exe practice6_stringcompare/file1.txt practice6_stringcompare/file2.txt=
 #+BEGIN_SRC bash
 -- STRING APPEND PROGRAM --
 Comparing file [practice6_stringcompare/file1.txt] to [practice6_stringcompare/file2.txt]
 
-LINE 0: File 1 21 characters 	 File 2 28 characters 	 Result: 32516
-LINE 1: File 1 0 characters 	 File 2 0 characters 	 Result: 32516
-LINE 2: File 1 70 characters 	 File 2 70 characters 	 Result: 32516
-LINE 3: File 1 72 characters 	 File 2 69 characters 	 Result: 32516
-LINE 4: File 1 71 characters 	 File 2 68 characters 	 Result: 32516
-LINE 5: File 1 72 characters 	 File 2 69 characters 	 Result: 32516
-LINE 6: File 1 70 characters 	 File 2 46 characters 	 Result: 32516
-LINE 7: File 1 47 characters 	 File 2 0 characters 	 Result: 32516
+LINE 0: File 1 21 characters 	 File 2 28 characters 	 Result: 32563
+LINE 1: File 1 0 characters 	 File 2 0 characters 	 Result: 32563
+LINE 2: File 1 70 characters 	 File 2 70 characters 	 Result: 32563
+LINE 3: File 1 72 characters 	 File 2 69 characters 	 Result: 32563
+LINE 4: File 1 71 characters 	 File 2 68 characters 	 Result: 32563
+LINE 5: File 1 72 characters 	 File 2 69 characters 	 Result: 32563
+LINE 6: File 1 70 characters 	 File 2 46 characters 	 Result: 32563
+LINE 7: File 1 47 characters 	 File 2 0 characters 	 Result: 32563
 #+END_SRC
-echo "" | ./practice6_stringcompare.exe practice6_stringcompare/file2.txt practice6_stringcompare/file3.txt
+=echo "" | ./practice6_stringcompare.exe practice6_stringcompare/file2.txt practice6_stringcompare/file3.txt=
 #+BEGIN_SRC bash
 -- STRING APPEND PROGRAM --
 Comparing file [practice6_stringcompare/file2.txt] to [practice6_stringcompare/file3.txt]
 
-LINE 0: File 1 28 characters 	 File 2 48 characters 	 Result: 32540
-LINE 1: File 1 0 characters 	 File 2 0 characters 	 Result: 32540
-LINE 2: File 1 70 characters 	 File 2 70 characters 	 Result: 32540
-LINE 3: File 1 69 characters 	 File 2 69 characters 	 Result: 32540
-LINE 4: File 1 68 characters 	 File 2 68 characters 	 Result: 32540
-LINE 5: File 1 69 characters 	 File 2 79 characters 	 Result: 32540
-LINE 6: File 1 46 characters 	 File 2 0 characters 	 Result: 32540
-LINE 7: File 1 0 characters 	 File 2 21 characters 	 Result: 32540
-LINE 8: File 1 18 characters 	 File 2 0 characters 	 Result: 32540
+LINE 0: File 1 28 characters 	 File 2 48 characters 	 Result: 32765
+LINE 1: File 1 0 characters 	 File 2 0 characters 	 Result: 32765
+LINE 2: File 1 70 characters 	 File 2 70 characters 	 Result: 32765
+LINE 3: File 1 69 characters 	 File 2 69 characters 	 Result: 32765
+LINE 4: File 1 68 characters 	 File 2 68 characters 	 Result: 32765
+LINE 5: File 1 69 characters 	 File 2 79 characters 	 Result: 32765
+LINE 6: File 1 46 characters 	 File 2 0 characters 	 Result: 32765
+LINE 7: File 1 0 characters 	 File 2 21 characters 	 Result: 32765
+LINE 8: File 1 18 characters 	 File 2 0 characters 	 Result: 32765
 #+END_SRC
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** DIFF replacestr.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1662,7 +1625,7 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./graded_program.exe graded_program/filein.txt ripe moldy
+=echo "" | ./graded_program.exe graded_program/filein.txt ripe moldy=
 #+BEGIN_SRC bash
 -- STRING REPLACE PROGRAM --
 Searching for "ripe" and replacing with "moldy" in file [graded_program/filein.txt]
@@ -1674,7 +1637,7 @@ wearied herself in vain, for she could not reach them. At last she
 turned away, hiding her disappointment and saying: "The Grapes are sour,
 and not ripe as I thought."
 #+END_SRC
-echo "" | ./graded_program.exe graded_program/filein.txt she SHE
+=echo "" | ./graded_program.exe graded_program/filein.txt she SHE=
 #+BEGIN_SRC bash
 -- STRING REPLACE PROGRAM --
 Searching for "she" and replacing with "SHE" in file [graded_program/filein.txt]
@@ -1688,7 +1651,7 @@ and not ripe as I thought."
 #+END_SRC
 ------------------------------------------------------
 *** u06_Pointers
-**** practice1_sizes
+**** =practice1_sizes=
 ***** DIFF sizes.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1716,12 +1679,12 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice1_sizes.exe 
+=echo "" | ./practice1_sizes.exe =
 -- TYPE SIZES PROGRAM -- 
 integer size:  4
 
 ------------------------------------------------------
-**** practice2_addresses
+**** =practice2_addresses=
 ***** DIFF addresses.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1754,14 +1717,14 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice2_addresses.exe 
+=echo "" | ./practice2_addresses.exe =
 -- ADDRESS PROGRAM -- 
-int1's address is: 0x7ffd6278e934
+int1's address is: 0x7ffe8eca07a4
 
-bool1's address is: 0x7ffd6278e933
+bool1's address is: 0x7ffe8eca07a3
 
 ------------------------------------------------------
-**** practice3_pointers
+**** =practice3_pointers=
 ***** DIFF pointers.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1804,18 +1767,18 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice3_pointers.exe 
+=echo "" | ./practice3_pointers.exe =
 -- STUDENT POINTER PROGRAM PROGRAM -- 
-studentA address: 0x7fff27c387d0, value: Luna
-studentB address: 0x7fff27c387f0, value: Kabe
-studentC address: 0x7fff27c38810, value: Korra
+studentA address: 0x7ffdfff1f360, value: Luna
+studentB address: 0x7ffdfff1f380, value: Kabe
+studentC address: 0x7ffdfff1f3a0, value: Korra
 
 ptrStudent is now pointing to: 0
-ptrStudent is now pointing to address: 0x7fff27c387d0
-ptrStudent is now pointing to address: 0x7fff27c387d0
-ptrStudent is now pointing to address: 0x7fff27c387d0
+ptrStudent is now pointing to address: 0x7ffdfff1f360
+ptrStudent is now pointing to address: 0x7ffdfff1f360
+ptrStudent is now pointing to address: 0x7ffdfff1f360
 ------------------------------------------------------
-**** practice4_dereferencing
+**** =practice4_dereferencing=
 ***** DIFF dereference.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1888,31 +1851,31 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "WA OR ID" | ./practice4_dereferencing.exe 
+=echo "WA OR ID" | ./practice4_dereferencing.exe =
 -- LOCATION POINTER PROGRAM -- 
 
 ORIGINAL TABLE
-locationA address: 0x7ffc40964410, value: KS
-locationB address: 0x7ffc40964430, value: MO
-locationC address: 0x7ffc40964450, value: OK
+locationA address: 0x7ffec2b70990, value: KS
+locationB address: 0x7ffec2b709b0, value: MO
+locationC address: 0x7ffec2b709d0, value: OK
 
 ptrLocation is pointing to address: 0
 
-ptrLocation is now pointing to address: 0x7ffc40964410
+ptrLocation is now pointing to address: 0x7ffec2b70990
 CURRENT VALUE: KS
 Enter a new name: 
-ptrLocation is now pointing to address: 0x7ffc40964430
+ptrLocation is now pointing to address: 0x7ffec2b709b0
 Enter a new name: 
-ptrLocation is now pointing to address: 0x7ffc40964450
+ptrLocation is now pointing to address: 0x7ffec2b709d0
 Enter a new name: 
 
 UPDATED TABLE
-locationA address: 0x7ffc40964410, value: WA
-locationB address: 0x7ffc40964430, value: MO
-locationC address: 0x7ffc40964450, value: OK
+locationA address: 0x7ffec2b70990, value: WA
+locationB address: 0x7ffec2b709b0, value: MO
+locationC address: 0x7ffec2b709d0, value: OK
 
 ------------------------------------------------------
-**** practice5_classptr
+**** =practice5_classptr=
 ***** DIFF classes.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -1965,13 +1928,13 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice5_classptr.exe 
+=echo "" | ./practice5_classptr.exe =
 -- Courses -- 
 COURSE    HOURS     
 --------------------
 CS 134    4         
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** DIFF courses.cpp (1):
 #+BEGIN_SRC cpp
 31c31
@@ -2019,12 +1982,12 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./graded_program.exe 
+=echo "" | ./graded_program.exe =
 -- POINTERS TO COURSES -- 
 Current course: CS 134
 ------------------------------------------------------
 *** u07_ArraysVectors
-**** practice1_oldArray
+**** =practice1_oldArray=
 ***** DIFF oldarray.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2062,14 +2025,14 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "1 2 3 4 5" | ./practice1_oldArray.exe 
+=echo "1 2 3 4 5" | ./practice1_oldArray.exe =
 #+BEGIN_SRC bash
 -- MY CLASSES v1 -- 
 Getting input:
 Enter class #0: Enter class #1: Enter class #2: Enter class #3: Enter class #4: 
 Resulting array:
 #+END_SRC
-echo "11 22 33 44 55" | ./practice1_oldArray.exe 
+=echo "11 22 33 44 55" | ./practice1_oldArray.exe =
 #+BEGIN_SRC bash
 -- MY CLASSES v1 -- 
 Getting input:
@@ -2077,7 +2040,7 @@ Enter class #0: Enter class #1: Enter class #2: Enter class #3: Enter class #4:
 Resulting array:
 #+END_SRC
 ------------------------------------------------------
-**** practice2_dynamicArray
+**** =practice2_dynamicArray=
 ***** DIFF ptrarray.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2120,7 +2083,7 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "3 cs134 cs200 cs210" | ./practice2_dynamicArray.exe 
+=echo "3 cs134 cs200 cs210" | ./practice2_dynamicArray.exe =
 #+BEGIN_SRC bash
 -- MY CLASSES v2 -- 
 How many classes do you have? 
@@ -2129,7 +2092,7 @@ Getting input:
 Resulting array:
 #+END_SRC
 ------------------------------------------------------
-**** practice3_vector
+**** =practice3_vector=
 ***** DIFF stlvector.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2179,7 +2142,7 @@ int main()
       |                                    ^~~~~~~~~~
 ***** Run program (MUST BE TESTED MANUALLY)
 ------------------------------------------------------
-**** practice4_variableindex
+**** =practice4_variableindex=
 ***** DIFF shop.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2241,7 +2204,7 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "0" | ./practice4_variableindex.exe 
+=echo "0" | ./practice4_variableindex.exe =
 #+BEGIN_SRC bash
 -- TACO PLACE -- 
 MENU
@@ -2254,7 +2217,7 @@ You chose:
 
 Product: 
 Cost: $#+END_SRC
-echo "1" | ./practice4_variableindex.exe 
+=echo "1" | ./practice4_variableindex.exe =
 #+BEGIN_SRC bash
 -- TACO PLACE -- 
 MENU
@@ -2267,7 +2230,7 @@ You chose:
 
 Product: 
 Cost: $#+END_SRC
-echo "2" | ./practice4_variableindex.exe 
+=echo "2" | ./practice4_variableindex.exe =
 #+BEGIN_SRC bash
 -- TACO PLACE -- 
 MENU
@@ -2281,7 +2244,7 @@ You chose:
 Product: 
 Cost: $#+END_SRC
 ------------------------------------------------------
-**** practice5_2darray
+**** =practice5_2darray=
 ***** DIFF draw.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2341,16 +2304,16 @@ int main( int argCount, char* args[] )
    30 |     while ( input >> image[y][x] )
       |                      ^~~~~
 ***** Run program
-echo "practice5_2darray/image1.txt" | ./practice5_2darray.exe 
+=echo "practice5_2darray/image1.txt" | ./practice5_2darray.exe =
 #+BEGIN_SRC bash
 ./tester.sh: line 64: ./practice5_2darray.exe: No such file or directory
 #+END_SRC
-echo "practice5_2darray/image2.txt" | ./practice5_2darray.exe 
+=echo "practice5_2darray/image2.txt" | ./practice5_2darray.exe =
 #+BEGIN_SRC bash
 ./tester.sh: line 64: ./practice5_2darray.exe: No such file or directory
 #+END_SRC
 ------------------------------------------------------
-**** practice6_structureArray
+**** =practice6_structureArray=
 ***** DIFF employees.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2401,14 +2364,14 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice6_structureArray.exe 
+=echo "" | ./practice6_structureArray.exe =
 #+BEGIN_SRC bash
 -- SALARY PROGRAM -- 
 YEAR      NAME                POSITION                      SALARY              
 --------------------------------------------------------------------------------
 #+END_SRC
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** DIFF gpa.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2463,7 +2426,7 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "4 y 3 y 2 n" | ./graded_program.exe 
+=echo "4 y 3 y 2 n" | ./graded_program.exe =
 #+BEGIN_SRC bash
 GPA CALCULATOR
 
@@ -2477,7 +2440,7 @@ RESULT: 0
 ------------------------------------------------------
 ------------------------------------------------------
 *** u08_Functions
-**** practice1_NoInNoOut
+**** =practice1_NoInNoOut=
 ***** DIFF menu.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2502,11 +2465,11 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice1_NoInNoOut.exe 
+=echo "" | ./practice1_NoInNoOut.exe =
 #+BEGIN_SRC bash
 #+END_SRC
 ------------------------------------------------------
-**** practice2_YesInNoOut
+**** =practice2_YesInNoOut=
 ***** DIFF total.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2538,11 +2501,11 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "12.3" | ./practice2_YesInNoOut.exe 
+=echo "12.3" | ./practice2_YesInNoOut.exe =
 #+BEGIN_SRC bash
 Enter an amount of money: #+END_SRC
 ------------------------------------------------------
-**** practice3_NoInYesOut
+**** =practice3_NoInYesOut=
 ***** DIFF tax.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2573,11 +2536,11 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice3_NoInYesOut.exe 
+=echo "" | ./practice3_NoInYesOut.exe =
 #+BEGIN_SRC bash
-Tax rate is: 4.56683e-41#+END_SRC
+Tax rate is: 4.5758e-41#+END_SRC
 ------------------------------------------------------
-**** practice4_YesInYesOut
+**** =practice4_YesInYesOut=
 ***** DIFF priceplustax.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2616,16 +2579,16 @@ int main()
 #+END_SRC
 Build success
 ***** Run program
-echo "100 0.09" | ./practice4_YesInYesOut.exe 
+=echo "100 0.09" | ./practice4_YesInYesOut.exe =
 #+BEGIN_SRC bash
-Enter price: $Enter tax: %Updated price: $4.57776e-41
+Enter price: $Enter tax: %Updated price: $4.56879e-41
 #+END_SRC
-echo "10 0.05" | ./practice4_YesInYesOut.exe 
+=echo "10 0.05" | ./practice4_YesInYesOut.exe =
 #+BEGIN_SRC bash
-Enter price: $Enter tax: %Updated price: $4.58617e-41
+Enter price: $Enter tax: %Updated price: $4.56431e-41
 #+END_SRC
 ------------------------------------------------------
-**** practice5_PassByReference
+**** =practice5_PassByReference=
 ***** DIFF Functions.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2668,7 +2631,7 @@ void DisplayAccounts( const BankAccount& checking, const BankAccount& savings )
 #+END_SRC
 Build success
 ***** Run program
-echo "" | ./practice5_PassByReference.exe 
+=echo "" | ./practice5_PassByReference.exe =
 #+BEGIN_SRC bash
 
 ## BANK PRORGAM ################################################################
@@ -2678,14 +2641,14 @@ echo "" | ./practice5_PassByReference.exe
 
 MEM ID    TYPE           BALANCE   
 -----------------------------------
--1946387232CHECKING       0.00      
--1945402457SAVINGS        0.00      
+77548768  CHECKING       0.00      
+78533543  SAVINGS        0.00      
 -----------------------------------
--1943933304CHECKING       0.00      
--1943933304SAVINGS        0.00      
+80002696  CHECKING       0.00      
+80002696  SAVINGS        0.00      
 #+END_SRC
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** DIFF Functions.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2742,7 +2705,7 @@ int GetRandomGrade()
 }
 #+END_SRC
 *** u09_SearchingSorting
-**** practice1_NoInNoOut
+**** =practice1_NoInNoOut=
 ***** DIFF program1.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2754,7 +2717,7 @@ cat: practice1_NoInNoOut/program1.cpp: No such file or directory
 make: *** No targets specified and no makefile found.  Stop.
 ------------------------------------------------------
 *** wk09_Classes
-**** practice1_pet
+**** =practice1_pet=
 ***** DIFF main.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2780,7 +2743,7 @@ int main()
 Build success
 ***** Run program
 ------------------------------------------------------
-**** practice2_ingredient
+**** =practice2_ingredient=
 ***** DIFF main.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
@@ -2853,7 +2816,7 @@ Ingredients
 - 1.66 Cups of Water
 - 2.5 Teaspoons of Table Salt
 ------------------------------------------------------
-**** graded_program
+**** =graded_program=
 ***** DIFF Fraction.cpp (0):
 #+BEGIN_SRC cpp
 #+END_SRC
