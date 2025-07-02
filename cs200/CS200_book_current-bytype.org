@@ -217,10 +217,9 @@
 # Work in progress
 
 # ------------------------------------------------------------------ Project
-# #+INCLUDE: "../latex/new-page.org"
+#+INCLUDE: "../latex/new-page.org"
 ** Semester project
-
-Work in progress
+#+INCLUDE: "projects/requirements.org"
 
 
 # ------------------------------------------------------------------ Additional

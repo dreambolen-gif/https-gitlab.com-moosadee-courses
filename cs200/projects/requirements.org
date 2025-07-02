@@ -1,65 +1,457 @@
-- store owner
-  - Store owner
-    - Manage employees.
-    - Manage pay.
-    - Manage products and price.
-    - Manage city tax rate in the system.
-    - View log of transactions and returns.
-  - Employee
-    - Enter product and quantity to add to receipt and price calculation.
-    - Remove an item from a current transaction.
-    - Print receipt at the end.
-    - Issue a refund / process a return.
+**Overview**
 
-- UberEats
-  - Driver
-    - Get next order
-    - Update order status
-    - Check payment / delivery log
-  - Restaurant
-    - Add menu items
-    - Check order log
-  - Customer
-    - View restaurants
-    - Add menu items to cart
-    - Create delivery order
-    - Rate driver and restaurant
-    - View order log
+For this project you will select ONE mock-client to build
+a piece of software for. They will provide a requirements
+document, and get practice working as a freelance developer.
+You can turn this project in multiple times to get feedback
+and a partial grade up until the last day of the semester.
+You can also email me (via Canvas) or contact me in the
+class Discord server with questions or to get clarifications
+about the requirements.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+**Academic honesty**
+
+Projects should be worked on *solo* for this class. This is
+for me to assess your knowledge of the topics from this course.
+You can use outside resources to do **research**, you could
+brainstorm design ideas with other people, but you will need
+to be the one doing the coding.
+Same with use of AI (which is not a reliable tool), treat
+it like a search of the internet - people can post whatever
+and be completely wrong, so it might be a place to start off
+with generating ideas, but you shouldn't totally rely on it.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+**What to turn in**
+
+The turn-ins for this project will be similar to what you would
+turn in to a client you're writing software for. This includes
+some basic documentation as well as the program itself.
+See the **Coding requirements** and **Documentation requirements** sections.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+**Tips for tackling the assignment**
+
+- Work on one feature at a time - implement, test, then
+  move on to the next item. (Don't try to write the entire
+  program at once, this will make it hard to debug!!)
+- Sketch out your own notes on paper or a text editor
+  to keep track of your progress, thoughts, questions,
+  etc. as you go.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+**Documentation requirements**
+
+You can write your documentation in an editor like MS Word, Google Docs,
+or LibreOffice Writer. **Make sure that you export to PDF** as part of your
+turn in -- I'm on Linux, and Word doc formatting may be messed up when I open
+a docx file in LibreOffice.
+
+Documentation should include:
+
+- **Screenshots:** Include screenshots of each menu (add, edit, view).
+- **Instructions for the client:** Include basic instructions on how to add items,
+  edit existing items, view the list of all items, and save and load the data.
+  This should be written in simple concise steps meant for a non-technical
+  person. (You can combine this with the screenshots as well.)
+- **Developer postmortem:** Answer the following questions, which are standard
+  reflection questions developers answer at the end of a "sprint":
+  - What went well?
+  - What didn't go well?
+  - What would you change for next time?
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+**Coding requirements**
+
+- A **class** should be created for the item type in the program (product,
+  monster, assignment).
+  - Member variables should be **private**.
+  - It should contain any needed functions, such as **getter**, **setter**,
+    or any helper functions.
+  - This and any other classes you create should have their own
+    **header .h file** for the declaration and **source .cpp file** for the
+    function definitions.
+- Create a **vector** of items within the =main()= function, which you'll be
+  working with.
+- Create a **program loop** so the program continues running until the user
+  selects a "quit" option.
+- Create a **main menu** and any required sub-menus. The main menu should
+  have something like "1. Add new, 2. Edit existing, 3. View all, 4. Save data, 5. Load data, 6. Quit".
+- Create code to **save** the product data to a text file, and a function to
+  **load** it back in to the program and re-populate the vector.
+- **No global variables allowed.** Variables need to be passed between
+  functions as arguments.
+- Create **helper functions** to keep your code clean:
+  - Function declarations should go in a **Functions.h** file. Function
+    definitions should go in a **Functions.cpp** file.
+  - Example helper functions:
+    - =Menu_AddItem= - go thru the prompts for the user to enter new data
+      for the item, create the new item object and add it to the vector of
+      all items. (You will probably need to pass in the vector by-reference).
+      Same for a =Menu_EditItem=, =Menu_DisplayItems=.
+    - =int GetInput( int min, int max )= to have one function to handle getting
+      a user's number selection and verifying that it's between the range.
+    - =SaveData= and =LoadData= functions.
+- **Error checking and user interface**:
+  - Let the user know if they entered something invalid so they don't see
+    the program do nothing and get confused.
+  - Make sure to tell the user what input is needed before using =cin= or
+    other inputs.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
+**Clients**
+
+Choose **ONE** client to create software for.
+
+* *Client 1: Store inventory*
+
+** *User stories & acceptance criteria*
+
+1. As a *store owner* I want to be able to store a list of products available
+   in my store, including: product name, price, and quantity in stock.
+2. As a *store owner* I want to be able to add *new* products into the database
+   and *edit* existing products, and **view** a list of all products and
+   their information.
+3. As a *store owner* I want to be able to save and close the program, then
+   load the data when I open the program later, so I don't have to re-enter
+   all the data.
+
+** *Example data*
+
+| **Product name**       | **Price** | **Quantity in stock** |
+|------------------------+-----------+-----------------------|
+| Washable markers 10 ct | $0.75     |                   120 |
+| Pool noodle 1 pc       | $0.50     |                   200 |
+| Bubble wands 6 pk      | $4.50     |                    50 |
+
+** *Example interface mockups*
+
+Your interface doesn't have to match this exactly, these are just examples.
+
+**Main menu:**
+
+\begin{lstlisting}[style=terminal]
+- MAIN MENU -----------------------
+
+1. Add new product
+2. Edit existing product
+3. View all products
+4. Save data
+5. Load data
+6. Quit
+
+CHOICE: _
+\end{lstlisting}
+
+**Add new:**
+
+\begin{lstlisting}[style=terminal]
+- ADD NEW -----------------------
+
+Enter product name ... Washable markers 10 ct
+Enter price .......... 0.75
+Enter quantity ....... 120
+
+New product added.
+\end{lstlisting}
+
+**Edit existing:**
+
+\begin{lstlisting}[style=terminal]
+- EDIT EXISTING -----------------------
+
+ID   PRODUCT                 PRICE     QUANTITY
+0    Washable markers 10 ct  0.75      120
+1    Pool noodle 1 pc        0.50      200
+2    Bubble wands 6 pk       4.50      50
+
+Edit which ID? 0
+
+Fields:
+1. Name
+2. Price
+3. Quantity
+
+Update what? 1
+
+Enter new name: Washable markers 5 ct
+
+Product updated.
+\end{lstlisting}
+
+**Example save file:**
+
+This is also a suggestion, but you can come up with a different format.
+
+\begin{lstlisting}[style=file]
+Control flow
+Lab
+50
+Structs quiz
+Quiz
+25
+Mastery check
+Exam
+100
+\end{lstlisting}
+
+* *Client 2: Video game bestiary*
+
+** *User stories & acceptance criteria*
+
+1. As a *game designer* I want to be able to store a list of all game monsters
+   in a bestiary "database", including: monster name, hit points, and elemental
+   type.
+2. As a *game designer* I want to be able to add *new* monsters into the list
+   and *edit* existing monsters, and **view** a list of all monsters and
+   their information.
+3. As a *store owner* I want to be able to save and close the program, then
+   load the data when I open the program later, so I don't have to re-enter
+   all the data.
+
+** *Example data*
+
+| **Monster name** | **HP** | **Element** |
+|------------------+--------+-------------|
+| Borbasour        |     45 | Grass       |
+| Chermandy        |     39 | Fire        |
+| Skwortel         |     44 | Water       |
+
+** *Example interface mockups*
+
+Your interface doesn't have to match this exactly, these are just examples.
+
+**Main menu:**
+
+\begin{lstlisting}[style=terminal]
+- MAIN MENU -----------------------
+
+1. Add new monster
+2. Edit existing monster
+3. View all monsters
+4. Save data
+5. Load data
+6. Quit
+
+CHOICE: _
+\end{lstlisting}
+
+**Add new:**
+
+\begin{lstlisting}[style=terminal]
+- ADD NEW -----------------------
+
+Enter monster name ... Borbasour
+Enter HP ............. 45
+Enter element ........ Grass
+
+New monster added.
+\end{lstlisting}
+
+**Edit existing:**
+
+\begin{lstlisting}[style=terminal]
+- EDIT EXISTING -----------------------
+
+ID   NAME          HP       ELEMENT
+0    Borbasour     45       Grass
+1    Chermandy     39       Fire
+2    Skwortel      44       Water
+
+Edit which ID? 0
+
+Fields:
+1. Name
+2. HP
+3. Element
+
+Update what? 1
+
+Enter new name: Venosor
+
+Monster updated.
+\end{lstlisting}
+
+**Example save file:**
+
+This is also a suggestion, but you can come up with a different format.
+
+\begin{lstlisting}[style=file]
+Borbasour
+45
+Grass
+Chermandy
+39
+Fire
+Skwortel
+44
+Water
+\end{lstlisting}
 
 
-- Learning Management System
-  - Teacher
-    - Create assignment, points amount
-    - View student assignment submissions, assign grade
-    - View completion and grade for all students
-  - Student
-    - View all assignments and due dates
-    - Submit assignment
-    - View own grades
+* *Client 3: Learning management system*
+
+** *User stories & acceptance criteria*
+
+1. As a *teacher* I want to be able to store a list of assignments in the
+   system, including: assignment title, assignment type, and total points.
+2. As a *teacher* I want to be able to add *new* assignments into the list and
+   *edit* existing assignments, and **view** a list of all the assignments
+   and their information.
+3. As a *store owner* I want to be able to save and close the program, then
+   load the data when I open the program later, so I don't have to re-enter
+   all the data.
+
+** *Example data*
+
+| **Assignment name** | **Type** | **Points** |
+|---------------------+----------+------------|
+| Control flow        | Lab      |         50 |
+| Structs quiz        | Quiz     |         25 |
+| Mastery check       | Exam     |        100 |
+
+** *Example mockups*
+
+Your interface doesn't have to match this exactly, these are just examples.
+
+**Main menu:**
+
+\begin{lstlisting}[style=terminal]
+- MAIN MENU -----------------------
+
+1. Add new assignment
+2. Edit existing assignment
+3. View all assignments
+4. Save data
+5. Load data
+6. Quit
+
+CHOICE: _
+\end{lstlisting}
+
+**Add new:**
+
+\begin{lstlisting}[style=terminal]
+- ADD NEW -----------------------
+
+Enter assignment name ... Control flow
+Enter type .............. Lab
+Enter points ............ 50
+
+New assignment added.
+\end{lstlisting}
+
+**Edit existing:**
+
+\begin{lstlisting}[style=terminal]
+- EDIT EXISTING -----------------------
+
+ID   ASSIGNMENT        TYPE      POINTS
+0    Control flow      Lab       50
+1    Structs quiz      Quiz      25
+2    Mastery check     Exam      100
+
+Edit which ID? 0
+
+Fields:
+1. Name
+2. Type
+3. Points
+
+Update what? 1
+
+Enter new name: Control flow
+
+Assignment updated.
+\end{lstlisting}
+
+**Example save file:**
+
+This is also a suggestion, but you can come up with a different format.
+
+\begin{lstlisting}[style=file]
+Control flow
+Lab
+50
+Structs quiz
+Quiz
+25
+Mastery check
+Exam
+100
+\end{lstlisting}
 
 
-- Goodreads
-  - Reader
-    - Search for a book
-    - Add book to a list
-    - Review a book
-    - Mark reading log
-
-
-- Game data?
-  - Monster bestiary
-  - List of locations, items, ?
 
 
 
 
 
 
-Example from https://www.atlassian.com/work-management/project-management/acceptance-criteria
-User story: As a customer, I want to search for products by name to find certain items easily.
-
-    Acceptance criteria:
-        The search function should return results that exactly match the entered product name.
-        The search function should also return results that partially match the entered product name (with at least three matching characters).
-        Search results should be displayed clearly and organized, including the product name, image, and price.
-        The search results page should allow pagination to display a maximum of 20 items per page.
+# - store owner
+#   - Store owner
+#     - Manage employees.
+#     - Manage pay.
+#     - Manage products and price.
+#     - Manage city tax rate in the system.
+#     - View log of transactions and returns.
+#   - Employee
+#     - Enter product and quantity to add to receipt and price calculation.
+#     - Remove an item from a current transaction.
+#     - Print receipt at the end.
+#     - Issue a refund / process a return.
+#
+# - UberEats
+#   - Driver
+#     - Get next order
+#     - Update order status
+#     - Check payment / delivery log
+#   - Restaurant
+#     - Add menu items
+#     - Check order log
+#   - Customer
+#     - View restaurants
+#     - Add menu items to cart
+#     - Create delivery order
+#     - Rate driver and restaurant
+#     - View order log
+#
+#
+# - Learning Management System
+#   - Teacher
+#     - Create assignment, points amount
+#     - View student assignment submissions, assign grade
+#     - View completion and grade for all students
+#   - Student
+#     - View all assignments and due dates
+#     - Submit assignment
+#     - View own grades
+#
+#
+# - Goodreads
+#   - Reader
+#     - Search for a book
+#     - Add book to a list
+#     - Review a book
+#     - Mark reading log
+#
+#
+# - Game data?
+#   - Monster bestiary
+#   - List of locations, items, ?
+#
+#
+#
+#
+#
+#
+# Example from https://www.atlassian.com/work-management/project-management/acceptance-criteria
+# User story: As a customer, I want to search for products by name to find certain items easily.
+#
+#     Acceptance criteria:
+#         The search function should return results that exactly match the entered product name.
+#         The search function should also return results that partially match the entered product name (with at least three matching characters).
+#         Search results should be displayed clearly and organized, including the product name, image, and price.
+#         The search results page should allow pagination to display a maximum of 20 items per page.
+#
