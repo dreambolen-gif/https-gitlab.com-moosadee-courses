@@ -31,6 +31,10 @@ some basic documentation as well as the program itself.
 See the **Coding requirements** and **Documentation requirements** sections.
 
 #+INCLUDE: "../../latex/new-paragraph.org"
+**Program code and documentation PDF should be stored in your repository!**
+Turn in the URL to your project folder on GitLab as your Canvas turn-in.
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 **Tips for tackling the assignment**
 
 - Work on one feature at a time - implement, test, then
