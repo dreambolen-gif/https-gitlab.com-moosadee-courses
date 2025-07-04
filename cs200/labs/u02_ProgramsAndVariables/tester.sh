@@ -24,7 +24,7 @@ function BOTH_OUT() {
 }
 
 function CALL_BUILD_SOURCE() {
-    if g++ $buildpath -o "$programfolder.exe"
+    if g++ $buildpath -o "$programfolder.exe";
     then
         FILE_OUT "Build success"
     else
@@ -90,7 +90,8 @@ function CALL_RUN_PROGRAM() {
 
 # Build report
 
-FILE_START "*** $thislab"
+FILE_START "# -*- mode: org -*-"
+FILE_OUT "*** $thislab"
 
 # ------------------------------------------------------------------ SETUP INFO
 
