@@ -1,28 +1,300 @@
 # -*- mode: org -*-
 * Grading report
----------------------------
-** Lab: =./cutest=
----------------------------
-** Lab: =./u02_ProgramsAndVariables=
----------------------------
-** Lab: =./u03_ControlFlow=
----------------------------
-** Lab: =./u04_Structs=
----------------------------
-** Lab: =./u05_StringsAndFileIO=
----------------------------
-** Lab: =./u06_Pointers=
----------------------------
-** Lab: =./u07_ArraysVectors=
----------------------------
-** Lab: =./u08_Functions=
----------------------------
-** Lab: =./u09_SearchingSorting=
----------------------------
-** Lab: =./u10_Recursion=
----------------------------
-** Lab: =./u11_Classes=
----------------------------
-** Lab: =./u12_CompositionInheritance=
----------------------------
-** Lab: =./u13_Project=
+** Lab: =u02_ProgramsAndVariables=
+**** Program: =practice1_greetings=  (3 changes)
+***** DIFF greetings.cpp (3):
+#+BEGIN_SRC cpp
+18d17
+<     cout << "HI" << endl;
+28,29d26
+< 
+< // temp
+#+END_SRC
+***** FULL greetings.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+int main()
+{
+    cout << "-- GREETINGS PROGRAM --" << endl;
+
+    // Variable declarations
+    string course_name;
+    string season;
+    int year;
+
+    // TODO: 1. Set values for these variables.
+    course_name = "CS200";
+    season = "Summer";
+    year = 2025;
+    cout << "HI" << endl;
+
+    // TODO: Use `cout` to display a label "Course:" and then the
+    //       value of the corresponding variable.
+
+    // TODO: Use `cout` to display a label "Semester:" and then the
+    //       the value season and year variables.
+
+    return 0;
+}
+
+// temp
+#+END_SRC
+Build success
+***** RUN PROGRAM
+- Expecting result: =Welcome to Fall 2025, Rebekah!=
+- Running as: =echo "" | ./debug.exe Rebekah Fall 2025=
+- Output:
+#+BEGIN_SRC bash
+-- GREETINGS PROGRAM --
+HI
+#+END_SRC
+
+**** Program: =practice2_sum=  (3 changes)
+***** DIFF sum.cpp (3):
+#+BEGIN_SRC cpp
+22d21
+<     cout << "HI" << endl;
+31,32d29
+< 
+< // temp
+#+END_SRC
+***** FULL sum.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+/** greetings program
+    argument 1: number 1
+    argument 2: number 2
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- SUM PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 3 ) { cout << "Not enough arguments! Expected: "
+                               << args[0] << " NUMBER1 NUMBER2" << endl;
+        return 1;
+    }
+
+    // Converting arguments to variables
+    float number1 = stof( args[1] );
+    float number2 = stof( args[2] );
+    float result;
+    cout << "HI" << endl;
+
+    // TODO: Calcluate the sum of `number1` and `number2` and store
+    //       the result in `result`.
+
+    cout << number1 << " + " << number2 << " = " << result << endl;
+
+    return 0;
+}
+
+// temp
+#+END_SRC
+Build success
+***** RUN PROGRAM
+- Expecting result: =2.5 + 3.2 = 5.7=
+- Running as: =echo "" | ./debug.exe 2.5 3.2=
+- Output:
+#+BEGIN_SRC bash
+-- SUM PROGRAM --
+HI
+2.5 + 3.2 = 4.58855e-41
+#+END_SRC
+
+**** Program: =practice3_order=  (3 changes)
+***** DIFF order.cpp (3):
+#+BEGIN_SRC cpp
+27d26
+<     cout << "HI" << endl;
+38,39d36
+< 
+< // temp
+#+END_SRC
+***** FULL order.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <iomanip>    // Special output formatting
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+/** greetings program
+    argument 1: food name
+    argument 2: price
+    argument 3: quantity to order
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- ORDER PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 4 ) { cout << "Not enough arguments! Expected: "
+                               << args[0] << " FOOD PRICE AMOUNT"
+                               << endl;
+        return 1;
+    }
+    cout << fixed << setprecision( 2 ); // Set up for USD formatting
+
+    // Converting arguments to variables
+    string food = string( args[1] );
+    float price = stof( args[2] );
+    int amount = stoi( args[3] );
+    float total_cost = 0;
+    cout << "HI" << endl;
+
+    // TODO: Calculate the total price of the order by multiplying
+    //       `price` and `amount` then display the food, price,
+    //       amount, and total price.
+
+
+    cout << "Total price: $" << total_cost << endl;
+
+    return 0;
+}
+
+// temp
+#+END_SRC
+Build success
+***** RUN PROGRAM
+- Expecting result: =Ordering 5 taco at .50, total price: .50=
+- Running as: =echo "" | ./debug.exe taco 1.50 5=
+- Output:
+#+BEGIN_SRC bash
+-- ORDER PROGRAM --
+HI
+Total price: $0.00
+#+END_SRC
+
+**** Program: =practice4_cinwords= ? (3 changes)
+***** DIFF cin.cpp (3):
+#+BEGIN_SRC cpp
+19d18
+<     cout << "HI" << endl;
+33,34d31
+< 
+< // temp
+#+END_SRC
+***** FULL cin.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+/** Recipe program, no arguments
+*/
+int main()
+{
+    float batches;
+    float cups_of_butter = 1.0;
+    float cups_of_sugar  = 0.5;
+    float cups_of_flour  = 2.0;
+
+    cout << "-- RECIPE PROGRAM --" << endl;
+
+    cout << "How many batches of cookies do you want to make?" << endl;
+    cout << "(0.5 = half, 1 = normal, 2 = double):" << endl;
+    cout << "Choice: ";
+    cout << "HI" << endl;
+
+    // TODO: Get the user's input, store it in the batches variable.
+
+    // This displays the ingredient amounts, adjusted  by batches.
+    cout << cups_of_butter * batches
+         << " cups of butter" << endl;
+    cout << cups_of_sugar * batches
+         << " cups of sugar" << endl;
+    cout << cups_of_flour * batches
+         << " cups of flour" << endl;
+
+    return 0;
+}
+
+// temp
+#+END_SRC
+Build success
+***** RUN PROGRAM
+- Expecting result: ==
+- Running as: =echo "" | ./debug.exe =
+- Output:
+#+BEGIN_SRC bash
+-- RECIPE PROGRAM --
+How many batches of cookies do you want to make?
+(0.5 = half, 1 = normal, 2 = double):
+Choice: HI
+4.56571e-41 cups of butter
+2.28286e-41 cups of sugar
+9.13142e-41 cups of flour
+#+END_SRC
+
+**** Program: =practice5_cinlines= (no changes)
+Starter code; no changes
+**** Program: =graded_program=  (3 changes)
+***** DIFF apartment.cpp (3):
+#+BEGIN_SRC cpp
+37d36
+<     cout << "HI" << endl;
+42,43d40
+< 
+< // temp
+#+END_SRC
+***** FULL apartment.cpp:
+#+BEGIN_SRC cpp
+#include <iostream>   // Console input and output
+#include <string>     // String data type
+using namespace std;  // Using the STanDard C++ library
+
+/** apartment program
+    argument 1: room 1 name
+    argument 2: room 1 width
+    argument 3: room 1 length
+    argument 3: room 2 name
+    argument 4: room 2 width
+    argument 5: room 2 length
+*/
+int main( int argCount, char* args[] )
+{
+    cout << "-- APARTMENT PROGRAM --" << endl;
+    // Check to see if program was ran with enough arguments
+    if ( argCount < 6 ) { cout << "Not enough arguments! Expected: "
+                               << args[0] << " ROOM1NAME ROOM1WIDTH ROOM1LENGTH"
+                               << " ROOM2NAME ROOM2WIDTH ROOM2LENGTH" << endl;
+      return 1;
+    }
+
+    // Converting arguments to variables
+    string room1_name   = string( args[1] );
+    float  room1_width  = stof( args[2] );
+    float  room1_length = stof( args[3] );
+    float  room1_area   = 0;
+
+    string room2_name   = string( args[4] );
+    float  room2_width  = stof( args[5] );
+    float  room2_length = stof( args[6] );
+    float  room2_area   = 0;
+
+    float  total_area   = 0;
+
+    // TODO: Write code here
+    cout << "HI" << endl;
+
+
+    return 0;
+}
+
+// temp
+#+END_SRC
+Build success
+***** RUN PROGRAM
+- Expecting result: =room3 7x9, 63 sqft. room4 11x13, 143 sqft. Total: 206 sqft.=
+- Running as: =echo "" | ./debug.exe room3 7 9 room4 11 13=
+- Output:
+#+BEGIN_SRC bash
+-- APARTMENT PROGRAM --
+HI
+#+END_SRC
+
+-------------------------------------------------------------
