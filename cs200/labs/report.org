@@ -44,20 +44,16 @@ int main()
 #+END_SRC
 Build success
 ***** RUN PROGRAM
-- Expecting result: =Welcome to Fall 2025, Rebekah!=
-- Running as: =echo "" | ./debug.exe Rebekah Fall 2025=
-- Output:
-#+BEGIN_SRC bash
--- GREETINGS PROGRAM --
-HI
-#+END_SRC
-
-**** Program: =practice2_sum=  (3 changes)
-***** DIFF sum.cpp (3):
+**** Program: =practice2_sum=  (7 changes)
+***** DIFF sum.cpp (7):
 #+BEGIN_SRC cpp
-22d21
-<     cout << "HI" << endl;
-31,32d29
+15,19d14
+<         cout << "Arguments provided:" << endl;
+<         for ( int i = 0; i < argCount; i++ )
+<         {
+<             cout << "[" << i << "] = " << args[i] << endl;
+<         }
+35,36d29
 < 
 < // temp
 #+END_SRC
@@ -77,6 +73,11 @@ int main( int argCount, char* args[] )
     // Check to see if program was ran with enough arguments
     if ( argCount < 3 ) { cout << "Not enough arguments! Expected: "
                                << args[0] << " NUMBER1 NUMBER2" << endl;
+        cout << "Arguments provided:" << endl;
+        for ( int i = 0; i < argCount; i++ )
+        {
+            cout << "[" << i << "] = " << args[i] << endl;
+        }
         return 1;
     }
 
@@ -84,7 +85,6 @@ int main( int argCount, char* args[] )
     float number1 = stof( args[1] );
     float number2 = stof( args[2] );
     float result;
-    cout << "HI" << endl;
 
     // TODO: Calcluate the sum of `number1` and `number2` and store
     //       the result in `result`.
@@ -98,13 +98,32 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** RUN PROGRAM
-- Expecting result: =2.5 + 3.2 = 5.7=
-- Running as: =echo "" | ./debug.exe 2.5 3.2=
+- Arguments: 2.5 3.2
+- Expecting result:
+  2.5 + 3.2 = 5.7
+- Running as: echo "" | ./debug.exe 2.5 3.2
+- TEST... 2.5 3.2
 - Output:
 #+BEGIN_SRC bash
 -- SUM PROGRAM --
-HI
-2.5 + 3.2 = 4.58855e-41
+Not enough arguments! Expected: ./debug.exe NUMBER1 NUMBER2
+Arguments provided:
+[0] = ./debug.exe
+[1] = 2.5 3.2
+#+END_SRC
+
+- Arguments: 1 2
+- Expecting result:
+  1 + 2 = 3
+- Running as: echo "" | ./debug.exe 1 2
+- TEST... 1
+- Output:
+#+BEGIN_SRC bash
+-- SUM PROGRAM --
+Not enough arguments! Expected: ./debug.exe NUMBER1 NUMBER2
+Arguments provided:
+[0] = ./debug.exe
+[1] = 1 2
 #+END_SRC
 
 **** Program: =practice3_order=  (3 changes)
@@ -160,13 +179,15 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** RUN PROGRAM
-- Expecting result: =Ordering 5 taco at .50, total price: .50=
-- Running as: =echo "" | ./debug.exe taco 1.50 5=
+- Arguments: taco 1.50 5
+- Expecting result:
+  Ordering 5 taco at .50, total price: .50
+- Running as: echo "" | ./debug.exe taco 1.50 5
+- TEST... taco 1.50 5
 - Output:
 #+BEGIN_SRC bash
 -- ORDER PROGRAM --
-HI
-Total price: $0.00
+Not enough arguments! Expected: ./debug.exe FOOD PRICE AMOUNT
 #+END_SRC
 
 **** Program: =practice4_cinwords= ? (3 changes)
@@ -217,19 +238,6 @@ int main()
 #+END_SRC
 Build success
 ***** RUN PROGRAM
-- Expecting result: ==
-- Running as: =echo "" | ./debug.exe =
-- Output:
-#+BEGIN_SRC bash
--- RECIPE PROGRAM --
-How many batches of cookies do you want to make?
-(0.5 = half, 1 = normal, 2 = double):
-Choice: HI
-4.56571e-41 cups of butter
-2.28286e-41 cups of sugar
-9.13142e-41 cups of flour
-#+END_SRC
-
 **** Program: =practice5_cinlines= (no changes)
 Starter code; no changes
 **** Program: =graded_program=  (3 changes)
@@ -289,12 +297,15 @@ int main( int argCount, char* args[] )
 #+END_SRC
 Build success
 ***** RUN PROGRAM
-- Expecting result: =room3 7x9, 63 sqft. room4 11x13, 143 sqft. Total: 206 sqft.=
-- Running as: =echo "" | ./debug.exe room3 7 9 room4 11 13=
+- Arguments: room3 7 9 room4 11 13
+- Expecting result:
+  room3 7x9, 63 sqft. room4 11x13, 143 sqft. Total: 206 sqft.
+- Running as: echo "" | ./debug.exe room3 7 9 room4 11 13
+- TEST... room3 7 9 room4 11 13
 - Output:
 #+BEGIN_SRC bash
 -- APARTMENT PROGRAM --
-HI
+Not enough arguments! Expected: ./debug.exe ROOM1NAME ROOM1WIDTH ROOM1LENGTH ROOM2NAME ROOM2WIDTH ROOM2LENGTH
 #+END_SRC
 
 -------------------------------------------------------------

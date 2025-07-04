@@ -2,6 +2,8 @@ starterpath="/home/moose/courses/cs200/labs"
 studentpath=`pwd`
 outfile="report.org"
 
+IFSORIG=$IFS
+
 # ---------------------------------------------------- TEXT OUTPUT FUNCTIONS - #
 
 function FILE_START() {
@@ -77,10 +79,12 @@ function CALL_PRINT_SOURCE() {
 }
 
 function CALL_RUN_PROGRAM() {
-    FILE_OUT "- Running as: =echo \"$inputs\" | ./debug.exe $args="
+    FILE_OUT "- Running as: echo \"$inputs\" | ./debug.exe $args"
+    FILE_OUT "- TEST... $1"
     FILE_OUT "- Output:"
     FILE_OUT "#+BEGIN_SRC bash"
-    echo $inputs | ./debug.exe $args >> $outfile 2>&1
+    IFS=$IFSORIG
+    echo $inputs | ./debug.exe "$args" >> $outfile 2>&1
     FILE_OUT "#+END_SRC"
 }
 
@@ -122,39 +126,13 @@ function SETUP_UNIT_02() {
     asgnBuild[5]="DIR1/DIR2/*.cpp"
 
     asgnInputs=()
-
-    # declare -A asgnArgs
-    # declare -A asgnExpO  # Expected output
-    # asgnArgs[0,0]="Rebekah Fall 2025"
-    # asgnExpO[0,0]="Welcome to Fall 2025, Rebekah!"
-    # asgnArgs[0,1]="Rai Spring 2024"
-    # asgnExpO[0,1]="Welcome to Spring 2024, Rai!"
-    # asgnArgs[1,0]="1 2"
-    # asgnExpO[1,0]="1 + 2 = 3"
-    # asgnArgs[1,1]="2.5 3.2"
-    # asgnExpO[1,1]="2.5 + 3.2 = 5.7"
-    # asgnArgs[2,0]="burrito 2.25 3"
-    # asgnExpO[2,0]="Ordering 3 burrito at $2.25, total price: $6.75"
-    # asgnArgs[2,1]="taco 1.50 5"
-    # asgnExpO[2,1]="Ordering 5 taco at $1.50, total price: $7.50"
-    # asgnArgs[5,0]="room1 2 3 room2 3 5"
-    # asgnExpO[5,0]="room1 2x3, 6 sqft. room2 3x5, 15 sqft. Total: 21 sqft."
-    # asgnArgs[5,1]="room3 7 9 room4 11 13"
-    # asgnExpO[5,1]="room3 7x9, 63 sqft. room4 11x13, 143 sqft. Total: 206 sqft."
-    # for key in "${!asgnArgs[@]}"; do
-    #     args="${asgnArgs[$key]}"
-    #     CONSOLE_OUT "ARG $key , ARGS: $args"
-    # done
-    # CONSOLE_OUT "A Args 0,0: ${asgnArgs[0,0]}"
-
     asgnArgs=()
     asgnExpO=()
 
-    asgnArgs[0]="Rebekah Fall 2025"
-    asgnExpO[0]="Welcome to Fall 2025, Rebekah!"
+    asgnExpO[0]="Welcome to (SEMESTER, YEAR) (NAME)!"
 
-    asgnArgs[1]="2.5 3.2"
-    asgnExpO[1]="2.5 + 3.2 = 5.7"
+    asgnArgs[1]="2.5 3.2|1 2"
+    asgnExpO[1]="2.5 + 3.2 = 5.7|1 + 2 = 3"
 
     asgnArgs[2]="taco 1.50 5"
     asgnExpO[2]="Ordering 5 taco at $1.50, total price: $7.50"
@@ -163,11 +141,93 @@ function SETUP_UNIT_02() {
     asgnExpO[5]="room3 7x9, 63 sqft. room4 11x13, 143 sqft. Total: 206 sqft."
 }
 
+function SETUP_UNIT_03() {
+    thislab="u03_ControlFlow"
+
+    asgnNames=()
+    asgnNames[0]="practice1_if"
+    asgnNames[1]="practice2_ifelse"
+    asgnNames[2]="practice3_ifelseif"
+    asgnNames[3]="practice4_switch"
+    asgnNames[4]="practice5_compound"
+    asgnNames[5]="practice6_programloop"
+    asgnNames[6]="practice7_validation"
+    asgnNames[7]="practice8_count"
+    asgnNames[8]="graded_program1"
+    asgnNames[9]="graded_program2"
+
+    asgnSpecial=()
+    asgnSpecial[0]=""
+    asgnSpecial[1]=""
+    asgnSpecial[2]=""
+    asgnSpecial[3]=""
+    asgnSpecial[4]=""
+    asgnSpecial[5]=""
+    asgnSpecial[6]=""
+    asgnSpecial[7]=""
+    asgnSpecial[8]=""
+    asgnSpecial[9]=""
+
+    asgnSource=()
+    asgnSource[0]="bank.cpp"
+    asgnSource[1]="isneg.cpp"
+    asgnSource[2]="grade.cpp"
+    asgnSource[3]="trans.cpp"
+    asgnSource[4]="shop.cpp"
+    asgnSource[5]="programloop.cpp"
+    asgnSource[6]="invalidinput.cpp"
+    asgnSource[7]="countup.cpp"
+    asgnSource[8]="shop.cpp"
+    asgnSource[9]="raise.cpp"
+
+    asgnBuild=()
+    asgnBuild[0]="DIR1/DIR2/*.cpp"
+    asgnBuild[1]="DIR1/DIR2/*.cpp"
+    asgnBuild[2]="DIR1/DIR2/*.cpp"
+    asgnBuild[3]="DIR1/DIR2/*.cpp"
+    asgnBuild[4]="DIR1/DIR2/*.cpp"
+    asgnBuild[5]="DIR1/DIR2/*.cpp"
+    asgnBuild[6]="DIR1/DIR2/*.cpp"
+    asgnBuild[7]="DIR1/DIR2/*.cpp"
+    asgnBuild[8]="DIR1/DIR2/*.cpp"
+    asgnBuild[9]="DIR1/DIR2/*.cpp"
+
+    asgnInpt=()
+    asgnArgs=()
+    asgnExpO=()
+
+    asgnArgs[0]="50 100|25 10"
+    asgnExpO[0]=""
+
+    asgnArgs[1]="5|0|-5"
+    asgnExpO[1]=""
+
+    asgnArgs[2]="90|80|70|60|59"
+    asgnExpO[2]=""
+
+    asgnArgs[5]="e|s|m|h|z"
+    asgnExpO[5]=""
+
+    asgnArgs[6]="200 y|200 n|50 y|50 n"
+    asgnExpO[6]=""
+
+    asgnInpt[7]="1 2 3 4"
+    asgnExpO[7]=""
+
+    asgnInpt[8]="-5 1000 5"
+    asgnExpO[8]=""
+
+    asgnArgs[9]="5 15|100 120"
+    asgnExpO[9]=""
+}
+
 function GRADE_UNIT() {
 
     # Set up the lab tests
     if [[ $lab == *"u02"* ]]; then
         SETUP_UNIT_02
+    elif [[ $lab == *"u03"* ]]; then
+        SETUP_UNIT_03
     fi
 
     # Begin running through the assignments
@@ -199,23 +259,26 @@ function GRADE_UNIT() {
             else
                 # One run per program since I couldn't get the "2D" array
                 # working with functions (bash function scope issue??)
+
+                # Split string into array; different runs are split by |
+                argStr="${asgnArgs[$i]}"
+                expStr="${asgnExpO[$i]}"
                 inputs=""
-                args="${asgnArgs[$i]}"
-                FILE_OUT "- Expecting result: =${asgnExpO[$i]}="
-                CALL_RUN_PROGRAM
-                FILE_OUT ""
+                IFS="|"
+                read -ra argArr <<< "$argStr"
+                read -ra expArr <<< "$expStr"
 
+                for a in ${!argArr[@]}; do
+                    args="${argArr[$a]}"
+                    FILE_OUT "- Arguments: ${argArr[$a]}"
 
-                # Pull arguments (2D array)
-                # for key in "${!asgnArgs[@]}"; do
-                #     if [[ $key == *"$i,"* ]]; then
-                #         inputs=""
-                #         args="${asgnArgs[$key]}"
-                #         CALL_RUN_PROGRAM
-                #         FILE_OUT "Expected result: =${asgnExpO[$key]}="
-                #         FILE_OUT ""
-                #     fi
-                # done
+                    FILE_OUT "- Expecting result:"
+                    FILE_OUT "  ${expArr[$a]}"
+
+                    CALL_RUN_PROGRAM $args
+                    FILE_OUT ""
+                done
+
             fi
 
             # Remove built files
@@ -236,7 +299,7 @@ BOTH_OUT "* Grading report"
 
 git pull
 
-labs=( "u02_ProgramsAndVariables" )
+labs=( "u02_ProgramsAndVariables" ) #"u03_ControlFlow" )
 for lab in "${labs[@]}"; do
     CONSOLE_OUT $lab
     if [ -d "$lab" ]; then
