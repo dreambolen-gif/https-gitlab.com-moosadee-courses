@@ -359,3 +359,14 @@ fields:
 You will want to go into FractionTester.cpp as well and un-comment-out
 the tests in the =void FunctionTester::Test_MovieProduct()= and
 =void FunctionTester::Test_ProductManager()= functions.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Files to update*
+
+- ProductFamily.h: Declare the MovieProduct class.
+- ProductFamily.cpp: Implement functions for MovieProduct class.
+- ProductManager.h: Add a vector of MovieProduct objects and an AddProduct
+  function for MovieProduct; follow along with existing code.
+- ProductManager.cpp: Define new ProductManager function. Update the
+  DisplayAllProducts function.
+- main.cpp: Add a couple of MovieProduct objects to the manager.
