@@ -353,7 +353,7 @@ Create the declaration for the Fraction class according to this UML diagram:
 | + GetDenom() : int                  |
 | + GetDecimal() : float              |
 | + GetString() : string              |
-| + CommonDemon( int denom ) : void   |
+| + CommonDenom( int denom ) : void   |
 
 *NOTE:* Make sure to add this line of code to the bottom of the
 class declaration:
@@ -397,6 +397,27 @@ changing anything.
 
 Assign the value of the denominator member variable to the value passed in as
 the =newDenom= parameter.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+***** *Default constructor*
+
+For the default constructor, call the SetNum and SetDenom functions,
+passing in 1 for both.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+***** *Parameterized constructor*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+|-------------+--------+------------------------------------------|
+| *Parameter* | *Type* | *Description*                            |
+|-------------+--------+------------------------------------------|
+| newNum      | int    | The new value to set the numerator to.   |
+|-------------+--------+------------------------------------------|
+| newDenom    | int    | The new value to set the denominator to. |
+|-------------+--------+------------------------------------------|
+
+For the parameterized constructor, call the SetNum and SetDenom functions,
+passing in the corresponding parameters.
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ***** *GetNum*
