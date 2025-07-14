@@ -1,0 +1,14 @@
+#+TITLE: Cheatlog
+
+* AI usage
+
+- Hidden prompt asking for additional fields in the struct.
+  #+ATTR_HTML: :width 70%
+  [[file:screenshots/202506-struct.png]]
+- Hidden prompt asking for the implementation to be in Java.
+  #+ATTR_HTML: :width 70%
+  [[file:screenshots/202506-java.png]]
+- Hidden prompt asking for the implementation in C.
+  #+ATTR_HTML: :width 70%
+  [[file:screenshots/202506-multichoice.png]]
+  
