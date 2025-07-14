@@ -25,7 +25,8 @@
     AI.
     Therefore, a completed, apparently good-faith effort at labs will be marked
     as "complete" and students can get more feedback as desired.
-  - "graded_program" subsets were removed, leaving just the "practice_program"
+  - "graded_program" subsets were changed to "example_program",
+    leaving just the "practice_program"
     sub-programs to work on, which cover each concept "in a vacuum".
   - I've combined the weight of labs PLUS the concept introductions (reading
     with review questions) to be 20% of the class grade.
@@ -36,3 +37,34 @@
     and review each other's code.
   - Students will also work with diagramming tools.
   - Students will also write test cases.
+
+
+** Summer 2025
+
+*** CS 200
+
+- Created a set of overview videos that are under 3 minutes each for all the
+  topics in the class. It is not an in-depth lecture, just a quick overview.
+  Can view these videos here: [[https://www.youtube.com/playlist?list=PLCHjtgI2IPe4H5ZsIIFGnVaDnCShYSJhZ][YouTube playlist]] ; (I have them uploaded to Yuja
+  for in-class).
+  - I hate making videos because they become stale so quickly, I'd much rather
+    create a JavaScript based slideshow system with audio clips that can be
+    played instead.
+- Status updates back to one-on-one text turn in assignments. Students are more
+  transparent about issues they're facing with topics when only I am reading it.
+
+
+** Spring 2025
+
+What I can remember that I changed ;P
+
+- Re-takeable exams; exams built from pools of questions and students could
+  take them, starting from midterm week until finals week. Retakes allowed once
+  a week. Students can't view the questions or their answers afterwards (though
+  will probably track it via screenshots or whatever), but I will leave comments
+  on what topics they missed points on. Goal here is to build a "growth mindset"
+  and dissuade students from cheating by providing a way they can continuously
+  improve in a fair-and-square way.
+- Tried using Discussion Boards for status updates. Was hoping that students
+  could answer each others' questions if they came up, but their responses were
+  pretty vanilla "doing okay".

@@ -29,6 +29,9 @@ Fall 2025 WIP
 
 Fall 2025 WIP
 
+*** Semester changelog
+I make changes to the courses each semester. You can see the [[https://gitlab.com/moosadee/courses/-/blob/main/changelog.org?ref_type=heads][changelog here]].
+
 ** Archived semesters:
 
 |      | Spring CS 200     | Spring CS 235     | Spring CS 250     | Summer CS 200    | Fall CS 200      | Fall CS 235      | Fall CS 250      | Others                             |
