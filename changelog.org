@@ -1,0 +1,38 @@
+* Courses changelog
+
+** Fall 2025
+
+*** CS 200
+
+- New assignment weight breakdown: Mastery check (exams) are 40%,
+  Projects are 30%, Weekly coding labs + concept introductions are 20%,
+  tech literacy (discussion boards) and status updates are 10%.
+- Exam types:
+  - 1 "Core Concepts" exam (mostly multiple choice questions), 70 pts.
+  - 1 "Coding and analysis" exam (simple coding and debugging), 15 pts.
+  - (New) 1 "Mock interview" (one-on-one meeting with student to evaluate), 15 pts.
+  - The Canvas-based exams can be taken periodically for an improved score as
+    they are built from pools of questions. Students cannot see the questions
+    or their answers afterwards but I will add comments about what topics they
+    missed points on.
+- De-emphasizing weekly labs to focus on Projects.
+  - Due to students using AI to complete labs, I am
+    taking more of a "weekly textbook math homework" approach (in that the
+    assumption is that they can just get the answers instead of potentially
+    working out the problems). The weekly labs are still meant for students to
+    practice the new topics and build the scaffolding they need, but it doesn't
+    make sense to spend hours and hours grading labs that were just written by
+    AI.
+    Therefore, a completed, apparently good-faith effort at labs will be marked
+    as "complete" and students can get more feedback as desired.
+  - "graded_program" subsets were removed, leaving just the "practice_program"
+    sub-programs to work on, which cover each concept "in a vacuum".
+  - I've combined the weight of labs PLUS the concept introductions (reading
+    with review questions) to be 20% of the class grade.
+- Shared codebase semester Project with weekly or every-other-week tasks.
+  - Students will work with GitLab and a shared repository to work on a mock
+    version of Facebook ("FaceBase"). Students will pull tickets and work on
+    basic features for each of the course topics, then create Merge Requests
+    and review each other's code.
+  - Students will also work with diagramming tools.
+  - Students will also write test cases.
