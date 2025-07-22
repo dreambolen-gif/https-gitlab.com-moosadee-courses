@@ -134,9 +134,9 @@
 
 ** g++ and make
 
-- [[file:../reference/compiler_gcc/gcc-build.org][Build in the terminal with g++
-- [[file:../reference/compiler_gcc/make-build.org][Build in the terminal with make
-- [[file:../reference/compiler_gcc/gcc-errors.org][Common errors
+- [[file:../reference/compiler_gcc/gcc-build.org][Build in the terminal with g++]]
+- [[file:../reference/compiler_gcc/make-build.org][Build in the terminal with make]]
+- [[file:../reference/compiler_gcc/gcc-errors.org][Common errors]]
 
 ** Debuggers gdb and lldb
 
