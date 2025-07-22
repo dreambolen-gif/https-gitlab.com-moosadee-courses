@@ -6,21 +6,21 @@
   encapsulation, loose coupling, high cohesion, structs, members,
 - *New code:*
   - Creating a file guard in a .h file:
-    \begin{lstlisting}[style=form]
+    #+BEGIN_SRC form
     #ifndef _LABEL
     #define _LABEL
     // code goes here
     #endif
-    \end{lstlisting}
+    #+END_SRC
   - Declaring a struct:
-    \begin{lstlisting}[style=form]
+    #+BEGIN_SRC form
     struct NAME
     {
         int MEMBERVAR1;
         float MEMBERVAR2;
         string MEMBERVAR3;
     };
-    \end{lstlisting}
+    #+END_SRC
   - Declaring a variable whose data type is a struct:
     =STRUCTNAME STRUCTVAR;=
   - Accessing members of the struct:
@@ -93,12 +93,12 @@ For example, let's say we were writing a program for a restaurant, and an item
 on the menu would have a name, a price, a calorie count, and a "is it
 vegetarian?" signifier. We could declare these all as separate variables:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string food1_name;
 float food1_price;
 int food1_calories;
 bool food1_is_veggie;
-\end{lstlisting}
+#+END_SRC
 
 But there isn't really anything in the program that says these variables are
 related, except that we as humans have given these variables similar prefixes
@@ -119,7 +119,7 @@ First we create the struct, which should go in its own .h file:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* MenuItem.h
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 struct MenuItem
 {
   string name;
@@ -127,7 +127,7 @@ struct MenuItem
   int calories;
   bool isVeggie;
 };
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -138,7 +138,7 @@ And then we can declare variables of this type in our program:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Within =int main()=
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 MenuItem food1;
 food1.name = "Bean Burrito";
 food1.price = 1.99;
@@ -150,7 +150,7 @@ food2.name = "Crunchy Taco";
 food2.price = 1.99;
 food2.calories = 170;
 food2.isVeggie = false;
-\end{lstlisting}
+#+END_SRC
 
 # \begin{review}
 # \textbf{Question:}
@@ -177,14 +177,14 @@ things over and over again. Your .h files should always look like this:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Struct .h file
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #ifndef _MYFILE_H
 #define _MYFILE_H
 
 // put code here
 
 #endif
-\end{lstlisting}
+#+END_SRC
 
 Where the "=_MYFILE_H=" should be changed to something unique in each file -
 usually, the name of your file.
@@ -199,7 +199,7 @@ usually, the name of your file.
 
 A basic struct declaration is of the form...
 
-\begin{lstlisting}[style=cpp]form
+#+BEGIN_SRC cppform
 #ifndef _MYFILE_H
 #define _MYFILE_H
 
@@ -212,7 +212,7 @@ struct STRUCTNAME
 };
 
 #endif
-\end{lstlisting}
+#+END_SRC
 
 Note that the closing curly-brace =}= must end with a =;= otherwise the
 compiler will give you errors.
@@ -236,7 +236,7 @@ normal variable declaration:
 
 \begin{lstlisting}[style=cppform]
 DATATYPE VARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Accessing member variables*
@@ -245,13 +245,13 @@ Our *struct object variables* each have their own *member variables*, which
 we access via the dot operator =.=. We can assign values to it, our read its
 value, similar to any normal variable.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 VARIABLE.MEMBER1 = 10;
 VARIABLE.MEMBER2 = "ASDF";
 VARIABLE.MEMBER3 = 2.99;
 
 cout << VARIABLE.MEMBER1 << endl;
-\end{lstlisting}
+#+END_SRC
 
 # \begin{review}
 # \textbf{Question:}
@@ -270,7 +270,7 @@ cout << VARIABLE.MEMBER1 << endl;
 
 First we would declare our Fraction struct within *Fraction.h:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #ifndef _FRACTION_H
 #define _FRACTION_H
 
@@ -281,11 +281,11 @@ struct Fraction
 };
 
 #endif
-\end{lstlisting}
+#+END_SRC
 
 Within =main()=, we could then create Fraction variables and work with them:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include "Fraction.h"
 
 int main()
@@ -312,7 +312,7 @@ int main()
 
   return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Composition: Structs with other Structs as member objects*
@@ -326,7 +326,7 @@ Course we want to store the teacher of that course...
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Teacher.h:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #ifndef _TEACHER_H
 #define _TEACHER_H
 
@@ -340,12 +340,12 @@ struct Teacher
 };
 
 #endif
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Course.h:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #ifndef _COURSE_H
 #define _COURSE_H
 
@@ -363,4 +363,4 @@ struct Course
 };
 
 #endif
-\end{lstlisting}
+#+END_SRC

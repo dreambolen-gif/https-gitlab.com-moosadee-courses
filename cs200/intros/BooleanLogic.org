@@ -45,11 +45,11 @@ either true or false.
 #+ATTR_LATEX: :width 0.1\textwidth
 [[file:../../images/bytopic/branching/cat.png]]
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 if ( i_have_not_been_fed && it_is_6_am ) {
   MakeLotsOfNoise();
 }
-\end{lstlisting}
+#+END_SRC
 
 ----------------------------------------------------------------------
 * *Compound operations with logic oerators*
@@ -64,11 +64,11 @@ AND (=&&=), OR (=||=), and NOT (=!=).
   - True if both sub-expressions are true (x==y and x==z).
   - False if one or both sub-expressions are false.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
   if ( wantsBeer && isAtLeast21 && likesBeer ) {
       GiveBeer();
   }
-\end{lstlisting}
+#+END_SRC
 
 # ------------------------------------------------------------------ TODO: FIX FORMATTING!
 - Is /x == y/ or /x == z/?
@@ -76,19 +76,19 @@ AND (=&&=), OR (=||=), and NOT (=!=).
   - True if at least one sub-expression is true.
   - False if both sub-expressions are false.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
   if ( isBaby || isSenior || isVet )
   {
       GiveDiscount();
   }
-\end{lstlisting}
+#+END_SRC
 
 - Is /x/ false?
   - In C++ code: =!x=
   - True if the sub-expression is false.
   - False is the sub-expression is true.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
   // Just checking documentSaved is true
   if ( documentSaved ) {
       Quit();
@@ -99,7 +99,7 @@ AND (=&&=), OR (=||=), and NOT (=!=).
       Save();
       Quit();
   }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ----------------------------------------------------------------------
@@ -108,7 +108,7 @@ AND (=&&=), OR (=||=), and NOT (=!=).
 We can have *boolean variables* that store *true* or *false*, and we
 can then do tests on those values...
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 bool quit = false;
 
 // ( pretend there's more code here )
@@ -117,13 +117,13 @@ if ( quit ) // If quit is true
 {
     return 0; // exit
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 But we can also create *boolean expressions* by utilizing those
 *relational operators* to compare two values together.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float balance;
 cout << "Enter your bank balance: ";
 cin >> balance;
@@ -132,13 +132,13 @@ if ( balance < 0 ) // balance < 0 will return true or false
 {
     cout << "OVERDRAWN!" << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 These *relational operators* can also work on *strings*, where =<=
 and =>= will check alphabetical order (sort of).
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string student1, student2;
 
 cout << "Enter student 1 name: ";
@@ -155,7 +155,7 @@ else
 {
     cout << "Student 2 goes first" << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 Note that when using =<= and =>= with strings or chars, it

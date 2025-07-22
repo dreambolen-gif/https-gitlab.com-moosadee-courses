@@ -4,7 +4,7 @@
 
 Tests not passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
 
   * [FAIL] Functions - LinearSearch functionality
@@ -22,11 +22,11 @@ Tests not passing:
    TESTING COMPLETE.
    TOTAL TESTS: 2, PASS:  1, FAIL:  1
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 Tests passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
   * [PASS] Functions - LinearSearch functionality
   ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},cat)
@@ -40,21 +40,21 @@ Tests passing:
    TOTAL TESTS: 2, PASS:  2, FAIL:  0
  ****************   PERFECT!   *********************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 ** *Reference*
 
 *** *Build the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   make
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the tests:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 This practice program has no "program" portion, just the tests!
 
@@ -91,7 +91,7 @@ To implement the rest of the linear search, do the following:
 
 Tests not passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
 
   * [FAIL] Functions - BinarySearch functionality
@@ -109,11 +109,11 @@ Tests not passing:
    TESTING COMPLETE.
    TOTAL TESTS: 2, PASS:  1, FAIL:  1
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 Tests passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
   * [PASS] Functions   - BinarySearch functionality
   ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
@@ -127,22 +127,22 @@ Tests passing:
  TOTAL TESTS: 2, PASS:  2, FAIL:  0
  ****************   PERFECT!   *********************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 *** *Build the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   make
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the tests:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 This practice program has no "program" portion, just the tests!
 
@@ -177,7 +177,7 @@ Implement the binary search by doing the following:
 
 Tests not passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
 
   * [FAIL] Functions - BubbleSort functionality
@@ -198,11 +198,11 @@ Tests not passing:
    TESTING COMPLETE.
    TOTAL TESTS: 2, PASS:  0, FAIL:  2
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 Tests passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
   * [PASS] Functions   - BubbleSort functionality
   ** [PASS] BubbleSort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
@@ -214,22 +214,22 @@ Tests passing:
  TOTAL TESTS: 2, PASS:  2, FAIL:  0
  ****************   PERFECT!   *********************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 *** *Build the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   make
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the tests:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 This practice program has no "program" portion, just the tests!
 
@@ -248,7 +248,7 @@ functions.
 
 Tests not passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
 
   * [FAIL] Functions - InsertionSort functionality
@@ -269,11 +269,11 @@ Tests not passing:
    TESTING COMPLETE.
    TOTAL TESTS: 2, PASS:  0, FAIL:  2
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 Tests passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
   * [PASS] Functions   - InsertionSort functionality
   ** [PASS] InsertionSort({c, i, h, y, l, l})
@@ -287,7 +287,7 @@ Tests passing:
  TOTAL TESTS: 2, PASS:  2, FAIL:  0
  ****************   PERFECT!   *********************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -295,15 +295,15 @@ Tests passing:
 
 *** *Build the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   make
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the tests:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 This practice program has no "program" portion, just the tests!
 
@@ -322,7 +322,7 @@ functions.
 
 Tests not passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
 
   * [FAIL] Functions - SelectionSort functionality
@@ -343,11 +343,11 @@ Tests not passing:
    TESTING COMPLETE.
    TOTAL TESTS: 2, PASS:  0, FAIL:  2
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 Tests passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
   * [PASS] Functions   - SelectionSort functionality
   ** [PASS] SelectionSort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
@@ -359,7 +359,7 @@ Tests passing:
  TOTAL TESTS: 2, PASS:  2, FAIL:  0
  ****************   PERFECT!   *********************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -367,15 +367,15 @@ Tests passing:
 
 *** *Build the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   make
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the tests:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 This practice program has no "program" portion, just the tests!
 
@@ -393,7 +393,7 @@ functions.
 
 Program output:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 [...]
 366. Vines - Virginia Creeper
 367. Vines - Yellow Honeysuckle
@@ -406,11 +406,11 @@ Enter a search term
  - Search data...
    - RESULT INDEX:  333
    - RESULT RECORD: Trees - Red Oak
-\end{lstlisting}
+#+END_SRC
 
 Tests not passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
 
   * [FAIL] Functions - All functionality
@@ -438,11 +438,11 @@ Tests not passing:
    TESTING COMPLETE.
    TOTAL TESTS: 4, PASS:  1, FAIL:  3
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 Tests passing:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Run tester...
   * [PASS] Functions   - All functionality
   ** [PASS] Search({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
@@ -458,28 +458,28 @@ Tests passing:
  TOTAL TESTS: 4, PASS:  4, FAIL:  0
  ****************   PERFECT!   *********************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 *** *Build the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   make
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the program:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe
-\end{lstlisting}
+#+END_SRC
 
 *** *Run the tests:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -500,12 +500,12 @@ then call the Sort function, Display, and Search.
 Read from =infile=, temporarily storing each line in the =buffer= variable.
 Save the line into the =plants= vector.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   while ( getline( INPUTFILE, BUFFERSTRING ) )
   {
     // Perform operation on this line of text
   }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"

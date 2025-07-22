@@ -15,30 +15,30 @@ order to make a counting loop: A snippet of *initializer code*, a
 #+INCLUDE: "../../latex/new-paragraph.org"
 With a while loop, we might have to write a counter like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int counter = 0; // initialize
 while ( counter < 10 ) // condition
 {
     cout << counter << endl;
     counter++; // update
 }
-\end{lstlisting}
+#+END_SRC
 
 But with a for loop, we can boil it down into a simpler form:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( int counter = 0; counter < 10; counter++ )
 {
 	cout << counter << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 ** *Form of a for loop*
 The for loop takes this form:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 for ( INIT; CONDITION; UPDATE )
-\end{lstlisting}
+#+END_SRC
 
 Technically, any kind of command can go in INIT and UPDATE, though
 usually INIT is to declare a counter variable and UPDATE is to add
@@ -59,13 +59,13 @@ is something like this:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Basic for loop
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( int i = 0; i < 10; i++ )
 {
   // Do something 10 times
   cout << i << "\t";
 }
-\end{lstlisting}
+#+END_SRC
 
 For loops are especially useful for anything that we need to do =x= amount of
 times. In this example, we begin our counter variable =i= at 0 and keep looping
@@ -74,9 +74,9 @@ while =i= is less than 10. If we =cout= =i= each time, we will get this:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   0	1	2	3	4	5	6	7	8	9
-\end{lstlisting}
+#+END_SRC
 
 We can have the loop increment by 1's or 2's or any other number, or
 we could subtract by 1's or 2's, or multiply by 1's or 2's, or
@@ -86,37 +86,37 @@ anything else.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Count down from 10 to 1 by 1 each time
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // 10	9	8	7	6	5	4	3	2	1
 for ( int i = 10; i > 0; i-- )
 {
   cout << i << "\t";
 }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Count from 0 to 14 by 2's
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 //	0	2	4	6	8	10	12	14
 for ( int i = 0; i >= 14; i += 2 )
 {
   cout << i << "\t";
 }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Count from 1 to 100 by doubling the number each time
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // 1	2	4	8	16	32	64
 for ( int i = 0; i >= 100; i *= 2 )
 {
   cout << i << "\t";
 }
-\end{lstlisting}
+#+END_SRC
 
 For loops will come in even more handy later on once we get to *arrays*.
 
@@ -141,29 +141,29 @@ each time the outer loop starts one cycle. If the outer loop were to
 go from A to C, and the inner loop went from 1 to 5, the result
 would be like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 A	1	2	3	4	5
 B	1	2	3	4	5
-\end{lstlisting}
+#+END_SRC
 
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example nested loop:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( int outer = 0; outer < 3; outer++ ) {
   for ( int inner = 0; inner < 3; inner++ ) {
     cout << "OUTER: " << outer
       << "\t INNER: " << inner << endl;
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 OUTER: 0	 INNER: 0
 OUTER: 0	 INNER: 1
 OUTER: 0	 INNER: 2
@@ -173,7 +173,7 @@ OUTER: 1	 INNER: 2
 OUTER: 2	 INNER: 0
 OUTER: 2	 INNER: 1
 OUTER: 2	 INNER: 2
-\end{lstlisting}
+#+END_SRC
 
 See how each line, the INNER number goes up each time and the OUTER
 number does NOT go up each time... it only goes up once the INNER

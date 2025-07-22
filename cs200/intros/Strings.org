@@ -39,9 +39,9 @@ number codes. Keep that in mind for each of the string's functions.
 
 When we declare a string like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string str = "pizza";
-\end{lstlisting}
+#+END_SRC
 
 what we have behind-the-scenes is an array like this:
 
@@ -61,13 +61,13 @@ just like an array:
 
 *Example:* Outputting each letter of a string
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << str[0] << endl; // Outputs p
 cout << str[1] << endl; // Outputs i
 cout << str[2] << endl; // Outputs z
 cout << str[3] << endl; // Outputs z
 cout << str[4] << endl; // Outputs a
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 Because we can act on a string like an array, this means we can also use a
@@ -75,24 +75,24 @@ variable to access an arbitrary *index* of a character in the array...
 
 *Example:* Accessing one letter at some position =i=
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int i;
 cout << "Get which letter? ";
 cin >> i;
 cout << str[i];
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 Or even iterate over the string with a *for loop*...
 
 *Example:* Iterating and displaying each letter of a string
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( int i = 0; i < str.size(); i++ )
 {
     cout << i << " = " << str[i] << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 Additionally, strings have a set of *functions* that we can use to manipulate,
 search, and otherwise work with them.
@@ -123,23 +123,23 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/size/]]
 Let's write a little program that asks the user to enter some text, and then
 outputs the length of the string:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string text;
 cout << "Enter some text: ";
 getline( cin, text );
 cout << "That string is " << text.size()
     << " characters long!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 When the user enters a line of text, it will count all characters (including
 spaces) in the string, so the text ="cats dogs"= would be 9 characters long.
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Enter some text: cats dogs
 That string is 9 characters long!
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example: Counting z's*
@@ -150,7 +150,7 @@ That string is 9 characters long!
 If we wanted to use a *for loop* to iterate over all the letters of an
 array, we could! Perhaps we want to count the amount of z's that show up:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string text;
 int zCount = 0;
 
@@ -171,14 +171,14 @@ for ( unsigned int i = 0; i < text.size(); i++ )
 // Display the result
 cout << "There were " << zCount
     << " z(s) in the string!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Enter some text: The wizard fought a zombie lizard
 There were 3 z(s) in the string!
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -194,18 +194,18 @@ Let's say we have two strings we want to combine - =favoriteColor= and
 =petName=, we can use the concatenation operator =+= to build a new
 string, =superSecurePassword=.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string favoriteColor = "purple";
 string petName = "Luna";
 string superSecurePassword = favoriteColor + petName;
 cout << superSecurePassword << endl; // = purpleLuna
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 We can also add onto strings by using the =+== operator. Let's say you're
 building a string over time in a program, and want to *append* parts separately.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string pizzaToppings = "";
 
 // Later on...
@@ -219,7 +219,7 @@ pizzaToppings += "Pineapple";
 
 // Later on...
 cout << pizzaToppings << endl;
-\end{lstlisting}
+#+END_SRC
 
 At the end of the program, the value of =pizzaToppings= would be:
 
@@ -247,7 +247,7 @@ unsigned integer: the location of the =findMeString= within =bigString=, or
 the value of =string::npos= when it is not found.
 
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string str = "this was written during the 2021 winter storm make it stop please.";
 
 string findMe = "winter";
@@ -256,13 +256,13 @@ size_t position = str.find( findMe );
 
 cout << "The text \"" << findMe
     << "\" was found at position " << position << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 The text "winter" was found at position 33
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -285,7 +285,7 @@ Documentation: [[https://www.cplusplus.com/reference/string/string/substr/]]
 With the =substr()= function, we can pull part of a string out, using a
 starting point and a length.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string text = "Name: Bob";
 
 int start = 6;
@@ -294,13 +294,13 @@ int length = 3;
 string name = text.substr( start, length );
 
 cout << "Extracted \"" << name << "\"." << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Extracted "Bob".
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Comparing text with compare()*
@@ -328,7 +328,7 @@ comparing ='a'= to ='A'= would actually return a positive number.)
 Documentation: [[https://www.cplusplus.com/reference/string/string/compare/]]
 #+END_QUOTE
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string first;
 string second;
 
@@ -341,16 +341,16 @@ cin >> second;
 int order = first.compare( second );
 
 cout << endl << "Result: " << order << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Enter first string: apple
 Enter second string: banana
 
 Result: -1
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -365,7 +365,7 @@ string =str= at the position =pos=.
 Documentation: [[https://www.cplusplus.com/reference/string/string/insert/]]
 #+END_QUOTE
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string text = "helloworld";
 
 cout << "Original text: " << text << endl;
@@ -382,17 +382,17 @@ cin >> start;
 text = text.insert( start, insertText );
 
 cout << endl << "String is now: " << text << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Original text: helloworld
 Enter text to insert: -to the-
 Enter position to insert: 5
 
 String is now: hello-to the-world
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Erasing a chunk of text with erase()*
@@ -407,7 +407,7 @@ This function will return a string with a portion erased, starting at position
 Documentation: [[https://www.cplusplus.com/reference/string/string/erase/]]
 #+END_QUOTE
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string text = "helloworld";
 
 cout << "Original text: " << text << endl;
@@ -423,17 +423,17 @@ cin >> length;
 
 text = text.erase( start, length );
 cout << endl << "String is now: " << text << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Original text: helloworld
 Enter position to begin erasing: 2
 Enter length of text to erase: 5
 
 String is now: herld
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Replacing a region of text with replace()*
@@ -448,7 +448,7 @@ place of the erased text.
 Documentation: [[https://www.cplusplus.com/reference/string/string/replace/]]
 #+END_QUOTE
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string text = "helloworld";
 
 cout << "Original text: " << text << endl;
@@ -468,15 +468,15 @@ cin >> length;
 
 text = text.replace( start, length, replaceWith );
 cout << endl << "String is now: " << text << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Original text: helloworld
 Enter string to replace with: BYE
 Enter position to begin replacing: 2
 Enter length of text to replacing: 5
 
 String is now: heBYErld
-\end{lstlisting}
+#+END_SRC

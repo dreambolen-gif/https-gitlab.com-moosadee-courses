@@ -34,7 +34,7 @@ sorts that are already provided by the language or some third-party library.
 * *Bubble Sort*
 [[https://www.youtube.com/watch?v=u3z-X4kz1Wo][Video: Bubble Sort Visualization by Abhilas Biswas]]
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 vector<string> BubbleSort(vector<string> arr)
 {
     for ( size_t i = 0; i < arr.size() - 1; i++ )
@@ -49,7 +49,7 @@ vector<string> BubbleSort(vector<string> arr)
     }
     return arr; // Return the sorted version of the vector
 }
-\end{lstlisting}
+#+END_SRC
 
 With Bubble sort the outer loop makes sure we go from the beginning to the end
 of the array (minus one). The inner loop, with variable =j=, is the one that is
@@ -62,7 +62,7 @@ swapped.
 
 [[https://www.youtube.com/watch?v=FH7PtwJ-dIk][Video: Selection Sort Visualization by Abhilas Biswas]]
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 vector<string> SelectionSort(vector<string> arr)
 {
     for ( size_t i = 0; i < arr.size() - 1; i++)
@@ -82,7 +82,7 @@ vector<string> SelectionSort(vector<string> arr)
     }
     return arr; // Return the sorted version of the vector
 }
-\end{lstlisting}
+#+END_SRC
 
 With Selection Sort our outer loop =i= goes from the beginning to the end (minus
 one). At the start of this outer loop, we assume the smallest item we've found
@@ -100,7 +100,7 @@ we found a new smallest item, so we swap =arr[i]= and =arr[minIndex]=.
 * *Insertion Sort*
 [[https://www.youtube.com/watch?v=Q1JdRUh1_98][Video: Insertion Sort Visualization by Professor Painter]]
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 vector<string> InsertionSort(vector<string> arr)
 {
     size_t i = 1;
@@ -119,7 +119,7 @@ vector<string> InsertionSort(vector<string> arr)
 
     return arr; // Return the sorted version of the vector
 }
-\end{lstlisting}
+#+END_SRC
 
 With Insertion Sort, our outer loop goes from =i=1= to the end of the array.
 We initialize =j= to =i='s value, then our internal loop moves backwards from

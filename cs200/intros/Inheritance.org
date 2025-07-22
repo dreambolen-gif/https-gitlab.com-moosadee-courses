@@ -87,12 +87,12 @@ type of other class.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Car /is-a/ vehicle:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class Car : public Vehicle
 {
   // etc.
 };
-\end{lstlisting}
+#+END_SRC
 
 Whereas Composition, where one class /contains/ another class as a
 member variable object, is known as a "has-a" relationship.
@@ -100,13 +100,13 @@ member variable object, is known as a "has-a" relationship.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Car /has-an/ engine:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class Car
 {
   private:
   Engine engine;
 };
-\end{lstlisting}
+#+END_SRC
 
 When is composition more appropriate than inheritance? This is a
 design question and it can really depend on how the designer feels
@@ -269,7 +269,7 @@ beginning of your class declaration. With a *public inheritance*
 (the most common kind), the child class will inherit all *public and
 protected members* of the parent class.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // File is the parent
 class File
 {
@@ -290,7 +290,7 @@ protected:
      size_t filesize;
   */
 };
-\end{lstlisting}
+#+END_SRC
 
 *Context:* The *Parent Class* is often known as the *superclass* and
 the *Child Class* is often known as the *subclass*, particularly
@@ -303,7 +303,7 @@ You can also have a class inherit from multiple parents, bringing in
 public/protected members from all parent classes, but again this can muddle
 your program's design somewhat and is generally pretty uncommon.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class AnimationObject  // Parent A
 {
 public:
@@ -334,16 +334,16 @@ public:
 protected:
   string name;
 };
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Accessibility - Private, Public, and Protected*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class Child : public Parent // A public inheritance
 {
 };
-\end{lstlisting}
+#+END_SRC
 
 Remember that we can declare our member variables and methods as
 *private* and *public*, but we can also make items *protected*.
@@ -394,7 +394,7 @@ different question types. We can write a base "Question" class with
 whatever would be in common
 between all Questions:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class QuestionInterface
 {
   public:
@@ -405,7 +405,7 @@ class QuestionInterface
   protected:
   string question;
 };
-\end{lstlisting}
+#+END_SRC
 
 We can then inherit from our Question class to make different types
 of quiz questions: Multiple choice, true/false, and so on. Adding
@@ -415,7 +415,7 @@ This also means that everything in our Question family has a similar
 interface  -- create a question, set it up, and then call
 =AskQuestion()= no matter what kind of question it is.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class MultipleChoiceQuestion : public QuestionInterface
 {
   public:
@@ -427,7 +427,7 @@ class MultipleChoiceQuestion : public QuestionInterface
   string answerChoices[4];
   int correctIndex;
 };
-\end{lstlisting}
+#+END_SRC
 
 The MultipleChoiceQuestion has an array of answers to choose from,
 but other question types might use different member variables -
@@ -444,7 +444,7 @@ functionality. We can directly call the parent's version of some
 method from within a child's method by explicitly calling the method
 with the parent class name and the *scope resolution operator ::*.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class Lion
 {
   public:
@@ -466,7 +466,7 @@ class HouseCat : public Lion
     cout << "Use catbox" << endl;
   }
 };
-\end{lstlisting}
+#+END_SRC
 
 For this example, the HouseCat does everything the Lion does and
 adds a few activities to the list. We don't have to re-write the same
@@ -486,7 +486,7 @@ well, but we do it via the *initializer list* of a constructor - a
 little bit of code after the constructor's function header that can
 be used to initialize variables and call the parent constructor.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class Person
 {
   public:
@@ -511,11 +511,11 @@ class Student : public Person
   protected:
   string m_major;
 };
-\end{lstlisting}
+#+END_SRC
 
 We can also initialize variables through the initializer list as well:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 class Student : public Person
 {
   public:
@@ -528,4 +528,4 @@ class Student : public Person
   protected:
   string m_major;
 };
-\end{lstlisting}
+#+END_SRC

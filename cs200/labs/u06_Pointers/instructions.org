@@ -2,14 +2,14 @@
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 integer size:  4
 float size:    4
 double size:   8
 bool size:     1
 char size:     1
 string size:   32
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -17,10 +17,10 @@ string size:   32
 You can use the =sizeof= function to see how much space, in bytes, a data type
 takes up.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << sizeof( VARIABLE );
 cout << sizeof( DATATYPE );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -34,7 +34,7 @@ lines to display the size of float, double, bool, char, and string.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 int1's address is: 0x7ffd2b5fa974
 int2's address is: 0x7ffd2b5fa978
 int3's address is: 0x7ffd2b5fa97c
@@ -46,7 +46,7 @@ bool2's address is: 0x7ffd2b5fa970
 bool3's address is: 0x7ffd2b5fa971
 bool4's address is: 0x7ffd2b5fa972
 bool5's address is: 0x7ffd2b5fa973
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -54,9 +54,9 @@ bool5's address is: 0x7ffd2b5fa973
 You can access the address of a declared variable by using the address-of
 operator =&=.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << &VARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -71,7 +71,7 @@ int and bool variables.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 studentA address: 0x61fef0, value: Luna
 studentB address: 0x61fed8, value: Kabe
 studentC address: 0x61fec0, value: Korra
@@ -80,7 +80,7 @@ ptrStudent is now pointing to: 0
 ptrStudent is now pointing to address: 0x61fef0
 ptrStudent is now pointing to address: 0x61fed8
 ptrStudent is now pointing to address: 0x61fec0
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -93,18 +93,18 @@ plus an asterisk to mark it as a pointer, then give it a name. The * can be
 attached to the data type or the variable name or neither, but I prefer the
 first way here:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int* integerPointer;
 float * floatPointer;
 string *stringPointer;
-\end{lstlisting}
+#+END_SRC
 
 To assign a pointer-variable the /address/ of a different variable, we prefix
 the variable's name with the `&` address-of operator:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 integerPointer = &someInteger;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -123,7 +123,7 @@ and display the updated address stored in =ptrStudent= each time.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ORIGINAL TABLE
 locationA address: 0x7fff050dde10, value: Luna
 locationB address: 0x7fff050dde30, value: Kabe
@@ -148,7 +148,7 @@ UPDATED TABLE
 locationA address: 0x7fff050dde10, value: Buddy
 locationB address: 0x7fff050dde30, value: Daisy
 locationC address: 0x7fff050dde50, value: Freya
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -157,18 +157,18 @@ locationC address: 0x7fff050dde50, value: Freya
 To assign a pointer-variable the /address/ of a different variable, we prefix
 the variable's name with the `&` address-of operator:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 integerPointer = &someInteger;
-\end{lstlisting}
+#+END_SRC
 
 You can then *de-reference* a pointer to access the value at the address it's
 pointing to. You can display values, overwrite values, and more - indirectly,
 through the pointer.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 *integerPointer = 1000;
 cout << "someInteger is now " << *integerPointer << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -186,7 +186,7 @@ Repeat the same for =locationB= and =locationC= beneath it.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./a.out
 -- Courses --
 COURSE    HOURS
@@ -195,7 +195,7 @@ CS 134    4
 CS 200    4
 CS 210    3
 CS 235    4
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -203,11 +203,11 @@ CS 235    4
 
 Dereference a pointer to an object AND access a member variable:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 CLASSPTR->MEMBERVAR
 // Example:
 cout << CLASSPTR->MEMBERVAR << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -218,11 +218,11 @@ Further down in the code, =ptrCourse= is being pointed to the
 address of =course1= and then its member variables are being
 displayed:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 ptrCourse = &course1;
 cout << setw( 10 ) << ptrCourse->code
      << setw( 10 ) << ptrCourse->hours << endl
-\end{lstlisting}
+#+END_SRC
 
 Do the same for =course2=, =course3=, and =course4=.
 
@@ -232,7 +232,7 @@ Do the same for =course2=, =course3=, and =course4=.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 -- POINTERS TO COURSES --
 Current course: CS 134
 Current course: CS 200
@@ -240,7 +240,7 @@ Current course: CS 235
 Current course: CS 250
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -249,25 +249,25 @@ Dereferencing a pointer and access a member: If your pointer is pointing to an
 object variable, you can dereference the pointer and access a member variable
 or function using the =->= operator:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << ptrThing->name << endl;
-\end{lstlisting}
+#+END_SRC
 
 When pointers are not in use they should be set to =nullptr=, then you can use
 an if statement to tell whether that pointer is being used or not:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( ptrThing->anotherPointer != nullptr )
 {
     // Safe to do the thing
 }
-\end{lstlisting}
+#+END_SRC
 
 If a pointer contains another pointer, you can point it to its internal ptr:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 myPtr = myPtr->next;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*

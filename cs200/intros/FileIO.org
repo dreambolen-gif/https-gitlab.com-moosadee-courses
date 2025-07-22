@@ -11,14 +11,14 @@
   - Declare an Output File variable: =ofstream VARIABLE;=
   - Open a file (either type of stream): =VARIABLE.open( "filename.txt" );=
   - To check if there's an error opening the file:
-    \begin{lstlisting}[style=cpp]
+    #+BEGIN_SRC cpp
     ifstream infile( "filename.txt" );
     if ( infile.fail() )
     {
         cout << "Error! Could not find file!" << endl;
         return 1;
     }
-    \end{lstlisting}
+    #+END_SRC
   - Read a word from an input file infile to a variable: =infile >> VARIABLE;=
   - Read a line of text from an input file infile to a variable:: =getline( infile, VARIABLE );=
   - Write a string literal to an output file outfile: =outfile << "Hello!";=
@@ -47,9 +47,9 @@ In C++ we've been using =cout= to stream information to the console
 window in our programs. Using =cout= requires including the =iostream=
 library.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Hello, " << location << "!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 Writing out to a text file works in a very similar way. We will need
 to include the =fstream= library in order to get access to the
@@ -57,7 +57,7 @@ to include the =fstream= library in order to get access to the
 in the same way as with =cout=, except that we need to declare a
 =ofstream= variable and use it t open a text file.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <iostream>             // Console streams
 #include <fstream>              // File streams
 using namespace std;
@@ -72,7 +72,7 @@ int main()
   outputFile << "Hello, world!" << endl;
   outputFile.close();
 }
-\end{lstlisting}
+#+END_SRC
 
 You can use the output stream operator =<<= to continue chaining
 together different items - =endl=, string literals in double quotes,
@@ -87,16 +87,16 @@ usually the same directory as your *.cpp* files.
 To write information to the screen first we need to include the file
 stream library:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <fstream>
-\end{lstlisting}
+#+END_SRC
 
 Then, we declare a variable of type ofstream (output-file-stream).
 ofstream is the data type, and you can give it whatever variable name:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 ofstream outputFile;
-\end{lstlisting}
+#+END_SRC
 
 Sometimes, your program might read multiple files at once, so then
 you'd declare more than 1 ofstream variable. But for here, we're just
@@ -104,22 +104,22 @@ working with the one.
 
 We can then open a file name that we will be writing out to:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 outputFile.open( "save.txt" );
-\end{lstlisting}
+#+END_SRC
 
 Now we can output text to our file in the same way we use cout, except
 replacing cout with the outputFile variable...
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 outputFile << "Name: " << name << endl;
-\end{lstlisting}
+#+END_SRC
 
 If you want to close the file manually, use the .close() function:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 outputFile.close();
-\end{lstlisting}
+#+END_SRC
 
 Otherwise, the ofstream object will close automatically when the program
 closes or when the function it's declared within exits.
@@ -158,17 +158,17 @@ files, or other file types as well.
 
 Just name your file a .csv or .html file when using the open function:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 output.open( "data.html" );
-\end{lstlisting}
+#+END_SRC
 
 And then output text that is formatted as the correct file type:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 output << "<h1>Q1 Data</h1>" << endl;
 output << "<p>This year we found that <strong>potatoes</strong>" << endl;
 output << "solid well, outselling tomatoes.</p>" << endl;
-\end{lstlisting}
+#+END_SRC
 
 Any file type that is a plaintext file can be built as well - .html
 files, .csv files, heck, even .cpp files. However, /generally/ if you
@@ -178,7 +178,7 @@ a library to properly convert the data.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Outputting HTML data:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <fstream>
 using namespace std;
 
@@ -191,12 +191,12 @@ int main()
   outputFile << "</body>" << endl;
   outputFile.close();
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Outputting CSV data:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <fstream>
 using namespace std;
 
@@ -209,7 +209,7 @@ int main()
   outputFile << "cell1,cell2,cell3" << endl; // row 3
   outputFile.close();
 }
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Reading documentation*
@@ -259,7 +259,7 @@ file, though the working directory on your system may vary.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <fstream>              // File streams
 #include <string>               // Strings
 using namespace std;
@@ -275,7 +275,7 @@ int main()
   getline( inputFile, data2 );    // Read one line
   inputFile.close();
 }
-\end{lstlisting}
+#+END_SRC
 
 Just like with using =cin=, you can use the input stream operator
 =(>>)= and the =getline()= function with the file streams to get text.
@@ -287,48 +287,48 @@ You will also need one or more variable to store the text read in.
 We will use the same library to get access to both ofstream and ifstream.
 Remember "File Stream" is what "fstream" stands for.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <fstream>
-\end{lstlisting}
+#+END_SRC
 
 Remember that ofstream was the data type of the variable we'd create
 to open a text file and write data out. For input, we use ifstream,
 but we still can open a file in the same way:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 ifstream inputFile;
 inputFile.open( "save.txt" );
-\end{lstlisting}
+#+END_SRC
 
 We can read contents from our input file stream similarly to how we
 would work with cin for the keyboard input. Reading in one word or
 piece of data at a time will use the input stream operator =>>=:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Read from text file, save to playerExperience variable.
 inputFile >> playerExperience;
-\end{lstlisting}
+#+END_SRC
 
 And reading a whole line of text at a time will use getline:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 getline( inputFile, playerName );
-\end{lstlisting}
+#+END_SRC
 
 We still need to use the ignore() function when moving from a =>>=
 statement to a getline statement:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 inputFile >> playerHp;
 inputFile.ignore();
 getline( inputFile, playerName );
-\end{lstlisting}
+#+END_SRC
 
 And, we can close the file manually if we'd like:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 inputFile.close();
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *What if the file isn't found?*
@@ -344,7 +344,7 @@ an error and exit the program.
 
 To check if the open process failed, we use an if statement:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 ifstream input;
 input.open( "userdata.txt" );
 if ( input.fail() )
@@ -352,7 +352,7 @@ if ( input.fail() )
   cout << "ERROR: Could not find file!" << endl;
   return 2;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Reading an entire file*
@@ -365,9 +365,9 @@ if ( input.fail() )
 #+INCLUDE: "../../latex/new-paragraph.org"
 *File:* Data.txt
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 9 15 16 0 10 13 5 16 1 9 2 17 3 3 8
-\end{lstlisting}
+#+END_SRC
 
 In our program, we want to read all the numbers, but to do this, we
 need to use a *loop* and read in *one number at a time*. We can keep
@@ -380,7 +380,7 @@ with the input each cycle.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 ifstream input( "data.txt" );
 
 int sum = 0;    // Sum variable
@@ -397,18 +397,18 @@ while ( input >> readNumber )
   }
 
 cout << "FINAL SUM: " << sum << endl;
-\end{lstlisting}
+#+END_SRC
 
 *File output:*
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 Read number 9,   sum is now 9
 Read number 15,  sum is now 24
 (... etc ...)
 Read number 3,   sum is now 119
 Read number 8,   sum is now 127
 FINAL SUM: 127
-\end{lstlisting}
+#+END_SRC
 
 *Reading lines of data:*
 
@@ -420,7 +420,7 @@ each line of a text file:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 ifstream input( "story.txt" );
 
 string line;
@@ -429,12 +429,12 @@ while ( getline( input, line ) )
 {
   cout << line << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *File output:*
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 CHAPTER I.
 Down the Rabbit-Hole
 
@@ -444,7 +444,7 @@ twice she had peeped into the book her sister was
 reading, but it had no pictures or conversations in it,
 "and what is the use of a book," thought Alice "without
 pictures or conversations?"
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Parsing plaintext files*
@@ -480,22 +480,22 @@ video game save file:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *File:* Output save game file (FORMAT 1)
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 RachelsGame
 5
 1000
 RegnierCenter
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *File:* Output save game file (FORMAT 2)
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 SAVEGAME        RachelsGame
 LEVEL           5
 GOLD            1000
 LOCATION        RegnierCenter
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 - For *FORMAT 1*, we would have to make sure to write our program so
@@ -549,48 +549,48 @@ process would look like:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example: Saving for FORMAT 1*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Save the game
 ofstream output( "save.txt" );
 output << gameFileName << endl;
 output << level << endl;
 output << gold << endl;
 output << location << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *File output:* Saved game file:
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 SAVEGAME MyGame
 LEVEL    1
 GOLD     10
 LOCATION OCB
-\end{lstlisting}
+#+END_SRC
 
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example: Saving for FORMAT 2*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Save the game
 ofstream output( "save.txt" );
 output << "SAVEGAME " << gameFileName << endl;
 output << "LEVEL    " << level << endl;
 output << "GOLD     " << gold << endl;
 output << "LOCATION " << location << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *File output:* Saved game file:
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 SAVEGAME MyGame
 LEVEL    1
 GOLD     10
 LOCATION OCB
-\end{lstlisting}
+#+END_SRC
 
 
 
@@ -605,7 +605,7 @@ different approaches.
 For this format, the savegame data would have to always be in the
 same order, so we know we also load the data in the same order.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Load the game
 string buffer;
 ifstream input( "save.txt" );
@@ -613,7 +613,7 @@ input >> gameFileName;
 input >> level;
 input >> gold;
 input >> location;
-\end{lstlisting}
+#+END_SRC
 
 
 
@@ -624,7 +624,7 @@ This one has the helper labels so we read in the first word,
 investigate what it says, and based on that decide which variable
 we're loading into next.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string buffer;
 ifstream input( "save.txt" );
 
@@ -642,7 +642,7 @@ while ( input >> buffer )
   else if ( buffer == "LOCATION" )
     input >> location;
 }
-\end{lstlisting}
+#+END_SRC
 
 If we stepped through this, =buffer= is always going to store one of
 the data labels, because after buffer is read, we immediately read

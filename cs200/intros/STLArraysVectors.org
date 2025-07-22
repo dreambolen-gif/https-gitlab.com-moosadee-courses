@@ -40,33 +40,33 @@ be resized.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Creating an STL array:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Provide the <DATATYPE, SIZE>.
 // Just like the traditional array, size must be constant here.
 array<string, 5> products;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Setting elements of the array:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 products[0] = "Pencil";
 products[1] = "Eraser";
 products[2] = "Pencil case";
 products[3] = "Pencil sharpener";
 products[4] = "Ruler";
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Iterating over the array:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( unsigned int i = 0; i < products.size(); i++ )
 {
     cout << i << ". "; // Display index
     cout << products[i] << endl; // Display element at that index
 }
-\end{lstlisting}
+#+END_SRC
 
 
 ----------------------------------------------------------------------
@@ -95,11 +95,11 @@ use a vector over an array.
   type - you just have to specify what kind of type the vector stores. The
   format of a vector declaration looks like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Declaring vectors
 vector<string> students;
 vector<float>  prices;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Adding data:*
@@ -107,10 +107,10 @@ vector<float>  prices;
   You can add data to a vector by using its =push_back= function, passing the
   data to add as the argument:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 vector<string> students;
 students.push_back( "Rai" );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Getting the size of the vector:*
@@ -118,27 +118,27 @@ students.push_back( "Rai" );
 The =size= function will return the amount of elements currently stored in
 the vector.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "There are " << students.size() << " students" << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Clearing the vector:*
 
 You can erase all the data in a vector with the =clear= function:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 students.clear();
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Accessing elements by index:*
 
 Accessing an element at some index looks just like it does with an array:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Student: " << students[0] << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Iterating over a vector:*
@@ -146,22 +146,22 @@ cout << "Student: " << students[0] << endl;
 You can use a for loop to iterate over all the elements of a vector, similar
 to an array:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Students:" << endl;
 
 for ( int i = 0; i < students.size(); i++ )
 {
     cout << i << "\t" << students[i] << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 You can also use C++11 style *range-based for loop* if you don't need the
 index. It allows you to iterate over all the elements of =students=, using an
 alias of  =student= for each element.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( auto & student : students )
 {
     cout << student << endl;
 }
-\end{lstlisting}
+#+END_SRC

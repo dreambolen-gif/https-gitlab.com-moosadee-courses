@@ -5,11 +5,11 @@
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./bank.exe 50 25
 -- BANK BALANCE PROGRAM --
 Balance: $-25.00 (OVERDRAWN)
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -17,25 +17,25 @@ Balance: $-25.00 (OVERDRAWN)
 
 Form of an if statement:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( CONDITION )
 {
   // Only executed if CONDITION is true
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o bank.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide WITHDRAW and BALANCE as arguments:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./bank.exe WITHDRAW BALANCE
-  \end{lstlisting}
+  #+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -48,11 +48,11 @@ input against the expected output. If any tests fail, double check your code
 for logic errors. Once they all pass, make sure to update
 =bank-testcases.txt= to indicate that they're passing.
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST    INPUTS                EXPECTED OUTPUT             PASSES?
 1.      ./bank.exe 50 100     Balance: $50
 2.      ./bank.exe 25 10      Balance: $-15 (OVERDRAWN)
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -81,7 +81,7 @@ bank account, and =balance= how much money is in the account.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./isneg.exe 5
 -- NEGATIVITY DETECTOR --
 POSITIVE OR ZERO
@@ -89,13 +89,13 @@ POSITIVE OR ZERO
 $ ./isneg.exe -10
 -- NEGATIVITY DETECTOR --
 NEGATIVE
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( CONDITION )
 {
   // Only executed if CONDITION is true
@@ -104,20 +104,20 @@ else
 {
   // Only executed if CONDITION is false
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ isneg.cpp -o isneg.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide a NUMBER as an argument:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./isneg.exe NUMBER
-  \end{lstlisting}
+  #+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -127,14 +127,14 @@ After implementing the program go through each of these test cases in
 =isneg-testcases.txt=. Mark each one off as passing. (If something doesn't pass,
 double check your program code!)
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST CASES
 
 TEST    INPUTS                EXPECTED OUTPUT             PASSES?
 1.      ./isneg.exe 5         POSITIVE OR ZERO
 2.      ./isneg.exe 0         POSITIVE OR ZERO
 3.      ./isneg.exe -5        NEGATIVE
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -150,7 +150,7 @@ should show "NEGATIVE" if the number is negative. Otherwise, it should show
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./grade.exe 50
 -- GRADING PROGRAM --
 Grade: F
@@ -158,13 +158,13 @@ Grade: F
 $ ./grade.exe 90
 -- GRADING PROGRAM --
 Grade: A
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( CONDITION1 )
 {
   // Only executed if CONDITION1 is true
@@ -185,20 +185,20 @@ else
   // Only executed if CONDITION1, CONDITION2,
   // CONDITION3, and CONDITION4 are all false.
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o grade.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide a PERCENT as an argument:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./grade.exe PERCENT
-  \end{lstlisting}
+  #+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Test cases*
@@ -207,7 +207,7 @@ After implementing the program go through each of these test cases in
 =grade-testcases.txt=. Mark each one off as passing. (If something doesn't
 pass, double check your program code!)
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST CASES
 
 TEST    INPUTS                EXPECTED OUTPUT             PASSES?
@@ -216,7 +216,7 @@ TEST    INPUTS                EXPECTED OUTPUT             PASSES?
 3.      ./grade 74            Grade: C
 4.      ./grade 60            Grade: D
 5.      ./grade 59            Grade: F
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -239,18 +239,18 @@ The program input argument here is =grade=. Based on the value of the
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./trans.exe h
 -- TRANSLATION PROGRAM --
 English: cat, Hindi: billee
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 switch( VARIABLE )
 {
   case VALUE1:
@@ -264,19 +264,19 @@ switch( VARIABLE )
   default:
     // Executed if none of the above were executed
 }
-\end{lstlisting}
+#+END_SRC
 
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o trans.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide a LETTER (char) as an argument:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./trans.exe LETTER
-  \end{lstlisting}
+  #+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -286,7 +286,7 @@ After implementing the program go through each of these test cases in
 =trans-testcases.txt=. Mark each one off as passing. (If something doesn't
 pass, double check your program code!)
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST CASES
 
 TEST    INPUTS                EXPECTED OUTPUT             PASSES?
@@ -295,7 +295,7 @@ TEST    INPUTS                EXPECTED OUTPUT             PASSES?
 3.      ./trans m             cat = mao
 4.      ./trans h             cat = billee
 5.      ./trans q             cat = ?
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -322,7 +322,7 @@ Here the user will provide an input argument letter to represent a language,
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./shop.exe 50 y
 -- SHOP DISCOUNT PROGRAM --
 MEMBER DISCOUNT: 10% OFF!
@@ -337,13 +337,13 @@ $ ./shop.exe 200 n
 -- SHOP DISCOUNT PROGRAM --
 MEMBER DISCOUNT, PURCHASE OVER $100: 15% OFF!
 You will pay: $170.00
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( CONDITION1 )
 {
   if ( CONDITION2 )
@@ -370,19 +370,19 @@ else
     //                      and CONDITION2 is false
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o shop.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide a PRICE and ISMEMBER (y or n) as an argument:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./shop.exe PRICE ISMEMBER
-  \end{lstlisting}
+  #+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Test cases*
@@ -391,14 +391,14 @@ After implementing the program go through each of these test cases in
 =shop-testcases.txt=. Mark each one off as passing. (If something doesn't
 pass, double check your program code!)
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST CASES
 
 TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
 1.      ./shop 30 y              final price is $27
 2.      ./shop 150 y             final price is 127.50
 3.      ./shop 150 n             final price is 150.00
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -422,7 +422,7 @@ and how much they're spending.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./favorites.exe
 
 -- MAIN MENU --
@@ -465,31 +465,31 @@ SELECTION: 4
 You chose 4
 
 Goodbye.
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 *** *While loop form:*
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 while ( CONDITION )
 {
   // This keeps executing until CONDITION is false
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o favorites.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program just enter the program name:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./favorites.exe
-  \end{lstlisting}
+  #+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -498,7 +498,7 @@ while ( CONDITION )
 No file to update for this one, but you can use these test cases to check all
 states and verify that your logic is correct.
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST CASES
 
 TEST PROGRAM          INPUTS  EXPECTED OUTPUT
@@ -512,7 +512,7 @@ TEST PROGRAM          INPUTS  EXPECTED OUTPUT
                               (then returns to main menu)
 
 4.   ./favorites.exe  4       Program ends
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -537,7 +537,7 @@ menu, until the user selects the Exit option.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./verify.exe
 min: 1, max: 10
 Enter a number within the range: 100
@@ -546,7 +546,7 @@ Enter a number within the range: -5
 Invalid input
 Enter a number within the range: 5
 You entered: 5
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -559,14 +559,14 @@ You entered: 5
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o verify.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program just enter the program name:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./verify.exe
-  \end{lstlisting}
+  #+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -575,14 +575,14 @@ You entered: 5
 No file to update for this one, but you can use these test cases to check all
 states and verify that your logic is correct.
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 TEST CASES
 
 TEST    INPUTS                EXPECTED OUTPUT             PASSES?
 1.      ./verify.exe, 100     Invalid input (asks again)
 2.      ./verify.exe, -5      Invalid input (asks again)
 3.      ./verify.exe, 5       Valid input (program ends)
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -608,7 +608,7 @@ before allowing the program to continue.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./count.exe 5 15
 
 LOOPING WITH WHILE LOOP:
@@ -616,7 +616,7 @@ LOOPING WITH WHILE LOOP:
 
 LOOPING WITH FOR LOOP:
 5 7 9 11 13 15
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -624,40 +624,40 @@ LOOPING WITH FOR LOOP:
 *** *While loops*
 A while loop takes this form:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 // INIT code
 while ( CONDITION )
 {
   // code that loops
   // UPDATE code
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *For loops*
 A for loop takes this form:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 for ( INIT; CONDITION; UPDATE )
 {
   // code that loops
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Build and run your program*
 
 To build your program use:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   g++ countup.cpp -o count.exe
-\end{lstlisting}
+#+END_SRC
 
 To run your program, provide a LOW and HIGH number as arguments:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./count.exe 5 15
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -672,7 +672,7 @@ each time) twice, once using a while loop and once using a for loop.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./shop.exe 100 25 50 10
 -- SHOP CALCULATOR --
 Current money:  $100.00
@@ -681,21 +681,21 @@ Cost of item 2: $50.00
 Cost of item 3: $10.00
 You have enough money! You will have $15.00 afterward!
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 *** *Build and run your program*
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ shop.cpp -o shop.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide a NUMBER as an argument:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./shop.exe CURRENT_MONEY PRICE1 PRICE2 PRICE3
-  \end{lstlisting}
+  #+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -731,7 +731,7 @@ Afterwards, implement your program and use your test cases to check your work.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./raise.exe 20000 5 8
 -- RAISE CALCULATOR --
 STARTING SALARY: $20000.00
@@ -745,7 +745,7 @@ YEAR 5: +$1215.51 (now $25525.63)
 YEAR 6: +$1276.28 (now $26801.91)
 YEAR 7: +$1340.10 (now $28142.01)
 YEAR 8: +$1407.10 (now $29549.11)
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -753,14 +753,14 @@ YEAR 8: +$1407.10 (now $29549.11)
 *** *Build and run your program*
 
 - To build your program use:
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   g++ *.cpp -o raise.exe
-  \end{lstlisting}
+  #+END_SRC
 
 - To run your program, provide SALARY, RAISE%, and YEARS arguments (numeric)
-  \begin{lstlisting}[style=terminal]
+  #+BEGIN_SRC terminal
   ./raise.exe 20000 5 8
-  \end{lstlisting}
+  #+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*

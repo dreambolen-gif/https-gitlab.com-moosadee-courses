@@ -123,11 +123,11 @@ In C++, it would look like this:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float Area( float width, float length ) {
   return width * length;
 }
-\end{lstlisting}
+#+END_SRC
 
 (Luckily we don't have to restrict ourselves to single-letter variable and
 function names in C++ :)
@@ -145,7 +145,7 @@ percentage, or 0%, or 100% as *output*...
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Function definition:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int BoundPercent( int originalPercent ) {
   if ( originalPercent < 0 ) {
     return 0;
@@ -157,18 +157,18 @@ int BoundPercent( int originalPercent ) {
     return originalPercent;
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 Then, *anywhere in the program*, we could use this function to make sure
 our percentages are in the right range...
 
 *Within main()...*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 hungerPercent       = BoundPercent( hungerPercent );
 healthPercent       = BoundPercent( healthPercent );
 happinessPercent    = BoundPercent( happinessPercent );
-\end{lstlisting}
+#+END_SRC
 
 #+ATTR_LATEX: :width 0.2\textwidth
 [[file:../../images/general/nocomp.png]]
@@ -181,7 +181,7 @@ need to validate what the user is entering /prior/ to doing any operations on
 it. Let's say your program is full of numbered menus and you want to validate
 the user's menu choices easily. You can use a function with a while loop in it:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int GetUserInput( int min, int max )
 {
   int choice;
@@ -196,12 +196,12 @@ int GetUserInput( int min, int max )
 
   return choice;
 }
-\end{lstlisting}
+#+END_SRC
 
 You write this function once and then you can reuse it in your entire program
 for all menus...
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "1. Deposit money" << endl
      << "2. Withdraw money" << endl
      << "3. View balance" << endl;
@@ -214,7 +214,7 @@ if ( choice == 1 )
        << "2. Savings account" << endl;
   choice = GetUserInput( 1, 2 ); // 1 or 2
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Functions to output*
@@ -225,19 +225,19 @@ a function's return type can be =void=.
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void DisplayStudentInfo( string name, float gpa )
 {
   cout << "Name:   " << name
        << "GPA:    " << gpa << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 You also aren't required to pass *input* to functions. In this case, the
 parameter list between ( ) remains empty, but the () is always required
 for functions:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void DisplayMainMenu()
 {
   cout << "1. Deposit" << endl;
@@ -245,7 +245,7 @@ void DisplayMainMenu()
   cout << "3. View Balance" << endl;
   cout << "4. Log Out" << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Other uses*
@@ -272,15 +272,15 @@ what makes them unique... their signature.
 
 The function signature takes this form:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 RETURN_TYPE FUNCTION_NAME( PARAM1TYPE PARAM1NAME, PARAM2TYPE PARAM2NAME, ... )
-\end{lstlisting}
+#+END_SRC
 
 So for instance, a GetArea function signature could look like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float GetArea( float width, float length )
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -292,20 +292,20 @@ declaration and a function definition.
 The function declaration is the function signature and a ; at the
 end. Declarations should go in header (.h) files.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 int Func( int a, int b );
-\end{lstlisting}
+#+END_SRC
 
 The definition includes the function signature but also a code
 block - denoted by opening and closing curly braces { }. Within this
 code block is where we define what the function does.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 int Func( int a, int b )
 {
   return a * b + 1;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** *Declaration in the header (.h) file*
@@ -315,14 +315,14 @@ ends with .hpp (depending on the programmer's style.)
 
 The header must contain file guards:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #ifndef _MY_FILE_H
 #define _MY_FILE_H
 
 // put code in here
 
 #endif
-\end{lstlisting}
+#+END_SRC
 
 You can use any label to replace ="_MY_FILE_H"=, but it should be unique for
 each file. The file guard prevents the compiler from reading the same code
@@ -331,7 +331,7 @@ duplicate code.
 
 Within the header file we put our function declarations:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #ifndef _MY_FILE_H
 #define _MY_FILE_H
 
@@ -344,7 +344,7 @@ float Quadratic1( float a, float b, float c );
 float Quadratic2( float a, float b, float c );
 
 #endif
-\end{lstlisting}
+#+END_SRC
 
 
 If any of our function signatures have special data types like string we need
@@ -366,15 +366,15 @@ The .cpp files don't need file guards, but you do need to include the
 corresponding header file that contains the functions' declarations. In
 Math.cpp you'd need:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include "Math.h"
-\end{lstlisting}
+#+END_SRC
 
 As a program grows, you might have many different sets of files, so it's good
 to group things by similar functionality. Within the .cpp file,
 you *define* the functions.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include "Functions.h"
 
 #include <string>
@@ -388,7 +388,7 @@ string GetState( int zipcode )
 }
 
 // ...etc...
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Calling functions*
@@ -399,28 +399,28 @@ within main() (or, one function can call another function!)
 
 The function call is of this form:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FunctionName( arg1, arg2, arg3 );
-\end{lstlisting}
+#+END_SRC
 
 Or, if the function returns data, we need to make sure to put the result
 somewhere. The data type of the variable you use to store the result should
 match the function's return type:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float result = Sum( 2, 4 );
-\end{lstlisting}
+#+END_SRC
 
 We can pass hard-coded literals in as the input, or we can pass in existing
 variables as the inputs.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float num1 = 3;
 float num2 = 5;
 float result = Sum( num1, num2 ); // Two variables
 float result2 = Sum( 1, 3 );      // Two int literals
 float result3 = Sum( num1, 3 );   // A variable and a literal
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Arguments vs. parameters*
@@ -430,9 +430,9 @@ Another key piece of terminology is parameters versus arguments.
 When we're declaring or defining a function and we have input variables in the
 signature, like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float Sum( float a, float b );
-\end{lstlisting}
+#+END_SRC
 
 Those two input variables a and b are known as parameters. When we're creating
 the function, we define the input parameters.
@@ -440,10 +440,10 @@ the function, we define the input parameters.
 When we're calling the function and passing in data - whether as a literal or a
 variable's data, like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float result = Sum( 1, 2 );
 float result = Sum( myNum1, myNum2 );
-\end{lstlisting}
+#+END_SRC
 
 The data being passed as input are called arguments.
 
@@ -456,7 +456,7 @@ is made, and any changes to the parameter /within/ the function will only
 exist within that function... back out at the caller, the original argument
 will not have any changes.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void PassByValue( int num )
 {
     cout << "Before assignment: " << num << endl;
@@ -474,7 +474,7 @@ int main()
 
     return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 Within =main()=, the =number= variable will always be 100. In the function,
 =num= will start off with 100, but then be changed to 10. This change isn't
@@ -487,14 +487,14 @@ We can also pass our arguments by-reference. To do this, in our function
 signature we mark the parameter's type with an ampersand, this marks it as
 "pass-by-reference":
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void PassByReference( int& num )
 {
     cout << "Before assignment: " << num << endl;
     num = 10;
     cout << "After assignment: " << num << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 The function call from =main()= will look the same, but now any changes made
 to =num= within the function will be applied to =number= back out in
@@ -507,7 +507,7 @@ When traditional arrays are passed to functions, they are automatically
 passed as a pointer. Any change made to the array /within the function/ will
 be reflected back out at the caller level.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Setup( string names[], int size )
 {
     for ( int i = 0; i < size; i++ )
@@ -522,7 +522,7 @@ int main()
     string names[3];
     Setup( names, 3 );
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** *Passing pointers*
@@ -531,7 +531,7 @@ We can also mark a parameter as a pointer-variable. This gives the parameter
 access to the /address/ of the argument, so we can also change the original
 argument's value.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void PassPointer( int* ptrNum )
 {
     cout << "Before assignment: " << *ptrNum << endl;
@@ -549,7 +549,7 @@ int main()
 
     return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** *Summary: Ways to pass data to/from functions*
@@ -583,18 +583,18 @@ and does not exist outside of it.
 #+INCLUDE: "../../latex/new-paragraph.org"
 For example, this variable =totalCats= will exist all throughout main():
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main()
 {
   int totalCats = 10;
   // ...
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 And the variable quotient only exists within this if statement:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main()
 {
   float num = 3, denom = 4;
@@ -607,7 +607,7 @@ int main()
   // ...
   return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 Variables can be used within code blocks that are inside their own code block
@@ -616,7 +616,7 @@ main(), including in the if statement. b, however, can only be used within
 main() anywhere after its declaration. c can only be used inside the if
 statement it was declared within:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main()
 {
   int a = 1;
@@ -632,7 +632,7 @@ int main()
   // ...
   return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
@@ -683,26 +683,26 @@ NOT the definition!
 In this example, it could be a function that displays ingredients for a recipe,
 and by default the batch is set to 1.0 (one batch).
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void OutputIngredients( float eggs, float sugar, float flour, float batch = 1.0 );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 The function could be called without passing in a batch:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Ingredients:" << endl;
 OutputIngredients( 1, 2.0, 3.5 );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
 Or they could pass a batch amount explicitly:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Ingredients:" << endl;
 OutputIngredients( 1, 2.0, 3.5, 0.5 );  // half batch
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 You can have multiple *default parameters* specified in your function
@@ -719,7 +719,7 @@ different *parameter list*. This is known as *function overloading*.
 Let's say you want to be able to sum numbers, and you make a version for floats
 and a version for integers:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int Sum( int a, int b )
 {
   return a + b;
@@ -729,7 +729,7 @@ float Sum( float a, float b )
 {
   return a + b;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_LATEX
 \vspace{2cm}
@@ -751,27 +751,27 @@ These will become much more useful once we cover classes and objects.
 Structs can also be passed to functions and returned from functions. Let's say
 we have a product struct:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 struct Product
 {
   string name;
   float price;
   int inStock;
 };
-\end{lstlisting}
+#+END_SRC
 
 And we want some helper functions. Here are some example declarations:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Load1( Product& prod, string filename );
 Product Load2( string filename );
 void Display( Product prod );
-\end{lstlisting}
+#+END_SRC
 
 The first Load function takes a Product item as a pass-by-reference parameter,
 loads data from a text file, and updates that product parameter:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Load1( Product& prod, string filename )
 {
   ifstream input( filename );
@@ -779,14 +779,14 @@ void Load1( Product& prod, string filename )
   input >> prod.price;
   input >> prod.inStock;
 }
-\end{lstlisting}
+#+END_SRC
 
 In main(), we create a Product and then pass it in to that function:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 Product product1;
 Load1( product1, "product1.txt" );
-\end{lstlisting}
+#+END_SRC
 
 We pass this struct as "pass-by-reference" (denoted by the ampersand next to
 the parameter data type: =Product&=) so that any changes we make to the
@@ -799,7 +799,7 @@ The second load function doesn't take in a Product parameter but instead has a
 Product as its return type. It still loads data from a file but a Product is
 created within the function itself, and then returned with the return keyword:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 Product Load2( string filename )
 {
   Product newProd;
@@ -809,21 +809,21 @@ Product Load2( string filename )
   input >> newProd.inStock;
   return newProd;
 }
-\end{lstlisting}
+#+END_SRC
 
 This time when we call the function, we need to call the function and assign its return value to our Product in main():
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 Product product2;
 product2 = Load2( "product2.txt" );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
 The Display function takes in a pass-by-value Product and will display its
 contents to the screen in a clean way:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Display( Product prod )
 {
   cout << setw( 10 ) << prod.name
@@ -831,14 +831,14 @@ void Display( Product prod )
     << setw( 9 ) << prod.price
     << setw( 10 ) << prod.inStock << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 The function can be called with any Product variables we've created:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 Display( product1 );
 Display( product2 );
-\end{lstlisting}
+#+END_SRC
 
 With a function that is only meant to display contents to the screen, any
 reasonable person would assume that the "display" function isn't going to
@@ -856,16 +856,16 @@ initializing array content, displaying array contents, or other operations.
 We can pass both traditional arrays and std::array objects to functions, and the
 parameter will look like a normal array declaration:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Function1( int arr[4], int size );
 void Function2( array<int, 4> arr );
 void Function3( array<int, 4>& arr );
-\end{lstlisting}
+#+END_SRC
 
 When we call these functions and want to pass the array data, we just use the
 array name - no other information:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int testArray1[4] = { 1, 1, 1, 1 };
 Function1( testArray1, 4 );
 
@@ -874,21 +874,21 @@ Function2( testArray2 );
 
 array<int, 4> testArray3 = { 3, 3, 3, 3 };
 Function3( testArray3 );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
 *FUNCTION TEST 1:* In the example code for test 1, we create a traditional
 array and pass it into Function1:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int testArray1[4] = { 1, 1, 1, 1 };
 Function1( testArray1, 4 );
-\end{lstlisting}
+#+END_SRC
 
 Function1 iterates through all the elements of the array and replaces each item:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Function1( int arr[4], int size )
 {
   for ( int i = 0; i < size; i++ )
@@ -896,21 +896,21 @@ void Function1( int arr[4], int size )
     arr[i] = i;
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
 *FUNCTION TEST 2:* In the example code for test 2, we create a traditional
 array and pass it into Function2:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 array<int, 4> testArray2 = { 2, 2, 2, 2 };
 Function2( testArray2 );
-\end{lstlisting}
+#+END_SRC
 
 Function2 iterates through all the elements of the array and replaces each item:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Function2( array<int, 4> arr )
 {
   for ( size_t i = 0; i < arr.size(); i++ )
@@ -918,22 +918,22 @@ void Function2( array<int, 4> arr )
     arr[i] = i;
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
 *FUNCTION TEST 3:* In the example code for test 3, we create a traditional
 array and pass it into Function3:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 array<int, 4> testArray3 = { 3, 3, 3, 3 };
 Function3( testArray3 );
-\end{lstlisting}
+#+END_SRC
 
 Function3 receives the array as pass-by-reference and iterates through all the
 elements of the array and replaces each item:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Function3( array<int, 4>& arr )
 {
   for ( size_t i = 0; i < arr.size(); i++ )
@@ -941,4 +941,4 @@ void Function3( array<int, 4>& arr )
     arr[i] = i;
   }
 }
-\end{lstlisting}
+#+END_SRC

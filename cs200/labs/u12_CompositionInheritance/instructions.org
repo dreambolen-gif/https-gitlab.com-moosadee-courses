@@ -4,7 +4,7 @@
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 --------------------------------------------------------------------------------
 PEOPLE:
 Type: PERSON        Name: Maryam
@@ -27,7 +27,7 @@ Transactions:
 Type: CUSTOMER      Name: Manuel
 Transactions:
 0. $100.00
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -35,11 +35,11 @@ Transactions:
 To have a child class inherit from a parent class, its declaration will look
 like this:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 class CHILD : public PARENT
 {
 };
-\end{lstlisting}
+#+END_SRC
 
 The *PARENT*'s *public* and *protected* member variables and functions will
 be inherited and availabe to the CHILD class.
@@ -136,7 +136,7 @@ Afterwards in main each Person-family object will be Displayed.
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./quiche.exe 2
 RECIPE: Quiche (2 batches)
 
@@ -155,7 +155,7 @@ INGREDIENTS:
 - 0.5 package of Chopped spinach
 - 6 total of Large eggs
 - 1 cups of Milk
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -163,13 +163,13 @@ INGREDIENTS:
 A class can contain a second class as a member variable object; this is known
 as composition.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 class CLASS1
 {
   private:
   CLASS2 obj;
 };
-\end{lstlisting}
+#+END_SRC
 
 ** *Instructions*
 
@@ -228,7 +228,7 @@ and name (=GetName()=). Make sure to multiple the amount by the =batches= given.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./debug.exe
 -- PRODUCT MANAGER --
 
@@ -319,7 +319,7 @@ Run tester...
   # TOTAL TESTS: 65, PASS:  65, FAIL:  0
   #***************   PERFECT!   ***************
   #---------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 ** *Reference*
 

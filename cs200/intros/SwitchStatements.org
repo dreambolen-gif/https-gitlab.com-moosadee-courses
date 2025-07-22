@@ -18,7 +18,7 @@ else where you only have a few, finite, discrete options.
 In C++, switch statements only work with primitive data types, like integers
 and chars - not strings.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 switch ( VARIABLE )
 {
  case VALUE1:
@@ -32,26 +32,26 @@ switch ( VARIABLE )
  default:
   // Default code
 }
-\end{lstlisting}
+#+END_SRC
 
 With a switch statement, each *case* is one equivalence expression. The
 =default= case is executed if none of the previous cases are.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 case VALUE1: // equivalent to: if ( VARIABLE == VALUE1 )
-\end{lstlisting}
+#+END_SRC
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 case VALUE2: // equivalent to: if ( VARIABLE == VALUE2 )
-\end{lstlisting}
+#+END_SRC
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 break: // required at the end of a case statement (unless...)
-\end{lstlisting}
+#+END_SRC
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 default: // equivalent to: else
-\end{lstlisting}
+#+END_SRC
 
 *The default case* is not required, just like how the *else* clause is not
 required in an if statement.
@@ -72,7 +72,7 @@ matches the logic you want to write.
 If you're *declaring a variable* within a *case* statement, you need to enclose
 your case with curly braces ={ }=, otherwise you'll get compiler errors:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 switch ( operation )
 {
  case 'A':
@@ -82,7 +82,7 @@ switch ( operation )
    }
   break;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -96,7 +96,7 @@ user: (A)dd, (S)ubtract, (M)ultiply, or (D)ivide. You could store their choice
 in a =char= variable called =operation= and then use the =switch= statement to
 decide what kind of computation to do:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 switch ( operation )
 {
  case 'A': // if ( operation == 'A' )
@@ -117,7 +117,7 @@ switch ( operation )
 }
 
 cout << "Result: " << result << endl;
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Example: Flow-through*
@@ -127,7 +127,7 @@ execute the same code for each. You can use flow-through in this case. If no
 =break;= is given for a specific =case=, then it will continue to execute code
 for the following =case= until a =break;= is found.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 char choice;
 cout << "Do you want to quit? (Y/N): ";
 cin >> choice;
@@ -147,4 +147,4 @@ case 'n':
 default:
   cout << "Unknown selection!" << endl;
 }
-\end{lstlisting}
+#+END_SRC

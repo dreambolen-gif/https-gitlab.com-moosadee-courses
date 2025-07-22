@@ -30,7 +30,7 @@ choose to execute one set of code or another.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Form of an if/else statement:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 // Do things 1
 
 if ( CONDITION )
@@ -43,7 +43,7 @@ else
 }
 
 // Do things 3
-\end{lstlisting}
+#+END_SRC
 
 The *else* block is executed when the *if* check fails. If the
 CONDITION is false, we can use *DeMorgan's Laws* to figure out what
@@ -56,7 +56,7 @@ the program's state is during the *else*.
 *Example C++ source:* Displaying "can't vote" if age is less than
 18, or "can vote" otherwise
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Enter your age: ";
 cin >> age;
 
@@ -70,7 +70,7 @@ else
 }
 
 cout << "Result: " << result << endl;
-\end{lstlisting}
+#+END_SRC
 
 If the =age= is less than 18, it will set the =result= variable to
 "can't vote". If that boolean expression is *false*, that means
@@ -84,7 +84,7 @@ the =result= variable.
 
 For a basic *if statement*, we use the syntax:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 // Do things 1
 
 if ( CONDITION )
@@ -93,7 +93,7 @@ if ( CONDITION )
 }
 
 // Do things 3
-\end{lstlisting}
+#+END_SRC
 
 The CONDITION will be some *boolean expression*. If the boolean
 expression result is *true*, then any code within this if statement's
@@ -106,7 +106,7 @@ code block is skipped and the program continues.
 *Example: C++ source:* Displaying "(OVERDRAWN!)" only if the bank
 balance is less than 0
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Bank balance: " << balance;
 
 if ( balance < 0 )
@@ -115,19 +115,19 @@ if ( balance < 0 )
 }
 
 cout << " in account #" << accountNumber << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:* Output with =balance = -50=
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Bank balance: -50 (OVERDRAWN!) in account #1234
-\end{lstlisting}
+#+END_SRC
 
 *Program output:* Output with =balance = 100=
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   Bank balance: 100 in account #1234
-\end{lstlisting}
+#+END_SRC
 
 - The special message "OVERDRAWN!" only gets displayed when the
   balance is less than 0.
@@ -148,7 +148,7 @@ of the previous if / else if statements are true, then *else* gets
 executed instead. However, the else is not required.
 
 *Form of an if/else if/else statement*
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 // Do things 1
 if ( CONDITION1 )
 {
@@ -167,13 +167,13 @@ else
   // Do things 2-d
 }
 // Do things 3
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Displays a letter grade based on range, 90 and above is
 an 'A', and so on...
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Enter grade: ";
 cin >> grade;
 
@@ -184,7 +184,7 @@ else if ( grade >= 60 ) { letterGrade = 'D'; }
 else                    { letterGrade = 'F'; }
 
 cout << "Grade: " << letterGrade << endl;
-\end{lstlisting}
+#+END_SRC
 
 1. I'm first checking if the grade is 90 or above. If it is, then
    I know the letter grade is ='A'=.
@@ -209,7 +209,7 @@ you a boolean expression with an AND.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 if ( wantsToVote )
 {
   if ( age >= 18 )
@@ -217,16 +217,16 @@ if ( wantsToVote )
     AllowToVote();
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 *Equivalent logic:*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 if ( wantsToVote && age >= 18 )
 {
   AllowToVote();
 }
-\end{lstlisting}
+#+END_SRC
 
 Whether you implement some logic with nested if statements, or with
 if / else if statements using AND operations is a matter of design
@@ -236,7 +236,7 @@ but not always.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *If you have a statement like this:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( conditionA )
 {
   if ( conditionB )
@@ -248,7 +248,7 @@ if ( conditionA )
     Operation2();
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -256,7 +256,7 @@ if ( conditionA )
 
 *It could be equivalently described like this:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( conditionA && conditionB )
 {
   Operation1();
@@ -265,7 +265,7 @@ else if ( conditionA && !conditionB )
 {
   Operation2();
 }
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -285,20 +285,20 @@ logic operators:
 *If we have an if statement with two conditions combined with an AND*,
 *then the if statement is only executed if all sub-conditions are true:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( CONDITION1 && CONDITION2 )
     DoThingOne(); /* All conditions were true */
 else
     DoThingTwo(); /* One or more conditions were false */
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *If we have an if statement with two conditions combined with an OR,*
 *then the if statement is executed if at least one sub-condition is true:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( CONDITION1 || CONDITION2 )
     DoThingOne(); /* One or more conditions were true */
 else
     DoThingTwo();/* All conditions were false */
-\end{lstlisting}
+#+END_SRC

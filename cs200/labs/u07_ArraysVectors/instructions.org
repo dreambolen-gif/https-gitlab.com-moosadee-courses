@@ -1,7 +1,7 @@
 * *Practice 1 - Old array*
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 MY CLASSES v1
 
 Getting input:
@@ -17,22 +17,22 @@ Resulting array:
 2 = CS 235
 3 = CS 250
 4 = ASL 120
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 C-style array declaration:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 TYPE ARRAYNAME[SIZE];
-\end{lstlisting}
+#+END_SRC
 
 Accessing an element at *index* i:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << ARRAYNAME[i];
-\end{lstlisting}
+#+END_SRC
 
 Notes:
 - "Element of the array at position i" means use ARRAYNAME[i] to access a
@@ -59,7 +59,7 @@ Notes:
 * *Practice 2 - Dynamic array*
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 MY CLASSES v2
 
 How many classes do you have? 3
@@ -76,32 +76,32 @@ Resulting array:
 0 = CS 210
 1 = CS 200
 2 = ASL 120
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Create a dynamic array:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   TYPE* ARRAYNAME = new TYPE[SIZE];
-\end{lstlisting}
+#+END_SRC
 
 Free array's memory:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   delete [] ARRAYNAME;
-\end{lstlisting}
+#+END_SRC
 
 Iterate through an array, given some SIZE:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 for ( size_t i = 0; i < SIZE; i++ )
 {
     // index is i
     // element is ARRAYNAME[i]
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -127,7 +127,7 @@ for ( size_t i = 0; i < SIZE; i++ )
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 MY CLASSES v3
 
 Enter class #0: CS 134
@@ -144,25 +144,25 @@ Resulting array:
 0 = CS 134
 1 = CS 210
 2 = ASL 120
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaring a vector:
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   vector<TYPE> VECTORNAME;
-\end{lstlisting}
+#+END_SRC
 
 Accessing a vector's size:
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   VECTORNAME.size()
-\end{lstlisting}
+#+END_SRC
 
 Pushing a new item into the vector:
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   VECTORNAME.push_back( DATA );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -181,7 +181,7 @@ Pushing a new item into the vector:
 * *Practice 4 - Variable index*
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 TACO PLACE
 
 MENU
@@ -195,22 +195,22 @@ You chose:
 
 Product: Crunchy Taco
 Cost: $1.79
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Accessing an array element's member variable:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 ARRAYNAME[INDEX].VARIABLE
-\end{lstlisting}
+#+END_SRC
 
 Displaying an array element's member variable:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << ARRAYNAME[INDEX].VARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -229,7 +229,7 @@ cout << ARRAYNAME[INDEX].VARIABLE;
 
 Image 1:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./draw.exe image1.txt
 
 -- IMAGE DRAWER --
@@ -240,11 +240,11 @@ Image 1:
 - n - n -
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 Image 2:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./draw.exe image2.txt
 
 -- IMAGE DRAWER --
@@ -255,16 +255,16 @@ Image 2:
 . . v . .
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaring a 2D array:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   TYPE ARRNAME[SIZE1][SIZE2];
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -287,7 +287,7 @@ iterate over all of the characters and draw each one.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 -- SALARY PROGRAM --
 YEAR      NAME                POSITION                      SALARY
 --------------------------------------------------------------------------------
@@ -300,7 +300,7 @@ YEAR      NAME                POSITION                      SALARY
 2023      Maure               Associate Professor           81470
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -327,7 +327,7 @@ calculate their GPA.
 
 Running the program:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 1. Run AUTOMATED TESTS
 2. Run PROGRAMS
 >> 2
@@ -344,17 +344,17 @@ Enter a grade: 1.0
 Enter another? (Y/N): n
 
 RESULT: 2.33
-\end{lstlisting}
+#+END_SRC
 
 Running the automated tests:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 1. Run AUTOMATED TESTS
 2. Run PROGRAMS
 >> 1
 [PASS]  TEST 1, StudentCode({ 4.00, 4.00, 3.00, 2.00 }) = 3.25
 [PASS]  TEST 2, StudentCode({ 4.00, 3.00, 2.00, 2.00, 1.00, 0.00 }) = 2.00
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*

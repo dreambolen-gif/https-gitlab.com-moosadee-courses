@@ -14,7 +14,7 @@ for conditions.
 
 A while loop takes this form:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << "Before loop" << endl;
 
 while ( CONDITION )
@@ -24,7 +24,7 @@ while ( CONDITION )
 }
 
 cout << "After loop" << endl;
-\end{lstlisting}
+#+END_SRC
 
 Any code within a while loop gets executed while the CONDITION is TRUE. Once
 the condition is no longer true, then the while loop ends and the program
@@ -62,7 +62,7 @@ the loop makes the CONDITION evaluate to FALSE.
 
 For example, if you run this code, it will keep printing out numbers forever:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <iostream>
 using namespace std;
 
@@ -82,7 +82,7 @@ int main()
   cout << "THE END" << endl;
   return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 There needs to be enough logic inside your while loop to effect the CONDITION.
 In the example above, we have a *running* variable, but nothing INSIDE the while
@@ -109,20 +109,20 @@ true (NOT /x < y/!). Make sure to keep these in mind...
 The following while loop will start at 1, display the number to the screen,
 and each loop around it will go up by 1 until it gets past 9.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int num = 1;
 while ( num < 10 )
 {
   cout << num << "\t";
   num++; // add 1 to num
 }
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 1	2	3	4	5	6	7	8	9
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Keep the program running*
@@ -131,7 +131,7 @@ In some cases, you'll have a main menu and want to return the user back to that
 menu after each operation until they choose to quit. You could implement this
 with a basic boolean variable:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 bool done = false;
 while ( !done )
 {
@@ -143,11 +143,11 @@ while ( !done )
   }
 }
 cout << "Bye" << endl;
-\end{lstlisting}
+#+END_SRC
 
 ...OR...
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 bool running = true;
 while ( running )
 {
@@ -159,7 +159,7 @@ while ( running )
   }
 }
 cout << "Bye" << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Validating user input*
@@ -169,7 +169,7 @@ on. If you just used an if statement, it would only check the user's input
 /once/, allowing them to enter something invalid the second time. Use a while
 loop to make sure that the program doesn't move on until it has valid data.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Enter a number between 1 and 10: ";
 cin >> num;
 
@@ -180,17 +180,17 @@ while ( num < 1 || num > 10 )	// out of bounds!
 }
 
 cout << "Thank you" << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Enter a number between 1 and 10: 100
 Invalid number! Try again: -400
 Invalid number! Try again: -5
 Invalid number! Try again: 5
 Thank you
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Do... while loops*
@@ -199,23 +199,23 @@ A do...while loop is just like a while loop, except the condition goes at the
 end of the code block, and the code within the code block is *always executed
 at least one time*.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 do
 {
   // Do this at least once
 } while ( CONDITION );
-\end{lstlisting}
+#+END_SRC
 
 For example, you might want to always get user input, but if they enter
 something invalid you'll repeat that step until they enter something valid.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 do
 {
   cout << "Enter a choice: ";
   cin >> choice;
 } while ( choice > 0 );
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_LATEX
 \vspace{2cm}
@@ -230,7 +230,7 @@ Sometimes you might want to stop the current *iteration* of the loop, but you
 don't want to leave the entire loop. In this case, you can use =continue;= to
 skip the rest of the current iteration and move on to the next.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int counter = 10;
 while ( counter > 0 )
 {
@@ -241,17 +241,17 @@ while ( counter > 0 )
   }
   cout << counter << " odd number" << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 9 odd number
 7 odd number
 5 odd number
 3 odd number
 1 odd number
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *break*
@@ -259,7 +259,7 @@ while ( counter > 0 )
 In other cases, maybe you want to leave a loop before its condition has become
 false. You can use a =break;= statement to force a loop to quit.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 while ( true ) // Infinite loop :o
 {
   cout << "Enter QUIT to quit: ";
@@ -269,6 +269,6 @@ while ( true ) // Infinite loop :o
     break; // stop looping
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 (Note: This example is considered bad design!)

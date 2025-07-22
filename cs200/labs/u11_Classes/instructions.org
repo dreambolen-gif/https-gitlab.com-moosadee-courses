@@ -2,28 +2,28 @@
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   -- MY PET --
   NAME:   Luna
   AGE:    5
   ANIMAL: Cat
   BREED:  Gremlin
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaring a variable whose type is a class:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   CLASSNAME VARNAME;
-\end{lstlisting}
+#+END_SRC
 
 Calling a function that belongs to the class, via the object:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   VARNAME.FUNCNAME( ARGUMENTS );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -43,7 +43,7 @@ You'll be modifying the main.cpp file. Within this file, do the following:
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   BREAD RECIPE
 
   Ingredients
@@ -52,7 +52,7 @@ You'll be modifying the main.cpp file. Within this file, do the following:
   * 2.25 Teaspoons of Instant Yeast
   * 1.66 Cups of Water
   * 2.5 Teaspoons of Table Salt
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -72,7 +72,7 @@ Display function.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   $ ./a.out 1
   FILE MANAGER
   ------------
@@ -126,17 +126,17 @@ Display function.
           return 0;
   }
    ------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Concatenate strings with the + operator:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   string1 + string2
   string1 + "literal"
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -169,29 +169,29 @@ Also call =SetContents=, and pass in =other.m_contents=.
 
 program output:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   $ ./a.out
   SmartFile constructor (notes.txt)
   SmartFile Write (Hello world!)
   SmartFile Write (Goodbye!)
   SmartFile destructor
-\end{lstlisting}
+#+END_SRC
 
 notes.txt output:
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
   Hello world!
   Goodbye!
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaration of a destructor (cannot be overloaded):
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   ~CLASSNAME();
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -208,7 +208,7 @@ Declaration of a destructor (cannot be overloaded):
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./debug.exe 1 2 x 2 3
 1/2 x 2/3 = 2/6
 
@@ -282,7 +282,7 @@ $ ./debug.exe 1 2 - 2 3
  TOTAL TESTS: 52, PASS:  52, FAIL:  0
  #********************   PERFECT!   ********************
   #---------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -294,19 +294,19 @@ $ ./debug.exe 1 2 - 2 3
 
 *** *Convert an int to a string:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   string str = to_string( myInteger );
-\end{lstlisting}
+#+END_SRC
 
 *** *Convert an int to a float:*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   float fl = float( myInteger );
-\end{lstlisting}
+#+END_SRC
 
 *** *Class declaration (.h file):*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   class CLASSNAME
   {
   public:
@@ -315,15 +315,15 @@ $ ./debug.exe 1 2 - 2 3
   private:
     TYPE VARNAME;
   }; // DON'T FORGET THE SEMICOLON!
-\end{lstlisting}
+#+END_SRC
 
 *** *Class function definition (.cpp file):*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
   RETURN CLASSNAME::FUNCNAME( PARAMETERS )
   {
   }
-\end{lstlisting}
+#+END_SRC
 
 *** *UML reference:*
 - Top section: Class name
@@ -358,9 +358,9 @@ Create the declaration for the Fraction class according to this UML diagram:
 *NOTE:* Make sure to add this line of code to the bottom of the
 class declaration:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 friend void Test_Fraction();
-\end{lstlisting}
+#+END_SRC
 
 This will make it so that the unit tests work properly with the Fraction class.
 

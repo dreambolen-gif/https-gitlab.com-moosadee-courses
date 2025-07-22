@@ -7,7 +7,7 @@ much we can do to speed up the process. We can basically either start at the
 beginning and move forward, or start and the end and move backward, checking
 each item in the structure for what you're looking for.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 template <typename T>
 int LinearSearch( const vector<T>& arr, T findme )
 {
@@ -22,7 +22,7 @@ int LinearSearch( const vector<T>& arr, T findme )
 
   return -1; // not found
 }
-\end{lstlisting}
+#+END_SRC
 
 - We begin at the first index 0 and iterate until we hit the last index.
   Within the loop, if the element at index =i= matches what we're looking for,
@@ -79,7 +79,7 @@ point each time.
 
 Here is the code:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 template <typename T>
 int BinarySearch( vector<T> arr, T findme )
 {
@@ -103,7 +103,7 @@ int BinarySearch( vector<T> arr, T findme )
 
   return -1; // not found
 }
-\end{lstlisting}
+#+END_SRC
 
 With the binary search we look at the left-most index, right-most index, and
 mid-point. Each iteration of the loop, we look at our search value =findme= --

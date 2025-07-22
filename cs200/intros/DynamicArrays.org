@@ -50,12 +50,12 @@ allocated via *new*.
 We don't have to know the size of the array at compile-time, so we
 can do things
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int size;
 cout << "Enter size: ";
 cin >> size;
 string* products = new string[size];
-\end{lstlisting}
+#+END_SRC
 
 like ask the user to enter a size, or otherwise base its size off
 a variable.
@@ -68,13 +68,13 @@ operator, as before. However, we won't know the size of the array
 unless we use the =size= variable, so it'd be better to use a for
 loop to assign values instead of this example:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 products[0] = "Pencil";
 products[1] = "Eraser";
 products[2] = "Pencil case";
 products[3] = "Pencil sharpener";
 products[4] = "Ruler";
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Iterating over the array*
@@ -82,13 +82,13 @@ products[4] = "Ruler";
 Accessing elements of the array and iterating over the array is done
 the same way as with a traditional array.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( unsigned int i = 0; i < size; i++ )
 {
   cout << i << ". "; // Display index
   cout << products[i] << endl; // Display element at that index
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Freeing the memory when done*
@@ -96,9 +96,9 @@ for ( unsigned int i = 0; i < size; i++ )
 Before your pointer loses scope we need to make sure to free the
 space that we allocated:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 delete [] products;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *"Resizing" the array*
@@ -110,32 +110,32 @@ we allocate more space /elseware/ and copy the data over to the new
 array. Here are the steps:
 
 1. *Allocate space for a new, bigger array*
-   \begin{lstlisting}[style=cpp]
+   #+BEGIN_SRC cpp
    string* newArray = new string[ size + 10 ];
-   \end{lstlisting}
+   #+END_SRC
 
 2. *Copy the data from the old array to the new array*
-   \begin{lstlisting}[style=cpp]
+   #+BEGIN_SRC cpp
    for ( unsigned int i = 0; i < size; i++ )
    {
      newArray[i] = products[i];
    }
-   \end{lstlisting}
+   #+END_SRC
 
 3. *Free the space at the old address*
-   \begin{lstlisting}[style=cpp]
+   #+BEGIN_SRC cpp
    delete [] products;
-   \end{lstlisting}
+   #+END_SRC
 
 4. *Update the main array pointer to the new address*
-   \begin{lstlisting}[style=cpp]
+   #+BEGIN_SRC cpp
    products = newArray; // Point to same address
-   \end{lstlisting}
+   #+END_SRC
 
 5. *Update your size variable*
-   \begin{lstlisting}[style=cpp]
+   #+BEGIN_SRC cpp
    size = size + 10;
-   \end{lstlisting}
+   #+END_SRC
 
 ----------------------------------------------------------------------
 * *Arrays in the Real World*

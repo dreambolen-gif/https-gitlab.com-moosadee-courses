@@ -29,22 +29,22 @@ built-in C++ libraries - =iostream=.
 At the top of our source code file, we will have to add an =#include=
 statement to add this library to our program:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <iostream>
-\end{lstlisting}
+#+END_SRC
 
 This will allow us to use the =cout= and =endl= commands from the =std=
 (STandarD) library:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 std::cout << "HI!" << std::endl;
-\end{lstlisting}
+#+END_SRC
 
 But we can also simplify our code by adding in =using namespace std;=
 beneath our library includes, so that we don't have to prefix =std::=
 on all of our iostream commands:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
   #include <iostream>
   using namespace std;
   int main()
@@ -52,7 +52,7 @@ on all of our iostream commands:
       cout << "HI!" << endl;
       return 0;
   }
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Outputting Information with =cout=*
@@ -64,21 +64,21 @@ The =cout= command (pronounced as /"c-out"/ for "character-out") is
 used to write information to the screen. This can include outputting
 a string literal:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Hello, world!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 or a variable's value:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << yourName << endl;
-\end{lstlisting}
+#+END_SRC
 
 or stringing multiple things together:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Hello, " << yourName << "!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 In C++, we use the *output stream operator* =<<= to string together
 multiple items for our output.
@@ -90,42 +90,42 @@ The =endl= command stands for /"end-line"/ and ensures there is a vertical
 space between that =cout= statement and the next one. For example, if we write
 two =cout= statements without endl like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Hello";
 cout << "World";
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 HelloWorld
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 If we want to separate them on two different lines, we can write:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Hello" << endl;
 cout << "World";
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Hello
 World
-\end{lstlisting}
+#+END_SRC
 
 Remember that in C++, a statement ends with a semicolon ;, so you
 can split your =cout= statement across multiple lines, as long as
 you're chaining items together with =<<= and only adding a =;= on
 the last line:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Name:   " << name
      << "Age:    " << age
      << "State:  " << state << endl;
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -147,22 +147,22 @@ We can use the =string= library to create a line of characters with
 some width, without having to type out all those characters ourselves.
 Its form looks like this:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << string( AMOUNT, CHAR ) << endl;
-\end{lstlisting}
+#+END_SRC
 
 An example of it being used is:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "MAIN MENU" << endl << string( 20, '-' ) << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 MAIN MENU
 --------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Escape Sequences*
@@ -176,83 +176,83 @@ use in your =cout= statements:
 | =\t=      | tab                            |
 | =\"=      | double quote                   |
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "\"hello\nworld\"" << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 "hello
 world"
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Using the tab character in outputs
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "A\tB\tC" << endl;
 cout << "1\t2\t3" << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 A       B       C
 1       2       3
-\end{lstlisting}
+#+END_SRC
 
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Displaying text with double quotes in it
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "He said \"Hi!\" to me!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 *Program output:*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 He said "Hi!" to me!
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Formatting currency*
 
 By default, the following code:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float price = 10.90;
 cout << "Price: $" << price << endl;
-\end{lstlisting}
+#+END_SRC
 
 Will give us output like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Price: $10.9
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 To get our program to always display two numbers to the right of the
 decimal place, we need to include the iomanip (input/output
 manipulation) library:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <iomanip>
-\end{lstlisting}
+#+END_SRC
 
 And then add this command to our program somewhere:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << fixed << setprecision( 2 );
-\end{lstlisting}
+#+END_SRC
 
 Then, our program's output will look like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Price: $10.90
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** Tables and columns
@@ -267,9 +267,9 @@ with fixed widths. We will need to #include <iomanip> again.
 We can specify the width of a column for the following item being
 displayed with the setw command, like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << setw( 5 ) << "ID";
-\end{lstlisting}
+#+END_SRC
 
 This will give the following column a width of 5. The text "ID" takes
 up 2 spaces, so then there are 3 empty spaces left over. cout
@@ -277,13 +277,13 @@ statements afterwards will start at the end of this column.
 
 For a table header, I usually write it like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
   cout << left
     << setw( 5 ) << "ID"
     << setw( 20 ) << "STUDENT"
     << setw( 6 ) << "GPA"
     << endl << string( 40, '-' ) << endl;
-\end{lstlisting}
+#+END_SRC
 
 This sets the text alignment to left-aligned (default is right-aligned),
 then creates three columns: ID, Student, and GPA.
@@ -291,13 +291,13 @@ then creates three columns: ID, Student, and GPA.
 Then, further down in the table, I can use the same setw values for
 the data:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout
   << setw( 5 ) << "2"
   << setw( 20 ) << "Usagi Tsukino"
   << setw( 6 ) << "2.8"
   << endl;
-\end{lstlisting}
+#+END_SRC
 
 This will create a nice table that is easy for the user to read.
 
@@ -314,9 +314,9 @@ data from the keyboard into the variable:
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Using =cin >>= for variables*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cin >> VARIABLENAME;
-\end{lstlisting}
+#+END_SRC
 
 You can also chain cin statements together to read multiple values
 for multiple variables:
@@ -325,9 +325,9 @@ for multiple variables:
 *C++ source:* Inputting data into multiple variables at once
 (separated by spaces)
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Strings and =cin >>=*
@@ -336,10 +336,10 @@ When using =cin >>= with a string variable, keep in mind that it
 will only read until the first whitespace character, meaning it can't
 capture spaces or tabs. For example:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string name;
 cin >> name;
-\end{lstlisting}
+#+END_SRC
 
 If you enter "Rachel Singh", name will contain "Rachel". To capture
 spaces, you need to use a different function.
@@ -351,10 +351,10 @@ You can use the getline function to capture an entire line of text
 as a string. This is useful when you want to capture spaces and
 multiple words. For example:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string name;
 getline(cin, name);
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Mixing =cin >> var;= and =getline(cin, var);=*
@@ -363,11 +363,11 @@ If you mix =cin >> var;= and =getline(cin, var);=, you might encounter
 issues with the input buffer. To avoid this, use =cin.ignore();= before
 =getline(cin, var);= if you used =cin >> var;= before it.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int number;
 string text;
 
 cin >> number;
 cin.ignore();
 getline( cin, text );
-\end{lstlisting}
+#+END_SRC

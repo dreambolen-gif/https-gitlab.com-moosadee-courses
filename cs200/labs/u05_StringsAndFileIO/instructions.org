@@ -4,7 +4,7 @@
 
 Program output:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./a.out
 
 -- NATIVE FLOWERS v1 --
@@ -17,52 +17,52 @@ Flowers are coneflower, aster, phlox
 Plant information saved to flower-info.txt
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 File output, flower-info.txt:
 
-\begin{lstlisting}[style=file]
+#+BEGIN_SRC file
 PURPLE CONEFLOWER
 SUN:    Full
 SOIL:   Dry/moderate
 NATURE: Butterfly, pollinators
 HEIGHT: 24 - 36 inches
 SPREAD: 12 - 16 inches
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 To write out to a text file, first we need to create an output file stream variable:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 ofstream FILEVARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 We can then open a file using its =open= function:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FILEVARIABLE.open( "file.txt" );
-\end{lstlisting}
+#+END_SRC
 
 We can output text to the file just like we do with =cout=, except we replace "cout" with the name of the output file variable.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FILEVARIABLE << "Hello!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 Once we're done, we can close the file with its =close= function:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FILEVARIABLE.close();
-\end{lstlisting}
+#+END_SRC
 
 Build and run:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 g++ *.cpp
 ./a.out
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -77,7 +77,7 @@ g++ *.cpp
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./a.out
 
 -- READ WORDS PROGRAM --
@@ -92,46 +92,46 @@ READ: was
 READ: beginning
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 To read in from a text file we need to create an input file stream variable:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 ifstream FILEVARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 We can then open a file using its =open= function:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FILEVARIABLE.open( "file.txt" );
-\end{lstlisting}
+#+END_SRC
 
 For input files we should check to see if the =fail= function returns
 true... if it failed, that means the file wasn't found.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 if ( FILEVARIABLE.fail() )
 {
     cout << "ERROR: Couldn't find file!" << endl;
     return 1;
 }
-\end{lstlisting}
+#+END_SRC
 
 We can input data from the text files in the same manner as
 with =cin >> VARIABLE=:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FILEVARIABLE >> OTHERVARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 Once we're done, we can close the file with its =close= function:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 FILEVARIABLE.close();
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -147,7 +147,7 @@ FILEVARIABLE.close();
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./a.out
 
 -- READ LINES PROGRAM --
@@ -162,7 +162,7 @@ READ: bank, and of having nothing to do: once or twice she had peeped into
 READ: the book her sister was reading, but it had no pictures or
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -171,9 +171,9 @@ Once we have an input file variable we can also use the =getline=
 function to read in whole lines of text at a time, similar to with
 the =cin= command:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 getline( FILEVARIABLE, STRINGVARIABLE );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -189,7 +189,7 @@ getline( FILEVARIABLE, STRINGVARIABLE );
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./a.out
 
 -- READ WHOLE FILE PROGRAM --
@@ -204,19 +204,19 @@ Not enough arguments! Expected: ./a.out FILENAME
 5: without pictures or conversations?”
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Reading in an entire file's contents one line at a time:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 while ( getline( infile, VARIABLE ) )
 {
     // VARIABLE holds one line from the document
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -235,7 +235,7 @@ file - one line at a time.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./prepend.exe file1.txt [DONE]
 -- STRING PREPEND PROGRAM --
 Reading file [file1.txt] and prepending line "[DONE]" to each line
@@ -254,7 +254,7 @@ Reading file [file1.txt] and prepending line "[DONE]" to each line
 [DONE] 6:00 Eat dinner
 [DONE] 7:00 ???
 [DONE] 9:00 Go to sleep
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -278,7 +278,7 @@ Documentation for the string library += operator is here:
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./compare.exe file2.txt file3.txt
 -- STRING APPEND PROGRAM --
 Comparing file [file2.txt] to [file3.txt]
@@ -292,7 +292,7 @@ LINE 5: File 1 69 characters  File 2 79 characters  Result: -19
 LINE 6: File 1 46 characters  File 2 0 characters   Result: 46
 LINE 7: File 1 0 characters   File 2 21 characters  Result: -21
 LINE 8: File 1 18 characters  File 2 0 characters   Result: 18
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -314,7 +314,7 @@ Documentation for the string library compare function is here:
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./replacer.exe filein.txt ripe moldy
 -- STRING REPLACE PROGRAM --
 Searching for "ripe" and replacing with "moldy" in file [filein.txt]
@@ -325,7 +325,7 @@ a trellised vine. She resorted to all her tricks to get at them, but
 wearied herself in vain, for she could not reach them. At last she
 turned away, hiding her disappointment and saying: "The Grapes are sour,
 and not moldy as I thought."
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*

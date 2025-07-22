@@ -4,7 +4,7 @@
 
 With program arguments:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./debug.exe
 NOT ENOUGH ARGUMENTS!
 Option 1: ./debug.exe LETTERSTART LETTEREND
@@ -29,7 +29,7 @@ Run tester...
  TOTAL TESTS: 4, PASS:  4, FAIL:  0
  ******************   PERFECT!   *******************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -64,7 +64,7 @@ solution - you will change it to a /recursive/ solution.
 
 With program arguments:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./debug.exe
 NOT ENOUGH ARGUMENTS!
 Option 1: ./debug.exe n
@@ -85,7 +85,7 @@ Run tester...
  TOTAL TESTS: 1, PASS:  1, FAIL:  0
  ******************   PERFECT!   *******************
   #-------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -121,7 +121,7 @@ $$ n! = n \cdot (n-1) \cdot ... \cdot 2 \cdot 1 $$
 
 With program arguments:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./debug.exe
 NOT ENOUGH ARGUMENTS!
 Option 1: ./debug.exe text phrase blah blah blah
@@ -150,7 +150,7 @@ Run tester...
 ./uppercase.exe this is a series of TEXT!
 Search text "thisisaseriesofTEXT!" for first upper-case letter:
 Result: T
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*

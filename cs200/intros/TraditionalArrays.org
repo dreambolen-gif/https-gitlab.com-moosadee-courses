@@ -33,7 +33,7 @@ variables and write the same code over and over to manage it:
 *Example:* Creating separate variables for three students and
 creating 3 different prompts and inputs for each variable
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string student1, student2, student3;
 
 cout << "Enter student 1 name: ";
@@ -44,7 +44,7 @@ cin >> student2;
 
 cout << "Enter student 3 name: ";
 cin >> student3;
-\end{lstlisting}
+#+END_SRC
 
 This would quickly become unmanageable if you were writing a program
 with tens, hundreds, or thousands of students stored in it. Instead, we can make use of
@@ -54,14 +54,14 @@ with tens, hundreds, or thousands of students stored in it. Instead, we can make
 *Example:* Creating an array and asking the user to enter a value for every
 element of the array
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string students[100];
 for ( int i = 0; i < 100; i++ )
 {
   cout << "Enter student " << (i+1) << " name: ";
   cin >> student[i];
 }
-\end{lstlisting}
+#+END_SRC
 
 Arrays allow us to operate on the same name (e.g., =student=), but addressing
 different *elements* of the array with an *index* number. This way, we can
@@ -94,10 +94,10 @@ that we need to specify an array *size* during declaration:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Declaring an array of strings of size 100
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // An array of size 100
 string students[100];
-\end{lstlisting}
+#+END_SRC
 
 Or, if we already have data to put into it, we can initialize it with an
 *initializer list*. Then the array will be sized at however many items you
@@ -107,10 +107,10 @@ give it.
 *Example:* Declaring an array of strings, initializing the data with an
 initializer list
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // An array of size 4
 string students[] = {"Rai", "Anuj", "Rebekah", "Rose"};
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
@@ -126,10 +126,10 @@ size of the array.
 *Example:* Using a named constant integer and using it to define how many
 elements are in a new array
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int MAX_STUDENTS = 100;
 string students[MAX_STUDENTS];
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *A variable to store the # of items in the array*
@@ -149,14 +149,14 @@ to track how many items we've stored in the array.
 *Example:* Declaring an array, storing a value for the element at index 0,
 adding 1 to the item count
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int MAX_STUDENTS = 100;   // total array size
 int studentCount = 0;           // how many elements
 string students[MAX_STUDENTS];  // array declaration
 
 students[0] = "Rai";            // setting up first student
 studentCount++;                 // adding 1 to student count
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Array data types*
@@ -206,7 +206,7 @@ So, declaring an array and accessing its values can look like this:
 *Example:* Declaring an array and storing values for each element, displaying
 the value of the element at index 0
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string courses[4];
 courses[0] = "CS 134";
 courses[1] = "CS 200";
@@ -214,7 +214,7 @@ courses[2] = "CS 210";
 courses[3] = "ASL 120";
 
 cout << "First course: " << courses[0] << endl;
-\end{lstlisting}
+#+END_SRC
 
 Or, with modern C++ (from 2011 and later) you can initialize an array with an
 initializer list, ={}=
@@ -222,7 +222,7 @@ initializer list, ={}=
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Using an initializer list to initialize an array's elements
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string courses[4] = {
   "CS 134",
   "CS 200",
@@ -231,7 +231,7 @@ string courses[4] = {
 };
 
 cout << "First course: " << courses[0] << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+BEGIN_hint
 *Design!*
@@ -264,7 +264,7 @@ An example memory address is: 0x7ffd1f7ba26c.
 *Example:* Here's a simple program that creates two different variables,
 assigns values, and outputs the values and their memory addresses:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main()
 {
     int num = 10;
@@ -277,41 +277,41 @@ int main()
 
     return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 When it is run, it will give output like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 The variable 'num' has a value of 10
 at the address 0x7fff28b210bc
 
 The variable 'name' has a value of "Hello!"
 at the address 0x7fff28b210c0
-\end{lstlisting}
+#+END_SRC
 
 Because we need to know the array's size at compile time (while writing the
 program, vs. run time, while the program is running), we can set the array size
 with an integer literal:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string studentNames[22];
-\end{lstlisting}
+#+END_SRC
 
 Or a named constant:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int TOTAL_SEATS = 22;
 string studentNames[TOTAL_SEATS];
-\end{lstlisting}
+#+END_SRC
 
 But not a variable:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int totalSeats;
 cout << "Enter total seats: ";
 cin >> totalSeats;
 string studentNames[totalSeats];
-\end{lstlisting}
+#+END_SRC
 
 Though down the road we will be able to create a "Dynamic Variable", which we
 can set its size during runtime with a variable - but not right now with these
@@ -335,10 +335,10 @@ re-write the same code over and over.
 
 Let's say we have our student array and a maximum amount of 22 seats:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int TOTAL_SEATS = 22;
 string students[TOTAL_SEATS];
-\end{lstlisting}
+#+END_SRC
 
 One design consideration to think about here is that, if we iterate from i = 0
 to =TOTAL_SEATS=, we're going to iterate over seats that have students AND seats
@@ -349,9 +349,9 @@ space drawing blank links for empty seats?
 In this case we usually need to keep a variable to track how many items we're
 actually storing in the array. For example:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int studentCount;
-\end{lstlisting}
+#+END_SRC
 
 so the =TOTAL_SEATS= would be the size of the array, but the studentCount might
 be less than or equal to that number. Every time we added a student we would
@@ -378,12 +378,12 @@ they want to edit.
 *Example:* Asking the user to enter an index and displaying the
 element at that index
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Edit which item? (0-9): ";
 cin >> itemIndex;
 cout << "Enter price for item: ";
 cin >> prices[ itemIndex ];
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** *Design pattern: Asking the user to enter all elements*
@@ -402,7 +402,7 @@ starting at 0.
 *Example:* Iterating over an array, asking the user to enter each
 element's value
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int TOTAL_ITEMS = 10;
 float prices[TOTAL_ITEMS];
 
@@ -411,7 +411,7 @@ for ( int i = 0; i < TOTAL_ITEMS; i++ )
   cout << "Enter price for item " << (i+1) << ": ";
   cin >> prices[i];
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** *Code pattern: Displaying all items in an array*
@@ -422,7 +422,7 @@ items we know we're storing data in. Recall that we usually will have an extra
 integer variable to count how many items have actually been stored in the
 array, which is different from the total array size.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int MAX_STUDENTS = 100;
 int studentCount = 0;
 string students[MAX_STUDENTS];
@@ -436,16 +436,16 @@ for ( int i = 0; i < studentCount; i++ )
   cout << "Student " << (i+1)
     << " is " << students[i] << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 You can also use a *range-based for loop* in versions of C++ from 2011 or later:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( auto & student : students )
 {
   cout << student << endl;
 }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -456,7 +456,7 @@ the =elementCount= to 0 afterwards.
 
 *Example:* Iterating over an array and setting each element's value to 0
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void Clear( string arr[], int & elementCount )
 {
   for ( int i = 0; i < elementCount; i++ )
@@ -465,7 +465,7 @@ void Clear( string arr[], int & elementCount )
   }
   elementCount = 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -478,14 +478,14 @@ figure out where in the array it will go.
 *Example:* Asking the user t o enter a new value, storing it in the array at
 the first available empty space
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void AddItem( string arr[], int & elementCount )
 {
   cout << "Enter new element: ";
   cin >> arr[ elementCount ];
   elementCount++;
 }
-\end{lstlisting}
+#+END_SRC
 
 For an array, =elementCount= starts at 0 when the array is empty. This also
 happens to be the *index* where we will insert our first element - at 0.
@@ -534,7 +534,7 @@ the data we need.
 *Example:* Using 3 parallel arrays to store a dish's name, price, and if
 its vegetarian
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 const int MAX_DISHES = 20;
 int dishCount = 0;
 
@@ -564,7 +564,7 @@ for ( int i = 0; i < dishCount; i++ )
 int whichDish;
 cout << "Selection: ";
 cin >> whichDish;
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Multidimensional arrays*
@@ -619,7 +619,7 @@ one nested in the other. The outer for loop will only increment once the inner
 one finishes its cycle. I usually put the *rows* as the outer loop and the
 *columns* as the inner-loop.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 for ( int row = 0; row < ROWS; row++ )
 {
     cout << "Row: " << row << endl;
@@ -630,15 +630,15 @@ for ( int row = 0; row < ROWS; row++ )
              << endl;
     }
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 ** *Example: Declaring a 2D and a 3D array*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string spreadsheet[32][32];	// rows and columns
 int vertices[4][4][4];		// x, y, z
-\end{lstlisting}
+#+END_SRC
 
 Let's say we wanted to turn a day planner into a program. Perhaps we
 originally stored the day plan like this:
@@ -658,11 +658,11 @@ day"...
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Declaring a 2D array of strings*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int DAYS_OF_WEEK = 7;
 int HOURS_IN_DAY = 24;
 string todo[ DAYS_OF_WEEK ][ HOURS_IN_DAY ];
-\end{lstlisting}
+#+END_SRC
 
 We could ask the user what day they want to set a task for, and if they type
 "Sunday" that could translate to 0, and "Saturday" could translate to 6 (or
@@ -684,7 +684,7 @@ appropriate indices:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Asking the user to enter a day and hour and using those as indices*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int day, hour;
 
 cout << "Enter the day:" << endl;
@@ -704,7 +704,7 @@ cin >> hour;
 
 cout << "Enter your task: ";
 cin >> todo[ day ][ hour ];
-\end{lstlisting}
+#+END_SRC
 
 With the user's week planned out, you could then display it back to the user by
 using a *nested for loop*: One loop for the day, one loop for the hour.
@@ -712,7 +712,7 @@ using a *nested for loop*: One loop for the day, one loop for the hour.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Nested for loop to display all elements of the 2D array*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "YOUR SCHEDULE" << endl;
 
 for ( int day = 0; day < DAYS_OF_WEEK; day++ )
@@ -724,7 +724,7 @@ for ( int day = 0; day < DAYS_OF_WEEK; day++ )
          << todo[ day ][ hour ] << endl;
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 Though you'd probably want to do some extra formatting; such as determining
 that if the day is 0, then write "Sunday" instead of the number "0".
@@ -745,7 +745,7 @@ the data changed*, then you would need to mark that array parameter as *const*.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Example:* Creating a function to iterate over all element of an array
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void DisplayAllItems( const string arr[], int size )
 {
   for ( int i = 0; i < size; i++ )
@@ -753,7 +753,7 @@ void DisplayAllItems( const string arr[], int size )
     cout << arr[i] << endl;
   }
 }
-\end{lstlisting}
+#+END_SRC
 
 When using an array as a parameter, you don't have to hard-code a size to it.
 You can leave the square brackets empty (but you DO need square brackets to

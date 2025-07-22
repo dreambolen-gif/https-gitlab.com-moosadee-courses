@@ -5,7 +5,7 @@
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 -- BUS STOP PROGRAM --
 ID        LATITUDE       LONGITUDE      STOP NAME
 -------------------------------------------------------------------
@@ -14,14 +14,14 @@ ID        LATITUDE       LONGITUDE      STOP NAME
 23515     39.06          -94.54         ON 35TH AT CLEVELAND WESTBOUND
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Declaration of a struct:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 struct STRUCTNAME
 {
     // Member variables
@@ -30,20 +30,20 @@ struct STRUCTNAME
     float FLOATVAR;
     int INTVAR;
 }; // semicolon reqiured!
-\end{lstlisting}
+#+END_SRC
 
 Declaring a variable whose type is that struct:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 STRUCTNAME VARIABLENAME;
-\end{lstlisting}
+#+END_SRC
 
 Accessing members of the struct via the variable:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 VARIABLENAME.STRVAR = "string";
 cout << VARIABLENAME.FLOATVAR << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -68,21 +68,21 @@ whose data types are =BusStop=. Set up each of the variables as follows:
 
 Further down, I've coded the header of a table:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << left
      << setw( 10 ) << "ID"
      << setw( 15 ) << "LATITUDE"
      << setw( 15 ) << "LONGITUDE"
      << setw( 50 ) << "STOP NAME"
      << endl << string( 80, '-' ) << endl;
-\end{lstlisting}
+#+END_SRC
 
 When the program is run, it will look like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ID        LATITUDE       LONGITUDE      STOP NAME
 -------------------------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 The =setw= function sets the column width of each field, and =left= sets it
 to left align (the default is right aligned). Below this section of code,
@@ -96,7 +96,7 @@ like ="ID"=, ="LATITUDE"=, etc, write each BusStop variable's data, like
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./recipe.exe 3
 
 -- COOKIE PROGRAM --
@@ -108,22 +108,22 @@ INGREDIENTS (3.00 batches)
 3. 3.00 total of egg
 
 -- GOODBYE! --
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Accessing a normal member variable of a struct-object:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 MYSTRUCT.MYVAR = 100;
-\end{lstlisting}
+#+END_SRC
 
 Accessing a variable inside a struct-object inside a struct-object:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 MYSTRUCT.SUBSTRUCT.MYVAR = "Hello";
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -158,27 +158,27 @@ to the screen. See the example output below.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./Movies.exe
 MOVIES:
 1. My Neighbor Totoro, 1988 (G)
 2. The Matrix, 1999 (R)
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Build the program with this command:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 g++ *.h *.cpp -o Movies.exe
-\end{lstlisting}
+#+END_SRC
 
 Run the program with this command:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./Movies.exe
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*

@@ -4,13 +4,13 @@
 * *Practice 1 - Greetings*
 
 ** *Example output*
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./Greet.exe
 
 -- GREETINGS PROGRAM --
 Welcome to CS 200, Semester: Summer 2025
 
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -29,14 +29,14 @@ Variable declarations require a data-type and a name. Variable names
 CANNOT have spaces. Style-wise, variable names should start with
 a lower-case letter.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 TYPE NAME;
-\end{lstlisting}
+#+END_SRC
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int number;
 string text;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Variable assignment*
@@ -44,10 +44,10 @@ string text;
 To assign a value to a variable, we use the assignment operator =.
 Note that string values must be written in double-quotes.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 STRINGVAR = "VALUE";
 INTVAR = 123;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Display text with cout*
@@ -57,9 +57,9 @@ to the screen. The =endl= command ends the line. You can chain
 multiple items together by putting the stream operator =<<= between
 the items.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cout << "TEXT: " << VARIABLE << endl;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Building the program*
@@ -76,11 +76,11 @@ After building, type in =./Greet.exe= to run the program.
 
 Three variables have already been declared:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string course_name;
 string season;
 int year;
-\end{lstlisting}
+#+END_SRC
 
 1. Assign values to each of the variables:
 
@@ -100,7 +100,7 @@ int year;
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./Sum.exe
 
 -- SUM PROGRAM --
@@ -112,7 +112,7 @@ $ ./Sum.exe 3 5
 -- SUM PROGRAM --
 3 + 5 = 8
 
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -122,9 +122,9 @@ $ ./Sum.exe 3 5
 An assignment statement can have a mathematical expression on the
 RHS (Right Hand Side):
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 VARIABLE = ITEM1 + ITEM2 - ITEM3;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Programs with arguments*
@@ -132,32 +132,32 @@ VARIABLE = ITEM1 + ITEM2 - ITEM3;
 Programs that take in arguments have a =main= function that looks
 like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main( int argCount, char* args[] )
-\end{lstlisting}
+#+END_SRC
 
 When a program has an argument, that means you run it
 and then provide additional information on the same line.
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 Running program without arguments:
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./Sum.exe
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 Running program with arguments:
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./Sum.exe 3 5
-\end{lstlisting}
+#+END_SRC
 
 The items given after the program name can be loaded into the
 program. They start off as strings, but we can convert them to
 integers with =stoi= or floats with =stof=.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int myNumber = stoi( args[1] );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Building the program*
@@ -193,7 +193,7 @@ store the result in the =result= variable.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./Order.exe
 
 -- ORDER PROGRAM --
@@ -208,7 +208,7 @@ Price, each: $2.99
 Amount ordered: 3
 Total price: $8.97
 
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -248,7 +248,7 @@ Afterwards, use =cout= statements to display each of the following items:
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./Recipe.exe
 
 -- RECIPE PROGRAM --
@@ -258,7 +258,7 @@ Choice: 0.5
 0.5 cups of butter
 0.25 cups of sugar
 1 cups of flour
-\end{lstlisting}
+#+END_SRC
 
 ** *Reference*
 
@@ -269,9 +269,9 @@ We can read text from the user's keyboard into a variable using the
 can use this to load integers, floats, booleans, doubles, strings,
 chars, etc.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 cin >> VARIABLE;
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Building the program*
@@ -302,7 +302,7 @@ After building, run the program with =./Recipe.exe=
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./Address.exe
 
 -- ADDRESS PROGRAM --
@@ -315,7 +315,7 @@ Enter zipcode: 64111-1818
 4525 Oak Street
 Room 123
 Kansas City, MO 64111-1818
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -327,9 +327,9 @@ a *string* variable using the =getline= function. This only works
 for strings, but will allow you to enter a string with spaces in it.
 (=cin >> STR;= won't allow spaces!)
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 getline( cin, VARIABLE );
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Building the program*
@@ -359,7 +359,7 @@ After building, run the program with =./Address.exe=
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./Apart.exe
 -- APARTMENT PROGRAM --
 Not enough arguments! Expected: ./a.out ROOM1NAME ROOM1WIDTH ROOM1LENGTH ROOM2NAME ROOM2WIDTH ROOM2LENGTH
@@ -377,7 +377,7 @@ Area: 500 sqft
 
 Total apartment sqft: 620
 
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*

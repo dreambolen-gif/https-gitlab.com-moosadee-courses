@@ -2,20 +2,20 @@
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 1. Add item          2. Checkout
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
  Function definition, no inputs, no outputs:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 void FUNCTIONNAME()
 {
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -41,21 +41,21 @@ with a semicolon ; at the end.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Enter an amount of money: 5.3
 $5.30
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Function definition, yes inputs, no outputs:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 void FUNCTIONNAME( TYPE1 VARIABLE1 )
 {
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -80,18 +80,18 @@ semicolon ; at the end.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Tax rate is: 9.61
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 RETURNTYPE FUNCTIONNAME()
 {
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -116,22 +116,22 @@ the screen.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 Enter price: $3.5
 Enter tax: %9.58
 Updated price: $3.8353
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
 
 Function definition, yes inputs, yes outputs:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 RETURNTYPE FUNCTIONNAME( TYPE1 VARIABLE1, TYPE2 VARIABLE2 )
 {
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
@@ -162,7 +162,7 @@ to the screen.
 
 ** *Example output*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ## BANK PRORGAM ################################################################
 
 New checking and saving accounts created for account #5000.
@@ -177,7 +177,7 @@ MEM ID    TYPE           BALANCE
 -----------------------------------
 5001      CHECKING       846.00
 5001      SAVINGS        954.00
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Reference*
@@ -187,17 +187,17 @@ MEM ID    TYPE           BALANCE
 To build a program with .h and .cpp files, you can do that quickly
 with:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 g++ *.h *.cpp
-\end{lstlisting}
+#+END_SRC
 
 *** *Generating a random number*
 
 To generate a random integer between 0 and 999, you can use:
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 int randval = rand() % 1000;
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -205,20 +205,20 @@ int randval = rand() % 1000;
 
 Within the BankAccount.h the following struct is declared:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 struct BankAccount
 {
     int memberId;
     float balance;
 };
-\end{lstlisting}
+#+END_SRC
 
 Within the Functions.h file two functions are declared:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 void NewAccount( int& lastAccount, BankAccount& checking, BankAccount& savings );
 void DisplayAccounts( const BankAccount& checking, const BankAccount& savings );
-\end{lstlisting}
+#+END_SRC
 
 You will be working with these while implementing the functions for this
 program.
@@ -273,7 +273,7 @@ member IDs will be incremented by 1, so they don't have the same value.
 
 Running the program:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 $ ./debug.exe
 COURSE    CATEGORY                      SCORE%    WEIGHT%   ADJUSTED
 --------------------------------------------------------------------------------
@@ -293,12 +293,12 @@ CS200 score: 64.2% (D)
 CS210 score: 77.4% (C)
 
 GPA: 1.5
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 Running the tests (not passing):
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   $ ./debug.exe test
   Run tester...
 
@@ -336,12 +336,12 @@ Running the tests (not passing):
    TESTING COMPLETE.
    TOTAL TESTS: 9, PASS:  0, FAIL:  9
   #----------------------------------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 Running the tests (all passing):
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   $ ./debug.exe test
   Run tester...
          XYZ                          Exam       100        50        50
@@ -356,7 +356,7 @@ Running the tests (all passing):
    TOTAL TESTS: 9, PASS:  9, FAIL:  0
    ********************************   PERFECT!   *****************************
   #----------------------------------------------------------------------------
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
@@ -371,7 +371,7 @@ build command a little harder to write out manually, so I've provided a
 
 To build the program, use the =make= command:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
  $ make
 Please wait, now building...
 
@@ -384,56 +384,56 @@ Once build is done you can run the program in one of these ways:
   ./debug.exe test                Run the unit tests
   gdb debug.exe                   Run program in the debugger
                                   (lldb instead of gdb on Mac)
-\end{lstlisting}
+#+END_SRC
 
 Afterwards you can run the program itself with:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./debug.exe
-\end{lstlisting}
+#+END_SRC
 
 Or run the propgram's automated tests with:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 ** *Instructions*
 
 *Build and run the tests before starting!* To build and run:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 make
 
   (WAIT A MOMENT)
 
 ./debug.exe test
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../../latex/new-paragraph.org"
 Within the Assignment.h file the =AssignmentType= struct is declared:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 struct AssignmentType
 {
     string category;
     int scorePercent;
     float classWeightPercent;
 };
-\end{lstlisting}
+#+END_SRC
 
 Within the Functions.h file the functions are declared:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 char ScoreToFinalGrade( float score );
 float CalculateGPA( vector<char> grades );
 float CalculateClassPercent( string course,
                              vector<AssignmentType> assignments );
 void AssignmentTableHeader();
 int GetRandomGrade();
-\end{lstlisting}
+#+END_SRC
 
 You will work with these in Functions.cpp.
 

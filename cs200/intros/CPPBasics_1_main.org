@@ -43,13 +43,13 @@ though this name is not required.
 
 The bare-minimum C++ program looks like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main()
 {
   // Code goes here
   return 0;
 }
-\end{lstlisting}
+#+END_SRC
 
 Every C++ program begins at a =main()= function.
 
@@ -87,9 +87,9 @@ The compiler program we are using in class is called =g++= (or
 out our code, we can open up a *terminal* in VS Code and enter the
 command:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   g++ main.cpp
-\end{lstlisting}
+#+END_SRC
 
 \vspace{0.5cm}
 
@@ -99,18 +99,18 @@ generate =a.exe= (on Windows) or =a.out= (on Linux/Mac), but we can
 always rename our program, or we can tell g++ what to name our
 program in the same step:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   g++ main.cpp -o MyProgram.exe
-\end{lstlisting}
+#+END_SRC
 
 \vspace{0.5cm}
 
 Once we're ready to run our program, we would then launch it from
 the terminal like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
   ./MyProgram.exe
-\end{lstlisting}
+#+END_SRC
 
 \vspace{0.5cm}
 
@@ -126,15 +126,15 @@ pre-written code we can use. To gain access to the cout
 ([[https://www.stroustrup.com/bs_faq2.html#cout][character-output]]) statement, we need to add this at the top of our
 C++ program file:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 #include <iostream>
-\end{lstlisting}
+#+END_SRC
 
 After that, we can use the cout command to display text like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 std::cout << "Hello!";
-\end{lstlisting}
+#+END_SRC
 
 The =std::= prefix stands for "STandarD", as in the C++ standard
 library. This command will display "Hello!" to the screen when the
@@ -143,15 +143,15 @@ program is built and run.
 You can also add empty lines to the program using the endl (end-line)
 command:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 std::cout << std::endl;
-\end{lstlisting}
+#+END_SRC
 
 And these commands can be chained together:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 std::cout << "Hello!" << std::endl << "World!" << std::endl;
-\end{lstlisting}
+#+END_SRC
 
 The =<<= sign is known as the *output stream operator.*
 
@@ -167,9 +167,9 @@ as additional data to work with. We can also add program arguments to
 our programs. To do that, we need to add some additional information
 within main()'s parentheses - the parameter list:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int main( int argCount, char* arguments[] )
-\end{lstlisting}
+#+END_SRC
 
 (Note: We can change the name of =argCount= and arguments to anything,
 so many programs use "=argc=" to stand for argument count and "=argv="
@@ -180,9 +180,9 @@ we will learn about these later. The arguments item is essentially a
 list of input items passed to the program. argCount will also contain
 the amount of arguments passed in. So, if a program is run like this:
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal
 ./program ONE two THREE
-\end{lstlisting}
+#+END_SRC
 
 Then it would have 4 total arguments (the program name counts as one),
 with "ONE" being argument #1, "two" being argument #2, and "THREE"

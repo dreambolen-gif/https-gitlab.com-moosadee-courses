@@ -33,17 +33,9 @@ keyboard, we use the =cin= command (pronounced as "c-in" or
 
 *Example:* Reading input into one variable
 
-#+BEGIN_EXPORT LATEX
-\begin{lstlisting}[style=cpp]
-cin >> VARIABLENAME;
-\end{lstlisting}
-#+END_EXPORT
-
-#+BEGIN_EXPORT HTML
-#+BEGIN_SRC CPP
+#+BEGIN_SRC cpp
 cin >> VARIABLENAME;
 #+END_SRC
-#+END_EXPORT
 
 You can also chain cin statements together to read multiple values
 for multiple variables:
@@ -51,9 +43,9 @@ for multiple variables:
 *Example:* Inputting data into multiple variables at once (separated
 by spaces)
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cin >> VARIABLENAME1 >> VARIABLENAME2 >> ETC;
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Strings and =cin >>=*
@@ -66,10 +58,10 @@ capture spaces or tabs. For example:
 *Example:* Getting one word (ends at spaces) with the input stream
 operator
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string name;
 cin >> name;
-\end{lstlisting}
+#+END_SRC
 
 If you enter "Rachel Singh", name will contain "Rachel". To capture
 spaces, you need to use a different function.
@@ -85,10 +77,10 @@ multiple words. For example:
 *Example:* Getting a full line of text (including spaces) with the
 getline function
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string name;
 getline(cin, name);
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *Mixing =cin >> var;= and =getline(cin, var);=*
@@ -97,11 +89,11 @@ If you mix =cin >> var;= and =getline(cin, var);=, you might encounter
 issues with the input buffer. To avoid this, use =cin.ignore();= before
 =getline(cin, var);= if you used =cin >> var;= before it.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 int number;
 string text;
 
 cin >> number;
 cin.ignore();
 getline( cin, text );
-\end{lstlisting}
+#+END_SRC

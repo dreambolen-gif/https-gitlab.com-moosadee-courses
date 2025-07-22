@@ -133,7 +133,7 @@ variable by its name, and that's all.
 *C++ source:* Code that uses integers to figure out how many candies
 each kid should get:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Declaring variables and assigning values
 int totalCandies{10};
 int totalKids{5};
@@ -143,18 +143,18 @@ int candiesPerKid{totalCandies / totalKids};
 totalCandies = 100;
 totalKids = 10;
 candiesPerKid = totalCandies / totalKids;
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Code to display the price plus tax to the user
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float price = 9.99;
 float tax = 0.11;
 // Text output to the screen. Can do math within!
 cout << "Please pay " << (price + price * tax);
-\end{lstlisting}
+#+END_SRC
 
 
 *Additional information: Modern C++: =auto=*
@@ -167,12 +167,12 @@ variable's data type, so you don't have to explicitly define it:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Usage of =auto= keyword in modern C++
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 auto price = 9.99;      // it's a double!
 auto price2 = 2.95f;    // it's a float!
 auto player = '@';      // it's a char!
 auto amount = 20;       // it's an int!
-\end{lstlisting}
+#+END_SRC
 
 ** *Variable assignment*
 
@@ -200,18 +200,18 @@ type, whose value you want to copy over.
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Assigning literal values to variables
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 price = 9.99;       // 9.99 is a float literal
 state = "Kansas";   // "Kansas" is a string literal
 operation = '+';    // '+' is a char literal
-\end{lstlisting}
+#+END_SRC
 
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *C++ source:* Copying student3's value to the bestStudent variable
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Declare and initialize our variables
 string student1 = "Hikaru";
 string student2 = "Umi";
@@ -220,7 +220,7 @@ string bestStudent;
 
 // Assignment statement
 bestStudent = student3;
-\end{lstlisting}
+#+END_SRC
 
 #+ATTR_LATEX: :width 0.6\textwidth
 [[file:../../images/bytopic/variables/assignment.png]]
@@ -229,9 +229,9 @@ bestStudent = student3;
 
 If you use two variables in an assignment statement, like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 bestStudent = myName;
-\end{lstlisting}
+#+END_SRC
 
 This will copy the value in =myName= and store that copy
 in =bestStudent=.
@@ -242,18 +242,18 @@ When we *declare a variable and give it a value in the same line*
 *of code*, that is called /initialization/. The equal sign /can/ be
 used in this regard:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string productName = "Candybar";
 float productPrice = 3.25;
-\end{lstlisting}
+#+END_SRC
 
 But with more modern C++, it's recommended that we use
 /braced initialization/:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string productName{ "Candybar" };
 float productPrice{ 3.25 };
-\end{lstlisting}
+#+END_SRC
 
 You might see both of these ways used to initialize variables
 in *starter code*.
@@ -274,9 +274,9 @@ Whenever you find yourself using a literal value in your assignment
 statements, you may want to think about whether you should replace it
 with a *named constant* instead.
 
-\begin{lstlisting}[style=form]
+#+BEGIN_SRC form
 const CONSTNAME = LITERAL;
-\end{lstlisting}
+#+END_SRC
 
 A named constant looks like a variable when you declare it, but it
 also has the keyword const - meaning that the value can't change after
@@ -284,20 +284,20 @@ its declaration.
 
 Let's say you wrote a program and hard-coded the tax rate:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Somewhere in the code...
 totalPrice = cartTotal + ( cartTotal * 0.0948 );
 
 // Somewhere else in the code...
 cout << 0.0948 << " sales tax" << endl;
-\end{lstlisting}
+#+END_SRC
 
 Then the tax rate changes later on. You would have to go into your
 program and search for "0.0948" and update all those places! Instead,
 it would have been easier to assign the tax rate ONCE to a named
 constant and referred to that instead:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Beginning of program somewhere...
 const SALES_TAX = 0.0948;
 
@@ -306,7 +306,7 @@ totalPrice = cartTotal + (cartTotal * SALES_TAX);
 
 // Somewhere else in the code...
 cout << SALES_TAX << " sales tax" << endl;
-\end{lstlisting}
+#+END_SRC
 
 If you ever find yourself using the same literal multiple times in
 your program, then perhaps consider replacing it with a named constant.
@@ -359,16 +359,16 @@ you even do with them?
 Using the =cout= (character-out) statement, you can display text to
 the screen with string literals:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << "Hello, world!" << endl;
-\end{lstlisting}
+#+END_SRC
 
 But you can also display the values stored within variables, simply
 by using the variable's name:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 cout << myUsername << endl;
-\end{lstlisting}
+#+END_SRC
 
 You can also chain as many literals, variables, and commands together
 as long as they have the output stream operator =<<= in-between.
@@ -377,11 +377,11 @@ as long as they have the output stream operator =<<= in-between.
 *C++ source:* Displaying multiple string literals and variable values
 in one =cout= statement
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
   cout << "Student: " << name
        << endl << "GPA: " << gpa
        << endl << "Year: " << year << endl << endl;
-\end{lstlisting}
+#+END_SRC
 
 ~
 
@@ -390,22 +390,22 @@ in one =cout= statement
 We can use the =cin= (character-in) statement to get the user to
 enter something on the keyboard and store that data into a variable:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 float gpa;
 cin >> gpa;
-\end{lstlisting}
+#+END_SRC
 
 =cin >>= can be used on strings, but it will not read anything after
 a space. Instead, we use the =getline= function to read whole lines
 of text into =string= variables:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string oneLine;
 getline( cin, oneLine );
 
 string oneWord;
 cin >> oneWord;
-\end{lstlisting}
+#+END_SRC
 
 There will be more information on input and output in a later section.
 
@@ -430,21 +430,21 @@ When you do a math operation and you want to use the result elsewhere
 in the program, make sure you're storing the result in a variable via
 an assignment statement! If you just do this, nothing will happen:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 totalCats + 1;
-\end{lstlisting}
+#+END_SRC
 
 You can use an assignment statement to store the result in a new variable:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 newCatTotal = totalCats + 1;
-\end{lstlisting}
+#+END_SRC
 
 Or overwrite the variable you're working with:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 totalCats = totalCats + 1;
-\end{lstlisting}
+#+END_SRC
 
 #+ATTR_LATEX: :width 0.2\textwidth
 [[file:../../images/bytopic/variables/cats.png]]
@@ -454,13 +454,13 @@ There are also shortcut operations you can use to quickly do some
 math and overwrite the original variable. This works with each of the
 arithmetic operations:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 // Long way:
 totalCats = totalCats + 5;
 
 // Compound operation:
 totalCats += 5;
-\end{lstlisting}
+#+END_SRC
 
 *Other shorthand:*
 
@@ -488,13 +488,13 @@ Reference (We will cover more with strings in a later part).
 You can use the =+= symbol to combine strings together. When used
 in this context, the + sign is called the concatenation operator.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string type = "pepperoni";
 string food = "pizza";
 
 // Creates the string "pepperoni pizza"
 string order = type + " " + food;
-\end{lstlisting}
+#+END_SRC
 
 *Letter-of-the-string*
 
@@ -502,7 +502,7 @@ You can also use the subscript operator =[ ]= (more on this when we
 cover arrays) to access a letter at some position in the string.
 Note that in C++, the position starts at 0, not 1.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp
 string food = "pizza";
 
 char letter1 = food[0];  // Stores 'p'
@@ -510,4 +510,4 @@ char letter2 = food[1];  // Stores 'i'
 char letter3 = food[2];  // Stores 'z'
 char letter4 = food[3];  // Stores 'z'
 char letter5 = food[4];  // Stores 'a'
-\end{lstlisting}
+#+END_SRC
