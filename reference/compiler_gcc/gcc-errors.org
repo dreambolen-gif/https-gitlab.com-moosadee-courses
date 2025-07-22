@@ -1,0 +1,33 @@
+* g++: error: "No such file or directory. fatal error: no input files."
+
+*Error:*
+
+#+BEGIN_SRC
+g++: error: No such file or directory. fatal error: no input files.
+#+END_SRC
+
+*Solution:*
+
+This means that you used "Open Folder" in the wrong location. Please make sure to open up the subfolder for a given practice or graded program to work on in VS Code.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* make: "make is not recognized as the name of a cmdlet."
+
+*Error:*
+
+#+BEGIN_SRC
+make : The term 'make' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify
+that the path is correct and try again.
+At line:1 char:1
++ make debug
++ ~~~~
++ CategoryInfo : ObjectNotFound: (make:String) [], CommandNotFoundException
++ FullyQualifiedErrorId : CommandNotFoundException
+#+END_SRC
+
+*Solution:*
+
+You need to go to C:\MinGW\bin on your computer and rename the "mingw32-make.exe" program to "make.exe".

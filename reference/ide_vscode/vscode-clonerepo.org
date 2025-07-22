@@ -1,0 +1,51 @@
+
+- Once you have a GitLab account, the instructor
+  will set up a *course repository* for you.
+  This is a folder on a server where you can keep
+  your work backed up. You can sync between
+  the files on your desktop and any changes on the
+  server (the instructor may add new files or make
+  updates to your code to add comments).
+
+- *Copy repo URL:*
+  #+ATTR_LATEX: :width \textwidth
+  [[file:../../images/reference/vscode/vscode_clonerepo_copyurl.png]]
+  Go to your *GitLab repository webpage* and locate
+  the blue *code* button. Click on it, then copy the
+  URL underneath *Clone with HTTPS*.
+
+
+
+- *Clone repository:*
+  #+ATTR_LATEX: :width 0.5\textwidth
+  [[file:../../images/reference/vscode/vscode_clonerepo_clonerepository.png]]
+  Within *VSCode*, click on the icon on the left that looks
+  like a node branching into two nodes. This is the *source control*
+  tab. Click on the *Clone Repository* button.
+
+
+
+- *Clone in VS Code:*
+  [[file:../../images/reference/vscode/vscode_clonerepo_repourl.png]]
+  A little box will pop up at the top of VSCode asking
+  for a *repository URL*. Paste the copied URL from the
+  website here, then hit *enter*.
+
+- *Select repository destination:*
+  #+ATTR_LATEX: :width 0.8\textwidth
+  [[file:../../images/reference/vscode/vscode_clonerepo_setdestination.png]]
+  It will ask you to set a destination for your course folder.
+  I would suggest putting in in your *Documents* or *Desktop*.
+  Once you've found a location, click the
+  *Select as Repository Destination* button.
+
+- *View on computer:*
+  #+ATTR_LATEX: :width 0.6\textwidth
+  [[file:../../images/reference/vscode/vscode_clonerepo_onexplorer.png]]
+  Once it's been cloned, you will be able to see the folder
+  on your computer under the *file explorer*. You will
+  work from this directory.
+
+- As you work through assignments you will periodically
+  back up your work and sync it with the server, but
+  we will cover that later on.

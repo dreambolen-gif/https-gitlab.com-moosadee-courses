@@ -12,22 +12,30 @@
 
 * My college courses
 
-** Current semester
+** Current semester - Summer semester
 
 *** (CS 200) Course 2: Core C++
 
 - *Course content:* (Currently making updates for Summer 2025)
-  - [[file:cs200/CS200_book_current-bytype.pdf][Book organized by assignment type]]
-  - [[file:cs200/CS200_book_current-byunit.pdf][Book organized by unit]]
+  - [[https://rachel.likespizza.com/course-archives/202506_CS200.pdf][Book organized by assignment type]]
 
+** Current semester - Fall semester
+
+*** (CS 200) Course 2: Core C++
+
+- *Course content:*
+  - Textbook / course contents: [[file:cs200/book.pdf][PDF format]] /
+# [[file:cs200/web.org][Webpage format]
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
 
-Fall 2025 WIP
+- *Course content:*
+  - Fall 2025 WIP
 
 *** (CS 250) Course 4: Data Structures with C++
 
-Fall 2025 WIP
+- *Course content:*
+  - Fall 2025 WIP
 
 *** Semester changelog
 I make changes to the courses each semester. You can see the [[https://gitlab.com/moosadee/courses/-/blob/main/changelog.org?ref_type=heads][changelog here]].
@@ -36,7 +44,7 @@ I make changes to the courses each semester. You can see the [[https://gitlab.co
 
 |      | Spring CS 200     | Spring CS 235     | Spring CS 250     | Summer CS 200    | Fall CS 200      | Fall CS 235      | Fall CS 250      | Others                             |
 |------+-------------------+-------------------+-------------------+------------------+------------------+------------------+------------------+------------------------------------|
-| 2025 | [[https://rachel.likespizza.com/course-archives/202501_CS200.pdf][🌸 CS200-2025-01]] | [[https://rachel.likespizza.com/course-archives/202501_CS235.pdf][🌸 CS235-2025-01]] | [[https://rachel.likespizza.com/course-archives/202501_CS250.pdf][🌸 CS250-2025-01]] |                  |                  |                  |                  |                                    |
+| 2025 | [[https://rachel.likespizza.com/course-archives/202501_CS200.pdf][🌸 CS200-2025-01]] | [[https://rachel.likespizza.com/course-archives/202501_CS235.pdf][🌸 CS235-2025-01]] | [[https://rachel.likespizza.com/course-archives/202501_CS250.pdf][🌸 CS250-2025-01]] | [[https://rachel.likespizza.com/course-archives/202506_CS200.pdf][☀️ CS200-202506]] |                  |                  |                  |                                    |
 | 2024 | [[https://rachel.likespizza.com/course-archives/202401_CS200.pdf][🌸 CS200-202401]]  | [[https://rachel.likespizza.com/course-archives/202401_CS235.pdf][🌸 CS235-202401]]  | [[https://rachel.likespizza.com/course-archives/202401_CS250.pdf][🌸 CS250-202401]]  | [[https://rachel.likespizza.com/course-archives/202406_CS200.pdf][☀️ CS200-202406]] | [[https://rachel.likespizza.com/course-archives/202408_CS200.pdf][🍂 CS200-202408]] | [[https://rachel.likespizza.com/course-archives/202408CS235.pdf][🍂 CS235-202408]] | [[https://rachel.likespizza.com/course-archives/202408_CS250.pdf][🍂 CS250-202408]] |                                    |
 | 2023 | [[https://rachel.likespizza.com/course-archives/202301_CS200_TOC.pdf][🌸 CS200-202301]]  | [[https://rachel.likespizza.com/course-archives/202301_CS235_TOC.pdf][🌸 CS235-202301]]  | [[https://rachel.likespizza.com/course-archives/202301_CS250_TOC.pdf][🌸 CS250-202301]]  | [[https://rachel.likespizza.com/course-archives/202306_CS200_TOC.pdf][☀️ CS200-202306]] | [[https://rachel.likespizza.com/course-archives/202308_CS200_TOC.pdf][🍂 CS200-202308]] | [[https://rachel.likespizza.com/course-archives/202308_CS235_TOC.pdf][🍂 CS235-202308]] | [[https://rachel.likespizza.com/course-archives/202308_CS250_TOC.pdf][🍂 CS250-202308]] | [[https://rachel.likespizza.com/course-archives/202306_CS134_TOC.pdf][☀️ CS134-202306]] / [[https://rachel.likespizza.com/course-archives/202308_CS134_TOC.pdf][🍂 CS134-202308]] |
 | 2022 | [[https://rachel.likespizza.com/course-archives/202201_CS200_TOC.pdf][🌸 CS200-202201]]  | [[https://rachel.likespizza.com/course-archives/202201_CS235_TOC.pdf][🌸 CS235-202201]]  | [[https://rachel.likespizza.com/course-archives/202201_CS250_TOC.pdf][🌸 CS250-202201]]  | [[https://rachel.likespizza.com/course-archives/202206_CS200_TOC.pdf][☀️ CS200-202206]] | [[https://rachel.likespizza.com/course-archives/202208_CS200_TOC.pdf][🍂 CS200-202208]] |                  |                  | [[https://rachel.likespizza.com/course-archives/202206_CS134_TOC.pdf][☀️ CS134-202206]] / [[https://rachel.likespizza.com/course-archives/202201_CS210_TOC.pdf][🌸 CS210-202201]] |

@@ -120,12 +120,12 @@ asgnSource[4]="getline.cpp"
 asgnSource[5]="apartment.cpp"
 
 asgnBuild=()
-asgnBuild[0]="DIR1/DIR2/*.cpp"
-asgnBuild[1]="DIR1/DIR2/*.cpp"
-asgnBuild[2]="DIR1/DIR2/*.cpp"
-asgnBuild[3]="DIR1/DIR2/*.cpp"
-asgnBuild[4]="DIR1/DIR2/*.cpp"
-asgnBuild[5]="DIR1/DIR2/*.cpp"
+asgnBuild[0]="LABDIR/DIR1/DIR2/*.cpp"
+asgnBuild[1]="LABDIR/DIR1/DIR2/*.cpp"
+asgnBuild[2]="LABDIR/DIR1/DIR2/*.cpp"
+asgnBuild[3]="LABDIR/DIR1/DIR2/*.cpp"
+asgnBuild[4]="LABDIR/DIR1/DIR2/*.cpp"
+asgnBuild[5]="LABDIR/DIR1/DIR2/*.cpp"
 
 asgnInputs=()
 

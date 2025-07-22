@@ -1,0 +1,29 @@
+
+- *Open in VS Code:*
+  #+ATTR_LATEX: :width 0.6\textwidth
+  [[file:../../images/reference/vscode/vscode_open1.png]]
+  Once you're ready to start programming, from the *File*
+  menu, select *Open Folder...*.
+
+- *Select folder:*
+  #+ATTR_LATEX: :width \textwidth
+  [[file:../../images/reference/vscode/vscode_open_repofolder.png]]
+  Locate your *repository folder*
+  (named something like cs200-username-repo).
+  Highlight the folder and click *Open Folder*.
+
+- *Project view:*
+  #+ATTR_LATEX: :width \textwidth
+  [[file:../../images/reference/vscode/vscode_repo_opened.png]]
+  You will be able to see all the contents of your repository on the left side.
+
+- The left view shows you all of the folders and files within the folder you opened.
+- You can double-click one of the folders (which have a =>= to its left)
+  to open it and you can see the code within the folder.
+  If you double-click a file it will open it in the editor view.
+- The right view shows the currently opened code file. You can edit your code in this view.
+
+
+# #+BEGIN_LATEX
+# \vspace{2cm}
+# #+END_LATEX

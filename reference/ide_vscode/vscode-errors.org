@@ -1,0 +1,24 @@
+
+* VSCode: Please clean your repository working tree before checkout.
+This means you have pending changes that you have not yet committed and thus
+backed up. Either revert files you don't need the changes of or add them to
+a changeset and create a commit, then you should be able to sync your code.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* VSCode: Can't push refs to remote. Try running "Pull" first to integrate your changes.
+
+Make sure to sync your changes to get latest from the server.
+
+#+ATTR_HTML: :width 100%
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode-source-sync.png]]
+
+If that doesn't work, click on the "Show Command Output" button in the
+error dialog to get a more descriptive error message.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX

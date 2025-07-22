@@ -1,5 +1,5 @@
 # -*- mode: org -*-
-#+TITLE: CS 200: Concepts of Programming using C++ (Summer 2025)
+#+TITLE: CS 200: Concepts of Programming using C++ (Fall 2025)
 #+AUTHOR: Rachel Wil Sha Singh
 
 #+OPTIONS: toc:3
@@ -14,6 +14,9 @@
 
 #+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 #+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
 --------------------------------------------------------------------
 # - *I will be updating this book with semester content as the semester
@@ -31,7 +34,6 @@
 #+BEGIN_LATEX
 \newpage
 #+END_LATEX
-
 
 # #+INCLUDE: "../../latex/new-paragraph.org"
 #
@@ -52,9 +54,20 @@
 # asdf
 # \end{review}
 
+* Fall 2025
+
+** Navigating the course and this book
+
+asdfadsf
+
+** Tentative schedule
+#+INCLUDE: "schedule.org"
+
+#+INCLUDE: "../latex/new-page.org"
 * Course contents
 
 # ------------------------------------------------------------------ Intros
+
 ** Concept introductions
 *** Unit 1 Intro: Welcome to the course!
 #+INCLUDE:"../share/intros/RWCourse.org"
@@ -218,25 +231,104 @@
 
 # ------------------------------------------------------------------ Project
 #+INCLUDE: "../latex/new-page.org"
-** Semester project
-#+INCLUDE: "projects/requirements.org"
 
+** Semester project
+
+- Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
+
+*** Milestone 01: Design models (Aug 25-31)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 02: Setup and build (Sept 1-7)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 04: Model structs (Sept 15-21)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 05: File I/O (Sept 22-28)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 06: Pointers (Sept 29-Oct 5)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 07: Vectors (Oct 6-12)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 08: Functions (Oct 13-19)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 09: Sorting (Oct 20-26)
+#+INCLUDE: "projects/milestone01.org"
+
+#+INCLUDE: "../latex/new-page.org"
+*** Milestone 11: Classes (Nov 3-9)
+#+INCLUDE: "projects/milestone01.org"
+
+# ------------------------------------------------------------------ Exam
+#+INCLUDE: "../latex/new-page.org"
+
+** About semester exams
+
+- Core concepts (70%): Multiple choice questions and such covering
+  basic concepts and vocabulary.
+- Coding and analysis (15%): Write-in coding and debugging problems.
+- Mock interview (15%): Schedule 15 minutes with the instructor
+  in person or via Zoom to demonstrate course knowledge.
 
 # ------------------------------------------------------------------ Additional
-# #+INCLUDE: "../latex/new-page.org"
+#+INCLUDE: "../latex/new-page.org"
 * Additional resources
 
-Work in progress
-
 # ------------------------------------------------------------------ Reference
-# #+INCLUDE: "../latex/new-page.org"
-** Reference pages
-*** VS Code
-Work in progress
+** VS Code
+*** How to open your project
+#+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
 
-*** Git and GitLab
+*** How to build and run your program
+#+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
 
-Work in progress
+*** How to *clone* your GitLab repository in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
+
+*** How to *add, commit, and sync* changes to GitLab in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
+
+*** Checking out a different GitLab *branch* to work on
+#+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
+
+
+#+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
+
+
+** GitLab
+
+*** How to view and claim tickets (issues)
+
+
+
+#+INCLUDE: "../reference/git_gitlab/git-errors.org"
+
+** g++ and make
+
+*** Build in the terminal with g++
+#+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
+
+*** Build in the terminal with make
+#+INCLUDE: "../reference/compiler_gcc/make-build.org"
+
+
+#+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
+
+** Debuggers gdb and lldb
+
+asdf
 
 # ------------------------------------------------------------------ Errors
 #+INCLUDE: "../latex/new-page.org"

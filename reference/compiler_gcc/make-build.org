@@ -1,0 +1,24 @@
+
+*How to build from the terminal using Makefiles:*
+
+[[file:../../images/reference/gcc/build_terminal_makefile_openterminal.png]]
+
+Navigate to the =Project_Makefile= folder on your computer and open this path in the Terminal, Command Prompt, or PowerShell.
+
+Type in the =make= command to build the program. It will start showing the build output:
+
+[[file:../../images/reference/gcc/build_terminal_makefile_build.png]]
+
+Once the build process is over, use =ls= to look at the files in the directory:
+
+#+ATTR_HTML: :class console
+#+BEGIN_SRC terminal :class terminal
+CPPReviewClasses_out  Makefile  obj
+#+END_SRC
+
+The file labeled "=_out=" is our executable file. To run the program, use the =./= command followed by
+the name of the program:
+
+[[file:../../images/reference/gcc/build_terminal_makefile_run.png]]
+
+Any time you make changes to a code file in the project, you will need to run =make= again to rebuild the code.

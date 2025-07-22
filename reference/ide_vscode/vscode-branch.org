@@ -1,0 +1,35 @@
+
+** Checking out a different branch
+
+[[file:../../images/reference/vscode/vscode_pullfrom.png]]
+
+From the source control tab in VS Code, click on the "..." icon next to the
+collapsable Source Control menu. Go to the "Pull, Push" menu, and select
+"Pull from...".
+
+[[file:../../images/reference/vscode/vscode_pullfrom2.png]]
+
+The command palette will drop down. Select the "main" branch to grab all the
+latest branches and information.
+
+If this doesn't work, from the VS Code terminal, you can also enter:
+
+#+BEGIN_SRC bash
+git pull
+#+END_SRC
+
+or
+
+#+BEGIN_SRC bash
+git pull origin main
+#+END_SRC
+
+[[file:../../images/reference/vscode/vscode_branch_view.png]]
+
+At the bottom of VS Code, click on the bar where it shows the name of the
+current branch that you're on. By default, this might be =main=.
+
+If the branch you want doesn't show up in the list (even when you start
+typing in the name), you may need to do a =git pull= to grab all the latest
+changes from the server. You'll want to do a pull anyway, to make sure that
+you are on the latest version of the codebase.

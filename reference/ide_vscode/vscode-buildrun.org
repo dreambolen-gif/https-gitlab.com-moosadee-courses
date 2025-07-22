@@ -1,0 +1,95 @@
+
+* *VSCode terminal*
+
+- *View > Terminal:*
+  #+ATTR_LATEX: :width 0.8\textwidth
+  [[file:../../images/reference/vscode/vscode_build_viewterminal.png]]
+  To open the terminal, click on the *View* dropdown
+  from the top menu and select *Terminal*.
+
+- The *Terminal* is a text interface, we will use some basic
+  commands to work with our code. The terminal has a
+  *prompt*, which displays the current folders that you're
+  inside of (called the *path*), and ends with a =>= sign.
+  You can type commands after the =>=.
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*Command: =ls= - LiSt files and folders*
+
+- If you type =ls= (that is a lower-case L and S) and hit ENTER, it will show you the files and folders in this location.
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_open_repo_terminal.png]]
+
+*Command: =cd= - Change Directory*
+
+- If you type =cd= and the name of a folder, it will move you into that folder. This can be useful to go between your different projects.
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_open_repo_terminal_cd.png]]
+
+- =cd FOLDERNAME= will put you inside the folder named, and
+- =cd ..= will take you out of the current folder you're in.
+
+--------------------------------------------------------------------------------
+
+* *Building your C++ program*
+
+- Every time you make a change to your C++ source code
+  you will have to *compile* (aka *build*) the code
+  into an executable (*.exe*) file.
+- For smaller projects, you will use the =g++= program directly.
+  For larger projects, we will use the =make= command to build our programs.
+
+
+
+** Build with g++
+#+INCLUDE: "../compiler_gcc/gcc-build.org"
+
+** Build with make
+#+INCLUDE: "../compiler_gcc/make-build.org"
+
+
+To do this, we use
+  the *g++* compiler program.
+
+- To run the program, we list
+  the program name first (=g++=) then give it any options
+  after a space. For g++, the option will be the code file
+  we want to build:
+
+#+ATTR_HTML: :width 100%
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_build_terminal_gpp.png]]
+
+- =g++ test.cpp= will build "test.cpp" into an executable file.
+  On *Windows*, it will generate *a.exe*. On Linux and Mac,
+  it will generate *a.out*. You can use the =ls= command
+  to make sure your program is shown.
+
+- If the build is successful, g++ won't give you any messages
+  and just return you to the prompt to enter a new command.
+  However, if there are syntax errors in your code, it will
+  display the errors afterwards. You will need to fix any
+  syntax errors in order to get the program to build.
+
+
+--------------------------------------------------------------------------------
+
+* *Running your program*
+
+- To run the program, use the =./PROGRAMNAME= command,
+  this runs your program. By default, g++ generates a
+  =a.exe= or =a.out= file, so to run you would use
+  =./a.exe= or =./a.out=:
+
+
+#+ATTR_HTML: :width 100%
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_build_terminal_run.png]]
+
+
+

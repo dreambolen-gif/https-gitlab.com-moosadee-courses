@@ -1,0 +1,17 @@
+
+* Error: "Attempting to check in one or more blobs which exceed the limit"
+
+Particularly with CS 250, this might occur for your CSV data file.
+You will want to make sure you /don't/ commit the CSV file to your
+repository.
+
+If you need to, you can undo some commits until you find
+the one where you committed the large file:
+
+Click on the "..." menu in the source control header, then go to
+the *Commit* submenu and select *Undo Last Commit*. You can do
+this several times.
+
+#+ATTR_HTML: :width 100%
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_undo_commit.png]]

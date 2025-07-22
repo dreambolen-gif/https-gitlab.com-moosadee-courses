@@ -1,0 +1,38 @@
+*Committing and syncing to back up your work*
+
+- Once you've made any changes to your repository,
+  under the *Source Control* tab (the branching icon),
+  it will show a little notification bubble with a number
+  in it.
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_changefile.png]]
+
+- From this page, you can back up your changes. In the little
+  text box, add a useful message to keep note of what you
+  changed (e.g., "Fixed bug with input", "Finished with u02 lab"),
+  then click the *Commit* button to make a backup snapshot.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/reference/vscode/vscode_changefile_commitmessage.png]]
+
+- After a commit, the button turns into a *Sync Changes* button.
+  This will send your changes to the server for long-term storage.
+  You will also need to save your files on the server so that
+  the instructor can see your work. You can click it any time
+  you're doing a commit to back up your work.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/reference/vscode/vscode_changefile_sync.png]]
+
+- Once you've synced your work, on the *GitLab repo website*
+  you will be able to see your latest commit message:
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_changefile_website1.png]]
+
+- If you click on the folder and file that you edited
+  you will be able to see the updates online as well:
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_changefile_website3.png]]
