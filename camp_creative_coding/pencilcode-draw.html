@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+<head>
+		<!-- 2025-06-02 Mon 09:16 -->
+		<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title> Pencil Code - Draw - Creative Coding </title>
+		<meta name="author" content="Rachel Wil Sha Singh" />
+		<meta name="generator" content="Org Mode" />
+		<style type="text/css">
+		 #content { max-width: 60em; margin: auto; }
+		 .title  { text-align: center;
+				 margin-bottom: .2em; }
+		 .subtitle { text-align: center;
+				 font-size: medium;
+				 font-weight: bold;
+				 margin-top:0; }
+		 .todo   { font-family: monospace; color: red; }
+		 .done   { font-family: monospace; color: green; }
+		 .priority { font-family: monospace; color: orange; }
+		 .tag    { background-color: #eee; font-family: monospace;
+				 padding: 2px; font-size: 80%; font-weight: normal; }
+		 .timestamp { color: #bebebe; }
+		 .timestamp-kwd { color: #5f9ea0; }
+		 .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+		 .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+		 .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+		 .underline { text-decoration: underline; }
+		 #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+		 p.verse { margin-left: 3%; }
+		 table tr { padding: 10px 0; vertical-align:top; }
+		 td.form { font-size: 1.5em; width: 35%; }
+		 td.desc { width: 50%; }
+		 td.img { width: 15%; }
+		 td.img img { width: 100%; }
+		 table { width: 100%; }
+		 .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
+		</style>
+		<link rel="stylesheet" type="text/css" href="../css/style.css" />
+		<link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+</head>
+
+<body>
+		<div id="content" class="content">
+				<div id="outline-container-org7db4c5e" class="outline-2">
+						<h2 id="org7db4c5e">🖥️ Creative Coding - Summer 2025</h2>
+						<div class="outline-text-2" id="text-org7db4c5e">
+								<div style="text-align:center;"><p style="font-size:20pt;">
+										<a href="https://bit.ly/creativecode-2025">🔗 bit.ly/creativecode-2025</a> |
+										<a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">🖼️ Student gallery</a> |
+										<a href="https://www.jccc.edu/academics/ce/summer-youth-ce/">🔗 JCCC Youth Enrichment</a>
+								</p></div>
+								<ul class="org-ul">
+										<li>Instructor: R.W. "Moose" Singh</li>
+										<li>Grades 7-9: July 28th - July 31st, 2025</li>
+								</ul>
+						</div>
+						<div id="outline-container-org94e0b5d" class="outline-3">
+								<div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
+										<h2> Pencil Code - Draw </h2>
+										<div style="text-align:left;">
+												<p><a href="https://gym.pencilcode.net/ref/">Full reference page</a></p>
+												<h3> Lesson 1: Basic drawing commands </h3>
+
+												<h4>Colors available</h4>
+												<p><img src="images/pencildraw-colors.png" title="a screenshot of the color list"></p>
+												<p>View all the colors <a href="https://gym.pencilcode.net/ref/">here in the Pencil Code reference page</a></p>
+
+												<hr><h4>Drawing a dot</h4>
+												<table>
+														<tr>
+																<td class="form"> <code>dot COLOR, SIZE</code> </td>
+																<td class="desc"> Draw a dot at the turtle's position, with some COLOR and SIZE given.
+																		<br><br> Example: <br>
+																		<code> dot red, 100 </code>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw01-dot.png" title="A screenshot of a big red circle underneath the turtle." style="width:100%;">
+																</td>
+														</tr>
+												</table>
+
+
+												<hr><h4>Setting your pen properties</h4>
+												<p>Before you begin drawing with the movement commands, you can set the pen's style</p>
+												<table>
+														<tr>
+																<td class="form"> <code>pen COLOR, SIZE</code> </td>
+																<td class="desc"> Set up a pen's style before movement
+																		<br><br> Example: <br>
+																		<code> pen red, 100 </code>
+																</td>
+																<td class="img"> &nbsp;
+																</td>
+														</tr>
+												</table>
+
+												<hr><h4>Moving the pen around</h4>
+												<p>You can move the turthe forward, backward, or rotate it right or left with these commands.</p>
+												<table>
+														<tr>
+																<td class="form"> <code>fd AMOUNT</code> </td>
+																<td class="desc"> Move forward some amount
+																		<br><br> Example: <br>
+																		<code>pen purple, 20</code>
+																		<code>fd 100 </code>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw02-fd.png" title="A purple line drawn forwards by the turtle." style="width:100%;">
+																</td>
+														</tr>
+														<tr>
+																<td class="form"> <code>bk AMOUNT</code> </td>
+																<td class="desc"> Move backward some amount
+																		<br><br> Example: <br>
+																		<code>pen purple, 20</code>
+																		<code>bk 100 </code>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw02-bk.png" title="A purple line drawn backwards by the turtle." style="width:100%;">
+																</td>
+														</tr>
+														<tr>
+																<td class="form"> <code>rt AMOUNT</code> </td>
+																<td class="desc"> Right turn by some degrees
+																		<br><br> Example: <br>
+																		<code>pen purple, 20</code>
+																		<code>rt 45 </code>
+																		<code>fd 100</code>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw02-rt.png" title="A purple line drawn by the turtle after a right turn." style="width:100%;">
+																</td>
+														</tr>
+														<tr>
+																<td class="form"> <code>lt AMOUNT</code> </td>
+																<td class="desc"> Left turn by some degrees
+																		<br><br> Example: <br>
+																		<code>pen purple, 20</code>
+																		<code>lt 45 </code>
+																		<code>fd 100</code>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw02-lt.png" title="A purple line drawn by the turtle after a left turn." style="width:100%;">
+																</td>
+														</tr>
+												</table>
+
+												<hr><h4>Setting the draw speed</h4>
+												<p>If the turtle moves too slow for you, you can adjust the speed. :)</p>
+												<ul>
+														<li><code> speed 5 </code> - 5 moves per second </li>
+														<li><code> speed 10 </code> - 10 moves per second </li>
+														<li><code> speed Infinity </code> - As fast as your computer can draw </li>
+												</ul>
+
+												<hr>
+												<div class="challenge">
+														<h4>Challenge 1</h4>
+														<p> Try to recreate some images like the following, or come up with a new idea! </p>
+
+														<p>
+																<a href="https://gitlab.com/-/snippets/4874334"><img src="images/pencildraw-c1-moo.png" title="the text MOO written with the pen tool."></a>
+																<a href="https://gitlab.com/-/snippets/4874337"><img src="images/pencildraw-c1-daisy.png" title="A geometric daisy."></a>
+																<a href="https://gitlab.com/-/snippets/4874339"><img src="images/pencildraw-c1-house.png" title="A house and tree."></a>
+														</p>
+
+														<p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+																<br>
+																Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+																<br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+														</p>
+												</div>
+
+												<hr><hr>
+												<h3> Lesson 2: Control flow </h3>
+
+												<h4>Looping</h4>
+												<p> You might want to repeat a command over and over, but copy/pasting the code is pretty ugly!
+														You can use a for loop instead!</p>
+
+												<table>
+														<tr>
+																<td class="form">
+<pre><code>for RANGE
+  INSTRUCTION 1
+  INSTRUCTION 2
+</code></pre>
+																</td>
+																<td class="desc"> You can specify a range like <code>[1..5]</code> to repeat 5 times. You can then use
+																		normal drawing instructions underneath, BUT you have to hit TAB to indent the looped commands.
+																		<br><br> Example: <br>
+<pre><code>for [1..8]
+  fd 100
+  dot 10, red
+  rt 45
+</code></pre>
+<br><br>
+You can also put loops within loops!
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw03-for.png" title="Eight red dots drawn in a pattern." style="width:100%;">
+																</td>
+														</tr>
+												</table>
+
+												<hr><h4>Variables</h4>
+												<p>You can store data in a VARIABLE, such as numbers. These can also change during the program.</p>
+
+												<table>
+														<tr>
+																<td class="form">
+<pre><code>varname = VALUE
+
+
+varname = varname + 5
+varname = othervar - 5
+</code></pre>
+																</td>
+																<td class="desc"> You can specify a range like <code>[1..5]</code> to repeat 5 times. You can then use
+																		normal drawing instructions underneath, BUT you have to hit TAB to indent the looped commands.
+																		<br><br>
+																		You can also do math operations on these numbers, adding, subtracting, multiplying, and dividing
+																		by other numbers or variables.
+																		<br><br> Example: <br>
+<pre><code>pen purple, 2
+rotate=15
+
+for [1..50]
+  fd 100
+  dot 10, red
+  rt rotate
+  rotate = rotate + 15
+</code></pre>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw03-var.png" title="A weird curly pattern." style="width:100%;">
+																</td>
+														</tr>
+												</table>
+
+
+												<!-- 
+												<hr><h4>Multiple turtles</h4>
+												<p>You can create multiple turtles and store them in variables.</p>
+
+												<table>
+														<tr>
+																<td class="form">
+<pre><code>varname = new Turtle
+varname.wear orange
+varname.fd 100
+</code></pre>
+																</td>
+																<td class="desc"> You can use this to create and command
+																		multiple turtles at once.
+																		<br><br> Example: <br>
+<pre><code>turtle2 = new Turtle
+turtle2.wear orange
+turtle2.rt 90
+turtle2.fd 100
+turtle2.lt 90
+
+pen green, 2
+fd 100
+
+turtle2.pen orange, 2
+turtle2.fd 100
+</code></pre>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw03-turtle.png" title="Two turtles!" style="width:100%;">
+																</td>
+														</tr>
+												</table>
+												-->
+
+												<hr><h4>Functions</h4>
+												<p>You can put a set of commands in a routine called a FUNCTION.</p>
+
+												<table>
+														<tr>
+																<td class="form">
+																		<pre><code>funcname = ->
+  INSTRUCTION 1
+  INSTRUCTION 2
+
+do funcname
+
+
+# ANOTHER EXAMPLE:
+funcname = (input) ->
+  fd input
+</code></pre>
+																</td>
+																<td class="desc"> Like with for loops you must indent the instructions that "belong"
+																		to the function.
+																		<br><br> Example: <br>
+																		<pre><code>pen green, 2
+
+square = ->
+  for [1..4]
+    fd 50
+    rt 90
+
+for [1..8]
+  do square
+  rt 45
+</code></pre>
+																</td>
+																<td class="img">
+																		<img src="images/pencildraw03-function.png" title="Two squares on top of each other" style="width:100%;">
+																</td>
+														</tr>
+												</table>
+
+
+
+
+
+
+
+
+												<hr>
+												<div class="challenge">
+														<h4>Challenge 2</h4>
+														<p> Try to recreate some images like the following, or come up with a new idea! </p>
+
+														<p>
+																<a href="https://gitlab.com/-/snippets/4874341"><img src="images/pencildraw-c2-spirograph.png" title="A geometric shape."></a>
+																<a href="https://gitlab.com/-/snippets/4874346"><img src="images/pencildraw-c2-flower.png" title="A geometric flower."></a>
+																<a href="https://gitlab.com/-/snippets/4874347"><img src="images/pencildraw-c2-idk.png" title="Circles" style="width:300px;"></a>
+														</p>
+
+														<p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+																<br>
+																Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+																<br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+														</p>
+												</div>
+
+												<hr><hr>
+
+										</div>
+								</div>
+						</div> <!-- outline-3 -->
+
+
+				</div>
+		</div>
+</body>
+
+</html>
