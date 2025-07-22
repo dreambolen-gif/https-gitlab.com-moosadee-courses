@@ -33,9 +33,17 @@ keyboard, we use the =cin= command (pronounced as "c-in" or
 
 *Example:* Reading input into one variable
 
+#+BEGIN_EXPORT LATEX
 \begin{lstlisting}[style=cpp]
 cin >> VARIABLENAME;
 \end{lstlisting}
+#+END_EXPORT
+
+#+BEGIN_EXPORT HTML
+#+BEGIN_SRC CPP
+cin >> VARIABLENAME;
+#+END_SRC
+#+END_EXPORT
 
 You can also chain cin statements together to read multiple values
 for multiple variables:
