@@ -24,8 +24,7 @@
 *** (CS 200) Course 2: Core C++
 
 - *Course content:*
-  - Textbook / course contents: [[file:cs200/book.pdf][PDF format]] /
-# [[file:cs200/web.org][Webpage format]
+  - Textbook / course contents: [[file:cs200/book.pdf][PDF format]] / [[file:cs200/https://gitlab.com/moosadee/courses/-/blob/main/cs200/web.org?ref_type=heads][Webpage format]]
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
 

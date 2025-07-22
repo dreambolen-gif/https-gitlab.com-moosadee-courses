@@ -57,8 +57,7 @@
 * Fall 2025
 
 ** Navigating the course and this book
-
-asdfadsf
+#+INCLUDE: "course-nav.org"
 
 ** Tentative schedule
 #+INCLUDE: "schedule.org"

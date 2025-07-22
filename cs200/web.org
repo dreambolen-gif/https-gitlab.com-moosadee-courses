@@ -31,153 +31,104 @@
   https://gitlab.com/moosadee/courses
 - Dedicated to a better world, and those who work to try to create one.
 --------------------------------------------------------------------
-#+BEGIN_LATEX
-\newpage
-#+END_LATEX
-
-# #+INCLUDE: "../../latex/new-paragraph.org"
-#
-# #+ATTR_LATEX: :width 0.4\textwidth
-# file:../../images/reference/vscode-simpleprogram.png
-#
-# \begin{lstlisting}[style=terminal]
-# \end{lstlisting}
-#
-# \begin{lstlisting}[style=cpp]
-# \end{lstlisting}
-
-# \begin{lstlisting}[style=cppform]
-# \end{lstlisting}
-
-# \begin{review}
-# \textbf{Question:}
-# asdf
-# \end{review}
 
 * Fall 2025
 
 ** Navigating the course and this book
-
-asdfadsf
+[[file:course-nav.org]]
 
 ** Tentative schedule
-#+INCLUDE: "schedule.org"
+[[file:schedule.org]]
 
-#+INCLUDE: "../latex/new-page.org"
+--------------------------------------------------------------------
 * Course contents
 
 # ------------------------------------------------------------------ Intros
 
 ** Concept introductions
 *** Unit 1 Intro: Welcome to the course!
-#+INCLUDE:"../share/intros/RWCourse.org"
+[[file:../share/intros/RWCourse.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 1 Intro: Ethics and Academic Honesty
-#+INCLUDE:"../share/intros/AcademicHonesty.org"
+[[file:../share/intros/AcademicHonesty.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 1 Intro: Setup
-#+INCLUDE:"../share/intros/Setup.org"
+[[file:../share/intros/Setup.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 2 Intro: main() - Structure of a C++ program
-#+INCLUDE:"intros/CPPBasics_1_main.org"
+[[file:intros/CPPBasics_1_main.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 2 Intro: Variables and data types
-#+INCLUDE:"intros/CPPBasics_2_Variables.org"
+[[file:intros/CPPBasics_2_Variables.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 2 Intro: cout - Console output
-#+INCLUDE:"intros/CPPBasics_3_cout.org"
+[[file:intros/CPPBasics_3_cout.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 2 Intro: cin - Console input
-#+INCLUDE:"intros/CPPBasics_3_cin.org"
+[[file:intros/CPPBasics_3_cin.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 2 Intro: Program arguments
-#+INCLUDE:"intros/ProgramArguments.org"
+[[file:intros/ProgramArguments.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 3 Intro: Boolean logic
-#+INCLUDE:"intros/BooleanLogic.org"
+[[file:intros/BooleanLogic.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 3 Intro: If/else if/else statements
-#+INCLUDE:"intros/IfStatements.org"
+[[file:intros/IfStatements.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 3 Intro: switch statements
-#+INCLUDE:"intros/SwitchStatements.org"
+[[file:intros/SwitchStatements.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 3 Intro: While loops
-#+INCLUDE:"intros/WhileLoops.org"
+[[file:intros/WhileLoops.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 3 Intro: For loops
-#+INCLUDE:"intros/ForLoops.org"
+[[file:intros/ForLoops.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 4 Intro: Structs
-#+INCLUDE:"intros/Structs.org"
+[[file:intros/Structs.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 5 Intro: Strings
-#+INCLUDE:"intros/Strings.org"
+[[file:intros/Strings.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 5 Intro: File input/output with ifstream and ofstream
-#+INCLUDE:"intros/FileIO.org"
+[[file:intros/FileIO.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 6 Intro: Pointers and memory
-#+INCLUDE:"../share/intros/PointerBasics.org"
+[[file:../share/intros/PointerBasics.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 7 Intro: Traditional arrays and storing lists of data
-#+INCLUDE:"intros/TraditionalArrays.org"
+[[file:intros/TraditionalArrays.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 7 Intro: STL Array and STL Vector
-#+INCLUDE:"intros/STLArraysVectors.org"
+[[file:intros/STLArraysVectors.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 7 Intro: Dynamic arrays
-#+INCLUDE:"intros/DynamicArrays.org"
+[[file:intros/DynamicArrays.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 8 Intro: Functions
-#+INCLUDE:"intros/Functions.org"
+[[file:intros/Functions.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 9 Intro: Searching algorithms
-#+INCLUDE:"intros/Search.org"
+[[file:intros/Search.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 9 Intro: Sorting algorithms
-#+INCLUDE:"intros/Sort.org"
+[[file:intros/Sort.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 10 Intro: Recursion
-#+INCLUDE:"../share/intros/RecursionBasics.org"
+[[file:../share/intros/RecursionBasics.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 11 Intro: Object Oriented Programming
-#+INCLUDE:"intros/OOPandUML.org"
+[[file:intros/OOPandUML.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 11 Intro: Classes
-#+INCLUDE:"intros/Classes.org"
+[[file:intros/Classes.org]]
 
-#+INCLUDE: "../latex/new-page.org"
 *** Unit 12 Intro: Composition and inheritance with classes
-#+INCLUDE:"intros/Inheritance.org"
+[[file:intros/Inheritance.org]]
 
-# ------------------------------------------------------------------ Labs
-#+INCLUDE: "../latex/new-page.org"
+--------------------------------------------------------------------
+
 ** Lab instructions
 
 *** Unit 2 Lab: Programs and Variables
