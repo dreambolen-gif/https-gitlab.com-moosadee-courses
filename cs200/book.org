@@ -35,25 +35,6 @@
 \newpage
 #+END_LATEX
 
-# #+INCLUDE: "../../latex/new-paragraph.org"
-#
-# #+ATTR_LATEX: :width 0.4\textwidth
-# file:../../images/reference/vscode-simpleprogram.png
-#
-# \begin{lstlisting}[style=terminal]
-# \end{lstlisting}
-#
-# \begin{lstlisting}[style=cpp]
-# \end{lstlisting}
-
-# \begin{lstlisting}[style=cppform]
-# \end{lstlisting}
-
-# \begin{review}
-# \textbf{Question:}
-# asdf
-# \end{review}
-
 * Fall 2025
 
 ** Navigating the course and this book
@@ -61,6 +42,8 @@
 
 ** Tentative schedule
 #+INCLUDE: "schedule.org"
+
+
 
 #+INCLUDE: "../latex/new-page.org"
 * Course contents
@@ -977,3 +960,22 @@ asdf
 #+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductManager.cpp" src cpp
 #+END_FRAMED
 
+
+# #+INCLUDE: "../../latex/new-paragraph.org"
+#
+# #+ATTR_LATEX: :width 0.4\textwidth
+# file:../../images/reference/vscode-simpleprogram.png
+#
+# \begin{lstlisting}[style=terminal]
+# \end{lstlisting}
+#
+# \begin{lstlisting}[style=cpp]
+# \end{lstlisting}
+
+# \begin{lstlisting}[style=cppform]
+# \end{lstlisting}
+
+# \begin{review}
+# \textbf{Question:}
+# asdf
+# \end{review}
