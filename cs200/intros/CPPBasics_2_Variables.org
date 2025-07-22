@@ -157,6 +157,7 @@ cout << "Please pay " << (price + price * tax);
 #+END_SRC
 
 
+#+INCLUDE: "../../latex/new-paragraph.org"
 *Additional information: Modern C++: =auto=*
 
 In C++11 (from 2011) and later, you can use the keyword =auto= as the "data
@@ -383,7 +384,8 @@ in one =cout= statement
        << endl << "Year: " << year << endl << endl;
 #+END_SRC
 
-~
+
+#+INCLUDE: "../../latex/new-paragraph.org"
 
 ** *Inputting variable values*
 

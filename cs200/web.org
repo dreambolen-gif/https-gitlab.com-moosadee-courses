@@ -90,6 +90,19 @@
 
 --------------------------------------------------------------------
 
+** Tech literacy
+
+- Study skills *!! UPDATE ME !!*
+- Roles in tech *!! UPDATE ME !!*
+- Professional networking *!! UPDATE ME !!*
+- Current trends in tech *!! UPDATE ME !!*
+- Case study: *!! UPDATE ME !!*
+- Case study: *!! UPDATE ME !!*
+- Case study: *!! UPDATE ME !!*
+- Case study: *!! UPDATE ME !!*
+
+--------------------------------------------------------------------
+
 ** Semester project
 
 - Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
@@ -117,6 +130,12 @@
 
 * Additional resources
 
+** Style guides
+
+- Filesystem style guide *!! UPDATE ME !!*
+- Code style guide *!! UPDATE ME !!*
+- Interface style guide *!! UPDATE ME !!*
+
 ** VS Code
 
 - [[file:../reference/ide_vscode/vscode-openproject.org][How to open your project]]
@@ -126,10 +145,11 @@
 - [[file:../reference/ide_vscode/vscode-branch.org][Checking out a different GitLab *branch* to work on]]
 - [[file:../reference/ide_vscode/vscode-errors.org][Common errors]]
 
-
 ** GitLab
 
-- How to view and claim tickets (issues)
+- How to view and claim tickets (issues) *!! UPDATE ME !!*
+- How to review a merge request *!! UPDATE ME !!*
+- How to create a new ticket (issue) *!! UPDATE ME !!*
 - [[file:../reference/git_gitlab/git-errors.org][Common errors]]
 
 ** g++ and make
@@ -140,8 +160,12 @@
 
 ** Debuggers gdb and lldb
 
-- How to use gdb (Win/Linux)
-- How to use lldb (Mac/Linux)
+- How to use gdb (Win/Linux) *!! UPDATE ME !!*
+- How to use lldb (Mac/Linux) *!! UPDATE ME !!*
+
+** Additional
+
+- UML diagrams *!! UPDATE ME !!*
 
 --------------------------------------------------------------------
 
