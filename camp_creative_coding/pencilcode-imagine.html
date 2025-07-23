@@ -33,8 +33,8 @@ x<?xml version="1.0" encoding="utf-8"?>
      p.verse { margin-left: 3%; }
      table tr { padding: 10px 0; vertical-align:top; }
      td.form { font-size: 1.5em; width: 35%; }
-     td.desc { width: 50%; }
-     td.img { width: 15%; }
+     td.desc { width: 40%; }
+     td.img { width: 25%; }
      td.img img { width: 100%; }
      table { width: 100%; }
      .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
@@ -90,16 +90,138 @@ click (e) ->
                             </tr>
                         </table>
 
-                        <hr><h4>Drawing a dot</h4>
+                        <hr><h4>Multiple-choice Menu</h4>
                         <table>
                             <tr>
-                                <td class="form"> <code>dot COLOR, SIZE</code> </td>
-                                <td class="desc"> Draw a dot at the turtle's position, with some COLOR and SIZE given.
-                                    <br><br> Example: <br>
-                                    <code> dot red, 100 </code>
+                                <td class="form">
+                                    <pre><code>menu
+  "OPTION A": functionname1
+  "OPTION B": functionname2</code></pre>
+                                </td>
+                                <td class="desc">
+                                    Use the menu command, followed by several lines (indented by tab)
+                                    with a label in double quotes "", followed by a period,
+                                    then the function to call if that item is selected.
+                                    <br><br> Example: <a href="https://moosadee.pencilcode.net/edit/menu">Menu</a> <br>
+                                    <pre><code> # Square drawing function
+draw_square = ->
+  pen red, 5
+  speed 100
+  for [1..4]
+    fd 100
+    rt 90
+
+# Circle drawing function
+draw_circle = ->
+  pen blue, 5
+  speed 100
+  for [1..24]
+    fd 25
+    rt 15
+
+menu
+  "Draw square": draw_square
+  "Draw circle": draw_circle</code></pre>
                                 </td>
                                 <td class="img">
-                                    <img src="images/pencildraw01-dot.png" title="A screenshot of a big red circle underneath the turtle." style="width:100%;">
+                                    <img src="images/pencilimagine-menu.png" title="Turtle graphics" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Buttons</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>button "LABEL", ->
+  INSTRUCTION 1
+  INSTRUCTION 2</code></pre>
+                                </td>
+                                <td class="desc">
+                                    With a button you specify its label and then
+                                    can immediately add a function for what it
+                                    will do when clicked.
+                                    <br><br> Example: <a href="https://moosadee.pencilcode.net/edit/buttons">Buttons</a> <br>
+                                    <pre><code>speed 100
+pen purple, 5
+
+button "Turn left", ->
+  lt 45
+
+button "Go forward", ->
+  fd 100
+
+button "Turn right", ->
+  rt 45</code></pre>
+                                </td>
+                                <td class="img">
+                                    <img src="images/pencilimagine-button.png" title="Turtle graphics" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Keyboard press</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>keydown 'KEY', ->
+  INSTRUCTION 1
+  INSTRUCTION 2</code></pre>
+                                </td>
+                                <td class="desc">
+                                    Similar to a button, except you can enter
+                                    a key like 'A', 'B', 'C', 'UP', 'DOWN',
+                                    'LEFT', 'RIGHT', and so on.
+                                    <br><br> Example: <a href=""></a> <br>
+                                    <pre><code>speed 20
+pen purple, 5
+
+keydown 'W', ->
+  fd 50
+
+keydown 'A', ->
+  lt 15
+
+keydown 'D', ->
+  rt 15
+
+keydown 'S', ->
+  bk 50</code></pre>
+                                </td>
+                                <td class="img">
+                                    <img src="images/pencilimagine-keydown.png" title="Turtle graphics" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Textbox</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code># Get string input
+read "PROMPT", (input) ->
+  write "blahblah ..." + input
+
+# Get number input
+readnum "PROMPT", (input) ->
+  write ( input + 2 )</code></pre>
+                                </td>
+                                <td class="desc">
+                                    You can create a textbox to read a string (text input)
+                                    using the <code>read</code> command. Put your prompt or
+                                    question within double quotes " ", then create
+                                    a function, you can then work with the input variable.
+                                    <br><br>
+                                    For numbers, use <code>readnum</code> instead.
+                                    <br><br> Example: <a href="https://moosadee.pencilcode.net/edit/textboxes">Textboxes</a> <br>
+                                    <pre><code> read "Enter a noun", (input) ->
+  write "There was once a " + input
+
+readnum "Enter a number", (input) ->
+  write "That had " + input + " apples."</code></pre>
+                                </td>
+                                <td class="img">
+                                    <img src="images/pencilimagine-read.png" title="Turtle graphics" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
@@ -109,12 +231,11 @@ click (e) ->
                         <hr>
                         <div class="challenge">
                             <h4>Challenge 1</h4>
-                            <p> Try to recreate some images like the following, or come up with a new idea! </p>
+                            <p> Utilize the drawing commands and interaction commands
+                            to make a small game, interactive story, or something else!</p>
 
                             <p>
-                                <a href="https://gitlab.com/-/snippets/4874334"><img src="images/pencildraw-c1-moo.png" title="the text MOO written with the pen tool."></a>
-                                <a href="https://gitlab.com/-/snippets/4874337"><img src="images/pencildraw-c1-daisy.png" title="A geometric daisy."></a>
-                                <a href="https://gitlab.com/-/snippets/4874339"><img src="images/pencildraw-c1-house.png" title="A house and tree."></a>
+                                <a href="https://moosadee.pencilcode.net/edit/notzork"><img src="images/notzork.png" title=""><br>Example: Not Zork Adventure</a>
                             </p>
 
                             <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
@@ -123,30 +244,6 @@ click (e) ->
                                 <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
                             </p>
                         </div>
-
-                        <hr><hr>
-                        <h3> Lesson 2: Control flow </h3>
-
-
-                        <hr>
-                        <div class="challenge">
-                            <h4>Challenge 2</h4>
-                            <p> Try to recreate some images like the following, or come up with a new idea! </p>
-
-                            <p>
-                                <a href="https://gitlab.com/-/snippets/4874341"><img src="images/pencildraw-c2-spirograph.png" title="A geometric shape."></a>
-                                <a href="https://gitlab.com/-/snippets/4874346"><img src="images/pencildraw-c2-flower.png" title="A geometric flower."></a>
-                                <a href="https://gitlab.com/-/snippets/4874347"><img src="images/pencildraw-c2-idk.png" title="Circles" style="width:300px;"></a>
-                            </p>
-
-                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
-                                <br>
-                                Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
-                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
-                            </p>
-                        </div>
-
-                        <hr><hr>
 
                     </div>
                 </div>
