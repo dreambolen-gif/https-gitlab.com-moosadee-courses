@@ -35,8 +35,12 @@
      td.form { font-size: 1.5em; width: 35%; }
      td.desc { width: 40%; }
      td.img { width: 25%; }
-     td.img img { width: 100%; }
+     td.img img, td.img2 img { width: 100%; }
      table { width: 100%; }
+     td.form2 { font-size: 1.5em; width: 35%; }
+     td.desc2 { width: 70%; }
+     td.img2 { width: 30%; }
+     .challenge li { margin-bottom: 15px; }
      .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
     </style>
     <link rel="stylesheet" type="text/css" href="../css/style.css" />
@@ -62,34 +66,248 @@
                 <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
                     <h2> Code Skulptor - GUIs </h2>
                     <div style="text-align:left;">
-                        <h3> Lesson 1: asdfasdf </h3>
+                        <h3> Lesson 1: Building a user interface </h3>
 
-                        <h4>SUBLESSON</h4>
+                        <p> Starting off, make sure your program contains <code>import simplegui</code> at the top!! </p>
+
+                        <h4>Create the window/frame</h4>
                         <table>
                             <tr>
-                                <td class="form">
-                                    <pre><code>CODE</code></pre>
+                                <td class="desc2">
+                                    To create a window, we use the <code>create_frame</code> function:
+                                    <pre><code>frame = simplegui.create_frame('TITLE', WIDTH, HEIGHT)</code></pre>
+                                    <br><br>
+                                    Then make sure to call the frame's <code>start()</code> function:
+                                    <pre><code>frame.start()</code></pre>
+                                    <br><br>
                                 </td>
-                                <td class="desc">
-                                    DESCRIPTION
-                                    <br><br> Example: <a href=""> NAME </a> <br>
-                                    <pre><code>EXAMPLECODE</code></pre>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+frame = simplegui.create_frame('My Window', 200, 200, 300)
+frame.start()</code></pre>
                                 </td>
-                                <td class="img">
-                                    <img src="images/pencilimagine-click.png" title"Screenshot" style="width:100%;">
+                                <td class="img2">
+                                    <img src="images/python-gui-window.png" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
 
+                        <hr><h4> Add labels </h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    You can use the <code>add_label</code> to add
+                                    text to the user interface. You can also store
+                                    the label in a variable if you want to change it
+                                    later.
+                                    <br><br>
+                                    If you want to add a variable's value AND
+                                    text, you can use the <code>+</code> sign.
+                                    If you're writing out a number,
+                                    make sure that varible is surrounded with
+                                    <code>str( VAR )</code>
+                                    <pre><code>frame.add_label( "TEXT" )
+
+VARNAME = frame.add_label( "TEXT" )</code></pre>
+                                    <br><br>
+                                </td>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+
+frame = simplegui.create_frame('My Window', 200, 200, 300)
+frame.start()
+
+frame.add_label( "Informational text!" )
+
+score = 0
+lblScore = frame.add_label( "Score: " + str( score ) )
+
+score = score + 1
+lblScore.set_text( "Score: " + str( score ) )</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-gui-label.png" title"Screenshot" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4> Add buttons </h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    You can also add a button, which can
+                                    also go in a variable. For buttons, you
+                                    will HAVE to create a function that will
+                                    be called when the button is pressed.
+                                    <br><br>
+                                    If you want to work with a variable inside
+                                    this function, you'll have to set the
+                                    variable as <code>global</code> first.
+                                    <br><br>
+                                    <pre><code># Function definition
+def FUNCTION():
+  INSTRUCTION
+  INSTRUCTION
+
+# Create button
+BTNVAR = frame.add_button( "TEXT", FUNCTION )</code></pre>
+                                    <br><br>
+                                </td>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+
+frame = simplegui.create_frame('My Window', 200, 200, 300)
+frame.start()
+
+score = 0
+
+def AddScore():
+    global score
+    score = score + 1
+    lblScore.set_text( "Score: " + str( score ) )
+
+lblInfo     = frame.add_label( "Informational text!" )
+lblScore    = frame.add_label( "Score: " + str( score ) )
+btnAddScore = frame.add_button( "Add score", AddScore )</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-gui-button.png" title"Screenshot" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4> Add textboxes </h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    You can create a textbox for the user to
+                                    type in input. This UI element also requires
+                                    a function, and the function must have
+                                    an input.
+                                    <br>
+                                    <pre><code># Function definition
+def FUNCTION( input ):
+  INSTRUCTION
+  INSTRUCTION
+
+# Create textbox
+TEXTVAR = frame.add_input( "LABEL", FUNCTION, WIDTH )</code></pre>
+                                    <br><br>
+                                </td>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+
+frame = simplegui.create_frame('My Window', 200, 200, 300)
+frame.start()
+
+score = 0
+
+def AddScore( input ):
+    global score
+    score = score + int( input )
+    lblScore.set_text( "Score: " + str( score ) )
+
+lblInfo     = frame.add_label( "Informational text!" )
+lblScore    = frame.add_label( "Score: " + str( score ) )
+txtAddScore = frame.add_input( "Add how much to score?", AddScore, 200 )</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-gui-input.png" title"Screenshot" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+
+
+                        <hr><h4> Detecting keypresses </h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    We can also have the window listen for keypresses
+                                    from the keyboard. This generally would be more appropriate
+                                    for creating a game or something. We will need
+                                    a function that executes when a key is pressed down
+                                    or we could also listen for when a key is released.
+                                    <br>
+                                    <pre><code># Function definitions
+def FUNCTION_DOWN( key ):
+  INSTRUCTION
+  INSTRUCTION
+
+def FUNCTION_UP( key ):
+  INSTRUCTION
+  INSTRUCTION
+
+# Listen for key down
+frame.set_keydown_handler( FUNCTION_DOWN )
+
+# Listen for key up
+frame.set_keyup_handler( FUNCTION_UP )</code></pre>
+                                    <br><br>
+                                </td>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+
+def KeyDown( key ):
+    global lblWhichKey
+    lblWhichKey.set_text( "You pressed: " + chr( key ) )
+
+def KeyUp( key ):
+    global lblWhichKey
+    lblWhichKey.set_text( "You released: " + chr( key ) )
+
+frame = simplegui.create_frame('Keypress', 200, 200, 300)
+frame.set_keydown_handler( KeyDown )
+frame.set_keyup_handler( KeyUp )
+frame.start()
+
+lblWhichKey = frame.add_label( "No key pressed" )</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-gui-keydown.png" title"Screenshot" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+
                         <hr>
                         <div class="challenge">
                             <h4>Challenge 1</h4>
-                            <p> Utilize the drawing commands and interaction commands
-                            to make a small game, interactive story, or something else!</p>
+                            <p>
+                                Build a simple program using a graphical user interface!
+                            </p>
 
                             <p>
-                                <a href="https://moosadee.pencilcode.net/edit/notzork"><img src="images/notzork.png" title=""><br>Example: Not Zork Adventure</a>
+                                Here's an example: <br>
+                                <a href="https://py3.codeskulptor.org/#user310_sEwX1ZosNn_1.py"><img src="images/python-gui-mathquiz.png" title="Screenshot"><br>Math Quiz</a>
                             </p>
+
+                            <p>Other ideas, or come up with your own!</p>
+                            <ul style="width:50%; margin: 0 auto; text-align: left;">
+                                <li> A mad lib - user enters nouns, verbs, and adjectives into text boxes and it builds a story. </li>
+                                <li> A calculator - user enters two numbers and then it figures out the sum. </li>
+                                <li> A number guesser - create a secret number variable, ask the user to guess, then display if their response was too high, too low, or correct. </li>
+                            </ul>
 
                             <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
                                 <br>
@@ -97,7 +315,119 @@
                                 <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
                             </p>
                         </div>
+                        <hr><hr>
 
+
+                        <h3> Lesson 2: Drawing to the Canvas </h3>
+
+                        <h4>Setup the Canvas</h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    The little box on the side of the window is the Canvas.
+                                    This is where we can use drawing routines and create
+                                    something a little more game-like, less button style GUI.
+                                    <br>
+                                    <pre><code># Function definition
+def Draw( canvas ):
+  INSTRUCTION
+  INSTRUCTION
+
+# Frame setup
+frame = simplegui.create_frame( "TITLE", 200, 200, 300 )
+frame.set_canvas_background( "Cyan" )
+frame.set_draw_handler( Draw )
+frame.start()</code></pre>
+                                    <br><br>
+                                </td>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+
+def Draw( canvas ):
+    pass #temporary
+
+frame = simplegui.create_frame( "Keypress", 200, 200, 300)
+frame.set_canvas_background( "Cyan" )
+frame.set_draw_handler( Draw )
+frame.start()</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-gui-canvas.png" title"Screenshot" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Drawing text, lines, and shapes</h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    Within the Draw function we can add other items
+                                    to the canvas, such as text, lines, or circles.
+                                    <br>
+                                    <pre><code>def Draw( canvas ):
+  # Text
+  canvas.draw_text( "TEXT", ( X, Y ), SIZE, COLOR, FONT )
+
+  # Line
+  canvas.draw_line( [X1, Y1], [X2, Y2], SIZE, COLOR )
+
+  # Circle
+  canvas.draw_circle( [X, Y], RADIUS, LINEWIDTH, LINECOLOR, FILLCOLOR</code></pre>
+                                    <br><br>
+                                </td>
+                                <td class="img2">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import simplegui
+
+def Draw( canvas ):
+    canvas.draw_text('Text! Yay!', (20, 50), 17, 'Purple', 'serif')
+    canvas.draw_line( [50, 100], [100, 125], 20, 'Green' )
+    canvas.draw_circle( [120, 100], 30, 5, 'Black', 'Orange' )
+
+frame = simplegui.create_frame( "Keypress", 200, 200, 300)
+frame.set_canvas_background( "Cyan" )
+frame.set_draw_handler( Draw )
+frame.start()</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-gui-shapes.png" title"Screenshot" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 2</h4>
+                            <p>
+                                Build a program that combines the GUI or keyboard input
+                                with drawing on the canvas!
+                            </p>
+
+                            <p>
+                                Here's an example: <br>
+                                <a href="https://py3.codeskulptor.org/#user310_COitkV5PQQ_0.py"><img src="images/python-gui-together.png" title="Screenshot"><br>Keyboard movement</a>
+                            </p>
+
+                            <p>Other ideas, or come up with your own!</p>
+                            <ul style="width:50%; margin: 0 auto; text-align: left;">
+                                <li> Draw different images based on what button was pressed. </li>
+                                <li> Create a quiz and draw a big "X" or checkmark if the player is wrong or correct. </li>
+                            </ul>
+
+                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                                <br>
+                                Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+                        <hr><hr>
                     </div>
                 </div>
             </div> <!-- outline-3 -->
