@@ -1,0 +1,160 @@
+x<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+<head>
+    <!-- 2025-06-02 Mon 09:16 -->
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Pencil Code - Imagine - Creative Coding </title>
+    <meta name="author" content="Rachel Wil Sha Singh" />
+    <meta name="generator" content="Org Mode" />
+    <style type="text/css">
+     #content { max-width: 60em; margin: auto; }
+     .title  { text-align: center;
+         margin-bottom: .2em; }
+     .subtitle { text-align: center;
+         font-size: medium;
+         font-weight: bold;
+         margin-top:0; }
+     .todo   { font-family: monospace; color: red; }
+     .done   { font-family: monospace; color: green; }
+     .priority { font-family: monospace; color: orange; }
+     .tag    { background-color: #eee; font-family: monospace;
+         padding: 2px; font-size: 80%; font-weight: normal; }
+     .timestamp { color: #bebebe; }
+     .timestamp-kwd { color: #5f9ea0; }
+     .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+     .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+     .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+     .underline { text-decoration: underline; }
+     #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+     p.verse { margin-left: 3%; }
+     table tr { padding: 10px 0; vertical-align:top; }
+     td.form { font-size: 1.5em; width: 35%; }
+     td.desc { width: 50%; }
+     td.img { width: 15%; }
+     td.img img { width: 100%; }
+     table { width: 100%; }
+     .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
+    </style>
+    <link rel="stylesheet" type="text/css" href="../css/style.css" />
+    <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+</head>
+
+<body>
+    <div id="content" class="content">
+        <div id="outline-container-org7db4c5e" class="outline-2">
+            <h2 id="org7db4c5e">🖥️ Creative Coding - Summer 2025</h2>
+            <div class="outline-text-2" id="text-org7db4c5e">
+                <div style="text-align:center;"><p style="font-size:20pt;">
+                    <a href="https://bit.ly/creativecode-2025">🔗 bit.ly/creativecode-2025</a> |
+                    <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">🖼️ Student gallery</a> |
+                    <a href="https://www.jccc.edu/academics/ce/summer-youth-ce/">🔗 JCCC Youth Enrichment</a>
+                </p></div>
+                <ul class="org-ul">
+                    <li>Instructor: R.W. "Moose" Singh</li>
+                    <li>Grades 7-9: July 28th - July 31st, 2025</li>
+                </ul>
+            </div>
+            <div id="outline-container-org94e0b5d" class="outline-3">
+                <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
+                    <h2> Pencil Code - Imagine </h2>
+                    <div style="text-align:left;">
+                        <p><a href="https://gym.pencilcode.net/ref/">Full reference page</a></p>
+                        <h3> Lesson 1: Interactivity </h3>
+
+                        <h4>Mouse clicks</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>click (e) ->
+  INSTRUCTION 1
+  INSTRUCTION 2</code></pre>
+                                </td>
+                                <td class="desc">
+                                    The click function will detect when the mouse
+                                    clicks on the output view. You can use
+                                    <code>e.x</code> to get the mouse's x coordinate
+                                    and <code>e.y</code> to get the mouse's y coordinate.
+                                    <br><br> Example: <a href="https://moosadee.pencilcode.net/edit/clickmoveto">ClickMoveTo</a> <br>
+                                    <pre><code>pen purple, 5
+
+click (e) ->
+  moveto e.x, e.y </code></pre>
+                                </td>
+                                <td class="img">
+                                    <img src="images/pencilimagine-click.png" title"The turtle has drawn a line between mouse click locations" style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Drawing a dot</h4>
+                        <table>
+                            <tr>
+                                <td class="form"> <code>dot COLOR, SIZE</code> </td>
+                                <td class="desc"> Draw a dot at the turtle's position, with some COLOR and SIZE given.
+                                    <br><br> Example: <br>
+                                    <code> dot red, 100 </code>
+                                </td>
+                                <td class="img">
+                                    <img src="images/pencildraw01-dot.png" title="A screenshot of a big red circle underneath the turtle." style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 1</h4>
+                            <p> Try to recreate some images like the following, or come up with a new idea! </p>
+
+                            <p>
+                                <a href="https://gitlab.com/-/snippets/4874334"><img src="images/pencildraw-c1-moo.png" title="the text MOO written with the pen tool."></a>
+                                <a href="https://gitlab.com/-/snippets/4874337"><img src="images/pencildraw-c1-daisy.png" title="A geometric daisy."></a>
+                                <a href="https://gitlab.com/-/snippets/4874339"><img src="images/pencildraw-c1-house.png" title="A house and tree."></a>
+                            </p>
+
+                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                                <br>
+                                Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+
+                        <hr><hr>
+                        <h3> Lesson 2: Control flow </h3>
+
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 2</h4>
+                            <p> Try to recreate some images like the following, or come up with a new idea! </p>
+
+                            <p>
+                                <a href="https://gitlab.com/-/snippets/4874341"><img src="images/pencildraw-c2-spirograph.png" title="A geometric shape."></a>
+                                <a href="https://gitlab.com/-/snippets/4874346"><img src="images/pencildraw-c2-flower.png" title="A geometric flower."></a>
+                                <a href="https://gitlab.com/-/snippets/4874347"><img src="images/pencildraw-c2-idk.png" title="Circles" style="width:300px;"></a>
+                            </p>
+
+                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                                <br>
+                                Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+
+                        <hr><hr>
+
+                    </div>
+                </div>
+            </div> <!-- outline-3 -->
+
+
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+<head>
+    <!-- 2025-06-02 Mon 09:16 -->
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Pencil Code - Jam - Creative Coding </title>
+    <meta name="author" content="Rachel Wil Sha Singh" />
+    <meta name="generator" content="Org Mode" />
+    <style type="text/css">
+     #content { max-width: 60em; margin: auto; }
+     .title  { text-align: center;
+         margin-bottom: .2em; }
+     .subtitle { text-align: center;
+         font-size: medium;
+         font-weight: bold;
+         margin-top:0; }
+     .todo   { font-family: monospace; color: red; }
+     .done   { font-family: monospace; color: green; }
+     .priority { font-family: monospace; color: orange; }
+     .tag    { background-color: #eee; font-family: monospace;
+         padding: 2px; font-size: 80%; font-weight: normal; }
+     .timestamp { color: #bebebe; }
+     .timestamp-kwd { color: #5f9ea0; }
+     .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+     .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+     .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+     .underline { text-decoration: underline; }
+     #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+     p.verse { margin-left: 3%; }
+     table tr { padding: 10px 0; vertical-align:top; }
+     td.form { font-size: 1.5em; width: 25%; }
+     td.desc { width: 50%; }
+     td.img { width: 25%; }
+     td.img img { width: 100%; }
+     table { width: 100%; }
+     .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
+    </style>
+    <link rel="stylesheet" type="text/css" href="../css/style.css" />
+    <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+</head>
+
+<body>
+    <div id="content" class="content">
+        <div id="outline-container-org7db4c5e" class="outline-2">
+            <h2 id="org7db4c5e">🖥️ Creative Coding - Summer 2025</h2>
+            <div class="outline-text-2" id="text-org7db4c5e">
+                <div style="text-align:center;"><p style="font-size:20pt;">
+                    <a href="https://bit.ly/creativecode-2025">🔗 bit.ly/creativecode-2025</a> |
+                    <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">🖼️ Student gallery</a> |
+                    <a href="https://www.jccc.edu/academics/ce/summer-youth-ce/">🔗 JCCC Youth Enrichment</a>
+                </p></div>
+                <ul class="org-ul">
+                    <li>Instructor: R.W. "Moose" Singh</li>
+                    <li>Grades 7-9: July 28th - July 31st, 2025</li>
+                </ul>
+            </div>
+            <div id="outline-container-org94e0b5d" class="outline-3">
+                <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
+                    <h2> Pencil Code - Jam </h2>
+                    <div style="text-align:left;">
+                        <p><a href="https://gym.pencilcode.net/ref/">Full reference page</a></p>
+                        <h3> Lesson 1: Basic music commands </h3>
+
+                        <p style="text-align:center;"><img src="web-assets/keyboard.png"></p>
+                        <table style="text-align:center;">
+                            <tr> <td> LOW </td> <td> MID </td> <td> HIGH </td> </tr>
+                            <tr> <td> <code>C, D, E, F, G, A, B,</code> </td>
+                                <td> <code>C D E F G A B </code> </td>
+                                <td> <code> C' D' E' F' G' A' B' </code> </td>
+                        </table>
+                        <p> Use <code>^C</code> for sharps, <code>_C</code> for flats,
+                            and <code>=C</code> for neutral </p>
+
+                        <br><br>
+
+                        <h4>Playing notes</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <code>play "CDEFGAB"</code>
+                                </td>
+                                <td class="desc"> You can use the <code>play</code>
+                                    command, followed by a list of keys within
+                                    double quotes.
+                                    <br><br> Example: <code>play "C, C C' C"</code>
+                                </td>
+                                <td class="img">
+                                    <img src="images/penciljam-01.png" title="A screenshot of a music staff." style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Setting tempo</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>play { tempo: 120 },
+  "CEG"</code></pre>
+                                </td>
+                                <td class="desc">
+                                    You can specify playing options in curly braces
+                                    <code>{ }</code>, such as the tempo in beats per minute.
+                                    You can then put your notes on the next line, but it
+                                    needs to be indented forward one tab.
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Playing chords</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <code>play "[CEG]"</code>
+                                </td>
+                                <td class="desc">
+                                    To play multiple notes simultaneously, put them within
+                                    square brackets <code>[ ]</code>
+                                    <br><br> Example: <code>play "[CEG] [DFA]"</code>
+                                </td>
+                                <td class="img">
+                                    <img src="images/penciljam-02.png" title="A screenshot of a music staff." style="width:100%;">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Note timings</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <code>play "C1 D2 E3 F4"</code>
+                                </td>
+                                <td class="desc">
+                                    Put a number after the note to specify how long
+                                    to hold the note. You can also use division
+                                    to denote a shorter note <code>/2</code>.
+                                    <br><br>
+                                    <table style="text-align:center;">
+                                        <tr> <td> Eighth note      </td> <td> Quarter note       </td> <td> Half note          </td> <td> Whole note     </td> <td> Double whole note </td> </tr>
+                                        <tr> <td> <code>C/8</code> </td> <td> <code> C/4 </code> </td> <td> <code> C/2 </code> </td> <td> <code>C</code> </td> <td> <code> C2 </code> </td> </tr>
+                                        <tr>
+                                            <td><img src="images/eighthnote.png" style="width:100%;"></td>
+                                            <td><img src="images/quarternote.png" style="width:100%;"></td>
+                                            <td><img src="images/halfnote.png" style="width:100%;"></td>
+                                            <td><img src="images/wholenote.png" style="width:100%;"></td>
+                                            <td></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                    <td class="form"> &nbsp; </td>
+                                    <td class="desc"> Example:<pre><code>play { tempo: 60 },
+  "E/4 E/8 E/8 E/8 F/4 E/4 F/4 G/2 Z/4 [EGC']/8 [EGC']"
+</code></pre> </td>
+                                    <td class="img">
+                                        <img src="images/penciljam-03.png" title="A screenshot of a music staff." style="width:100%;">
+                                    </td>
+                                </tr>
+                        </table>
+
+                        <hr><h4>Long songs</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>play """
+  C D E F
+  E G A B
+"""</code></pre>
+                                </td>
+                                <td class="desc">
+                                    If you want to write a longer song you can start your
+                                    <code>play</code> command with three double quotes
+                                    <code>"""</code> then write your notes on the following
+                                    lines, indented forward by one tab. At the end,
+                                    make sure to close it with three more double quotes.
+                                </td>
+                            </tr>
+                            <tr>
+                                    <td class="form"> &nbsp; </td>
+                                    <td class="desc"> Example:<pre><code>play """
+  E' _E' =E' _E' =E'
+  B D' C' A
+"""
+</code></pre> </td>
+                                    <td class="img">
+                                        <img src="images/penciljam-04.png" title="A screenshot of a music staff." style="width:100%;">
+                                    </td>
+                            </tr>
+                        </table>
+
+
+
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 1</h4>
+                            <p> Try to sound out how to play a childhood song, like...
+                            <br><br>
+                            Mary had a little lamb ... ABCs ... London Bridge Is Falling Down
+                            ... Row Row Row Your Boat
+                            </p>
+
+                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                                <br>
+                                You'll need an image to go with your gallery upload,
+                                you can draw an "album cover" in Paint or something.
+                                (Or... with Pencil Code Draw??)
+                                <br>
+                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+
+                        <hr><hr>
+                        <h3> Lesson 2: More customization. </h3>
+                        <p> And there's even more you can do...! </p>
+
+                        <h4> Creating other instruments </h4>
+                        <p> You can store a new instrument in a variable, making sure to specify
+                        that instrument's properties...</p>
+
+                        <table>
+                            <tr>
+                                <td class="form">
+<pre><code>mytone =
+  wave: 'sine'
+  attack: .01
+  decay: .1
+  gain: .5
+  cutfollow: 4
+  resonance: 10
+
+play
+  timbre: mytone
+  tempo: 100
+  song: "C D E F G"
+</code></pre>
+                                </td>
+                                <td class="desc">
+                                    For the <code>wave</code>, you can specify values like
+                                    <code>'noise'</code>, <code>'square'</code>, <code>'sawtooth'</code>, <code>'triangle'</code>, <code>'sine'</code>
+                                    <br><br> After specifying the instrument, you can use the
+                                    <code>play</code> command, but on the next line
+                                    add a tab and then properties for <code>timbre</code> (your instrument),
+                                    <code>tempo</code>, and <code>song</code>.
+                                </td>
+                                <td class="img">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4> Playing multiple instruments at the same time </h4>
+                        <p>
+                        </p>
+
+                        <table>
+                            <tr>
+                                <td class="form">
+<pre><code>song = "C E G Z"
+beat = "C C C Z"
+
+clapsound =
+  wave: 'noise'
+  attack: .01
+  decay: .1
+  gain: .5
+  cutfollow: 4
+  resonance: 10
+
+p1 = new Piano
+p1.play song
+
+p2 = new Piano
+p2.play
+  timbre: clapsound
+  tempo: 120
+  song: beat
+</code></pre>
+                                </td>
+                                <td class="desc">
+                                    You can set up variables for each of your instruments
+                                    and then play your song on those instruments. You
+                                    can even store your song notes in a variable!
+                                </td>
+                                <td class="img">
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 2</h4>
+                            <p> Try to make a song with several instruments,
+                                like the drums and melody! Try using instruments
+                                with different <code>wave</code> types!</p>
+
+                            <div style="text-align:left; width: 10%; margin: 0 auto;">
+                            <p><a href="https://gitlab.com/-/snippets/4874374">Example:</a></p>
+                            <pre><code>beatsound =
+  wave: 'noise'
+  attack: .01
+  decay: .1
+  gain: 1
+  cutfollow: 4
+  resonance: 5
+
+p2 = new Piano
+for [1..2]
+  p2.play
+    timbre: beatsound
+    tempo: 120
+    song: """
+    C C C Z
+    C C/2 C/2 C Z
+    C C C Z
+    C C/2 C C/2 Z
+    """
+
+p1 = new Piano
+for [1..2]
+  p1.play """
+    E E/2 E E E/2
+    F E/2 F/2 G Z
+    E E/2 E/2 E E
+    E F D Z
+    """
+</code></pre>
+                            </div>
+
+                            <p> If you want to save your work, make sure to
+                                COPY-PASTE your code into Notepad and save!
+                                <br>
+                                Also take a screenshot with
+                                <strong>WIN+SHIFT+R</strong>.
+                                <br>You can upload your work to the
+                                <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+
+                        <hr><hr>
+
+                    </div>
+                </div>
+            </div> <!-- outline-3 -->
+
+
+        </div>
+    </div>
+</body>
+
+</html>
