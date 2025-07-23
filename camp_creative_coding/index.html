@@ -32,6 +32,7 @@
           #postamble p, #preamble p { font-size: 90%; margin: .2em; }
           p.verse { margin-left: 3%; }
           table tr { padding: 10px 0; }
+          table.colors td { width: 50px; height:20px; font-size:8pt; text-align:center; }
     </style>
     <link rel="stylesheet" type="text/css" href="../css/style.css" />
     <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
@@ -212,14 +213,73 @@ elif btn( BTN# ):
                                 <tr><td colspan="4">&nbsp;</td></tr>
                                 <tr><th>Z</th><th>X</th><th>A</th><th>S</th></tr>
                                 <tr><td>btn(4)</td><td>btn(5)</td><td>btn(6)</td><td>btn(7)</td></tr>
-                                </table>
+                            </table>
+                            <p><strong>Colors</strong></p>
+                            <table class="colors">
+                                <tr>
+                                    <td style="background: #1a1c2c; color: #fff;"> 0 </td>
+                                    <td style="background: #5d275d; color: #fff;"> 1 </td>
+                                    <td style="background: #b13e53; color: #fff;"> 2 </td>
+                                    <td style="background: #ef7d57; color: #000;"> 3 </td>
+                                    <td style="background: #ffcd75; color: #000;"> 4 </td>
+                                    <td style="background: #a7f070; color: #000;"> 5 </td>
+                                    <td style="background: #38b764; color: #fff;"> 6 </td>
+                                    <td style="background: #257179; color: #fff;"> 7 </td>
+                                </tr>
+                                <tr>
+                                    <td style="background: #29366f; color: #fff;"> 8 </td>
+                                    <td style="background: #3b5dc9; color: #fff;"> 9 </td>
+                                    <td style="background: #41a6f6; color: #fff;"> 10 </td>
+                                    <td style="background: #73eff7; color: #000;"> 11 </td>
+                                    <td style="background: #f4f4f4; color: #000;"> 12 </td>
+                                    <td style="background: #94b0c2; color: #000;"> 13 </td>
+                                    <td style="background: #566c86; color: #fff;"> 14 </td>
+                                    <td style="background: #333c57; color: #fff;"> 15 </td>
+                                </tr>
+                            </table>
                         </div>
                         <div style="float:left; width:32%;">
                             <h3> <a href="https://tic80.com/" target="_blank">Tic-80</a> </h3>
                             <p><a href="https://tic80.com/" target="_blank">
                                 <img src="web-assets/tic80.png" style="width:75%;" title="Tic80 screenshot">
                             </a></p>
-                            <h4> All example code </h4>
+                        </div>
+                        <div style="float:left; width:32%; text-align:left;">
+                            <br><br>
+                            <p>
+                                Introduction to writing simple games using Tic-80
+                                and Python! (Other supported languages include Lua, JavaScript, and more!)
+                            </p>
+
+                            <h4> Lessons </h4>
+                            <ol>
+                                <li> <a href="tic80-setup.html"> Creating, saving, and loading Tic80 projects </a> </li>
+                                <li> <a href="tic80-sprites.html"> Sprite editor </a> </li>
+                                <li> <a href="tic80-map.html"> Map editor </a> </li>
+                                <!-- <li> <a href="tic80-music.html"> Music editor</a> </li>-->
+                                <li> <a href="tic80-code.html"> Coding </a> </li>
+                            </ol>
+
+                        </div>
+                        <div style="clear:both;"></div>
+                    </div>
+                </div>
+            </div> <!-- outline-3 -->
+
+            <div id="outline-container-org94e0b5d" class="outline-3">
+                <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
+                    <h2>Day 4 (July 31st)</h2>
+                    <div style="text-align:center;">
+                        <div style="float:left; width:32%;">
+                            <h3>Free coding day</h3>
+                            <p>
+                                Choose whatever kind of project you want to work
+                                on and the instructor can help answer questions!
+                            </p>
+                        </div>
+                        <div style="float:left; width:32%;">
+
+                            <h4> Tic-80 examples </h4>
                             <ul>
                                 <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Directions.py">Turn player when moving</a></li>
                                 <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_BigSprite.py">Drawing a bigger sprite</a></li>
@@ -236,41 +296,18 @@ elif btn( BTN# ):
                                 <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_MouseUp.py">Mouse up event</a></li>
                             </ul>
                         </div>
-                        <div style="float:left; width:32%; text-align:left;">
-                            <br><br>
-                            <p>
-                                Introduction to writing simple games using Tic-80
-                                and Python! (Other supported languages include Lua, JavaScript, and more!)
-                            </p>
-
-                            <h4> Lessons </h4>
-                            <ol>
-                                <li> <a href="tic80-setup.html"> Creating, saving, and loading Tic80 projects </a> </li>
-                                <li> <a href="tic80-sprites.html"> Sprite editor </a> </li>
-                                <li> <a href="tic80-map.html"> Map editor </a> </li>
-                                <li> <a href="tic80-music.html"> Music editor</a> </li>
-                                <li> <a href="tic80-code.html"> Coding </a> </li>
-                            </ol>
-
-                        </div>
-                        <div style="clear:both;"></div>
-                    </div>
-                </div>
-            </div> <!-- outline-3 -->
-
-            <div id="outline-container-org94e0b5d" class="outline-3">
-                <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
-                    <h2>Day 4 (July 31st)</h2>
-                    <div style="text-align:center;">
                         <div style="float:left; width:32%;">
-                            &nbsp;
-                        </div>
-                        <div style="float:left; width:32%;">
-                            <h3>Free coding day</h3>
-                            <p> What kind of program do you want to work on? </p>
-                        </div>
-                        <div style="float:left; width:32%; text-align:left;">
-                            &nbsp;
+                            <h4> Tic80 Starter Templates </h4>
+                            <p> Use the <code>folder</code> command, save the templates
+                                into that directory to load it into Tic80. </p>
+                            <ul style="text-align:left;">
+                                <li> <a href="">  </a> </li>
+                            </ul>
+
+                            <h4> Inspiration </h4>
+                            <ul style="text-align:left;">
+                                <li> <a href="https://utility-game-idea-generator-6a9b28.gitlab.io/"> Random Idea Generator </a> </li>
+                            </ul>
                         </div>
                         <div style="clear:both;"></div>
                     </div>
