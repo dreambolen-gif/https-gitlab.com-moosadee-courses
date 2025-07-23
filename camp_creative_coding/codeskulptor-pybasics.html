@@ -29,6 +29,7 @@ x<?xml version="1.0" encoding="utf-8"?>
      .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
      .org-center { margin-left: auto; margin-right: auto; text-align: center; }
      .underline { text-decoration: underline; }
+     .terminal { font-family:monospace; background: #222; color: #CCC; padding: 10px; border: solid 2px #000; font-weight: bold; }
      #postamble p, #preamble p { font-size: 90%; margin: .2em; }
      p.verse { margin-left: 3%; }
      table tr { padding: 10px 0; vertical-align:top; }
@@ -36,7 +37,10 @@ x<?xml version="1.0" encoding="utf-8"?>
      td.desc { width: 40%; }
      td.img { width: 25%; }
      td.img img { width: 100%; }
+     td.form2 { font-size: 1.5em; width: 35%; }
+     td.desc2 { width: 65%; }
      table { width: 100%; }
+     .challenge li { margin-bottom: 15px; }
      .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
     </style>
     <link rel="stylesheet" type="text/css" href="../css/style.css" />
@@ -64,28 +68,113 @@ x<?xml version="1.0" encoding="utf-8"?>
                     <div style="text-align:left;">
                         <h3> Lesson 1: Variables and I/O </h3>
 
-                        <h4> <code>print</code> - Printing text to the screen </h4>
+                        <h4> Variables and expressions </h4>
+                        <table>
+                            <tr>
+                                <td class="form2">
+                                    <pre><code>VARNAME = VALUE</code></pre>
+                                </td>
+                                <td class="desc2">
+                                    To create a variable we create a variable name
+                                    and use an equal sign to assign a value to it.
+                                    The value we give determines what <em>kind</em>
+                                    of variable it is.
+                                    <br><br>
+                                    You can get a random number with
+                                    <code> mynumber = random.randrange( 1, 10 ) </code>,
+                                    but to do this you need to have
+                                    <code>import random</code> at the TOP of your code file!
+                                    <br><br>
+                                    <table style="text-align:center;">
+                                        <tr><td>Strings</td><td>Integers</td><td>Floating-point</td><td>Booleans</td></tr>
+                                        <tr>
+                                            <td> <code>"Text in double quotes"</code> </td>
+                                            <td> <code>12345</code> <br> <sub>(Whole numbers)</sub> </td>
+                                            <td> <code> 123.45</code> <br> <sub>(Numbers with decimal points)</sub></td>
+                                            <td> <code> True False </code> <br> <sub>(True or False only)</sub></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="form2">&nbsp;</td>
+                                <td class="desc2">
+                                    Example: <br>
+                                    <pre><code>import random
+name = "Bob"
+year = 2025
+temp = 80.5
+isStudent = True
+rand = random.randrange( 1, 10 )</code></pre>
+                                </td>
+                            </tr>
+                        </table>
 
-                        <hr><h4> <code>input</code> - Getting input from the user </h4>
-                        <p> int and str </p>
-
-                        <hr><h4> Variables and expressions </h4>
-
-
-
-                        <hr><h4>SUBLESSON</h4>
+                        <hr><h4> <code>print</code> - Printing text to the screen </h4>
                         <table>
                             <tr>
                                 <td class="form">
-                                    <pre><code>CODE</code></pre>
+                                    <pre><code>print( "TEXT" )</code></pre>
+                                    <pre><code>print( VARIABLE )</code></pre>
                                 </td>
                                 <td class="desc">
-                                    DESCRIPTION
-                                    <br><br> Example: <a href=""> NAME </a> <br>
-                                    <pre><code>EXAMPLECODE</code></pre>
+                                    You can print a text string or a variable
+                                    value to the screen using the <code>print</code> command.
+                                    You can use <code>print()</code> to add a blank
+                                    line to your program's output, or put commas
+                                    <code>,</code> in between text strings and
+                                    variables to display multiple times with one command.
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>print( "Hello, world!" )
+name = "Bob"
+year = 2025
+print( name, year )</code></pre>
                                 </td>
                                 <td class="img">
-                                    <img src="images/pencilimagine-click.png" title"Screenshot" style="width:100%;">
+                                    <pre class="terminal">Hello, world!
+Bob 2025</pre>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4> <code>input</code> - Getting input from the user </h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>STRVAR = input( "PROMPT" )</code></pre>
+                                    <pre><code>INTVAR = int( input( "PROMPT" ) )</code></pre>
+                                    <pre><code>FLOATVAR = float( input( "PROMPT" ) )</code></pre>
+                                </td>
+                                <td class="desc">
+                                    The <code>input</code> function takes in a string
+                                    as the prompt (or question) you're asking the user.
+                                    It will then get input from the keyboard and store
+                                    it in the variable on the left of the equal <code>=</code> sign.
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>name = input( "Enter your name:" )
+age = int( input( "Enter your age:" ) )
+money = float( input( "How much money do you have?" ) )
+print()
+print( name, age, "years old and they have", money )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Enter your name: Bob
+Enter your age: 50
+How much money do you have? 3.21
+
+Bob 50 years old and they have 3.21</pre>
                                 </td>
                             </tr>
                         </table>
@@ -93,9 +182,18 @@ x<?xml version="1.0" encoding="utf-8"?>
                         <hr>
                         <div class="challenge">
                             <h4>Challenge 1</h4>
-                            <p> Mad lib </p>
+                            <p>Create a mad-lib! Ask the user to enter a number of
+                            nouns, verbs, and adjectives, and then build a story
+                            out of what they entered. As an example:</p>
+                            <pre style="text-align:left; width:50%; margin:0 auto;"><code>job = input( "Enter a job:" )
+thing = input( "Enter a thing you own:" )
+verb = input( "Enter a verb:" )
+print( "Once upon a time there was a", job, "that owned 50", thing )
+print( "They couldn't sleep because the", thing, "would", verb, "all night." )</code></pre>
 
-                            <p> asdfasdf </p>
+                            <p>And the output could look like this:</p>
+                            <pre class="terminal" style="width:50%; margin:0 auto;">Once upon a time there was a plumber that owned 50 cats.
+They couldn't sleep because the cats would dance all night.</pre>
 
                             <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
                                 <br>
@@ -109,15 +207,168 @@ x<?xml version="1.0" encoding="utf-8"?>
                         <h3> Lesson 2: Control flow </h3>
 
                         <h4> <code>if, elif, else</code> - Branching </h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>if ( CONDITION_A ):
+  INSTRUCTION_A
+
+elif ( CONDITION_B ):
+  INSTRUCTION_B
+
+else:
+  INSTRUCTION_C</code></pre>
+                                </td>
+                                <td class="desc">
+                                    We can ask yes/no questions using if statements.
+                                    Questions we might ask include:
+                                    <ul>
+                                        <li> Is one number greater than another number? Less than? Equal to? </li>
+                                        <li> Is the value of some variable True or False? </li>
+                                        <li> If (question1) OR (question2) is true then... </li>
+                                        <li> If both (question1) AND (question2) is true, then...</li>
+                                    </ul>
+                                    The questions are known as <strong>conditions</strong>,
+                                    and when using an if or elif statement, if our condition
+                                    is <code>True</code>, then the code "within" will be executed.
+                                    Note that "inner" code must be indented forward by 1 tab.
+                                    <br><br>
+                                    The relational operators are:
+                                    <table style="text-align:center;" >
+                                        <tr><td> Equal to </td> <td> Not equal to </td> <td> Less than </td> <td> Greater than </td> <td>Less than or equal to</td> <td> Greater than or equal to </td></tr>
+                                        <tr>
+                                            <td> <code>==</code></td>
+                                            <td> <code>!=</code></td>
+                                            <td> <code>&lt;</code></td>
+                                            <td> <code>&gt;</code></td>
+                                            <td> <code>&lt;=</code></td>
+                                            <td> <code>&gt;=</code></td>
+                                        </tr>
+                                    </table>
+                                    <br>
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>age = int( input( "Enter your age:" ) )
+
+if age >= 18:
+    print( "You can vote!" )
+else:
+    print( "You can't vote yet!" )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Enter your name: 20
+You can vote!</pre>
+                                </td>
+                            </tr>
+                        </table>
+
+
                         <hr><h4> <code>while</code> - Conditional loops </h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>while ( CONDITION ):
+  INSTRUCTION
+  INSTRUCTION</code></pre>
+                                </td>
+                                <td class="desc">
+                                    While loops also work on yes/no questions.
+                                    While the condition is <code>True</code>, then
+                                    the loop continues looping. Once the condition
+                                    evaluates to <code>False</code>, then the loop
+                                    stops!<br><br>
+                                    It's easy to accidentally write an
+                                    <strong>infinite loop</strong>, which occurs
+                                    when nothing INSIDE the while loop causes the
+                                    condition to become <code>False</code>.
+                                    <br>
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>age = int( input( "Enter your age:" ) )
+print()
+
+while age < 18:
+    print( "Age:", age, "You can't vote yet!" )
+    age = age + 1
+
+
+# Outside the loop
+print( "Age:", age, "You can vote now!" )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Enter your age: 15
+
+Age: 15 You can't vote yet!
+Age: 16 You can't vote yet!
+Age: 17 You can't vote yet!
+Age: 18 You can vote now!</pre>
+                                </td>
+                            </tr>
+                        </table>
+
                         <hr><h4> <code>for</code> - Counting loops </h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>for VAR in range( START, END-1 ):
+  print( VAR )
+  INSTRUCTION
+  INSTRUCTION</code></pre>
+                                </td>
+                                <td class="desc">
+                                    When we know that we want to loop <em>X</em>
+                                    amount of times, we can use a for loop.
+                                    We can use the <code>for</code> loop with the
+                                    <code>range</code> function to specify a
+                                    start and stop value ofr a variable
+                                    <code>VAR</code> (written after "for"). This
+                                    variable can be used inside the for loop.
+                                    <br><br> Note that the END value given is
+                                    NOT INCLUSIVE... So if you put 5, it will end at 4.
+                                    <br>
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>print( "Threes times tables" )
+for num in range( 1, 10 ):
+    print( num, "x 3 =", num*3 )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Three times tables
+1 x 3 = 3
+2 x 3 = 6
+3 x 3 = 9
+4 x 3 = 12
+5 x 3 = 15
+6 x 3 = 18
+7 x 3 = 21
+8 x 3 = 24
+9 x 3 = 27</pre>
+                                </td>
+                            </tr>
+                        </table>
 
                         <hr>
                         <div class="challenge">
                             <h4>Challenge 2</h4>
-                            <p> Mad lib </p>
-
-                            <p> asdfasdf </p>
+                            <p> Write a <strong>Number Guesser</strong> game! <br><br> Your logic will look like this: </p>
+                            <div style="text-align:left; width:50%; margin: 0 auto;">
+                                <a href="images/python-numberguess.png"><img src="images/python-numberguess.png" style=" width:100%;"></a>
+                            </div>
 
                             <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
                                 <br>
@@ -127,13 +378,278 @@ x<?xml version="1.0" encoding="utf-8"?>
                         </div>
                         <hr><hr>
 
-                        <h3> Lesson 3: Functions </h3>
+                        <h3> Lesson 3: Data structures </h3>
+                        <h4> Lists </h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>LISTNAME = [
+  VALUE1,
+  VALUE2,
+  VALUE3
+]
 
-                        <h4> Math functions </h4>
+for item in LISTNAME:
+  print( item )
 
-                        <hr><h4> <code>def</code> - Defining your own function </h4>
+print( "The first item is", LISTNAME[0] )</code></pre>
+                                </td>
+                                <td class="desc">
+                                    We can store a list of items under one variable name,
+                                    this lets us access items in the list with variables.
+                                    <br><br>
+                                    When we store <em>n</em> amount of items, then we can
+                                    access items <code>[0]</code> through <code>[n-1]</code>.
+                                    <br><br>
+                                    You can use <code>len( LISTNAME )</code> to get the
+                                    count of items in the list.
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>towns = [
+    "Overland Park",  # [0]
+    "Olathe",         # [1]
+    "Lee's Summit",   # [2]
+    "Gladstone"       # [3]
+]
+
+print( "Here are", len( towns ), "towns:" )
+print()
+
+for town in towns:
+    print( town )
+
+print()
+print( "I live in", towns[2] )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Here are 4 towns:
+
+Overland Park
+Olathe
+Lee's Summit
+Gladstone
+
+I live in Lee's Summit</pre>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4>Dictionaries</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>DICTNAME = {
+  KEY1 : VALUE1,
+  KEY2 : VALUE2
+}
+
+for key, value in DICTNAME.items():
+  print( key, value )
+
+print( "Some item:", DICTNAME[KEY1] )</code></pre>
+                                </td>
+                                <td class="desc">
+                                    A dictionary is a way we can store basically a list
+                                    of items, but with special UNIQUE KEYS or identifiers.
+                                    For example, you might have a student ID at school
+                                    that is unique to you, and in the school's system
+                                    that student ID brings up the rest of your information.
+                                    <br><br>
+                                    Instead of using a counter index number like
+                                    <code>[0]</code>, <code>[1]</code>, etc.,
+                                    we use whatever key (unique id) to access an
+                                    item, like <code>DICT[KEY]</code>
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code>areacodes = {
+    816 : "Missouri",
+    913 : "Kansas",
+    251 : "Alabama",
+    206 : "Washington"
+}
+
+print( "Area codes" )
+print()
+
+for key, value in areacodes.items():
+    print( key, value )
+
+print()
+print( "I have a", areacodes[913], "number." )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Area codes
+
+816 Missouri
+251 Alabama
+206 Washington
+913 Kansas
+
+I have a Kansas number.</pre>
+                                </td>
+                            </tr>
+                        </table>
 
 
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 3</h4>
+                            <p> Try making one of these programs, or come up with your own! </p>
+
+                            <ul style="text-align:left; width: 50%; margin: 0 auto;">
+                                <li> Easy:
+                                    <ul>
+                                        <li> A "fortune teller" program where you store a bunch of fortunes in a LIST and then get an index RANDOMLY to display it. </li>
+                                        <li> A to-do LIST of things to get done, then display out the list of items. </li>
+                                        <li> A DICTIONARY of favorite things, where keys are things like "tv", "movie", "game", "book", and then the values are whatever your favorite one of those things are. Ask the user to enter a category ("tv", "movie"), then display the result. </li>
+                                    </ul>
+                                </li>
+                                <li> Medium:
+                                    <ul>
+                                        <li> Create a LIST of numbers and use a FOR LOOP to sum the numbers together. </li>
+                                        <li> Create a DICTIONARY of items to vote for (as the keys) and their total votes (as the values), then create a loop where the user is asked to vote for one. Each time something receives a vote, add 1 to its value. Display the votes for every item. </li>
+                                    </ul>
+                                </li>
+                            </ul>
+
+
+                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                                <br>
+                                Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+                        <hr><hr>
+
+                        <h3> Lesson 4: Functions </h3>
+
+                        <h4> <code>def</code> - Defining your own function </h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code># Function definition
+def FUNCNAME( INPUT1, INPUT2 ):
+  INSTRUCTION
+  INSTRUCTION
+
+# Function call
+FUNCNAME( VALUE1, VALUE2 )</code></pre>
+                                </td>
+                                <td class="desc">
+                                    A function is a way we can group sets of instructions
+                                    under one name. This can be especially useful if
+                                    we need to perform this operation repeatedly at
+                                    different points in the program.
+                                    <br><br>
+                                    We first must DEFINE our function at the top of
+                                    the program. We can have no inputs <code>()</code>
+                                    or multiple inputs <code>(in1, in2, in3)</code>,
+                                    which are variables that can be used in the function.
+                                    <br><br>
+                                    When we call the function later on in the program,
+                                    we use the function name, and then pass in values
+                                    in the parentheses <code>FUNC(1, 2, 3)</code>
+                                    which will put those values in the input variables.
+                                    <br><br>
+                                    If we want to return information out of the function,
+                                    we use the <code>return</code> keyword and return
+                                    a value or a variable.
+                                    <br><br>
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <br>
+                                    <pre><code># Function definitions
+def SayHello():
+    print( "Hello!" )
+
+def Add( num1, num2 ):
+    return num1 + num2
+
+# Program start
+SayHello()
+print()
+
+number1 = float( input( "Enter number 1:" ) )
+number2 = float( input( "Enter number 2:" ) )
+sum = Add( number1, number2 )
+print( "Result is", sum )</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal">Hello!
+
+Enter number 1: 2.5
+Enter number 2: 5
+Result is 7.5</pre>
+                                </td>
+                            </tr>
+                        </table>
+
+
+
+
+                        <!--
+                        <hr><h4>SUBLESSON</h4>
+                        <table>
+                            <tr>
+                                <td class="form">
+                                    <pre><code>CODE</code></pre>
+                                </td>
+                                <td class="desc">
+                                    DESCRIPTION
+                                </td>
+                                <td class="img">&nbsp;</td>
+                            </tr>
+                            <tr>
+                                <td class="form">&nbsp;</td>
+                                <td class="desc">
+                                    Example: <a href=""> NAME </a> <br>
+                                    <pre><code>EXAMPLECODE</code></pre>
+                                </td>
+                                <td class="img">
+                                    <pre class="terminal"></pre>
+                                </td>
+                            </tr>
+                        </table>
+                        -->
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 4</h4>
+                            <p> Try making one of these programs, or come up with your own! </p>
+
+
+                            <ul style="text-align:left; width: 50%; margin: 0 auto;">
+                                <li> Build a calculator - have the user enter two numbers, then show the
+                                    SUM, DIFFERENCE, QUOTIENT, and PRODUCT of the two numbers.
+                                    Use functions if you can! </li>
+                                <li> Build an attack calculator - Create a function to compute
+                                    the player's damage roll (like from D&D) and use the random
+                                    number generator to help! </li>
+                                <li> Get 3 numbers in a function, return which value is the largest. </li>
+                            </ul>
+
+
+                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                                <br>
+                                Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
+                                <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!
+                            </p>
+                        </div>
+                        <hr><hr>
 
                     </div>
                 </div>
