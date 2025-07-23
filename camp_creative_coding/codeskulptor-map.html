@@ -35,8 +35,12 @@ x<?xml version="1.0" encoding="utf-8"?>
      td.form { font-size: 1.5em; width: 35%; }
      td.desc { width: 40%; }
      td.img { width: 25%; }
-     td.img img { width: 100%; }
+     td.img img, td.img2 img { width: 100%; }
      table { width: 100%; }
+     td.form2 { font-size: 1.5em; width: 35%; }
+     td.desc2 { width: 70%; }
+     td.img2 { width: 30%; }
+     .challenge li { margin-bottom: 15px; }
      .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
     </style>
     <link rel="stylesheet" type="text/css" href="../css/style.css" />
@@ -62,36 +66,98 @@ x<?xml version="1.0" encoding="utf-8"?>
                 <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
                     <h2> Code Skulptor - Maps </h2>
                     <div style="text-align:left;">
-                        <h3> Lesson 1: asdfasdf </h3>
+                        <h3> Lesson: Python Map </h3>
 
-                        <h4>SUBLESSON</h4>
+                        <h4>Creating a map</h4>
                         <table>
                             <tr>
-                                <td class="form">
-                                    <pre><code>CODE</code></pre>
+                                <td class="desc2">
+                                    At the start of our program we need to use
+                                    <code>import simplemap</code>. This is a
+                                    library - pre-written code that we can use
+                                    in our programs.
+                                    <br><br>
+                                    First, let's store a LATITUDE/LONGITUDE in
+                                    a variable. You can find a coordinate on
+                                    Google Maps if you right-click a location.
+                                    Here's the college's:
+                                    <br>
+                                    <pre><code>jcccLongLat = (38.92389898232186, -94.7306023423298)</code></pre>
+                                    <br><br>
+                                    Then we create a map variable, we initialize it
+                                    to the <code>simplemap.create_map</code> function.
+                                    Its inputs are: Label, long/lat, map width, map height.
+                                    <br>
+                                    <pre><code>myMap = simplemap.create_map( "JCCC", jcccLongLat, 500, 500 )</code></pre>
                                 </td>
-                                <td class="desc">
-                                    DESCRIPTION
-                                    <br><br> Example: <a href=""> NAME </a> <br>
-                                    <pre><code>EXAMPLECODE</code></pre>
-                                </td>
-                                <td class="img">
-                                    <img src="images/pencilimagine-click.png" title"Screenshot" style="width:100%;">
+                                <td class="img2">
+                                    <img src="images/python-map.png" title="Screenshot of map">
                                 </td>
                             </tr>
                         </table>
 
+                        <hr><h4>Adding markers</h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    Let's create some more long/lat variables for areas of interest.
+                                    These are some restaurants next to the college:
+                                    <br>
+                                    <pre><code>tacoLongLat = (38.92799843193278, -94.72881822145371)
+italLongLat = (38.92685676757063, -94.72235386594151)</code></pre>
+                                    <br><br>
+                                    We also will need images for the map markers. You can find some images
+                                    using <a href="https://duckduckgo.com/?q=emoji&iar=images&atb=v348-1&iaf=type%3Atransparent%2Csize%3ASmall">DuckDuckGo's image search</a> - find an icon, click the image, then "View File", then copy its URL.
+                                    I have some really basic icons:
+                                    <br>
+                                    <pre><code>schoolIcon = "https://moosadee.gitlab.io/courses/camp_creative_coding/images/ico-jccc.png"
+tacoIcon = "https://moosadee.gitlab.io/courses/camp_creative_coding/images/ico-taco.png"
+spagIcon = "https://moosadee.gitlab.io/courses/camp_creative_coding/images/ico-spag.png"</code></pre>
+                                    <br><br>
+                                    Then we can create makrers and store them in variables:
+                                    <br>
+                                    <pre><code>marker1 = myMap.add_marker( "JCCC",           "1", schoolIcon, jcccLongLat, clickFunction )
+marker2 = myMap.add_marker( "Taco Bell",      "2", tacoIcon, tacoLongLat, clickFunction )
+marker3 = myMap.add_marker( "Italian Bistro", "3", spagIcon, italLongLat, clickFunction )</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-map2.png" title="Screenshot of map">
+                                </td>
+                            </tr>
+                        </table>
+                        <hr><h4>Adding lines</h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    Finally, we can add lines between our destinations.
+                                    We just use the <code>draw_line</code> function
+                                    on our map, and supply it with two markers.
+                                    <br>
+                                    <pre><code># Add lines to map
+myMap.draw_line(marker2, marker3)
+myMap.draw_line(marker3, marker1)</code></pre>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-map3.png" title="Screenshot of map">
+                                </td>
+                            </tr>
+                        </table>
+
+
                         <hr>
                         <div class="challenge">
-                            <h4>Challenge 1</h4>
-                            <p> Utilize the drawing commands and interaction commands
-                            to make a small game, interactive story, or something else!</p>
+                            <h4>Challenge </h4>
+                            <p> Find some data online and plot out some locations! </p>
 
-                            <p>
-                                <a href="https://moosadee.pencilcode.net/edit/notzork"><img src="images/notzork.png" title=""><br>Example: Not Zork Adventure</a>
-                            </p>
+                            <p>Here  are some sets of data I found that you could use:</p>
+                            <ul style="width:50%; margin: 0 auto; text-align: left;">
+                                <li> <a href="https://data.kcmo.org/311/Pothole-Tracker-Map/8jgx-ug66">KC Pothole Tracker</a> - Contains lat/long for potholes around KC. </li>
+                                <li> <a href="https://data.kcmo.org/311/Open-Illegal-Dumping-Reports/v3mw-wuja"> Illegal dumping reports </a> - You could find a type of trash (yard waste, trash bags) and the lat/long of the reported dumpings and plot those on a map. </li>
+                            </ul>
 
-                            <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
+                </p>
+
+                <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
                                 <br>
                                 Also take a screenshot with <strong>WIN+SHIFT+R</strong>.
                                 <br>You can upload your work to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a>!

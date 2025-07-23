@@ -35,8 +35,12 @@ x<?xml version="1.0" encoding="utf-8"?>
      td.form { font-size: 1.5em; width: 35%; }
      td.desc { width: 40%; }
      td.img { width: 25%; }
-     td.img img { width: 100%; }
+     td.img img, td.img2 img { width: 100%; }
      table { width: 100%; }
+     td.form2 { font-size: 1.5em; width: 35%; }
+     td.desc2 { width: 70%; }
+     td.img2 { width: 30%; }
+     .challenge li { margin-bottom: 15px; }
      .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
     </style>
     <link rel="stylesheet" type="text/css" href="../css/style.css" />
@@ -64,31 +68,108 @@ x<?xml version="1.0" encoding="utf-8"?>
                     <div style="text-align:left;">
                         <h3> Lesson 1: asdfasdf </h3>
 
-                        <h4>SUBLESSON</h4>
+                        <h4>Creating a line chart</h4>
                         <table>
                             <tr>
-                                <td class="form">
-                                    <pre><code>CODE</code></pre>
+                                <td class="desc2">
+                                    We can ues the Python <code>simpleplot</code> library
+                                    to draw graphs. For the line chart, you will need at least
+                                    one set of data as a dictionary or list of tuples.
+                                    For example, I created a dictionary of a couple of
+                                    (anonymous) students' grades over the summer semester:
+                                    <br>
+                                    <pre><code>import simpleplot
+
+student1 = {
+    1: 0,
+    2: 2.16,
+    3: 19.65,
+    4: 31.06,
+    5: 38.83,
+    6: 65.44,
+    7: 87.96
+}
+
+student2 = {
+    1: 0,
+    2: 2.45,
+    3: 25.68,
+    4: 36.91,
+    5: 45.89,
+    6: 50.54,
+    7: 69.52
+}</code></pre>
+                                    <br><br>
+                                    After setting up the data (you could just use one dictionary for now),
+                                    you can then create a line plot like this:
+                                    <br>
+                                    <pre><code>simpleplot.plot_lines('Grade over time', 400, 300, 'week', 'grade', [student1, student2], True, ['student1', 'student2'])</code></pre>
+                                    <br><br>
+                                    If you only have one set of data, make sure you only have one within
+                                    the square brackets <code>[ ]</code>.
+                                    <br>
+                                    The first input is the LABEL for the graph,
+                                    then the width/height of the graph,
+                                    then the x-axis label, then the y-axis label,
+                                    then a list of data, then whether to show points (True or False),
+                                    then a list of labels for those data sets.
+                                    <br><br>
+                                    Hitting the run button will then plot out the dara.
+                                    <br><br>
+                                    You can see the full documentation for this function
+                                    <a href="https://py3.codeskulptor.org/docs.html#plot-lines">plot_lines documentation</a>
+                                    <br><br>
+                                    I have my example plot of student grades here:
+                                    <a href="https://py3.codeskulptor.org/#user310_SeAzocKbbt_3.py">Student grades example</a>
                                 </td>
-                                <td class="desc">
-                                    DESCRIPTION
-                                    <br><br> Example: <a href=""> NAME </a> <br>
-                                    <pre><code>EXAMPLECODE</code></pre>
+                                <td class="img2">
+                                    <img src="images/python-plot.png" title="Screenshot of line graph">
                                 </td>
-                                <td class="img">
-                                    <img src="images/pencilimagine-click.png" title"Screenshot" style="width:100%;">
+                            </tr>
+                        </table>
+
+                        <hr><h4>Creating a bar chart</h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    We can also use <code>plot_bars</code> to build out
+                                    a bar chart. Make sure to have <code>import simpleplot</code>,
+                                    create your data, and then use:
+                                    <br>
+                                    <pre><code>simpleplot.plot_bars('Median age per year', 400, 300, 'year', 'median age', [medianage], ['medianage'])</code></pre>
+                                    <br><br>
+                                    The first input is the graph label, then the width/height of the window,
+                                    x-axis label, y-axis label, dataset, and set labels.
+                                    <br><br>
+                                    Hitting the run button will then plot out the dara.
+                                    <br><br>
+                                    You can see the full documentation for this function
+                                    <a href="https://py3.codeskulptor.org/docs.html#plot-bars">plot_bars documentation</a>
+                                    <br><br>
+                                    I have my example plot of median age of Earth's population here:
+                                    <a href="https://py3.codeskulptor.org/#user310_iAbQRJRtJI_2.py">Median age example</a>
+                                </td>
+                                <td class="img2">
+                                    <img src="images/python-plot2.png" title="Screenshot of bar graph">
                                 </td>
                             </tr>
                         </table>
 
                         <hr>
                         <div class="challenge">
-                            <h4>Challenge 1</h4>
-                            <p> Utilize the drawing commands and interaction commands
-                            to make a small game, interactive story, or something else!</p>
+                            <h4>Challenge </h4>
+                            <p> Find some data online and build a small graph from it! </p>
 
-                            <p>
-                                <a href="https://moosadee.pencilcode.net/edit/notzork"><img src="images/notzork.png" title=""><br>Example: Not Zork Adventure</a>
+                            <p>Here  are some sets of data I found that you could use:</p>
+                            <ul style="width:50%; margin: 0 auto; text-align: left;">
+                                <li> <a href="https://data.kcmo.org/Health/COVID-19-Data-by-ZIP-Code/374j-h7xt/data_preview">KC COVID data by ZIP code</a> -
+                                    Could plot zipcode vs. total COVID cases </li>
+                                <li> <a href="https://kansasopengov.org/databank/act-scores-by-school/"> ACT Scores by school (KS) </a> -
+                                    Plot USD# vs. score for several schools over a single year, or plot one school's average ACT scores over multiple years! </li>
+                                <li> <a href="https://kansasopengov.org/databank/funding-per-pupil-dollar/"> Funding per pupil (KS) </a> -
+                                Plot USD# vs. total funding per pupil (student) for several school codes </li>
+                            </ul>
+
                             </p>
 
                             <p> If you want to save your work, make sure to COPY-PASTE your code into Notepad and save!
