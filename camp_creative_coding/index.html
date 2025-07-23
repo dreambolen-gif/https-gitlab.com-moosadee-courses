@@ -175,26 +175,83 @@
                 <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
                     <h2>Day 3 (July 30th)</h2>
                     <div style="text-align:center;">
-                        <div style="float:left; width:32%;">
-                            <h3>asdfasdf</h3>
-                            <p>asdfasdf</p>
+                        <div style="float:left; width:32%; text-align:left;">
+                            <h3> Quick reference - Tic80 and Python </h3>
+                            <p><strong>Clear screen (<a href="https://github.com/nesbox/TIC-80/wiki/cls">cls</a>)</strong><br><code>cls( COLOR# )</code></p>
+                            <p><strong>Draw a map (<a href="https://github.com/nesbox/TIC-80/wiki/map">map</a>)</strong><br><code>map( X, Y )</code></p>
+                            <p><strong>Draw sprite to the screen (<a href="https://github.com/nesbox/TIC-80/wiki/spr">spr</a>)</strong><br><code>spr( SPRITE#, X, Y )</code></p>
+                            <p><strong>Play a sound (<a href="https://github.com/nesbox/TIC-80/wiki/sfx">sfx</a>)</strong><br><code>sfx( SOUND#, NOTE, DURATION, CHANNEL, VOLUME, SPEED )</code></p>
+                            <p><strong>Play music (<a href="https://github.com/nesbox/TIC-80/wiki/music">music</a>)</strong><br><code>music( TRACK# )</code></p>
+
+                            <p><strong>Print text (<a href="https://github.com/nesbox/TIC-80/wiki/print">print</a>)</strong><br><code>print( TEXT, X, Y, COLOR# )</code></p>
+                            <p><strong>Mouse (<a href="https://github.com/nesbox/TIC-80/wiki/mouse">mouse</a>)</strong><br><pre><code>mouseinfo = mouse()
+mousex = mouseinfo[0]
+mousey = mouseinfo[1]
+mousebtn = mouseinfo[2]</code></pre></p>
+                            <p><strong>Distance formula</strong>
+                                <pre><code>import math
+
+def getDistance( x1, y1, x2, y2 ):
+  return math.sqrt( ( x2 - x1 )^2 + ( y2 - y1 )^2 )
+</code></pre>
+                            </p>
+                            <p><strong>Random number:</strong>
+                                <pre><code>import random
+
+variablename = random.randint( min, max )</code></pre>
+                            </p>
+                            <p><strong>Check for button (<a href="https://github.com/nesbox/TIC-80/wiki/btn">btn</a>)</strong>
+                                <pre><code>if btn( BTN# ):
+    # STUFF TO DO
+elif btn( BTN# ):
+    # STUFF TO DO
+</code></pre></p>
+                            <table style="width:100%;">
+                                <tr><th>UP</th><th>DOWN</th><th>LEFT</th><th>RIGHT</th></tr>
+                                <tr><td>btn(0)</td><td>btn(1)</td><td>btn(2)</td><td>btn(3)</td></tr>
+                                <tr><td colspan="4">&nbsp;</td></tr>
+                                <tr><th>Z</th><th>X</th><th>A</th><th>S</th></tr>
+                                <tr><td>btn(4)</td><td>btn(5)</td><td>btn(6)</td><td>btn(7)</td></tr>
+                                </table>
                         </div>
                         <div style="float:left; width:32%;">
-                            <h3> <a href="https://strudel.cc/" target="_blank">Strudel - Coding music</a> </h3>
-                            <p><a href="https://strudel.cc/" target="_blank">
-                                <img src="web-assets/strudel.png" style="width:75%;" title="Strudel screenshot">
+                            <h3> <a href="https://tic80.com/" target="_blank">Tic-80</a> </h3>
+                            <p><a href="https://tic80.com/" target="_blank">
+                                <img src="web-assets/tic80.png" style="width:75%;" title="Tic80 screenshot">
                             </a></p>
+                            <h4> All example code </h4>
+                            <ul>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Directions.py">Turn player when moving</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_BigSprite.py">Drawing a bigger sprite</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Collision.py">Distance collision</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Countdown.py">Timer / State change</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Animated.py">Animated small and big sprites</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Enemy.py">Enemy move and hurt player</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_MapScroll.py">Map scroll and object placement</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Projectile.py">Shoot projectile</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Menu.py">Selection menu with keyboard movement</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_MenuMouse.py">Selection menu with mouse button</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Spawn.py">Spawn multiple items</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_Intermediate.py">Player and multiple enemy objects</a></li>
+                                <li class="org-left"><a href="https://gitlab.com/moosadee/moosadee-tic80-games/-/blob/main/Examples/Example_MouseUp.py">Mouse up event</a></li>
+                            </ul>
                         </div>
                         <div style="float:left; width:32%; text-align:left;">
                             <br><br>
                             <p>
-                                Using code to write beats and music.
+                                Introduction to writing simple games using Tic-80
+                                and Python! (Other supported languages include Lua, JavaScript, and more!)
                             </p>
 
                             <h4> Lessons </h4>
                             <ol>
-                                <li> WIP </li>
+                                <li> <a href="tic80-setup.html"> Creating, saving, and loading Tic80 projects </a> </li>
+                                <li> <a href="tic80-sprites.html"> Sprite editor </a> </li>
+                                <li> <a href="tic80-map.html"> Map editor </a> </li>
+                                <li> <a href="tic80-music.html"> Music editor</a> </li>
+                                <li> <a href="tic80-code.html"> Coding in Tic80 </a> </li>
                             </ol>
+
                         </div>
                         <div style="clear:both;"></div>
                     </div>
@@ -210,16 +267,15 @@
                             <p>asdfasdf</p>
                         </div>
                         <div style="float:left; width:32%;">
-                            <h3> <a href="https://tic80.com/" target="_blank">Tic-80</a> </h3>
-                            <p><a href="https://tic80.com/" target="_blank">
-                                <img src="web-assets/tic80.png" style="width:75%;" title="Tic80 screenshot">
+                            <h3> <a href="https://strudel.cc/" target="_blank">Strudel - Coding music</a> </h3>
+                            <p><a href="https://strudel.cc/" target="_blank">
+                                <img src="web-assets/strudel.png" style="width:75%;" title="Strudel screenshot">
                             </a></p>
                         </div>
                         <div style="float:left; width:32%; text-align:left;">
                             <br><br>
                             <p>
-                                Introduction to writing simple games using Tic-80
-                                and Python! (Other supported languages include Lua, JavaScript, and more!)
+                                Using code to write beats and music.
                             </p>
 
                             <h4> Lessons </h4>

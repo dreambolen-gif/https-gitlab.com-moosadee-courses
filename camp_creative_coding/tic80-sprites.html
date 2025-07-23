@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+<head>
+    <!-- 2025-06-02 Mon 09:16 -->
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> Tic80 and Python - Creative Coding </title>
+    <meta name="author" content="Rachel Wil Sha Singh" />
+    <meta name="generator" content="Org Mode" />
+    <style type="text/css">
+     #content { max-width: 60em; margin: auto; }
+     .title  { text-align: center;
+         margin-bottom: .2em; }
+     .subtitle { text-align: center;
+         font-size: medium;
+         font-weight: bold;
+         margin-top:0; }
+     .todo   { font-family: monospace; color: red; }
+     .done   { font-family: monospace; color: green; }
+     .priority { font-family: monospace; color: orange; }
+     .tag    { background-color: #eee; font-family: monospace;
+         padding: 2px; font-size: 80%; font-weight: normal; }
+     .timestamp { color: #bebebe; }
+     .timestamp-kwd { color: #5f9ea0; }
+     .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+     .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+     .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+     .underline { text-decoration: underline; }
+     #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+     p.verse { margin-left: 3%; }
+     table tr { padding: 10px 0; vertical-align:top; }
+     td.form { font-size: 1.5em; width: 35%; }
+     td.desc { width: 40%; }
+     td.img { width: 25%; }
+     td.img img, td.img2 img { width: 100%; }
+     table { width: 100%; }
+     td.form2 { font-size: 1.5em; width: 35%; }
+     td.desc2 { width: 70%; }
+     td.img2 { width: 30%; }
+     .challenge li { margin-bottom: 15px; }
+     .challenge { text-align: center; background: #ffd080; border: solid 3px #f99d01; }
+     .terminal { font-family:monospace; background: #222; color: #CCC; padding: 10px; border: solid 2px #000; font-weight: bold; }
+    </style>
+    <link rel="stylesheet" type="text/css" href="../css/style.css" />
+    <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+</head>
+
+<body>
+    <div id="content" class="content">
+        <div id="outline-container-org7db4c5e" class="outline-2">
+            <h2 id="org7db4c5e">🖥️ Creative Coding - Summer 2025</h2>
+            <div class="outline-text-2" id="text-org7db4c5e">
+                <div style="text-align:center;"><p style="font-size:20pt;">
+                    <a href="https://bit.ly/creativecode-2025">🔗 bit.ly/creativecode-2025</a> |
+                    <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">🖼️ Student gallery</a> |
+                    <a href="https://www.jccc.edu/academics/ce/summer-youth-ce/">🔗 JCCC Youth Enrichment</a>
+                </p></div>
+                <ul class="org-ul">
+                    <li>Instructor: R.W. "Moose" Singh</li>
+                    <li>Grades 7-9: July 28th - July 31st, 2025</li>
+                </ul>
+            </div>
+            <div id="outline-container-org94e0b5d" class="outline-3">
+                <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
+                    <h2> Tic80 and Python </h2>
+                    <div style="text-align:left;">
+
+                        <!-- start  -->
+                        <h3> Lesson: Using the sprite editor </h3>
+
+                        <p> To get to the sprite editor you can click on the "ghost icon" tab
+                            <img src="images/tic80-sprite.png" title="ghost icon">
+                            or press F2. This is the place where you'll create the
+                            game art for your game.</p>
+
+                            <p>There are two separate sections, tne MAP sprites
+                                and the CHARACTER sprites.
+                                MAP sprites are for your background items,
+                                like drawing grass, water, outer space, etc.
+                                and drawing CHARACTER sprites are for your player,
+                                enemies, items, etc.
+                            </p>
+
+                        <p style="text-align:center;"><img src="images/tic80-spriteeditor.png" title="screenshot"></p>
+
+                        <p>There are also various drawing tools listed above the color palette:</p>
+                        <table style="text-align:center;">
+                            <tr>
+                                <td><img src="images/tic80-ico-pencil.png" title="pencil"></td>
+                                <td><img src="images/tic80-ico-dropper.png" title="dropper"></td>
+                                <td><img src="images/tic80-ico-select.png" title="select"></td>
+                                <td><img src="images/tic80-ico-fill.png" title="fill"></td>
+                                <td><img src="images/tic80-ico-flip1.png" title="flip1"></td>
+                                <td><img src="images/tic80-ico-flip2.png" title="flip2"></td>
+                                <td><img src="images/tic80-ico-rotate.png" title="rotate"></td>
+                                <td><img src="images/tic80-ico-delete.png" title="trash"></td>
+                            </tr>
+                            <tr>
+                                <td style="width:12%;"> Pencil </td>
+                                <td style="width:12%;"> Dropper </td>
+                                <td style="width:12%;"> Select </td>
+                                <td style="width:12%;"> Fill </td>
+                                <td style="width:12%;"> Flip horizontally </td>
+                                <td style="width:12%;"> Flip vertically </td>
+                                <td style="width:12%;"> Rotate 90 degrees </td>
+                                <td style="width:12%;"> Delete </td>
+                            </tr>
+                        </table>
+
+                        <hr><h4> Creating some world art </h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    Make sure you're on the MAP tiles tab
+                                    <img src="images/tic80-ico-tiletab.png" title="tiles">.
+                                    Game backgrounds in Tic80 generally consist of
+                                    many different little graphical tiles combined to
+                                    build out a map.
+                                    <br><br>
+                                    These tiles are 8 pixels x 8 pixels
+                                    by default, though you can use the SCROLL WHEEL
+                                    to grab a larger region to draw on.
+                                    <br><br>
+                                    We'll have more time to build out world art later,
+                                    but for now at least make a background tile
+                                    (like grass) and some other decor.
+                                </td>
+                                <td class="img2">
+                                    <img src="images/tic80-sprite-world.png" title"Screenshot" style="width:100%;"></td>
+                            </tr>
+                        </table>
+
+                        <hr><h4> Creating some characters </h4>
+                        <table>
+                            <tr>
+                                <td class="desc2">
+                                    Make sure you're on the CHARACTER tiles tab
+                                    <img src="images/tic80-ico-chartab.png" title="tiles">.
+                                    It will be easiest to code make 8x8 sprites - the smallest
+                                    size available -- though you can make a sprite
+                                    bigger if you want. I would suggest not going past
+                                    2x size, though as we're starting out I really
+                                    recommend keeping to the 8x8 smallest size.
+                                    <br><br>
+                                    Draw a small character for now and maybe an
+                                    enemy or collectable item.
+                                </td>
+                                <td class="img2">
+                                    <img src="images/tic80-sprite-characters.png" title"Screenshot" style="width:100%;"></td>
+                            </tr>
+                        </table>
+                        <!-- end -->
+
+                    </div>
+                </div>
+            </div> <!-- outline-3 -->
+
+
+        </div>
+    </div>
+</body>
+
+</html>
