@@ -42,7 +42,7 @@ int main()
             int length{0};
 
             // TODO: Use the size function
-            length = text.size();
+            length = text.size();                                   // SOLUTION
 
             cout << "The length of the string is... " << length << endl;
         }
@@ -55,7 +55,7 @@ int main()
             cin >> index;
 
             // TODO: Use the subscript operator
-            letter_at_index = text[index];
+            letter_at_index = text[index];                          // SOLUTION
 
             cout << "Letter #" << index << " is... " << letter_at_index << endl;
         }
@@ -69,7 +69,7 @@ int main()
             getline( cin, search_term );
 
             // TODO: Use the find function
-            found_index = text.find( search_term );
+            found_index = text.find( search_term );                 // SOLUTION
 
             if ( found_index == string::npos )
             {
@@ -90,7 +90,7 @@ int main()
             getline( cin, second_string );
 
             // TODO: Use the compare function
-            compare_result = text.compare( second_string );
+            compare_result = text.compare( second_string );         // SOLUTION
 
             cout << "Comparison result... " << compare_result << endl;
         }
@@ -104,9 +104,9 @@ int main()
             getline( cin, string2 );
 
             // TODO: Create an if/else if statement using <, >, and ==
-            if      ( text < string2 )  { result = "<"; }
-            else if ( text > string2 )  { result = ">"; }
-            else if ( text == string2 ) { result = "=="; }
+            if      ( text < string2 )  { result = "<"; }           // SOLUTION
+            else if ( text > string2 )  { result = ">"; }           // SOLUTION
+            else if ( text == string2 ) { result = "=="; }          // SOLUTION
 
             cout << "Comparison result... " << result << endl;
         }
@@ -119,7 +119,7 @@ int main()
             getline( cin, second_string );
 
             // TODO: Use the concatenation operator +
-            text = text + second_string;
+            text = text + second_string;                            // SOLUTION
 
             cout << "Text is now: " << text << endl;
         }
@@ -136,7 +136,7 @@ int main()
             cin >> index;
 
             // TODO: Use the insert function
-            text = text.insert( index, second_string );
+            text = text.insert( index, second_string );             // SOLUTION
 
             cout << "Text is now: " << text << endl;
         }
@@ -151,7 +151,7 @@ int main()
             cin >> length;
 
             // TODO: Use the erase function
-            text = text.erase( index, length );
+            text = text.erase( index, length );                     // SOLUTION
 
             cout << "Text is now: " << text << endl;
         }
@@ -171,7 +171,7 @@ int main()
             getline( cin, second_string );
 
             // TODO: Use the replace function
-            text = text.replace( index, length, second_string );
+            text = text.replace( index, length, second_string );    // SOLUTION
 
             cout << "Text is now: " << text << endl;
         }

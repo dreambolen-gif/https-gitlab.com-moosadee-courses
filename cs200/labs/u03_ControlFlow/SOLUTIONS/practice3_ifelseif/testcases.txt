@@ -1,0 +1,8 @@
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./grade 90               Grade: A
+2.      ./grade 85               Grade: B
+3.      ./grade 74               Grade: C
+4.      ./grade 60               Grade: D
+5.      ./grade 59               Grade: F
