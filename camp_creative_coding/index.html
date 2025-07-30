@@ -186,14 +186,14 @@
 
                             <p><strong>Print text (<a href="https://github.com/nesbox/TIC-80/wiki/print">print</a>)</strong><br><code>print( TEXT, X, Y, COLOR# )</code></p>
                             <p><strong>Mouse (<a href="https://github.com/nesbox/TIC-80/wiki/mouse">mouse</a>)</strong><br><pre><code>mouseinfo = mouse()
-mousex = mouseinfo[0]
-mousey = mouseinfo[1]
+mouseX = mouseinfo[0]
+mouseY = mouseinfo[1]
 mousebtn = mouseinfo[2]</code></pre></p>
                             <p><strong>Distance formula</strong>
                                 <pre><code>import math
 
 def getDistance( x1, y1, x2, y2 ):
-  return math.sqrt( ( x2 - x1 )^2 + ( y2 - y1 )^2 )
+  return math.sqrt( ( x2 - x1 )**2 + ( y2 - y1 )**2 )
 </code></pre>
                             </p>
                             <p><strong>Random number:</strong>

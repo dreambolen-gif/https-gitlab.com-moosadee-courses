@@ -3,7 +3,9 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 
-<head>
+    <head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/default.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script>
     <!-- 2025-06-02 Mon 09:16 -->
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -85,7 +87,8 @@
                         </p>
 
                         <div style="width:25%; margin: 0 auto;">
-                        <pre><code>timer=0
+                        <pre><code># script: python
+timer=0
 x=0
 y=0
 
@@ -294,55 +297,125 @@ def TIC():
 
 
                         <hr><h4>Detecting mouse clicks</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <span class="form"><pre><code>mouseinfo = mouse()
+mouseX = mouseinfo[0]
+mouseY = mouseinfo[1]
+mousebtn = mouseinfo[2]</code></pre></span>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <p><a href="https://github.com/nesbox/TIC-80/wiki/mouse">mouse function</a></p>
+                        <p> The <code>mouse()</code> function returns a LIST of
+                            information about the mouse. The first item (<code>mouseinfo[0]</code>)
+                        is the X coordinate, second is Y coordinate, and third is whether
+                        the mouse button is clicked.</p>
                         <br><br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code># script:  python
+def TIC():
+ mouseinfo = mouse()
+ mouseX = mouseinfo[0]
+ mouseY = mouseinfo[1]
+ mousebtn = mouseinfo[2]
+
+ cls(13)
+ if mousebtn:
+  print( "CLICK!", mouseX-15, mouseY-5 )
+ else:
+  print("EEK! A MOUSE!",mouseX-35,mouseY-5)</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <img src="images/tic80-coding-03.png" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
 
                         <hr><h4>Playing a sound</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <span class="form"><pre><code>sfx( SOUNDID, NOTE, DURATION, CHANNEL, VOLUME, SPEED )</code></pre></span>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <p><a href="https://github.com/nesbox/TIC-80/wiki/sfx">sfx function</a></p>
+                        <p> In the F4 SFX Editor there are some premade sound
+                        waves set up for us at index 0, 1, 2, and then 3 is noise.
+                            <br><br>
+                            We provide this function with the sound ID (0 thru 3),
+                            Note (e.g., "C#4), duration (amount of frames, e.g., 10),
+                            sound channel (0 thru 3), volume (0 thru 15), and
+                            speed (-4 thru 3). Try to experiment and see how
+                            different things sound!
+                        </p>
+                        <p>
+                            TIC80 notation style:<br>
+                            <code>C-, C#, D-, D#, E-, F-, F#, G-, G#, A-, A#, B-</code>
+                            <br>FOLLOWED BY A NUMBER FOR THE OCTAVE, like 4 for the middle.
+                        </p>
+                        <p style="text-align:center"><img src="images/tic80piano.png" title"Screenshot"></p>
                         <br><br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code># script:  python
+
+def TIC():
+ mouseinfo = mouse()
+ mouseX = mouseinfo[0]
+ mouseY = mouseinfo[1]
+ mousebtn = mouseinfo[2]
+
+ cls(13)
+ print( "Click and move mouse up and down screen" )
+ if mousebtn:
+  if   mouseY < 136/13 * 1:  sfx(0, "C-4", 5, 0, 8)
+  elif mouseY < 136/13 * 2:  sfx(0, "C#4", 5, 0, 8)
+  elif mouseY < 136/13 * 3:  sfx(0, "D-4", 5, 0, 8)
+  elif mouseY < 136/13 * 4:  sfx(0, "D#4", 5, 0, 8)
+  elif mouseY < 136/13 * 5:  sfx(0, "E-4", 5, 0, 8)
+  elif mouseY < 136/13 * 6:  sfx(0, "F-4", 5, 0, 8)
+  elif mouseY < 136/13 * 7:  sfx(0, "F#4", 5, 0, 8)
+  elif mouseY < 136/13 * 8:  sfx(0, "G-4", 5, 0, 8)
+  elif mouseY < 136/13 * 9:  sfx(0, "G#4", 5, 0, 8)
+  elif mouseY < 136/13 * 10: sfx(0, "A-4", 5, 0, 8)
+  elif mouseY < 136/13 * 11: sfx(0, "A#4", 5, 0, 8)
+  elif mouseY < 136/13 * 12: sfx(0, "B-4", 5, 0, 8)
+  elif mouseY < 136/13 * 13: sfx(0, "C-5", 5, 0, 8)</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <!-- <img src="images/tic80piano.png" title"Screenshot" style="width:100%;">-->
                                 </td>
                             </tr>
                         </table>
 
                         <hr><h4>Playing music</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <span class="form"><pre><code>music( TRACKID )</code></pre></span>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <p><a href="https://github.com/nesbox/TIC-80/wiki/music">music function</a></p>
+                        <p> In the F5 Music Editor you can create a song by setting keys
+                            to be played in a sequence. Once you have a song, you can
+                            play it in your program by using the <code>music</code> function.
+                            You should play the song BEFORE the <code>TIC()</code> function,
+                            if you put it INSIDE the function then the music will infinitely
+                            restart every frame of the game.
+                            <br><br>
+                            To make sure the song loops properly, you'll want to make
+                            sure to set the <strong>ROWS</strong> in the Music Editor
+                            to the same amount of rows you've filled out with notes.
+                        </p>
                         <br><br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code># script:  python
+
+music(0)
+
+def TIC():
+ cls(13)
+ print( "Please enjoy this song..." )</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <img src="images/tic80-coding-04.png" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
@@ -352,21 +425,52 @@ def TIC():
 
                         <hr>
                         <div class="challenge">
-                            <h4>Challenge</h4>
-                            <p>idea </p>
+                            <h4>Challenge 1 </h4>
+                            <p>
+                                Start off your game by drawing a map and two sprites.
+                                <br><br>
+                                Create variables before the <code>TIC()</code> function
+                                to store the player's coordinates, and draw the player
+                                at that location.
+                                <br><br>
+                                When the mouse is clicked, change the player's X and Y
+                                to the mouse location.
+                                <pre style="text-align:left; width:50%; margin: 0 auto;"><code># script:  python
+import math
 
-                            <p>Other ideas, or come up with your own!</p>
-                            <ul style="width:50%; margin: 0 auto; text-align: left;">
-                                <li> asdf </li>
-                                <li> asdf </li>
-                            </ul>
+def getDistance( x1, y1, x2, y2 ):
+  return math.sqrt( ( x2 - x1 )**2 + ( y2 - y1 )**2 )
 
-                            <p>To save and backup your Tic80 project:</p>
+playerX = 0
+playerY = 0
+
+def TIC():
+ global playerX, playerY
+ map(0)
+
+ mouseinfo = mouse()
+ playerX = mouseinfo[0]
+ playerY = mouseinfo[1]
+ spr(256, playerX-8, playerY-8,0)</code></pre>
+                                <br><br>
+                                After this, add more code: Create variables for
+                                the object's X and Y coordinate and draw those
+                                to the screen as well.
+                                <br><br>
+                                Try getting the distance between the Player and
+                                the Object... Can you write an if statement to
+                                detect if they're colliding? Maybe move the
+                                object to a random location if so with
+                                <code>random.randint( MIN, MAX )</code>
+                            </p>
+                            <p style="text-align:center"><img src="images/tic80-coding-05.png" title="screenshot"> </p>
+                            <p><strong>To save and backup your Tic80 project:</strong></p>
                             <ol style="width:50%; margin: 0 auto; text-align: left;">
-                                <li> Hit <code>F8</code> to take a screenshot. </li>
+                                <li> Hit <code>F8</code> or use <code>FN+PRINT SCREEN</code> to take a screenshot. </li>
+                                <li> Press ESC from an editor screen to return to the terminal. </li>
                                 <li> Hit CTRL+S or type <code>save</code> from the terminal. </li>
                                 <li> Type <code>folder</code> from the terminal. </li>
-                                <li> Locate your project file (.tic) and your screenshot (.gif). </li>
+                                <li> Locate your project file (.tic) and your screenshot. </li>
                                 <li> Go to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a> and upload your screenshot and project file. </li>
                             </ol>
                         </div>
@@ -390,94 +494,209 @@ def TIC():
                         <!-- start  -->
 
                         <hr><h4>Storing character info in dictionaries</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <span class="form"><pre><code>dictname = {
+ "key1" : "value1",
+ "key2" : "value2"
+}</code></pre></span>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <p> Variables are fine but when we have a lot of variables
+                            for one object, it can be better to store their data in
+                            a <strong>dictionary</strong>. Try converting your
+                            player and object variables into dictionaries... then
+                            you can keep adding on!</p>
                         <br><br>
                         <table>
                             <tr>
-                                <td class="desc2">
-                                    Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                <td style="width:50%;">
+                                    Before: <br>
+                                    <pre><code># script:  python
+import math
+
+def getDistance( x1, y1, x2, y2 ):
+  return math.sqrt( ( x2 - x1 )**2 + ( y2 - y1 )**2 )
+
+playerX = 50
+playerY = 50
+
+
+
+
+def TIC():
+ global playerX, playerY
+ map(0)
+
+ mouseinfo = mouse()
+ playerX = mouseinfo[0]
+ playerY = mouseinfo[1]
+ spr(256, playerX-8, playerY-8,0)</code></pre>
                                 </td>
-                                <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                <td style="width:50%;">
+                                    After: <br>
+                                    <pre><code># script:  python
+import math
+
+def getDistance( x1, y1, x2, y2 ):
+  return math.sqrt( ( x2 - x1 )**2 + ( y2 - y1 )**2 )
+
+player = {
+ "x" : 50,
+ "y" : 50,
+ "score" : 0
+}
+
+def TIC():
+ global player
+ map(0)
+
+ mouseinfo = mouse()
+ player["x"] = mouseinfo[0]
+ player["y"] = mouseinfo[1]
+ spr(256, player["x"]-8, player["y"]-8,0)
+
+ print("Score: " + str(player["score"]))</code></pre>
                                 </td>
                             </tr>
                         </table>
 
                         <hr><h4>Detecting keypresses</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <span class="form"><pre><code>if ( btn( ID ) ):
+ INSTRUCTION</code></pre></span>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <p><a href="https://github.com/nesbox/TIC-80/wiki/btn">btn function</a></p>
+                        <p> The <code>btn</code> function checks to see if a given
+                        button is pressed. Tic-80 uses number codes for each button,
+                        since these buttons are mapped to the keyboard and you can
+                        change the mappings. (If playing on a phone, you can also
+                        have a virtual gamepad displayed!)</p>
                         <br><br>
+                        <p style="text-align:center;"><img src="images/tic80-phone.png" title="phone screenshot"></p>
+                        <p style="text-align:center;"><img src="images/tic80-buttons.png" title="Buttons 0 thru 3 are arrow keys, then 4, 5, 6, and 7 are Z, X, A, and S, respectively."></p>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code># script:  python
+
+def TIC():
+ cls(5)
+
+ if   btn(0): print( "BUTTON 0", 120, 68 )
+ elif btn(1): print( "BUTTON 1", 120, 68 )
+ elif btn(2): print( "BUTTON 2", 120, 68 )
+ elif btn(3): print( "BUTTON 3", 120, 68 )
+ elif btn(4): print( "BUTTON 4", 120, 68 )
+ elif btn(5): print( "BUTTON 5", 120, 68 )
+ elif btn(6): print( "BUTTON 6", 120, 68 )
+ elif btn(7): print( "BUTTON 7", 120, 68 )</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
-                                </td>
-                            </tr>
-                        </table>
-
-                        <hr><h4>Detecting mouse clicks</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
-
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
-                        <br><br>
-                        <table>
-                            <tr>
-                                <td class="desc2">
-                                    Example: <br>
-                                    <pre><code># script:  python</code></pre>
-                                </td>
-                                <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <!-- <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">-->
                                 </td>
                             </tr>
                         </table>
 
                         <hr><h4>Distance formula for character collision</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <p> We can write the distance formula function in Python,
+                            then use it to get the amount of pixels distance there
+                            is between two (x,y) coordinates.</p>
+                        <pre><code>import math
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+def getDistance( x1, y1, x2, y2 ):
+  return math.sqrt( ( x2 - x1 )**2 + ( y2 - y1 )**2 )</code></pre>
+
+
+                        <hr><h4>Collision between two objects</h4>
+                        <img src="images/box-radius.gif" title="animation showing following info" style="float:right; margin: 10px;">
+                        <p> Sprites in Tic-80 are <em>8x8</em> - 8 pixels wide by 8 pixels tall.
+                            <br><br>
+                            Sprite coordinates are drawn from the top-left of the sprite box,
+                            so to get the center point we need to add +4 to the x and y coordinate.
+                            <br><br>
+                            We can use the distance function on the coordinates of the
+                            center points in order to find the distance.
+                            <br><br>
+                            The circumference of the sprite region is 8, so
+                            the radius is 4. If they are 4 pixels apart (or less),
+                            these objects are probably touching.
+                            (You can also make the number larger if you want
+                            a bigger region!)
+                        </p>
                         <br><br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code class="python"># script:  python
+
+import math
+
+def getDistance( x1, y1, x2, y2 ):
+ return math.sqrt( ( x2 - x1 )**2 + ( y2 - y1 )**2 )
+
+player = {
+ "x" : 50,
+ "y" : 50
+}
+
+object = {
+ "x" : 100,
+ "y" : 100
+}
+
+def TIC():
+ global player, object
+ cls(5)
+
+ # Move player to where mouse is
+ mouseinfo = mouse()
+ player["x"] = mouseinfo[0]-8
+ player["y"] = mouseinfo[1]-8
+
+ # Draw sprites
+ spr(257, object["x"], object["y"], 0)
+ spr(256, player["x"], player["y"], 0)
+
+ # Get distance
+ dist = getDistance(player["x"]+4, player["y"]+4, object["x"]+4, object["y"]+4)
+
+ if dist <= 4:
+  print( "COLLISION!", player["x"], player["y"] + 16, 2)
+
+ # Display debug information
+ print("Player:" + str(player["x"]) + "," + str(player["y"]), 5, 5)
+ print("Object:" + str(object["x"]) + "," + str(object["y"]), 5, 15)
+ print("Distance: " + str(dist), 5, 25)</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <img src="images/collision.gif" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
 
-                        <hr><h4>asdfasdf</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 2 </h4>
+                            <p>
+                                Add keyboard movement or mouse movement,
+                                player score,
+                                and collision to your game!
+                                <br><br>
+                                Add a "score" to your player dictionary,
+                                and if the player touches the object, then
+                                add one to score:<br>
+                                <code>player["score"] = player["score"] + 1</code>
+                                <br>
+                                You might also place the object at a new, random
+                                (x,y) location.
+                            </p>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
-                        <br><br>
-                        <table>
-                            <tr>
-                                <td class="desc2">
-                                    Example: <br>
-                                    <pre><code># script:  python</code></pre>
-                                </td>
-                                <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
-                                </td>
-                            </tr>
-                        </table>
+                            <p style="text-align:center;">
+                                <img src="images/tic80challenge2.gif"  title="screenshot">
+                            </p>
+
+                            <p>Go to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a> and upload your screenshot and project file.</p>
+                        </div>
+                        <hr><hr>
 
                         <!-- end -->
 
@@ -495,62 +714,337 @@ def TIC():
                         <!-- start  -->
 
                         <hr><h4> Character rotation </h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
-
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <img src="images/tic80-coding-06-sprites.png" style="float:right; margin: 10px;" title="Sprite editor screenshot">
+                        <p> To get a character that rotates, you will have
+                        to draw sprites for each direction. I have them side-by-side
+                        int he sprite so the directions are:</p>
+                        <table style="width:50%; text-align:center;">
+                            <tr> <td> UP </td> <td> DOWN </td> <td> LEFT </td> <td> RIGHT </td> </tr>
+                            <tr> <td> 256 </td> <td> 257 </td> <td> 258 </td> <td> 259 </td> </tr>
+                        </table>
                         <br><br>
+                        I can also store this information in the player dictionary
+                        so I don't have to litter my code with these arbitrary
+                        numbers everywhere...
+                        <br>
+                        <pre><code>player = {
+ "x" : 50,
+ "y" : 50,
+ "sprite" : 257,
+ "sprites" : {
+  "up" : 256,
+  "down" : 257,
+  "left" : 258,
+  "right" : 259
+ }
+}</code></pre>
+                        <br>
+                        I've also added a "sprite" value which stores the current
+                        sprite that we're using for the player. With all this
+                        information, we can update which sprite is being used
+                        during a keypress:
+                        <br>
+                        <pre><code> if   btn(0):
+  player["sprite"] = player["sprites"]["up"]
+  player["y"] = player["y"] - 1
+
+ elif btn(1):
+  player["sprite"] = player["sprites"]["down"]
+  player["y"] = player["y"] + 1
+
+ elif btn(2):
+  player["sprite"] = player["sprites"]["left"]
+  player["x"] = player["x"] - 1
+
+ elif btn(3):
+  player["sprite"] = player["sprites"]["right"]
+  player["x"] = player["x"] + 1</code></pre>
+                        <br>
+                        And then when we draw the sprite, we use these dictionary
+                        values:
+                        <br>
+                        <pre><code> spr(player["sprite"], player["x"], player["y"], 0)</code></pre>
+                        <br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre style="font-size:0.9em;"><code># script:  python
+player = {
+ "x" : 50,
+ "y" : 50,
+ "sprite" : 257,
+ "sprites" : {
+  "up" : 256,
+  "down" : 257,
+  "left" : 258,
+  "right" : 259
+ }
+}
+
+def TIC():
+ global player
+ cls(6)
+
+ if   btn(0):
+  player["sprite"] = player["sprites"]["up"]
+  player["y"] = player["y"] - 1
+
+ elif btn(1):
+  player["sprite"] = player["sprites"]["down"]
+  player["y"] = player["y"] + 1
+
+ elif btn(2):
+  player["sprite"] = player["sprites"]["left"]
+  player["x"] = player["x"] - 1
+
+ elif btn(3):
+  player["sprite"] = player["sprites"]["right"]
+  player["x"] = player["x"] + 1
+
+ # Draw sprite
+ spr(player["sprite"], player["x"], player["y"], 0)</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <img src="images/tic80-coding-06.gif" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
 
                         <hr><h4> Character animation </h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
-
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <img src="images/tic80-coding-07-sprites.png" style="float:right; margin: 10px;" title="Sprite editor screenshot">
+                        <p> To get animation you will also need to draw the
+                        different frames of animation as separate sprites.
+                        I then store the current frame and the frame max
+                        in the player dictionary:</p>
+                        <pre><code>player = {
+ "x" : 50,
+ "y" : 50,
+ "sprite" : 257,
+ "sprites" : {
+  "up" : 256,
+  "down" : 257,
+  "left" : 258,
+  "right" : 259
+ },
+ "frame" : 0,
+ "frameMax" : 3
+}</code></pre>
+                        <p>
+                            In the program loop I add to the frame by a
+                            fractional number (1 would be too fast), and
+                            if we pass the frame max, then we reset the frame
+                            to 0.
+                        </p>
+                        <pre><code> # Update animation
+ player["frame"] = player["frame"] + 0.1
+ if player["frame"] >= player["frameMax"]:
+  # Reset to first frame
+  player["frame"] = 0</code></pre>
+                        <p>
+                            Each frame is on a different ROW in the
+                            sprite editor, and there are 16 columns per row.
+                            So if they're on frame 0, their sprite will be
+                            256+0. If they're on frame 1, their sprite will
+                            be at 256+16. If they're on frame 2, their sprite
+                            will be at 256+32. We use this math to render
+                            the sprite in one line:
+                        </p>
+                        <pre><code> # Draw sprite
+ spr(player["sprite"] + int(player["frame"])*16, player["x"], player["y"], 0)</code></pre>
                         <br><br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code># script:  python
+
+player = {
+ "x" : 50,
+ "y" : 50,
+ "sprite" : 257,
+ "sprites" : {
+  "up" : 256,
+  "down" : 257,
+  "left" : 258,
+  "right" : 259
+ },
+ "frame" : 0,
+ "frameMax" : 3
+}
+
+def TIC():
+ global player
+ cls(6)
+
+ # Update animation
+ player["frame"] = player["frame"] + 0.1
+ if player["frame"] >= player["frameMax"]:
+  # Reset to first frame
+  player["frame"] = 0
+
+ # Move character
+ if   btn(0):
+  player["sprite"] = player["sprites"]["up"]
+  player["y"] = player["y"] - 1
+
+ elif btn(1):
+  player["sprite"] = player["sprites"]["down"]
+  player["y"] = player["y"] + 1
+
+ elif btn(2):
+  player["sprite"] = player["sprites"]["left"]
+  player["x"] = player["x"] - 1
+
+ elif btn(3):
+  player["sprite"] = player["sprites"]["right"]
+  player["x"] = player["x"] + 1
+
+ # Draw sprite
+ spr(player["sprite"] + int(player["frame"])*16, player["x"], player["y"], 0)</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <img src="images/tic80-coding-07.gif" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
 
                         <hr><h4>Basic game states</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                        <img src="images/tic80-coding-08-map.png" style="float:right; margin: 10px;" title="Map editor screenshot">
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
+                        <p>
+                            Most games have a title screen, maybe an instructions
+                            screen, and a game over / you win screen. In Tic-80,
+                            I built these screens as MAPS in order to reduce
+                            code.
+                        </p>
+                        <div style="clear:both;"></div>
+                        <img src="images/tic80-coding-08-sprites.png" style="float:right; margin: 10px;" title="Map editor screenshot">
+                        <p>
+                            In the Tile editor, I just filled in some blocks
+                            so I could use them as "brushes" on the menus to
+                            write out text and such.
+                        </p>
+                        <p>
+                            Then in the code I'm going to create a <code>gamestate</code>
+                            variable to store what screen we're currently on.
+                            Using <code>if</code> and <code>elif</code>, I check
+                            what state we're on and use that to decide which
+                            scene to draw.
+                        </p>
                         <br><br>
                         <table>
                             <tr>
                                 <td class="desc2">
                                     Example: <br>
-                                    <pre><code># script:  python</code></pre>
+                                    <pre><code># script:  python
+gamestate = "title"
+
+def TIC():
+ global gamestate
+
+ if gamestate == "title":
+  map(0,0)
+  print( "Press Z to go to level", 60, 120, 12 )
+  if btn(4): gamestate = "level"
+
+ elif gamestate == "gameover":
+  map(30,0)
+  print( "Press X to reset", 60, 120, 12 )
+  if btn(5): gamestate = "title"
+
+ elif gamestate == "youwin":
+  map(60,0)
+  print( "Press X to reset", 60, 120, 15 )
+  if btn(5): gamestate = "title"
+
+ elif gamestate == "level":
+  map(0, 17)
+  print( "Press A to go to GAMEOVER", 10, 50 )
+  print( "Press S to go to YOU WIN", 10, 60 )
+  if btn(6): gamestate = "gameover"
+  if btn(7): gamestate = "youwin"</code></pre>
                                 </td>
                                 <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                                    <img src="images/tic80-coding-08-states.gif" title"Screenshot" style="width:100%;">
                                 </td>
                             </tr>
                         </table>
 
-                        <h4>Map scrolling</h4>
+                        <!-- <h4>Map scrolling</h4>-->
 
-                        <hr><h4>Cooldown timers</h4>
+                        <hr><h4>Cooldown/Counter timers</h4>
+                        <p>
+                            You can create a cooldown timer by creating
+                            a variable before the TIC function, then within
+                            the TIC function check if that variable is above 0.
+                            If it's above 0, then subtract from it. You can use
+                            this as a cooldown timer for player damage,
+                            as a spawn counter to make a new enemy, and so on.
+                        </p>
+                        <table>
+                            <tr>
+                                <td style="width:50%;">
+                                    <p>Countdown:</p>
+                                    <pre><code># script: python
+
+timer=100
+clearcolor=2
+
+def TIC():
+    global timer, clearcolor
+    cls(clearcolor)
+
+    if timer > 0:
+        timer=timer-1
+
+    if timer <= 0:
+        # Do something!
+        clearcolor=10
+
+    print( "Timer: " + str(timer), 5, 15, 12 )</code></pre>
+                                </td>
+                                <td style="width:50%;">
+                                    <p>Resetting count-up timer:</p>
+                                    <pre><code># script: python
+
+timer=0
+timerMax=250
+clearcolor=2
+
+def TIC():
+    global timer, clearcolor
+    cls(clearcolor)
+
+    if timer < timerMax:
+        timer=timer+1
+
+    else:
+        # Reset timer
+        timer = 0
+        clearcolor=10
+
+    print( "Timer: " + str(timer), 5, 15, 12 )</code></pre>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 3</h4>
+                            <p> Here are some ideas for features you can put in your game: </p>
+                            <ul style="width:50%; margin: 0 auto; text-align:left;">
+                                <li> Title state, win and game over states. </li>
+                                <li> Multiple levels - finish a level, go to the next one. </li>
+                                <li> Multiple collectables worth different points. </li>
+                                <li> A counter that moves the collectable when it hits 0 then resets the counter. </li>
+                                <li> Character animation and turning. </li>
+                                <li> An enemy character to compete against. </li>
+                            </ul>
+
+                            <p>Go to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a> and upload your screenshot and project file.</p>
+                        </div>
+                        <hr><hr>
 
                         <!-- end -->
 
@@ -563,36 +1057,45 @@ def TIC():
 
             <div id="outline-container-org94e0b5d" class="outline-3">
                 <div id="outline-container-org488cf4b" class="outline-4" style="font-size:1.2em;">
-                    <h2>  Lesson 4: Advanced features </h2>
+                    <h2>  Lesson 4: Requested features </h2>
                     <div style="text-align:left;">
+                        <p> Based on requested features on Day 3, I'll add additional
+                            examples here for Day 4! </p>
 
                         <!-- start  -->
 
-                        <hr><h4>Spawning enemies</h4>
+                        <!--
+                             <hr><h4>Spawning enemies</h4>
 
-                        <hr><h4>Projectiles</h4>
+                             <hr><h4>Projectiles</h4>
 
-                        <hr><h4>Menu with buttons</h4>
+                             <hr><h4>Menu with buttons</h4>
 
-                        <hr><h4>Animating bigger sprites</h4>
+                             <hr><h4>Animating bigger sprites</h4>
 
-                        <hr><h4>asdfasdf</h4>
-                        <span class="form"><pre><code>asdfasdf</code></pre></span>
+                             <hr><h4>asdfasdf</h4>
+                             <p> Description </p>
+                             <br><br>
+                             <table>
+                             <tr>
+                             <td class="desc2">
+                             Example: <br>
+                             <pre><code># script:  python</code></pre>
+                             </td>
+                             <td class="img2">
+                             <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
+                             </td>
+                             </tr>
+                             </table>
+                        -->
+                        <hr>
+                        <div class="challenge">
+                            <h4>Challenge 4</h4>
+                            <p> ???  </p>
 
-                        <p><a href="">asdfasdf function</a></p>
-                        <p> Description </p>
-                        <br><br>
-                        <table>
-                            <tr>
-                                <td class="desc2">
-                                    Example: <br>
-                                    <pre><code># script:  python</code></pre>
-                                </td>
-                                <td class="img2">
-                                    <img src="images/tic80-coding-02.png" title"Screenshot" style="width:100%;">
-                                </td>
-                            </tr>
-                        </table>
+                            <p>Go to the <a href="https://rachel.likespizza.com/web-stuff/show-and-tell/">Student Gallery page</a> and upload your screenshot and project file.</p>
+                        </div>
+                        <hr><hr>
 
                         <!-- end -->
 
