@@ -1,0 +1,47 @@
+# -*- mode: org -*-
+
+#+LATEX_HEADER: \def\VARIABLEC{VALUE3}
+#+LATEX_HEADER: \def\URL{http://www.asdf.com}
+
+#+BEGIN_LATEX
+\def\VARIABLEA{VALUE}
+
+\newcommand{\VARIABLEB}{VALUE2}
+
+testing \VARIABLEA
+
+testing \VARIABLEB
+
+testing \VARIABLEC
+#+END_LATEX
+
+Different scope:
+
+#+BEGIN_LATEX
+testing \VARIABLEA
+
+testing \VARIABLEB
+
+testing \VARIABLEC
+#+END_LATEX
+
+Blah blah \VARIABLEA \VARIABLEB \VARIABLEC \URL
+
+# URL: [[ \URL ] # Doesn't work
+
+\href{\URL}{Text}
+
+
+
+
+
+
+
+
+
+
+#+BIND: variablename variablevalue
+
+# https://www.gnu.org/software/emacs/manual/html_node/emacs/Specifying-File-Variables.html
+# https://emacs.stackexchange.com/questions/46020/using-file-local-variables-in-org-mode
+

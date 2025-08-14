@@ -1,3 +1,4 @@
+# -*- mode: org -*-
 
 [[https://orgmode.org/manual/Internal-Links.html][*Example internal links*]]
 
