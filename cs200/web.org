@@ -43,8 +43,8 @@
 * Quick jump
 
 Link test
-- <<week01>>
-- [[week01][Week 01]]
+- <<name:week01>>
+- [[#week01][Week01]]
 
 
 # ------------------------------------------------------------------ Intros
@@ -138,6 +138,7 @@ Link test
 * Course contents
 
 #+NAME: week01
+#+CUSTOM_ID: week01
 ** Week 1, Aug 26/28 - Unit 01: Welcome to the course, high-level overview
 
 --------------------------------------------------------------------
