@@ -45,6 +45,7 @@
 Link test
 - <<name:week01>>
 - [[#week01][Week01]]
+- [[*Week 01]]
 
 
 # ------------------------------------------------------------------ Intros
@@ -139,7 +140,8 @@ Link test
 
 #+NAME: week01
 #+CUSTOM_ID: week01
-** Week 1, Aug 26/28 - Unit 01: Welcome to the course, high-level overview
+** Week 01
+Unit 01: Welcome to the course, high-level overview
 
 --------------------------------------------------------------------
 
