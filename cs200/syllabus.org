@@ -3,7 +3,12 @@
 
 #+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
 
-* What is this course?
+* Syllabus
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+** What is this course?
 
 | College      | Johnson County Community College                          |
 | Division     | CSIT (Computer Science/Information Technology)            |
@@ -46,7 +51,7 @@
   - To learn more about reinstatement,
     please visit: https://www.jccc.edu/admissions/enrollment/reinstatement.html
 
-* Who is my instructor?
+** Who is my instructor?
 
 - Name: R.W. Singh (aka "Moose")
 - Pronouns: they/them
@@ -54,7 +59,7 @@
 - Email: rsingh13@jccc.edu (Canvas Inbox messages preferred)
 - Office phone: (913) 799-3671
 
-* How do I contact the instructor?
+** How do I contact the instructor?
 
 - *Please prefer Canvas Inbox* - My direct @ jccc work email is full
    of other work related emails, I will see your email /fastest/ if
@@ -82,7 +87,7 @@
 # - Class sessions will be recorded and you can view them afterwards.
 #    They will be posted to the Canvas main page once available.
 
-** Course delivery (Online)
+*** Course delivery (Online)
 
 This course is an *Online* asynchronous course. We do not have a scheduled
 meeting time though you can email me (via Canvas Inbox) to let me know if
@@ -93,7 +98,7 @@ https://www.jccc.edu/student-resources/course-delivery-methods.html
 
 # ----------------------------------------------------------
 
-** Student drop-in times (office hours)
+*** Student drop-in times (office hours)
 
 # UPDATE THIS EACH SEMESTER
 # Office hours for *Summer 2025* are:
@@ -107,7 +112,7 @@ an email and we can schedule a time to meet via Zoom.
 
 # ----------------------------------------------------------
 
-* What supplies do I need?
+** What supplies do I need?
 
 1) *Textbook:* Rachel's CS 200 course notes
     (https://moosadee.gitlab.io/courses/)
@@ -125,7 +130,7 @@ an email and we can schedule a time to meet via Zoom.
    - Dark Reader plugin (Firefox/Chrome/Safari/Edge) to turn light
      -mode webpages into dark-mode. (https://darkreader.org/)
 
-* What should I already know before starting?
+** What should I already know before starting?
 
 *Computer skills* - You should have a base level knowledge of
 using a computer, including:
@@ -167,7 +172,7 @@ can answer your question:
 3. What have you tried so far?
 
 
-* What counts as attendance?
+** What counts as attendance?
 
 *First week of class:*
 JCCC requires us to take attendance during the first week of the
@@ -197,7 +202,7 @@ for more details.
 for a given week.
 
 
-* How is my grade calculated?
+** How is my grade calculated?
 
 Assessment types are given a certain weight in the overall class.
 Breakdown percentages are based off the course catalog requirements.
@@ -222,7 +227,7 @@ the end of the semester is as follows:
 | 0% <= grade < 59.5%    | F              |
 |------------------------+----------------|
 
-* What kind of assignments are there?
+** What kind of assignments are there?
 
 *Grading style:* All assignments begin at 0% at the start of the
 semester. As you work through course content, your grade will grow
@@ -251,7 +256,7 @@ towards the grade you want.
 |-----+------------------+----------------------------------------------------------------------------------------|
 
 
-* When are assignments due?
+** When are assignments due?
 
 - *Due dates* are set as a guide for when you /should/ have your
    assignments in by.
@@ -266,7 +271,7 @@ towards the grade you want.
     later.
 
 
-* Can I resubmit assignments?
+** Can I resubmit assignments?
 
 - *Resubmissions* to some assignments are permitted:
   - *Labs* are manually graded but you can turn in fixes after receiving
@@ -297,7 +302,7 @@ item /before/ the due date I will remove any late penalties (as long
 as your first try was an honest effort).
 
 
-* What do I do in the course each week?
+** What do I do in the course each week?
 
 Class sessions are flexible and can be changed to suit student requests.
 By default, class sessions are usually used for:
@@ -333,7 +338,7 @@ to answer questions and make clarifications.
 #+INCLUDE: "../latex/new-page.org"
 
 # UPDATE THIS EACH SEMESTER
-* What are we planning to cover each week?
+** What are we planning to cover each week?
 
 The recommended course pace is as follows. I have due dates set up, with a late
 penalty of -1% per day so that it's not too punishing and gives you some
@@ -350,7 +355,43 @@ semester!
 \newpage
 #+END_LATEX
 
-* How do I remain academically honest?
+** Can I get an "incomplete" and complete the work after the semester?
+
+Per the JCCC incomplete policy ([[https://www.jccc.edu/student-resources/records/grades.html]]):
+
+#+BEGIN_QUOTE
+Students who have experienced a severe extenuating circumstance that prevents
+completion of the course on time may request an “I” (incomplete) grade from the
+professor. In order to be considered, the student must have completed a
+significant portion of the course and have a passing grade at the time of the
+request. In certain courses, an incomplete grade cannot be given due to the
+nature of the course material or teaching methodology. Incomplete grades will
+be granted only for exceptional circumstances and are granted strictly at the
+discretion of the professor.
+#+END_QUOTE
+
+Additionally:
+
+- I *do not* give Incompletes for Summer/8-week semesters.
+- Students must turn in the following with their email to me requesting
+  an incomplete:
+  - A statement as to why they need an incomplete for the course, as well as
+    student understanding that they will need to self-study and work
+    independently to make sure the work gets done.
+  - A spreadsheet of the remaining assignments not yet done and their
+    road-map and schedule for getting it done when emailing me for their
+    incomplete plan; I want to see that you've thought through the remaining
+    coursework and checked your own schedule for what is viable.
+  - A contact plan for checking in with me periodically to update me on their
+    progress; they will be responsible for reaching out, I won't be "pinging"
+    them for these updates.
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** How do I remain academically honest?
 
 The assignments the instructor writes for this course are meant to
 help the student learn new topics,
@@ -400,7 +441,7 @@ Each instructor is different, so make sure you don't assume that what
 is OK with one instructor is OK with another.
 
 
-* How can I be successful in this course?
+** How can I be successful in this course?
 
 - *I need to achieve a certain grade for my financial aid or student
    visa. What do I need to plan on?*
@@ -448,7 +489,7 @@ is OK with one instructor is OK with another.
      something like Google Calendar, which can text and email you
       reminders, or even keeping a paper day planner that you check every day. 
 
-* How do I get accommodations? - Access Services
+** How do I get accommodations? - Access Services
 
    https://www.jccc.edu/student-resources/access-services/
 
@@ -458,7 +499,7 @@ is OK with one instructor is OK with another.
       services, audiobooks/alternative text and assistive technology.
 
 
-* What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center
+** What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center
 
   https://www.jccc.edu/student-resources/basic-needs-center/
 
@@ -470,7 +511,7 @@ is OK with one instructor is OK with another.
        stop by COM 319 and visit with our helpful staff.
 
 
-* Is there someone I can talk to for my degree plan? - Academic Advising
+** Is there someone I can talk to for my degree plan? - Academic Advising
 
   https://www.jccc.edu/student-resources/academic-counseling/
 
@@ -485,7 +526,7 @@ is OK with one instructor is OK with another.
   - If there’s a hold on your account due to test scores, academic
      probation or suspension, you are required to meet with a counselor.
 
-* Is there someone I can talk to for emotional support? - Personal Counseling
+** Is there someone I can talk to for emotional support? - Personal Counseling
 
   https://www.jccc.edu/student-resources/personal-counseling/
 
@@ -495,7 +536,7 @@ is OK with one instructor is OK with another.
      agencies when needed.
 
 
-* How do I get a tutor? - The Academic Achievement Center
+** How do I get a tutor? - The Academic Achievement Center
 
   https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/
 
@@ -508,7 +549,7 @@ is OK with one instructor is OK with another.
         or analyze your exam scores!
 
 
-* How can I report ethical concerns? - Ethics Report Line
+** How can I report ethical concerns? - Ethics Report Line
 
   https://www.jccc.edu/about/leadership-governance/administration/audit-advisory/ethics-line/
 
@@ -516,16 +557,16 @@ is OK with one instructor is OK with another.
    to JCCC via the EthicsPoint line.
 
 
-* What other student resources are there? - Student Resources Directory
+** What other student resources are there? - Student Resources Directory
 
   https://www.jccc.edu/student-resources/
 
 
 -----
 
-* Additional information
+** Additional information
 
-** ADA compliance / disabilities
+*** ADA compliance / disabilities
 JCCC provides a range of services to allow persons with disabilities
 to participate in educational programs and activities. If you are a
 student with a disability and if you are in need of accommodations or
@@ -535,7 +576,7 @@ Advisor or for additional information, you can contact Access Services
 at (913) 469-3521 or accessservices@jccc.edu. Access Services is
 located on the 2nd floor of the Student Center (SC202)
 
-** Attendance standards of JCCC
+*** Attendance standards of JCCC
 Educational research demonstrates that students who regularly attend
 and participate in all scheduled classes are more likely to succeed
 in college. Punctual and regular attendance at all scheduled classes,
@@ -550,7 +591,7 @@ The student is responsible for all course content and assignments
 missed due to absence. Excessive absences and authorized absences are
 handled in accordance with the Student Attendance Operating Procedure.
 
-** Academic Dishonesty
+*** Academic Dishonesty
 No student shall attempt, engage in, or aid and abet behavior that,
 in the judgment of the faculty member for a particular class, is
 construed as academic dishonesty. This includes, but is not limited
@@ -581,7 +622,7 @@ without attribution.
 A faculty member may further define academic dishonesty, cheating or
 plagiarism in the course syllabus.
 
-** College Wellness and Safety
+*** College Wellness and Safety
 College Wellness and Safety (https://www.jccc.edu/media-resources/wellness-safety/)
 
 # https://www.jccc.edu/media-resources/covid-19/
@@ -593,16 +634,16 @@ College Wellness and Safety (https://www.jccc.edu/media-resources/wellness-safet
 - Facial coverings are available and welcomed but not required
 - Wear yoru name badge or carry your JCCC photo id while on campus
 
-**  College emergency response plan
+***  College emergency response plan
 https://www.jccc.edu/student-resources/police-safety/police-department/college-emergency-response-plan/
 
-** Student code of conduct policy
+*** Student code of conduct policy
 http://www.jccc.edu/about/leadership-governance/policies/students/student-code-of-conduct/student-code-conduct.html
 
-** Student handbook
+*** Student handbook
 http://www.jccc.edu/student-resources/student-handbook.html
 
-** Campus safety
+*** Campus safety
 Information regarding student safety can be found at
 http://www.jccc.edu/student-resources/police-safety/.
 Classroom and campus safety are of paramount importance at
@@ -654,7 +695,7 @@ the entire campus population. Please review the following:
 
 -----
 
-* Course catalog info
+** Course catalog info
 
 [[https://catalog.jccc.edu/coursedescriptions/cs/#CS_200]]
 

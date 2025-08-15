@@ -18,6 +18,128 @@
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
+# --------------------------------------------------------------------
+# STYLING
+#+LATEX_HEADER: \newcommand{\dirsection}[1]{~\\ \textbf{#1}}
+#+LATEX_HEADER: \newcommand{\treestyle}{|p{0.1\textwidth}|p{0.4\textwidth}|p{0.4\textwidth}|}
+#+LATEX_HEADER: \newcommand{\workinprogress}{\begin{center} \large \color{red} \textbf{WORK IN PROGRESS!} \color{black} \normalsize \end{center}}
+
+# --------------------------------------------------------------------
+# VARIABLES
+
+#+LATEX_HEADER: \def\weekI{\texttt{AUG 26}}
+#+LATEX_HEADER: \def\weekII{\texttt{SEP 02}}
+#+LATEX_HEADER: \def\weekIII{\texttt{SEP 09}}
+#+LATEX_HEADER: \def\weekIV{\texttt{SEP 16}}
+#+LATEX_HEADER: \def\weekV{\texttt{SEP 23}}
+#+LATEX_HEADER: \def\weekVI{\texttt{SEP 30}}
+#+LATEX_HEADER: \def\weekVII{\texttt{OCT 07}}
+#+LATEX_HEADER: \def\weekVIII{\texttt{OCT 14}}
+#+LATEX_HEADER: \def\weekIX{\texttt{OCT 21}}
+#+LATEX_HEADER: \def\weekX{\texttt{OCT 28}}
+#+LATEX_HEADER: \def\weekXI{\texttt{NOV 04}}
+#+LATEX_HEADER: \def\weekXII{\texttt{NOV 11}}
+#+LATEX_HEADER: \def\weekXIII{\texttt{NOV 18}}
+#+LATEX_HEADER: \def\weekXIV{\texttt{NOV 25}}
+#+LATEX_HEADER: \def\weekXV{\texttt{DEC 02}}
+#+LATEX_HEADER: \def\weekXVI{\texttt{DEC 09}}
+
+#+LATEX_HEADER: \def\unitA{Unit A: Welcome, high-level overview}
+#+LATEX_HEADER: \def\unitB{Unit B: Setup, programs, variables, I/O}
+#+LATEX_HEADER: \def\unitC{Unit C: Control flow - Branching and looping}
+#+LATEX_HEADER: \def\unitD{Unit D: Structs}
+#+LATEX_HEADER: \def\unitE{Unit E: Strings, file I/O}
+#+LATEX_HEADER: \def\unitF{Unit F: Arrays and vectors}
+#+LATEX_HEADER: \def\unitG{Unit G: Pointers}
+#+LATEX_HEADER: \def\unitH{Unit H: Functions}
+#+LATEX_HEADER: \def\unitI{Unit I: Classes}
+#+LATEX_HEADER: \def\unitJ{Unit J: Recursion basics}
+#+LATEX_HEADER: \def\unitK{Unit K: Searching and sorting algorithms}
+#+LATEX_HEADER: \def\unitL{Unit L: Composition and inheritance}
+#+LATEX_HEADER: \def\unitM{Unit M:}
+#+LATEX_HEADER: \def\unitN{Unit N:}
+#+LATEX_HEADER: \def\unitZ{Unit Z:}
+
+# --------------------------------------------------------------------
+# ASSIGNMENT LINKS
+
+#+LATEX_HEADER: \def\CANVAS{https://canvas.jccc.edu/courses/85335}
+#+LATEX_HEADER: \def\SYLLABUS{https://canvas.jccc.edu/courses/85335/assignments/syllabus}
+
+#+LATEX_HEADER: \def\EXAMCORE{https://canvas.jccc.edu/courses/85335/assignments/2062045}
+#+LATEX_HEADER: \def\EXAMANALYSIS{https://canvas.jccc.edu/courses/85335/assignments/2062044}
+#+LATEX_HEADER: \def\EXAMINTERVIEW{https://canvas.jccc.edu/courses/85335/assignments/2062046}
+
+#+LATEX_HEADER: \def\uAPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062034}
+#+LATEX_HEADER: \def\uBPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062080}
+#+LATEX_HEADER: \def\uCPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062087}
+#+LATEX_HEADER: \def\uDPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062090}
+#+LATEX_HEADER: \def\uEPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062095}
+#+LATEX_HEADER: \def\uFPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062099}
+#+LATEX_HEADER: \def\uGPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062103}
+#+LATEX_HEADER: \def\uHPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062108}
+#+LATEX_HEADER: \def\uIPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062113}
+#+LATEX_HEADER: \def\uKPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062119}
+#+LATEX_HEADER: \def\uMPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062122}
+
+#+LATEX_HEADER: \def\uDISCUSSintros{https://canvas.jccc.edu/courses/85335/assignments/2062043}
+#+LATEX_HEADER: \def\uADISCUSSstudy{https://canvas.jccc.edu/courses/85335/assignments/2062035}
+#+LATEX_HEADER: \def\uCDISCUSSerror{https://canvas.jccc.edu/courses/85335/assignments/2062036}
+#+LATEX_HEADER: \def\uEDISCUSSsecur{https://canvas.jccc.edu/courses/85335/assignments/2062042}
+#+LATEX_HEADER: \def\uGDISCUSSfmeta{https://canvas.jccc.edu/courses/85335/assignments/2062037}
+#+LATEX_HEADER: \def\uIDISCUSSdbias{https://canvas.jccc.edu/courses/85335/assignments/2062040}
+#+LATEX_HEADER: \def\uKDISCUSSpsaas{https://canvas.jccc.edu/courses/85335/assignments/2062039}
+#+LATEX_HEADER: \def\uMDISCUSStrend{https://canvas.jccc.edu/courses/85335/assignments/2062041}
+#+LATEX_HEADER: \def\uZDISCUSSpract{https://canvas.jccc.edu/courses/85335/assignments/2062094}
+
+#+LATEX_HEADER: \def\uBLABprogvar{https://canvas.jccc.edu/courses/85335/assignments/2062079}
+#+LATEX_HEADER: \def\uCLABctrlflo{https://canvas.jccc.edu/courses/85335/assignments/2062086}
+#+LATEX_HEADER: \def\uDLABstructs{https://canvas.jccc.edu/courses/85335/assignments/2062089}
+#+LATEX_HEADER: \def\uELABstrfile{https://canvas.jccc.edu/courses/85335/assignments/2062094}
+#+LATEX_HEADER: \def\uFLABarrvect{https://canvas.jccc.edu/courses/85335/assignments/2062098}
+#+LATEX_HEADER: \def\uGLABpointer{https://canvas.jccc.edu/courses/85335/assignments/2062102}
+#+LATEX_HEADER: \def\uHLABfunctio{https://canvas.jccc.edu/courses/85335/assignments/2062107}
+#+LATEX_HEADER: \def\uILABclasses{https://canvas.jccc.edu/courses/85335/assignments/2062112}
+#+LATEX_HEADER: \def\uJLABrecursi{https://canvas.jccc.edu/courses/85335/assignments/2062115}
+#+LATEX_HEADER: \def\uKLABsearchs{https://canvas.jccc.edu/courses/85335/assignments/2062118}
+#+LATEX_HEADER: \def\uLLABinherit{https://canvas.jccc.edu/courses/85335/assignments/2062121}
+
+#+LATEX_HEADER: \def\uAINTROAwelcome{https://canvas.jccc.edu/courses/85335/assignments/2062071}
+#+LATEX_HEADER: \def\uAINTROBoverview{https://canvas.jccc.edu/courses/85335/assignments/2062073}
+#+LATEX_HEADER: \def\uASETUPgitlab{https://canvas.jccc.edu/courses/85335/assignments/2062127}
+#+LATEX_HEADER: \def\uBSETUPwin{https://canvas.jccc.edu/courses/85335/assignments/2062130}
+#+LATEX_HEADER: \def\uBSETUPmac{https://canvas.jccc.edu/courses/85335/assignments/2062129}
+#+LATEX_HEADER: \def\uBSETUPnix{https://canvas.jccc.edu/courses/85335/assignments/2062128}
+#+LATEX_HEADER: \def\uBSETUPgit{https://canvas.jccc.edu/courses/85335/assignments/2062131}
+#+LATEX_HEADER: \def\uBINTROAmain{https://canvas.jccc.edu/courses/85335/assignments/2062074}
+#+LATEX_HEADER: \def\uBINTROBvars{https://canvas.jccc.edu/courses/85335/assignments/2062075}
+#+LATEX_HEADER: \def\uBINTROCcout{https://canvas.jccc.edu/courses/85335/assignments/2062076}
+#+LATEX_HEADER: \def\uBINTRODcin{https://canvas.jccc.edu/courses/85335/assignments/2062077}
+#+LATEX_HEADER: \def\uBINTROEargs{https://canvas.jccc.edu/courses/85335/assignments/2062078}
+#+LATEX_HEADER: \def\uCINTROAboolean{https://canvas.jccc.edu/courses/85335/assignments/2062081}
+#+LATEX_HEADER: \def\uCINTROBifelse{https://canvas.jccc.edu/courses/85335/assignments/2062082}
+#+LATEX_HEADER: \def\uCINTROCswitch{https://canvas.jccc.edu/courses/85335/assignments/2062083}
+#+LATEX_HEADER: \def\uCINTRODwhile{https://canvas.jccc.edu/courses/85335/assignments/2062084}
+#+LATEX_HEADER: \def\uCINTROEfor{https://canvas.jccc.edu/courses/85335/assignments/2062085}
+#+LATEX_HEADER: \def\uDINTROstructs{https://canvas.jccc.edu/courses/85335/assignments/2062088}
+#+LATEX_HEADER: \def\uEINTROAstring{https://canvas.jccc.edu/courses/85335/assignments/2062091}
+#+LATEX_HEADER: \def\uEINTROBofstream{https://canvas.jccc.edu/courses/85335/assignments/2062092}
+#+LATEX_HEADER: \def\uEINTROCifstream{https://canvas.jccc.edu/courses/85335/assignments/2062093}
+#+LATEX_HEADER: \def\uFINTROAarrays{https://canvas.jccc.edu/courses/85335/assignments/2062096}
+#+LATEX_HEADER: \def\uFINTROBstlarr{https://canvas.jccc.edu/courses/85335/assignments/2062097}
+#+LATEX_HEADER: \def\uGINTROApointer{https://canvas.jccc.edu/courses/85335/assignments/2062100}
+#+LATEX_HEADER: \def\uGINTROBdynarr{https://canvas.jccc.edu/courses/85335/assignments/2062101}
+#+LATEX_HEADER: \def\uHINTROAfunctions{https://canvas.jccc.edu/courses/85335/assignments/2062104}
+#+LATEX_HEADER: \def\uHINTROBfuncstruct{https://canvas.jccc.edu/courses/85335/assignments/2062105}
+#+LATEX_HEADER: \def\uHINTROCfuncarray{https://canvas.jccc.edu/courses/85335/assignments/2062106}
+#+LATEX_HEADER: \def\uIINTROAoop{https://canvas.jccc.edu/courses/85335/assignments/2062109}
+#+LATEX_HEADER: \def\uIINTROBclass{https://canvas.jccc.edu/courses/85335/assignments/2062110}
+#+LATEX_HEADER: \def\uIINTROCmoreclass{https://canvas.jccc.edu/courses/85335/assignments/2062111}
+#+LATEX_HEADER: \def\uJINTROrecursion{https://canvas.jccc.edu/courses/85335/assignments/2062114}
+#+LATEX_HEADER: \def\uKINTROAsearch{https://canvas.jccc.edu/courses/85335/assignments/2062116}
+#+LATEX_HEADER: \def\uKINTROBsort{https://canvas.jccc.edu/courses/85335/assignments/2062117}
+#+LATEX_HEADER: \def\uLINTROcompinherit{https://canvas.jccc.edu/courses/85335/assignments/2062120}
+
 --------------------------------------------------------------------
 # - *I will be updating this book with semester content as the semester
 # goes on.* By the end of this semester, you will be able to download this
@@ -26,15 +148,18 @@
    is licensed under CC BY 4.0. To view a copy of this license,
    visit http://creativecommons.org/licenses/by/4.0/
 - Digital textbooks: https://moosadee.gitlab.io/courses/
-- These course documents are written in *emacs orgmode* and the files can
-  be found here:
+- These course documents are written in *emacs orgmode* and utilizing
+  \LaTeX \ and the files can be found here:
   https://gitlab.com/moosadee/courses
 - Dedicated to a better world, and those who work to try to create one.
---------------------------------------------------------------------
+
+
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
 #+BEGIN_LATEX
 \newpage
 #+END_LATEX
-
 * Fall 2025
 
 ** Navigating the course and this book
@@ -43,230 +168,542 @@
 ** Tentative schedule
 #+INCLUDE: "schedule.org"
 
+\newpage
+** Syllabus
+#+INCLUDE: "syllabus.org"
 
 
-#+INCLUDE: "../latex/new-page.org"
-* Course contents
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+\newpage
+* Weekly directory
+** Week 01 (\weekI) \unitA
+
+The red "Canvas" text links to the website,
+the blue "Textbook" text links to locations within the book.
+You can also view the Table of Contents to quickly find items.
+
+\dirsection{Before class}
+
+#+ATTR_LATEX: :mode table :align \treestyle
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+| *Links*                         | *Item*             | *About*                                                                                        |
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+| [[*Syllabus][Textbook]]                        | Syllabus           | Course information                                                                             |
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+| \href{\uAINTROAwelcome}{Canvas} | Welcome to CS 200! | An overview of policies                                                                        |
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+| \href{\EXAMCORE}{Canvas}        | Pre-test           | By taking the test early you can better see your growth over time in the course!               |
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+| \href{\uDISCUSSintros}{Canvas}  | Introductions      | Let's get to know each other!                                                                  |
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+| \href{\uASETUPgitlab}{Canvas}   | Setup: GitLab      | Set up your GitLab account and let me know the username so I can finish getting you set up. :) |
+|---------------------------------+--------------------+------------------------------------------------------------------------------------------------|
+
+\dirsection{Tuesday}
+
+#+ATTR_LATEX: :mode table :align \treestyle
+|--------------------------------+-------------------------------------------------------------+---------------------------------------|
+| *Links*                        | *Item*                                                      | *About*                               |
+|--------------------------------+-------------------------------------------------------------+---------------------------------------|
+|                                | Course overview and discussion                              |                                       |
+|--------------------------------+-------------------------------------------------------------+---------------------------------------|
+| \href{\uADISCUSSstudy}{Canvas} | Study skills and course success                             | Study skills and tips for this course |
+|--------------------------------+-------------------------------------------------------------+---------------------------------------|
+|                                | High-level overview of programming and software development |                                       |
+|--------------------------------+-------------------------------------------------------------+---------------------------------------|
+
+\dirsection{Thursday}
+
+#+ATTR_LATEX: :mode table :align \treestyle
+|-------------------------------------+------------------------+-------------------------|
+| *Links*                             | *Item*                 | *About*                 |
+|-------------------------------------+------------------------+-------------------------|
+|                                     | Looking at APIs        |                         |
+|-------------------------------------+------------------------+-------------------------|
+|                                     | UML Overview           |                         |
+|-------------------------------------+------------------------+-------------------------|
+| \href{\uAPROJECT}{Canvas} Textbook  | Project part 1: Design | Designing some objects! |
+|-------------------------------------+------------------------+-------------------------|
+
+
+\newpage
+** Week 02 (\weekII) \unitB
+
+\dirsection{Before class}
+
+For Concept *Intros*, the Textbook reading has the same content as the Canvas
+assignment, though in some cases the Textbook goes into more detail.
+
+#+ATTR_LATEX: :mode table :align \treestyle
+|----------------------------------------+------------------+-------------------------------------|
+| *Links*                                | *Item*           | *About*                             |
+|----------------------------------------+------------------+-------------------------------------|
+| \href{\uBINTROAmain}{Canvas} [[*uB Intro 1: main() - Creating a C++ program][Textbook]] | Intro: main()    | The starting point of C++ programs. |
+|----------------------------------------+------------------+-------------------------------------|
+| \href{\uBINTROBvars}{Canvas} [[*uB Intro 2: Variables and data types][Textbook]] | Intro: Variables | Storing data in variables.          |
+|----------------------------------------+------------------+-------------------------------------|
+| \href{\uBINTROCcout}{Canvas} [[*uB Intro 3: cout - Console output][Textbook]] | Intro: cout      | Displaying text to the screen.      |
+|----------------------------------------+------------------+-------------------------------------|
+| \href{\uBINTRODcin}{Canvas} [[*uB Intro 4: cin - Console input][Textbook]]  | Intro: cin       | Getting input from the keyboard.    |
+|----------------------------------------+------------------+-------------------------------------|
+| \href{\uBINTROEargs}{Canvas} [[*uB Intro 5: Program arguments][Textbook]] | Intro: args      | Program inputs.                     |
+|----------------------------------------+------------------+-------------------------------------|
+
+\dirsection{Tuesday}
+
+You don't need to do ALL operating system setups - just for whatever system
+you're using!
+
+#+ATTR_LATEX: :mode table :align \treestyle
+|---------------------------------------+--------------------------------+-----------------------------------|
+| *Links*                               | *Item*                         | *About*                           |
+|---------------------------------------+--------------------------------+-----------------------------------|
+| \href{\uBSETUPwin}{Canvas} [[*uB Setup 1: Windows - IDE, Source Control, and Dev Tools][Textbook]]   | Windows setup                  | Only if you're on Windows.        |
+|---------------------------------------+--------------------------------+-----------------------------------|
+| \href{\uBSETUPmac}{Canvas} [[*uB Setup 1: Mac - IDE, Source Control, and Dev Tools][Textbook]]   | Mac setup                      | Only if you're on Mac.            |
+|---------------------------------------+--------------------------------+-----------------------------------|
+| \href{\uBSETUPnix}{Canvas} [[*uB Setup 1: Linux - IDE, Source Control, and Dev Tools][Textbook]]   | Linux setup                    | Only if you're on Linux.          |
+|---------------------------------------+--------------------------------+-----------------------------------|
+| \href{\uBSETUPgit}{Canvas} [[*uB Setup 2: Git][Textbook]]   | Git setup                      | ALL students need to do this one. |
+|---------------------------------------+--------------------------------+-----------------------------------|
+| \href{\uBLABprogvar}{Canvas} [[*uB Lab: Programs and Variables][Textbook]] | uB Lab: Programs and Variables | Practice C++ basics.              |
+|---------------------------------------+--------------------------------+-----------------------------------|
+
+\dirsection{Thursday}
+#+ATTR_LATEX: :mode table :align \treestyle
+|----------------------------------+-----------------------------+-------------------------------------------------|
+| *Links*                          | *Item*                      | *About*                                         |
+|----------------------------------+-----------------------------+-------------------------------------------------|
+| \href{\CANVAS}{Canvas}, [[*uB Project: Setup and build][Textbook]] | uB Project: Setup and build | Getting the project downloaded, built, and run. |
+|----------------------------------+-----------------------------+-------------------------------------------------|
+
+
+\newpage
+** Week 03 (\weekIII) \unitC
+\workinprogress
+
+# \dirsection{Before class}
+# #+ATTR_LATEX: :mode table :align \treestyle
+# |----------------------------------+-------------------------------+-------------------------------------------------|
+# | *Links*                          | *Item*                        | *About*                                         |
+# |----------------------------------+-------------------------------+-------------------------------------------------|
+#
+# \dirsection{Tuesday}
+# #+ATTR_LATEX: :mode table :align \treestyle
+# |----------------------------------+-------------------------------+-------------------------------------------------|
+# | *Links*                          | *Item*                        | *About*                                         |
+# |----------------------------------+-------------------------------+-------------------------------------------------|
+#
+# \dirsection{Thursday}
+# #+ATTR_LATEX: :mode table :align \treestyle
+# |----------------------------------+-------------------------------+-------------------------------------------------|
+# | *Links*                          | *Item*                        | *About*                                         |
+# |----------------------------------+-------------------------------+-------------------------------------------------|
+
+** Week 04 (\weekIV) \unitD
+\workinprogress
+
+** Week 05 (\weekV) \unitE
+\workinprogress
+
+** Week 06 (\weekVI) Break week :)
+\workinprogress
+
+** Week 07 (\weekVII) \unitF \unitG
+\workinprogress
+
+** Week 08 (\weekVIII) \unitH
+\workinprogress
+
+** Week 09 (\weekIX) \unitI
+\workinprogress
+
+** Week 10 (\weekX) \unitI (Continued)
+\workinprogress
+
+** Week 11 (\weekXI) \unitJ
+\workinprogress
+
+** Week 12 (\weekXII) \unitK
+\workinprogress
+
+** Week 13 (\weekXIII) \unitL
+\workinprogress
+
+** Week 14 (\weekXIV) Thanksgiving week
+\workinprogress
+
+** Week 15 (\weekXV) Exam week
+\workinprogress
+
+** Week 16 (\weekXVI) FINALS WEEK
+\workinprogress
+
+\newpage
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+
+* Assignment documentation
 
 # ------------------------------------------------------------------ Intros
 
-** Concept introductions
-*** Unit 1 Intro: Welcome to the course!
+** *Concept introductions*
+
+*** uA Intro 1: Welcome to the course!
+Link: \href{\uAINTROAwelcome}{\uAINTROAwelcome}
 #+INCLUDE:"../share/intros/RWCourse.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 1 Intro: Ethics and Academic Honesty
-#+INCLUDE:"../share/intros/AcademicHonesty.org"
+*** uA Intro 2: High-level overview
+Link: \href{\uAINTROBoverview}{\uAINTROBoverview}
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 1 Intro: Setup
-#+INCLUDE:"../share/intros/Setup.org"
+*** uA Setup: GitLab
+Link: \href{\uASETUPgitlab}{\uASETUPgitlab}
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 2 Intro: main() - Structure of a C++ program
+# ------------------------------------------------------------------------------
+*** uB Setup 1: Windows - IDE, Source Control, and Dev Tools
+Link: \href{\uBSETUPwin}{\uBSETUPwin}
+\workinprogress
+\newpage
+
+*** uB Setup 1: Mac - IDE, Source Control, and Dev Tools
+Link: \href{\uBSETUPmac}{\uBSETUPmac}
+\workinprogress
+\newpage
+
+*** uB Setup 1: Linux - IDE, Source Control, and Dev Tools
+Link: \href{\uBSETUPnix}{\uBSETUPnix}
+\workinprogress
+\newpage
+
+*** uB Setup 2: Git
+Link: \href{\uBSETUPgit}{\uBSETUPgit}
+\workinprogress
+\newpage
+
+*** uB Intro 1: main() - Creating a C++ program
+Link: \href{\uBINTROAmain}{\uBINTROAmain}
 #+INCLUDE:"intros/CPPBasics_1_main.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 2 Intro: Variables and data types
+*** uB Intro 2: Variables and data types
+Link: \href{\uBINTROBvars}{\uBINTROBvars}
 #+INCLUDE:"intros/CPPBasics_2_Variables.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 2 Intro: cout - Console output
+*** uB Intro 3: cout - Console output
+Link: \href{\uBINTROCcout}{\uBINTROCcout}
 #+INCLUDE:"intros/CPPBasics_3_cout.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 2 Intro: cin - Console input
+*** uB Intro 4: cin - Console input
+Link: \href{\uBINTRODcin}{\uBINTRODcin}
 #+INCLUDE:"intros/CPPBasics_3_cin.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 2 Intro: Program arguments
+*** uB Intro 5: Program arguments
+Link: \href{\uBINTROEargs}{\uBINTROEargs}
 #+INCLUDE:"intros/ProgramArguments.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 3 Intro: Boolean logic
+# ------------------------------------------------------------------------------
+*** uC Intro 1: Boolean logic
+Link: \href{\uCINTROAboolean}{\uCINTROAboolean}
 #+INCLUDE:"intros/BooleanLogic.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 3 Intro: If/else if/else statements
+*** uC Intro 2: If/else if/else statements
+Link: \href{\uCINTROBifelse}{\uCINTROBifelse}
 #+INCLUDE:"intros/IfStatements.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 3 Intro: switch statements
+*** uC Intro 3: switch statements
+Link: \href{\uCINTROCswitch}{\uCINTROCswitch}
 #+INCLUDE:"intros/SwitchStatements.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 3 Intro: While loops
+*** uC Intro 4: While loops
+Link: \href{\uCINTRODwhile}{\uCINTRODwhile}
 #+INCLUDE:"intros/WhileLoops.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 3 Intro: For loops
+*** uC Intro 5: For loops
+Link: \href{\uCINTROEfor}{\uCINTROEfor}
 #+INCLUDE:"intros/ForLoops.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 4 Intro: Structs
+# ------------------------------------------------------------------------------
+*** uD Intro: Structs
+Link: \href{\uDINTROstructs}{\uDINTROstructs}
 #+INCLUDE:"intros/Structs.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 5 Intro: Strings
+# ------------------------------------------------------------------------------
+*** uE Intro 1: Strings
+Link: \href{\uEINTROAstring}{\uEINTROAstring}
 #+INCLUDE:"intros/Strings.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 5 Intro: File input/output with ifstream and ofstream
+*** uE Intro 2: File output with ofstream
+Link: \href{\uEINTROBofstream}{\uEINTROBofstream}
 #+INCLUDE:"intros/FileIO.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 6 Intro: Pointers and memory
-#+INCLUDE:"../share/intros/PointerBasics.org"
+*** uE Intro 3: File input with ifstream
+Link: \href{\uEINTROCifstream}{\uEINTROCifstream}
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 7 Intro: Traditional arrays and storing lists of data
+# ------------------------------------------------------------------------------
+*** uF Intro 1: Traditional arrays and storing lists of data
+Link: \href{\uFINTROAarrays}{\uFINTROAarrays}
 #+INCLUDE:"intros/TraditionalArrays.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 7 Intro: STL Array and STL Vector
+*** uF Intro 2: STL Array and STL Vector
+Link: \href{\uFINTROBstlarr}{\uFINTROBstlarr}
 #+INCLUDE:"intros/STLArraysVectors.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 7 Intro: Dynamic arrays
+# ------------------------------------------------------------------------------
+*** uG Intro 1: Pointers and memory
+Link: \href{\uGINTROApointer}{\uGINTROApointer}
+#+INCLUDE:"../share/intros/PointerBasics.org"
+\newpage
+
+*** uG Intro 2: Dynamic arrays
+Link: \href{\uGINTROBdynarr}{\uGINTROBdynarr}
 #+INCLUDE:"intros/DynamicArrays.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 8 Intro: Functions
+# ------------------------------------------------------------------------------
+*** uH Intro 1: Functions
+Link: \href{\uHINTROAfunctions}{\uHINTROAfunctions}
 #+INCLUDE:"intros/Functions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 9 Intro: Searching algorithms
-#+INCLUDE:"intros/Search.org"
+*** uH Intro 2: Functions with structs
+Link: \href{\uHINTROBfuncstruct}{\uHINTROBfuncstruct}
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 9 Intro: Sorting algorithms
-#+INCLUDE:"intros/Sort.org"
+*** uH Intro 3: Functions with arrays
+Link: \href{\uHINTROCfuncarray}{\uHINTROCfuncarray}
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 10 Intro: Recursion
-#+INCLUDE:"../share/intros/RecursionBasics.org"
-
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 11 Intro: Object Oriented Programming
+# ------------------------------------------------------------------------------
+*** uI Intro 1: Object Oriented Programming
+Link: \href{\uIINTROAoop}{\uIINTROAoop}
 #+INCLUDE:"intros/OOPandUML.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 11 Intro: Classes
+*** uI Intro 2: Classes
+Link: \href{\uIINTROBclass}{\uIINTROBclass}
 #+INCLUDE:"intros/Classes.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 12 Intro: Composition and inheritance with classes
+*** uI Intro 3: More with classes
+Link: \href{\uIINTROCmoreclass}{\uIINTROCmoreclass}
+\workinprogress
+\newpage
+
+# ------------------------------------------------------------------------------
+*** uJ Intro: Recursion
+Link: \href{\uJINTROrecursion}{\uJINTROrecursion}
+#+INCLUDE:"../share/intros/RecursionBasics.org"
+\newpage
+
+# ------------------------------------------------------------------------------
+*** uK Intro 1: Searching algorithms
+Link: \href{\uKINTROAsearch}{\uKINTROAsearch}
+#+INCLUDE:"intros/Search.org"
+\newpage
+
+*** uK Intro 2: Sorting algorithms
+Link: \href{\uKINTROBsort}{\uKINTROBsort}
+#+INCLUDE:"intros/Sort.org"
+\newpage
+
+# ------------------------------------------------------------------------------
+*** uL Intro: Composition and inheritance with classes
+Link: \href{\uLINTROcompinherit}{\uLINTROcompinherit}
 #+INCLUDE:"intros/Inheritance.org"
+\newpage
 
 # ------------------------------------------------------------------ Labs
-#+INCLUDE: "../latex/new-page.org"
-** Lab instructions
+** *Lab instructions*
 
-*** Unit 2 Lab: Programs and Variables
+*** uB Lab: Programs and Variables
+Link: \href{\uBLABprogvar}{\uBLABprogvar}
 #+INCLUDE: "labs/u02_ProgramsAndVariables/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 3 Lab: Control flow
+*** uC Lab: Control flow
+Link: \href{\uCLABctrlflo}{\uCLABctrlflo}
 #+INCLUDE: "labs/u03_ControlFlow/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 4 Lab: Structs
+*** uD Lab: Structs
+Link: \href{\uDLABstructs}{\uDLABstructs}
 #+INCLUDE: "labs/u04_Structs/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 5 Lab: Strings and File I/O
+*** uE Lab: Strings and File I/O
+Link: \href{\uELABstrfile}{\uELABstrfile}
 #+INCLUDE: "labs/u05_StringsAndFileIO/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 6 Lab: Pointers
-#+INCLUDE: "labs/u06_Pointers/instructions.org"
-
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 7 Lab: Arrays and vectors
+*** uF Lab: Arrays and vectors
+Link: \href{\uFLABarrvect}{\uFLABarrvect}
 #+INCLUDE: "labs/u07_ArraysVectors/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 8 Lab: Functions
+*** uG Lab: Pointers
+Link: \href{\uGLABpointer}{\uGLABpointer}
+#+INCLUDE: "labs/u06_Pointers/instructions.org"
+\newpage
+
+*** uH Lab: Functions
+Link: \href{\uHLABfunctio}{\uHLABfunctio}
 #+INCLUDE: "labs/u08_Functions/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 9 Lab: Searching and sorting
-#+INCLUDE: "labs/u09_SearchingSorting/instructions.org"
-
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 10 Lab: Recursion
-#+INCLUDE: "labs/u10_Recursion/instructions.org"
-
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 11 Lab: Classes
+*** uI Lab: Classes
+Link: \href{\uILABclasses}{\uILABclasses}
 #+INCLUDE: "labs/u11_Classes/instructions.org"
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Unit 12 Lab: Composition and inheritance with classes
+*** uJ Lab: Recursion
+Link: \href{\uJLABrecursi}{\uJLABrecursi}
+#+INCLUDE: "labs/u10_Recursion/instructions.org"
+\newpage
+
+*** uK Lab: Searching and sorting
+Link: \href{\uKLABsearchs}{\uKLABsearchs}
+#+INCLUDE: "labs/u09_SearchingSorting/instructions.org"
+\newpage
+
+*** uL Lab: Composition and inheritance with classes
+Link: \href{\uLLABinherit}{\uLLABinherit}
 #+INCLUDE:"labs/u12_CompositionInheritance/instructions.org"
+\newpage
 
-# # ---------------------------------------------------------------- Tech literacy
-# #+INCLUDE: "../latex/new-page.org"
-# ** Tech literacy
+# ---------------------------------------------------------------- Tech literacy
+** *Tech literacy*
+*** uA Discussion: Study skills and course success overview
+Link: \href{\uADISCUSSstudy}{\uADISCUSSstudy}
+\workinprogress
+# \newpage
 
-# Work in progress
+*** uC Discussion: Deadly errors
+Link: \href{\uCDISCUSSerror}{\uCDISCUSSerror}
+\workinprogress
+# \newpage
+
+*** uE Dicussion: Software security and data privacy
+Link: \href{\uEDISCUSSsecur}{\uEDISCUSSsecur}
+\workinprogress
+# \newpage
+
+*** uG Discussion: Case study: Facebook/Meta
+Link: \href{\uGDISCUSSfmeta}{\uGDISCUSSfmeta}
+\workinprogress
+# \newpage
+
+*** uI Discussion: Design bias
+Link: \href{\uIDISCUSSdbias}{\uIDISCUSSdbias}
+\workinprogress
+# \newpage
+
+*** uK Discussion: Product as a Service
+Link: \href{\uKDISCUSSpsaas}{\uKDISCUSSpsaas}
+\workinprogress
+# \newpage
+
+*** uM Discussion: Current trends in Tech
+Link: \href{\uMDISCUSStrend}{\uMDISCUSStrend}
+\workinprogress
+# \newpage
+
+*** uZ Discussion: Practice between semesters
+Link: \href{\uZDISCUSSpract}{\uZDISCUSSpract}
+\workinprogress
+\newpage
 
 # ------------------------------------------------------------------ Project
-#+INCLUDE: "../latex/new-page.org"
 
-** Semester project
+** *Semester project*
 
 - Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
 
-*** Milestone 01: Design models (Aug 25-31)
-#+INCLUDE: "projects/milestone01.org"
+*** uA Project: Design models
+Link: \href{\uAPROJECT}{\uAPROJECT}
+# #+INCLUDE: "projects/milestone01.org"
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 02: Setup and build (Sept 1-7)
-#+INCLUDE: "projects/milestone01.org"
+*** uB Project: Setup and build
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 04: Model structs (Sept 15-21)
-#+INCLUDE: "projects/milestone01.org"
+*** uC Project: Control flow
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 05: File I/O (Sept 22-28)
-#+INCLUDE: "projects/milestone01.org"
+*** uD Project: Structs
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 06: Pointers (Sept 29-Oct 5)
-#+INCLUDE: "projects/milestone01.org"
+*** uE Project: File I/O
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 07: Vectors (Oct 6-12)
-#+INCLUDE: "projects/milestone01.org"
+*** uF Project: Arrays
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 08: Functions (Oct 13-19)
-#+INCLUDE: "projects/milestone01.org"
+*** uG Project: Pointers
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 09: Sorting (Oct 20-26)
-#+INCLUDE: "projects/milestone01.org"
+*** uH Project: Functions
+\workinprogress
+\newpage
 
-#+INCLUDE: "../latex/new-page.org"
-*** Milestone 11: Classes (Nov 3-9)
-#+INCLUDE: "projects/milestone01.org"
+*** uI Project: Classes
+\workinprogress
+\newpage
 
-# ------------------------------------------------------------------ Exam
-#+INCLUDE: "../latex/new-page.org"
+*** uK Project: Searching and sorting
+\workinprogress
+\newpage
 
-** About semester exams
+*** uM Project: WIP
+\workinprogress
+\newpage
 
-- Core concepts (70%): Multiple choice questions and such covering
-  basic concepts and vocabulary.
-- Coding and analysis (15%): Write-in coding and debugging problems.
-- Mock interview (15%): Schedule 15 minutes with the instructor
-  in person or via Zoom to demonstrate course knowledge.
+# # ------------------------------------------------------------------ Exam
+# \newpage
+# 
+# ** About semester exams
+# 
+# - Core concepts (70%): Multiple choice questions and such covering
+#   basic concepts and vocabulary.
+# - Coding and analysis (15%): Write-in coding and debugging problems.
+# - Mock interview (15%): Schedule 15 minutes with the instructor
+#   in person or via Zoom to demonstrate course knowledge.
 
 # ------------------------------------------------------------------ Additional
-#+INCLUDE: "../latex/new-page.org"
-* Additional resources
+\newpage
+* Appendix A: Additional resources
 
 # ------------------------------------------------------------------ Reference
 ** VS Code
@@ -285,16 +722,16 @@
 *** Checking out a different GitLab *branch* to work on
 #+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
 
-
+*** Common errors in VS Code
 #+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
 
 
 ** GitLab
 
 *** How to view and claim tickets (issues)
+\workinprogress
 
-
-
+*** Common errors with Git
 #+INCLUDE: "../reference/git_gitlab/git-errors.org"
 
 ** g++ and make
@@ -305,660 +742,25 @@
 *** Build in the terminal with make
 #+INCLUDE: "../reference/compiler_gcc/make-build.org"
 
-
+*** Common errors with g++
 #+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
 
 ** Debuggers gdb and lldb
+\workinprogress
 
-asdf
-
-# ------------------------------------------------------------------ Errors
-#+INCLUDE: "../latex/new-page.org"
-** Common errors
-#+INCLUDE: "../reference/errors_common.org"
-
-# ------------------------------------------------------------------ Syllabus
-#+INCLUDE: "../latex/new-page.org"
-** Syllabus
-#+INCLUDE: "syllabus.org"
+# # ------------------------------------------------------------------ Errors
+# \newpage
+# ** Common errors
+# #+INCLUDE: "../reference/errors_common.org"
 
 # ------------------------------------------------------------------ Appendix
-#+INCLUDE: "../latex/new-page.org"
-* Appendix: Lab starter code
-** u02 Programs and Variables
-*** practice 1 - greetings
-**** greetings.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice1_greetings/greetings.cpp" src cpp
-#+END_FRAMED
+\newpage
+* Appendix B: Lab starter code
+#+INCLUDE: "startercode.org"
 
-*** practice 2 - sum
-**** sum.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice2_sum/sum.cpp" src cpp
-#+END_FRAMED
 
-*** practice 3 - order
-**** sum.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice3_order/order.cpp" src cpp
-#+END_FRAMED
 
-*** practice 4 - cinwords
-**** cin.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice4_cinwords/cin.cpp" src cpp
-#+END_FRAMED
 
-*** practice 5 - cinlines
-**** getline.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/practice5_cinlines/getline.cpp" src cpp
-#+END_FRAMED
-
-*** graded program - apartment
-**** apartment.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u02_ProgramsAndVariables/graded_program/apartment.cpp" src cpp
-#+END_FRAMED
-
-
-** u03 Control Flow
-
-*** practice 1 - if
-
-**** bank.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice1_if/bank.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - if/else
-
-**** isneg.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice2_ifelse/isneg.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - if/else if
-
-**** grade.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice3_ifelseif/grade.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - switch
-
-**** trans.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice4_switch/trans.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - compound
-
-**** shop.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice5_compound/shop.cpp" src cpp
-#+END_FRAMED
-
-*** practice 6 - program loop
-
-**** programloop.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice6_programloop/programloop.cpp" src cpp
-#+END_FRAMED
-
-*** practice 7 - validation
-
-**** invalidinput.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice7_validation/invalidinput.cpp" src cpp
-#+END_FRAMED
-
-*** practice 8 - count
-
-**** countup.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/practice8_count/countup.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - shop
-
-**** shop.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/graded_program1/shop.cpp" src cpp
-#+END_FRAMED
-
-*** graded 2 - raise
-
-**** raise.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u03_ControlFlow/graded_program2/raise.cpp" src cpp
-#+END_FRAMED
-
-** u04 Structs
-
-*** practice 1 - struct
-**** bus.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/practice1_struct/bus.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - struct 2
-**** recipe.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/practice2_struct2/recipe.cpp" src cpp
-#+END_FRAMED
-
-*** graded program
-**** main.cpp
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/graded_program/main.cpp" src cpp
-#+END_FRAMED
-
-**** Movie.h
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u04_Structs/graded_program/Movie.h" src cpp
-#+END_FRAMED
-
-** u05 Strings and file I/O
-
-*** practice 1 - outfile
-**** outfile.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/practice1_outfile/outfile.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - infile words
-**** readwords.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/practice2_infilewords/readwords.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - infile lines
-**** readlines.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/practice3_infilelines/readlines.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - read entire file
-**** readwhole.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/practice4_readentirefile/readwhole.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - string concatenate
-**** prepend.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/practice5_stringconcat/prepend.cpp" src cpp
-#+END_FRAMED
-
-*** practice 6 - string compare
-**** strcompare.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/practice6_stringcompare/strcompare.cpp" src cpp
-#+END_FRAMED
-
-*** graded - replace string
-**** replacestr.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u05_StringsAndFileIO/graded_program/replacestr.cpp" src cpp
-#+END_FRAMED
-
-
-** u06 Pointers
-
-*** practice 1 - sizes
-**** sizes.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u06_Pointers/practice1_sizes/sizes.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - addresses
-**** addresses.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u06_Pointers/practice2_addresses/addresses.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - pointers
-**** pointers.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u06_Pointers/practice3_pointers/pointers.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - dereferencing
-**** dereferencing.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u06_Pointers/practice4_dereferencing/dereference.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - classptr
-**** classes.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u06_Pointers/practice5_classptr/classes.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - courses
-**** courses.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u06_Pointers/graded_program/courses.cpp" src cpp
-#+END_FRAMED
-
-
-** u07 Arrays and vectors
-
-*** practice 1 - old array
-**** oldarray.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/practice1_oldArray/oldarray.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - dynamic array
-**** ptrarray.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/practice2_dynamicArray/ptrarray.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - vector
-**** stlvector.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/practice3_vector/stlvector.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - variable index
-**** shop.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/practice4_variableindex/shop.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - 2d array
-**** draw.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/practice5_2darray/draw.cpp" src cpp
-#+END_FRAMED
-
-*** practice 6 - structures and arrays
-**** employees.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/practice6_structureArray/employees.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - gpa
-**** gpa.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u07_ArraysVectors/graded_program/gpa.cpp" src cpp
-#+END_FRAMED
-
-** u08 Functions
-
-*** practice 1 - No in / No out
-**** menu.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice1_NoInNoOut/menu.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - Yes in / No out
-**** total.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice2_YesInNoOut/total.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - No in / Yes out
-**** tax.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice3_NoInYesOut/tax.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - Yes in / Yes out
-**** priceplustax.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice4_YesInYesOut/priceplustax.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - Pass-by-reference
-**** bank.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/bank.cpp" src cpp
-#+END_FRAMED
-
-**** BankAccount.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/BankAccount.h" src cpp
-#+END_FRAMED
-
-**** Functions.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/Functions.h" src cpp
-#+END_FRAMED
-
-**** Functions.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/practice5_PassByReference/Functions.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - grade calculator
-**** Assignment.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/graded_program/Assignment.h" src cpp
-#+END_FRAMED
-
-**** Functions.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/graded_program/Functions.h" src cpp
-#+END_FRAMED
-
-**** Functions.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/graded_program/Functions.cpp" src cpp
-#+END_FRAMED
-
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u08_Functions/graded_program/main.cpp" src cpp
-#+END_FRAMED
-
-** u09 Searching and sorting
-
-*** practice 1 -  Linear search
-**** linearsearch.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/practice1_linearsearch/linearsearch.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - Binary search
-**** binarysearch.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/practice2_binarysearch/binarysearch.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - Bubble sort
-**** bsort.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/practice3_bubblesort/bsort.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - Insertion sort
-**** isort.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/practice4_insertionsort/isort.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - Selection sort
-**** ssort.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/practice5_selectionsort/ssort.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - mo native plants
-
-**** Functions.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/graded_program/Functions.h" src cpp
-#+END_FRAMED
-
-**** Functions.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/graded_program/Functions.cpp" src cpp
-#+END_FRAMED
-
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u09_SearchingSorting/graded_program/main.cpp" src cpp
-#+END_FRAMED
-
-** u10 Recursion
-
-*** practice 1 -  ABC
-**** abc.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u10_Recursion/practice1_abc/abc.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 -  Factorial
-**** factorial.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u10_Recursion/practice2_factorial/factorial.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - Get first uppercase letter
-**** recursion.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u10_Recursion/graded_program/recursion.cpp" src cpp
-#+END_FRAMED
-
-** u11 Classes
-
-*** practice 1 -  Pet
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice1_pet/main.cpp" src cpp
-#+END_FRAMED
-
-**** Pet.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice1_pet/Pet.h" src cpp
-#+END_FRAMED
-
-**** Pet.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice1_pet/Pet.cpp" src cpp
-#+END_FRAMED
-
-
-*** practice 2 -  Ingredient
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice2_ingredient/main.cpp" src cpp
-#+END_FRAMED
-
-**** Ingredient.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice2_ingredient/Ingredient.h" src cpp
-#+END_FRAMED
-
-**** Ingredient.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice2_ingredient/Ingredient.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 -  Constructors
-**** filemanager.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice3_constructors/filemanager.cpp" src cpp
-#+END_FRAMED
-
-**** File.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice3_constructors/File.h" src cpp
-#+END_FRAMED
-
-**** File.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice3_constructors/File.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 -  Destructors
-**** program.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice4_destructor/program.cpp" src cpp
-#+END_FRAMED
-
-**** SmartFile.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice4_destructor/SmartFile.h" src cpp
-#+END_FRAMED
-
-**** SmartFile.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/practice4_destructor/SmartFile.cpp" src cpp
-#+END_FRAMED
-
-
-*** graded 1 - Fractions
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/graded_program/main.cpp" src cpp
-#+END_FRAMED
-
-**** Fraction.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/graded_program/Fraction.h" src cpp
-#+END_FRAMED
-
-**** Fraction.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u11_Classes/graded_program/Fraction.cpp" src cpp
-#+END_FRAMED
-
-** u12 Composition and inheritance
-
-*** practice 1 -  Inheritance
-**** store.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice1_inheritance/store.cpp" src cpp
-#+END_FRAMED
-
-**** People.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice1_inheritance/People.h" src cpp
-#+END_FRAMED
-
-
-**** People.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice1_inheritance/People.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - Composition
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/main.cpp" src cpp
-#+END_FRAMED
-
-**** Ingredient.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Ingredient.h" src cpp
-#+END_FRAMED
-
-
-**** Ingredient.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Ingredient.cpp" src cpp
-#+END_FRAMED
-
-**** Recipe.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Recipe.h" src cpp
-#+END_FRAMED
-
-**** Recipe.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/Recipe.cpp" src cpp
-#+END_FRAMED
-
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/practice2_composition/main.cpp" src cpp
-#+END_FRAMED
-
-*** graded 1 - Products
-
-**** main.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/main.cpp" src cpp
-#+END_FRAMED
-
-**** ProductFamily.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductFamily.h" src cpp
-#+END_FRAMED
-
-**** ProductFamily.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductFamily.cpp" src cpp
-#+END_FRAMED
-
-**** ProductManager.h
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductManager.h" src cpp
-#+END_FRAMED
-
-**** ProductManager.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/u12_CompositionInheritance/graded_program/ProductManager.cpp" src cpp
-#+END_FRAMED
 
 
 # #+INCLUDE: "../../latex/new-paragraph.org"
@@ -979,3 +781,5 @@ asdf
 # \textbf{Question:}
 # asdf
 # \end{review}
+
+# #+ATTR_LATEX: :mode table :align |l|c|p{0.5\textwidth}|

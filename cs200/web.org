@@ -40,13 +40,7 @@
 
 --------------------------------------------------------------------
 
-* Quick jump
-
-Link test
-- <<name:week01>>
-- [[#week01][Week01]]
-- [[*Week 01]]
-
+* Course contents
 
 # ------------------------------------------------------------------ Intros
 
@@ -133,15 +127,6 @@ Link test
 - Coding and analysis (15%): Write-in coding and debugging problems.
 - Mock interview (15%): Schedule 15 minutes with the instructor
   in person or via Zoom to demonstrate course knowledge.
-
---------------------------------------------------------------------
-
-* Course contents
-
-#+NAME: week01
-#+CUSTOM_ID: week01
-** Week 01
-Unit 01: Welcome to the course, high-level overview
 
 --------------------------------------------------------------------
 
