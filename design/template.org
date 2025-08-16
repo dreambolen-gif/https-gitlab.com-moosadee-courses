@@ -10,6 +10,10 @@
 
 -----
 
+| \includegraphics[width=50px]{../images/rw/greet.png} | abc |
+
+
+
 * Introduction
 
 - About ::

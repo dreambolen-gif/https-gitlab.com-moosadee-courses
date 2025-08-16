@@ -1,0 +1,10 @@
+#+LATEX_HEADER: \usepackage{fontspec}
+#+LATEX_HEADER: \setmainfont{Symbola}
+
+😺
+👅
+
+# https://stackoverflow.com/questions/190145/how-to-insert-emoticons-in-latex
+
+Need xelatex or lualatex, still didn't seem to be able
+to export with the emojis.

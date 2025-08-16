@@ -12,19 +12,12 @@
 
 * My college courses
 
-** Current semester - Summer semester
-
-*** (CS 200) Course 2: Core C++
-
-- *Course content:* (Currently making updates for Summer 2025)
-  - [[https://rachel.likespizza.com/course-archives/202506_CS200.pdf][Book organized by assignment type]]
-
 ** Current semester - Fall semester
 
 *** (CS 200) Course 2: Core C++
 
 - *Course content:*
-  - Textbook / course contents: [[file:cs200/book.pdf][PDF format]] / [[https://gitlab.com/moosadee/courses/-/blob/main/cs200/web.org?ref_type=heads][Webpage format]]
+  - Textbook / course contents: [[file:cs200/book.pdf][PDF format]]
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
 
