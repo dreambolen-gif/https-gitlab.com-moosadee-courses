@@ -162,8 +162,8 @@
 # goes on.* By the end of this semester, you will be able to download this
 # PDF as an archive of the class topics.
 - Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh
-   is licensed under CC BY 4.0. To view a copy of this license,
-   visit http://creativecommons.org/licenses/by/4.0/
+  is licensed under CC BY 4.0. To view a copy of this license,
+  visit http://creativecommons.org/licenses/by/4.0/
 - Digital textbooks: https://moosadee.gitlab.io/courses/
 - These course documents are written in *emacs orgmode* and utilizing
   \LaTeX \ and the files can be found here:
@@ -693,8 +693,19 @@ Coworking day??
 ** *Concept introductions*
 
 *** uA Intro 1: Welcome to CS 200!
+Link: \href{\uAINTROAwelcome}{\uAINTROAwelcome}
+#+INCLUDE:"../share/intros/RWCourse.org"
+\newpage
+
 *** uA Intro 2: High-level overview
+Link: \href{\uAINTROBoverview}{\uAINTROBoverview}
+\workinprogress
+\newpage
+
 *** uA Setup: GitLab
+Link: \href{\uASETUPgitlab}{\uASETUPgitlab}
+\workinprogress
+\newpage
 
 # ------------------------------------------------------------------------------
 *** uB Setup 1: Windows - IDE, Source Control, and Dev Tools
@@ -936,41 +947,49 @@ Link: \href{\uLLABinherit}{\uLLABinherit}
 
 *** uA Discussion: Study skills and course success overview
 Link: \href{\uADISCUSSstudy}{\uADISCUSSstudy}
+- [ ] TODO: Discussion: Study skills and course success overview
 \workinprogress
 # \newpage
 
 *** uC Discussion: Deadly errors
 Link: \href{\uCDISCUSSerror}{\uCDISCUSSerror}
+- [ ] TODO: uC Discussion: Deadly errors
 \workinprogress
 # \newpage
 
 *** uE Dicussion: Software security and data privacy
 Link: \href{\uEDISCUSSsecur}{\uEDISCUSSsecur}
+- [ ] TODO: uE Dicussion: Software security and data privacy
 \workinprogress
 # \newpage
 
 *** uG Discussion: Case study: Facebook/Meta
 Link: \href{\uGDISCUSSfmeta}{\uGDISCUSSfmeta}
+- [ ] TODO: uG Discussion: Case study: Facebook/Meta
 \workinprogress
 # \newpage
 
 *** uI Discussion: Design bias
 Link: \href{\uIDISCUSSdbias}{\uIDISCUSSdbias}
+- [ ] TODO: uI Discussion: Design bias
 \workinprogress
 # \newpage
 
 *** uK Discussion: Product as a Service
 Link: \href{\uKDISCUSSpsaas}{\uKDISCUSSpsaas}
+- [ ] TODO: uK Discussion: Product as a Service
 \workinprogress
 # \newpage
 
 *** uM Discussion: Current trends in Tech
 Link: \href{\uMDISCUSStrend}{\uMDISCUSStrend}
+- [ ] TODO: uM Discussion: Current trends in Tech
 \workinprogress
 # \newpage
 
 *** uZ Discussion: Practice between semesters
 Link: \href{\uZDISCUSSpract}{\uZDISCUSSpract}
+- [ ] TODO: uZ Discussion: Practice between semesters
 \workinprogress
 
 \newpage
@@ -982,126 +1001,136 @@ Link: \href{\uZDISCUSSpract}{\uZDISCUSSpract}
 *** uA Project: Design models
 Link: \href{\uAPROJECT}{\uAPROJECT}
 # #+INCLUDE: "projects/milestone01.org"
+- [ ] TODO: uA Project: Design models
 \workinprogress
 \newpage
 
 *** uB Project: Setup and build
 Link: \href{\uBPROJECT}{\uBPROJECT}
+- [ ] TODO: uB Project: Setup and build
 \workinprogress
 \newpage
 
 *** uC Project: Control flow
 Link: \href{\uCPROJECT}{\uCPROJECT}
+- [ ] TODO: uC Project: Control flow
 \workinprogress
 \newpage
 
 *** uD Project: Structs
 Link: \href{\uDPROJECT}{\uDPROJECT}
+- [ ] TODO: uD Project: Structs
 \workinprogress
 \newpage
 
 *** uE Project: File I/O
 Link: \href{\uEPROJECT}{\uEPROJECT}
+- [ ] TODO: uE Project: File I/O
 \workinprogress
 \newpage
 
 *** uG Project: Arrays and pointers
 Link: \href{\uGPROJECT}{\uGPROJECT}
+- [ ] TODO: uG Project: Arrays and pointers
 \workinprogress
 \newpage
 
 *** uH Project: Functions
 Link: \href{\uHPROJECT}{\uHPROJECT}
+- [ ] TODO: uH Project: Functions
 \workinprogress
 \newpage
 
 *** uI Project: Classes
 Link: \href{\uIPROJECT}{\uIPROJECT}
+- [ ] TODO: uI Project: Classes
 \workinprogress
 \newpage
 
 *** uK Project: Searching and sorting
 Link: \href{\uKPROJECT}{\uKPROJECT}
+- [ ] TODO: uK Project: Searching and sorting
 \workinprogress
 \newpage
 
 *** uM Project: WIP
+- [ ] TODO: uM Project: WIP
 \workinprogress
 \newpage
 
 # # # ------------------------------------------------------------------ Exam
 # # \newpage
-# # 
+# #
 # # ** About semester exams
-# # 
+# #
 # # - Core concepts (70%): Multiple choice questions and such covering
 # #   basic concepts and vocabulary.
 # # - Coding and analysis (15%): Write-in coding and debugging problems.
 # # - Mock interview (15%): Schedule 15 minutes with the instructor
 # #   in person or via Zoom to demonstrate course knowledge.
-# 
+#
 # # ------------------------------------------------------------------ Additional
+\newpage
+* Appendix A: Additional resources
+
+# ------------------------------------------------------------------ Reference
+** VS Code
+*** How to open your project
+#+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
+
+*** How to build and run your program
+#+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
+
+*** How to *clone* your GitLab repository in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
+
+*** How to *add, commit, and sync* changes to GitLab in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
+
+*** Checking out a different GitLab *branch* to work on
+#+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
+
+*** Common errors in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
+
+
+** GitLab
+
+*** TODO How to view and claim tickets (issues)
+\workinprogress
+
+*** Common errors with Git
+#+INCLUDE: "../reference/git_gitlab/git-errors.org"
+
+** g++ and make
+
+*** Build in the terminal with g++
+#+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
+
+*** Build in the terminal with make
+#+INCLUDE: "../reference/compiler_gcc/make-build.org"
+
+*** Common errors with g++
+#+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
+
+** TODO Debuggers gdb and lldb
+\workinprogress
+
+# # ------------------------------------------------------------------ Errors
 # \newpage
-# * Appendix A: Additional resources
-# 
-# # ------------------------------------------------------------------ Reference
-# ** VS Code
-# *** How to open your project
-# #+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
-# 
-# *** How to build and run your program
-# #+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
-# 
-# *** How to *clone* your GitLab repository in VS Code
-# #+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
-# 
-# *** How to *add, commit, and sync* changes to GitLab in VS Code
-# #+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
-# 
-# *** Checking out a different GitLab *branch* to work on
-# #+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
-# 
-# *** Common errors in VS Code
-# #+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
-# 
-# 
-# ** GitLab
-# 
-# *** How to view and claim tickets (issues)
-# \workinprogress
-# 
-# *** Common errors with Git
-# #+INCLUDE: "../reference/git_gitlab/git-errors.org"
-# 
-# ** g++ and make
-# 
-# *** Build in the terminal with g++
-# #+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
-# 
-# *** Build in the terminal with make
-# #+INCLUDE: "../reference/compiler_gcc/make-build.org"
-# 
-# *** Common errors with g++
-# #+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
-# 
-# ** Debuggers gdb and lldb
-# \workinprogress
-# 
-# # # ------------------------------------------------------------------ Errors
-# # \newpage
-# # ** Common errors
-# # #+INCLUDE: "../reference/errors_common.org"
-# 
-# # ------------------------------------------------------------------ Appendix
-# \newpage
-# * Appendix B: Lab starter code
-# #+INCLUDE: "startercode.org"
-# 
-# 
-# 
-# 
-# 
-# 
+# ** Common errors
+# #+INCLUDE: "../reference/errors_common.org"
+
+# ------------------------------------------------------------------ Appendix
+\newpage
+* Appendix B: Lab starter code
+#+INCLUDE: "startercode.org"
+#
+#
+#
+#
+#
+#
 # # #+INCLUDE: "../../latex/new-paragraph.org"
 # #
 # # #+ATTR_LATEX: :width 0.4\textwidth
@@ -1112,14 +1141,14 @@ Link: \href{\uKPROJECT}{\uKPROJECT}
 # #
 # # \begin{lstlisting}[style=cpp]
 # # \end{lstlisting}
-# 
+#
 # # \begin{lstlisting}[style=cppform]
 # # \end{lstlisting}
-# 
+#
 # # \begin{review}
 # # \textbf{Question:}
 # # asdf
 # # \end{review}
-# 
+#
 # # #+ATTR_LATEX: :mode table :align |l|c|p{0.5\textwidth}|
-# 
+#

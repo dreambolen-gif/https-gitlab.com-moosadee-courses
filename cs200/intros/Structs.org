@@ -234,7 +234,8 @@ A object is a type of variable whose data type is a struct (or class). To
 declare a variable whose data type is a struct, it looks like any
 normal variable declaration:
 
-\begin{lstlisting}[style=cppform]
+# \begin{lstlisting}[style=cppform]
+#+BEGIN_SRC cppform
 DATATYPE VARIABLE;
 #+END_SRC
 

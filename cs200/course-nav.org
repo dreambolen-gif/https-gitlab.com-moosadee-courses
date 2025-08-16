@@ -1,3 +1,5 @@
+#+LATEX_HEADER: \newcommand{\note}[1]{~\\ \textbf{#1} ~\\}
+
 I've written this book in hopes of collecting all of a semester's
 course content in one place. There are a few benefits to this:
 - Archiving an entire course in one document.
@@ -11,6 +13,8 @@ course content in one place. There are a few benefits to this:
 It's a little unorthodox, and I've tried to add in-book links to
 make it behave somewhat like a webpage, but it will still take a
 little getting used to.
+
+\note{Also note: I will make update and fixes to this book during the semester, so I would recommend \textit{not} printing the entire book out until the class is done - or just printing small sections at a time.}
 
 - *Weekly directory* :: Think of this as the *landing page* for each
   week of class. Assignments will be given, as well as links to the
