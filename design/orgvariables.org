@@ -3,6 +3,82 @@
 #+LATEX_HEADER: \def\VARIABLEC{VALUE3}
 #+LATEX_HEADER: \def\URL{http://www.asdf.com}
 
+
+#+LATEX_HEADER: \def\CANVAS{https://canvas.jccc.edu/courses/81038}
+
+#+LATEX_HEADER: \def\CANVASPROJECTA{https://canvas.jccc.edu/courses/81038/assignments/2061148}
+#+LATEX_HEADER: \def\CANVASPROJECTB{https://canvas.jccc.edu/courses/81038/assignments/2061180}
+#+LATEX_HEADER: \def\CANVASPROJECTC{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+#+LATEX_HEADER: \def\U01P{https://canvas.jccc.edu/courses/81038/assignments/2061148}
+#+LATEX_HEADER: \def\U02P{https://canvas.jccc.edu/courses/81038/assignments/2061180}
+#+LATEX_HEADER: \def\U03P{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+#+LATEX_HEADER: \def\CANVASU01P{https://canvas.jccc.edu/courses/81038/assignments/2061148}
+#+LATEX_HEADER: \def\CANVASU02P{https://canvas.jccc.edu/courses/81038/assignments/2061180}
+#+LATEX_HEADER: \def\CANVASU03P{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+#+LATEX_HEADER: \def\PROJECT_A{https://canvas.jccc.edu/courses/81038/assignments/2061148}
+#+LATEX_HEADER: \def\PROJECT_B{https://canvas.jccc.edu/courses/81038/assignments/2061180}
+#+LATEX_HEADER: \def\PROJECT_C{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+#+LATEX-HEADER: \def\PROJECT-A{https://canvas.jccc.edu/courses/81038/assignments/2061148}
+#+LATEX-HEADER: \def\PROJECT-B{https://canvas.jccc.edu/courses/81038/assignments/2061180}
+#+LATEX-HEADER: \def\PROJECT-C{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+#+LATEX.HEADER: \def\PROJECT.A{https://canvas.jccc.edu/courses/81038/assignments/2061148}
+#+LATEX.HEADER: \def\PROJECT.B{https://canvas.jccc.edu/courses/81038/assignments/2061180}
+#+LATEX.HEADER: \def\PROJECT.C{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+These work, I think I can't have numbers in the varname.
+
+- CANVASPROJECTA: \href{\CANVASPROJECTA}{\CANVASPROJECTA}
+- CANVASPROJECTB: \href{\CANVASPROJECTB}{\CANVASPROJECTB}
+- CANVASPROJECTC: \href{\CANVASPROJECTC}{\CANVASPROJECTC}
+
+These don't work, the underscores mess it up:
+
+- PROJECT_A: \href{\PROJECT_A}{\PROJECT_A}
+- PROJECT_B: \href{\PROJECT_B}{\PROJECT_B}
+- PROJECT_C: \href{\PROJECT_C}{\PROJECT_C}
+
+These don't work, the dashes mess it up:
+
+- PROJECT-A: \href{\PROJECT-A}{\PROJECT-A}
+- PROJECT-B: \href{\PROJECT-B}{\PROJECT-B}
+- PROJECT-C: \href{\PROJECT-C}{\PROJECT-C}
+
+These don't work, the dashes mess it up:
+
+- PROJECT.A: \href{\PROJECT.A}{\PROJECT.A}
+- PROJECT.B: \href{\PROJECT.B}{\PROJECT.B}
+- PROJECT.C: \href{\PROJECT.C}{\PROJECT.C}
+
+These don't work:
+
+- U01P: \href{\U01P}{\U01P}
+- U02P: \href{\U02P}{\U02P}
+- U03P: \href{\U03P}{\U03P}
+
+These don't work:
+
+- U01P: \href{\CANVASU01P}{\CANVASU01P}
+- U02P: \href{\CANVASU02P}{\CANVASU02P}
+- U03P: \href{\CANVASU03P}{\CANVASU03P}
+
+
+
+-----------------------------------------------
+
+
+
+
+#+BIND: variablename variablevalue
+
+# https://www.gnu.org/software/emacs/manual/html_node/emacs/Specifying-File-Variables.html
+# https://emacs.stackexchange.com/questions/46020/using-file-local-variables-in-org-mode
+
+
 #+BEGIN_LATEX
 \def\VARIABLEA{VALUE}
 
@@ -24,24 +100,3 @@ testing \VARIABLEB
 
 testing \VARIABLEC
 #+END_LATEX
-
-Blah blah \VARIABLEA \VARIABLEB \VARIABLEC \URL
-
-# URL: [[ \URL ] # Doesn't work
-
-\href{\URL}{Text}
-
-
-
-
-
-
-
-
-
-
-#+BIND: variablename variablevalue
-
-# https://www.gnu.org/software/emacs/manual/html_node/emacs/Specifying-File-Variables.html
-# https://emacs.stackexchange.com/questions/46020/using-file-local-variables-in-org-mode
-

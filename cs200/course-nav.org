@@ -1,0 +1,36 @@
+I've written this book in hopes of collecting all of a semester's
+course content in one place. There are a few benefits to this:
+- Archiving an entire course in one document.
+- Students can have a copy of their course to reference afterwards
+  and retain access to documentation, labs, lessons, etc.
+- Can use CTRL+F to search for keywords throughout the entire
+  course.
+- Not built with any proprietary tools; the entire book is written
+  in emacs' orgmode and stored in a git server.
+
+It's a little unorthodox, and I've tried to add in-book links to
+make it behave somewhat like a webpage, but it will still take a
+little getting used to.
+
+- *Weekly directory* :: Think of this as the *landing page* for each
+  week of class. Assignments will be given, as well as links to the
+  assignment in Canvas and in the Textbook.
+- *Assignment documentation* :: Written portions of assignments.
+  - *Concept introductions* :: In Canvas you'll encounter the
+    *Intro* assignments, which contain reading material in a quiz
+    format - questions are just meant to review as you're going
+    through the material. The text in the quiz comes from the text
+    in the book, though in some cases the book will go into more
+    detail. The Intro quiz is the minimum you should know.
+  - *Lab instructions* :: Instructions for the weekly programming labs.
+  - *Tech literacy* :: The same text and links you'll find in the
+    discussion boards on Canvas, if you want to reference the
+    material in the future.
+  - *Semester project* :: Documentation about how to navigate the
+    codebase, the Git webpage, and project requirements.
+- *Appendix A: Additional resources* :: Instructions on how to use
+  and lists of common errors for VS Code, GitLab, git, g++, make,
+  gdb, and lldb.
+- *Appendix B: Lab starter code* :: The starter code for the labs.
+  You will have access to a download of the starter code, but this
+  is here in case you want to reference it again outside of class.
