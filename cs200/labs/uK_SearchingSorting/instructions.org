@@ -1,69 +1,41 @@
-* *Practice 1 - Linear search*
-
-** *Example output*
-
-Tests not passing:
-
-#+BEGIN_SRC terminal
-  Run tester...
-
-  * [FAIL] Functions - LinearSearch functionality
-
-  ** [FAIL] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},cat)
-            - Should return {0, 1, 3, 5}
-            - EXPECTED: {0, 1, 3, 5}              - ACTUAL:   {}
-
-  ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},CHICKEN)
-            - Should return {}
-
-
-  * RESULT
-  #-------------------------------------------------
-   TESTING COMPLETE.
-   TOTAL TESTS: 2, PASS:  1, FAIL:  1
-  #-------------------------------------------------
-#+END_SRC
-
-Tests passing:
-
-#+BEGIN_SRC terminal
-  Run tester...
-  * [PASS] Functions - LinearSearch functionality
-  ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},cat)
-            - Should return {0, 1, 3, 5}
-  ** [PASS] LinearSearch({catwalk, vacate, dogpark, locate, donuts, cathode},CHICKEN)
-            - Should return {}
-
-  * RESULT
-  #-------------------------------------------------
-   TESTING COMPLETE.
-   TOTAL TESTS: 2, PASS:  2, FAIL:  0
- ****************   PERFECT!   *********************
-  #-------------------------------------------------
-#+END_SRC
-
-** *Reference*
-
-*** *Build the program:*
-
-#+BEGIN_SRC terminal
-  make
-#+END_SRC
-
-*** *Run the tests:*
-
-#+BEGIN_SRC terminal
-  ./debug.exe test
-#+END_SRC
-
-This practice program has no "program" portion, just the tests!
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+-------------------------------------------------------------------------------
+* *Reference*
+    :PROPERTIES:
+    :UNNUMBERED: notoc
+    :END:
 
 You may want to reference the following C++ library documentation:
+
 - [[https://cplusplus.com/reference/string/string/find/][string::find function documentation]]
 - [[https://cplusplus.com/reference/vector/vector/push_back/][vector::push back function documentation]]
+
+ --------------------------------------------------------------------------------
+
+* *uK Lab Practice 1 - Linear search*
+
+\begin{lstlisting}[style=terminal]
+./ls.exe cat catwalk vacate dogpark locate donuts cathode
+4 MATCHES
+0: catwalk
+1: vacate
+3: locate
+5: cathode
+
+./ls.exe pan bread loaf baguette
+0 MATCHES
+\end{lstlisting}
+
+*Test cases:*
+
+\begin{lstlisting}[style=file]
+TEST    INPUTS                                            OUTPUTS        PASSED?
+1.      cat catwalk vacate dogpark locate donuts cathode  0: catwalk
+                                                          1: vacate
+                                                          3: locate
+                                                          5: cathode
+
+2.      pan bread loaf baguette                           0 matches
+\end{lstlisting}
 
 You will just need to implement the LinearSearch function here. While the
 usual implementation of a LinearSearch returns the first found index as soon
@@ -85,69 +57,20 @@ To implement the rest of the linear search, do the following:
 
 ------------------------------------------------------------------------------
 
-* *Practice 2  - Binary search*
+* *uK Lab Practice 2  - Binary search*
 
-**  *Example output*
+\begin{lstlisting}[style=terminal]
+./bs.exe dog aardvark bird cat dog elephant
+Found at index 3: dog
 
-Tests not passing:
+./bs.exe pan bread loaf muffin
+NOT FOUND
+\end{lstlisting}
 
-#+BEGIN_SRC terminal
-  Run tester...
+*Test cases:*
 
-  * [FAIL] Functions - BinarySearch functionality
-
-  ** [FAIL] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
-            - Should return 2
-            - EXPECTED: 2                 - ACTUAL:   2147483647
-
-  ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},CHICKEN)
-            - Should return 2147483647
-
-
-  * RESULT
-  #-------------------------------------------------
-   TESTING COMPLETE.
-   TOTAL TESTS: 2, PASS:  1, FAIL:  1
-  #-------------------------------------------------
-#+END_SRC
-
-Tests passing:
-
-#+BEGIN_SRC terminal
-  Run tester...
-  * [PASS] Functions   - BinarySearch functionality
-  ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},dog)
-            - Should return 2
-  ** [PASS] BinarySearch({catwalk, copycat, dog, dogpark, elephantrun, hotdog},CHICKEN)
-            - Should return 2147483647
-
-  * RESULT
-  #-------------------------------------------------
- TESTING COMPLETE.
- TOTAL TESTS: 2, PASS:  2, FAIL:  0
- ****************   PERFECT!   *********************
-  #-------------------------------------------------
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-*** *Build the program:*
-
-#+BEGIN_SRC terminal
-  make
-#+END_SRC
-
-*** *Run the tests:*
-
-#+BEGIN_SRC terminal
-  ./debug.exe test
-#+END_SRC
-
-This practice program has no "program" portion, just the tests!
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\begin{lstlisting}[style=file]
+\end{lstlisting}
 
 For the binary search we are going to return the index of the first item we
 find that we have a match for. At the end of the function currently, if no
@@ -171,70 +94,15 @@ Implement the binary search by doing the following:
 
 ------------------------------------------------------------------------------
 
-* *Practice 3 - Bubble sort*
+* *uK Lab Practice 3 - Bubble sort*
 
-** *Example output*
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
 
-Tests not passing:
+*Test cases:*
 
-#+BEGIN_SRC terminal
-  Run tester...
-
-  * [FAIL] Functions - BubbleSort functionality
-
-  ** [FAIL] BubbleSort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
-            - EXPECTED: {c, h, i, l, l, y}
-            - ACTUAL:   {c, i, h, y, l, l}
-
-
-  ** [FAIL] BubbleSort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
-            - EXPECTED: {a, c, c, e, s, s}
-            - ACTUAL:   {s, c, e, c, s, a}
-
-
-
-  * RESULT
-  #-------------------------------------------------
-   TESTING COMPLETE.
-   TOTAL TESTS: 2, PASS:  0, FAIL:  2
-  #-------------------------------------------------
-#+END_SRC
-
-Tests passing:
-
-#+BEGIN_SRC terminal
-  Run tester...
-  * [PASS] Functions   - BubbleSort functionality
-  ** [PASS] BubbleSort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
-  ** [PASS] BubbleSort({s, c, e, c, s, a})   - Should return {a, c, c, e, s, s}
-
-  * RESULT
-  #-------------------------------------------------
- TESTING COMPLETE.
- TOTAL TESTS: 2, PASS:  2, FAIL:  0
- ****************   PERFECT!   *********************
-  #-------------------------------------------------
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-*** *Build the program:*
-
-#+BEGIN_SRC terminal
-  make
-#+END_SRC
-
-*** *Run the tests:*
-
-#+BEGIN_SRC terminal
-  ./debug.exe test
-#+END_SRC
-
-This practice program has no "program" portion, just the tests!
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\begin{lstlisting}[style=file]
+\end{lstlisting}
 
 Implement Bubble Sort.
 You can reference the textbook or Wikipedia for general forms of these
@@ -244,71 +112,13 @@ functions.
 
 * *Practice 4 - Insertion sort*
 
-** *Example output*
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
 
-Tests not passing:
+*Test cases:*
 
-#+BEGIN_SRC terminal
-  Run tester...
-
-  * [FAIL] Functions - InsertionSort functionality
-
-  ** [FAIL] InsertionSort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
-            - EXPECTED: {c, h, i, l, l, y}
-            - ACTUAL:   {c, i, h, y, l, l}
-
-
-  ** [FAIL] InsertionSort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
-            - EXPECTED: {a, c, c, e, s, s}
-            - ACTUAL:   {s, c, e, c, s, a}
-
-
-
-  * RESULT
-  #-------------------------------------------------
-   TESTING COMPLETE.
-   TOTAL TESTS: 2, PASS:  0, FAIL:  2
-  #-------------------------------------------------
-#+END_SRC
-
-Tests passing:
-
-#+BEGIN_SRC terminal
-  Run tester...
-  * [PASS] Functions   - InsertionSort functionality
-  ** [PASS] InsertionSort({c, i, h, y, l, l})
-            - Should return {c, h, i, l, l, y}
-  ** [PASS] InsertionSort({s, c, e, c, s, a})
-            - Should return {a, c, c, e, s, s}
-
-  * RESULT
-  #-------------------------------------------------
- TESTING COMPLETE.
- TOTAL TESTS: 2, PASS:  2, FAIL:  0
- ****************   PERFECT!   *********************
-  #-------------------------------------------------
-#+END_SRC
-
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-*** *Build the program:*
-
-#+BEGIN_SRC terminal
-  make
-#+END_SRC
-
-*** *Run the tests:*
-
-#+BEGIN_SRC terminal
-  ./debug.exe test
-#+END_SRC
-
-This practice program has no "program" portion, just the tests!
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\begin{lstlisting}[style=file]
+\end{lstlisting}
 
 Implement Insertion Sort.
 You can reference the textbook or Wikipedia for general forms of these
@@ -316,72 +126,17 @@ functions.
 
 --------------------------------------------------------------------
 
-* *Practice 5 - Selection sort*
+* *uK Lab Practice 5 - Selection sort*
 
-** *Example output*
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
 
-Tests not passing:
+*Test cases:*
 
-#+BEGIN_SRC terminal
-  Run tester...
-
-  * [FAIL] Functions - SelectionSort functionality
-
-  ** [FAIL] SelectionSort({c, i, h, y, l, l}) - Should return {c, h, i, l, l, y}
-            - EXPECTED: {c, h, i, l, l, y}
-            - ACTUAL:   {c, i, h, y, l, l}
-
-
-  ** [FAIL] SelectionSort({s, c, e, c, s, a}) - Should return {a, c, c, e, s, s}
-            - EXPECTED: {a, c, c, e, s, s}
-            - ACTUAL:   {s, c, e, c, s, a}
-
-
-
-  * RESULT
-  #-------------------------------------------------
-   TESTING COMPLETE.
-   TOTAL TESTS: 2, PASS:  0, FAIL:  2
-  #-------------------------------------------------
-#+END_SRC
-
-Tests passing:
-
-#+BEGIN_SRC terminal
-  Run tester...
-  * [PASS] Functions   - SelectionSort functionality
-  ** [PASS] SelectionSort({c, i, h, y, l, l})   - Should return {c, h, i, l, l, y}
-  ** [PASS] SelectionSort({s, c, e, c, s, a})   - Should return {a, c, c, e, s, s}
-
-  * RESULT
-  #-------------------------------------------------
- TESTING COMPLETE.
- TOTAL TESTS: 2, PASS:  2, FAIL:  0
- ****************   PERFECT!   *********************
-  #-------------------------------------------------
-#+END_SRC
-
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-*** *Build the program:*
-
-#+BEGIN_SRC terminal
-  make
-#+END_SRC
-
-*** *Run the tests:*
-
-#+BEGIN_SRC terminal
-  ./debug.exe test
-#+END_SRC
-
-This practice program has no "program" portion, just the tests!
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\begin{lstlisting}[style=file]
+\end{lstlisting}
 
 Implement Insertion Sort.
 You can reference the textbook or Wikipedia for general forms of these
 functions.
+

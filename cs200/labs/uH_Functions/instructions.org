@@ -1,24 +1,32 @@
-* *Practice 1 - No inputs / No output*
+--------------------------------------------------------------------------------
+* *Reference* - Answer these questions to help you complete the lab!
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
-** *Example output*
+- What is the syntax for a function that takes in no inputs and returns no
+  outputs?
+  \vspace{2cm}
+- What is the syntax for a function that takes in some input parameters and
+  returns no outputs?
+  \vspace{2cm}
+- What is the syntax for a function that takes in no inputs and returns
+  some output?
+  \vspace{2cm}
+- What is the syntax for a function that takes in some input parameters
+  and returns some output?
+  \vspace{2cm}
+- How do you build a project with =g++= that has .h and .cpp files?
+  \vspace{1cm}
 
-#+BEGIN_SRC terminal
+\newpage
+--------------------------------------------------------------------------------
+
+* *uH Lab Practice 1 - No inputs / No output*
+
+\begin{lstlisting}[style=terminal]
 1. Add item          2. Checkout
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
- Function definition, no inputs, no outputs:
-
-#+BEGIN_SRC form
-void FUNCTIONNAME()
-{
-}
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 *Function:*
 Implement the =DisplayMenu= function definition below.
@@ -29,7 +37,6 @@ Within this function, display the numbered menu like in the example output
 above.
 
 *main:*
-
 Within =main()=, call the =DisplayMenu= function.
 The function call will just be the function name and empty parentheses,
 with a semicolon ; at the end.
@@ -37,28 +44,12 @@ with a semicolon ; at the end.
 
 --------------------------------------------------------------------
 
-* *Practice 2 - No inputs / Yes output*
+* *uH Lab Practice 2 - No inputs / Yes output*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Enter an amount of money: 5.3
 $5.30
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-Function definition, yes inputs, no outputs:
-
-#+BEGIN_SRC form
-void FUNCTIONNAME( TYPE1 VARIABLE1 )
-{
-}
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 *Function:*
 Implement the DisplayTotal function definition. This function HAS input
@@ -76,28 +67,13 @@ semicolon ; at the end.
 
 --------------------------------------------------------------------
 
-* *Practice 3 - No inputs / Yes output*
+* *uH Lab Practice 3 - No inputs / Yes output*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Tax rate is: 9.61
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-#+BEGIN_SRC form
-RETURNTYPE FUNCTIONNAME()
-{
-}
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 *Function:*
-
 Implement the =GetTaxPercent= function.
 This function has NO input parameters so its parentheses ( ) will be empty
 and it has a float output RETURN so its return type is =float=.
@@ -109,35 +85,17 @@ Within =main()=, set the =taxRate= variable to the result from calling
 the =GetTaxPercent= function. Afterward the tax rate will be displayed to
 the screen.
 
-
 --------------------------------------------------------------------
 
-* *Practice 4 - Yes inputs / Yes output*
+* *uH Lab Practice 4 - Yes inputs / Yes output*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 Enter price: $3.5
 Enter tax: %9.58
 Updated price: $3.8353
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-Function definition, yes inputs, yes outputs:
-
-#+BEGIN_SRC form
-RETURNTYPE FUNCTIONNAME( TYPE1 VARIABLE1, TYPE2 VARIABLE2 )
-{
-}
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 *Function:*
-
 Implement the =CalculatePricePlusTax= function below.
 This function HAS input parameters so its parentheses ( ) will contain
 the following: =float original_price= and =float tax_percent=.
@@ -151,24 +109,21 @@ Within this function we need to calculate the following:
    new price as the function result.
 
 *main:*
-
 Within =main()=, set the =updated_price= variable to the result from calling
 the =GetPricePlusTax= function. Afterwards the updated price will be displayed
 to the screen.
 
 --------------------------------------------------------------------
 
-* *Practice 5 - Pass-by-reference*
+* *uH Lab Practice 5 - Pass-by-reference*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
-## BANK PRORGAM ################################################################
+\begin{lstlisting}[style=terminal]
+## BANK PRORGAM ####################################################
 
 New checking and saving accounts created for account #5000.
 New checking and saving accounts created for account #5001.
 
--- VIEW ACCOUNTS ---------------------------------------------------------------
+-- VIEW ACCOUNTS ---------------------------------------------------
 
 MEM ID    TYPE           BALANCE
 -----------------------------------
@@ -177,53 +132,34 @@ MEM ID    TYPE           BALANCE
 -----------------------------------
 5001      CHECKING       846.00
 5001      SAVINGS        954.00
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-*** *Building multiple source file types*
-
-To build a program with .h and .cpp files, you can do that quickly
-with:
-
-#+BEGIN_SRC form
-g++ *.h *.cpp
-#+END_SRC
-
-*** *Generating a random number*
+\end{lstlisting}
 
 To generate a random integer between 0 and 999, you can use:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
 int randval = rand() % 1000;
-#+END_SRC
-
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 Within the BankAccount.h the following struct is declared:
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 struct BankAccount
 {
     int memberId;
     float balance;
 };
-#+END_SRC
+\end{lstlisting}
 
 Within the Functions.h file two functions are declared:
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 void NewAccount( int& lastAccount, BankAccount& checking, BankAccount& savings );
 void DisplayAccounts( const BankAccount& checking, const BankAccount& savings );
-#+END_SRC
+\end{lstlisting}
 
 You will be working with these while implementing the functions for this
 program.
 
-#+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Functions.cpp - NewAccount*
 
 Within Functions.cpp you will be implementing the NewAccount function.
@@ -243,7 +179,6 @@ Do the following:
 - Set the checking and savings account balances to random values.
 - Set the checking and savings member IDs to the =lastAccount= value.
 
-#+INCLUDE: "../../../latex/new-paragraph.org"
 *** *Note - Functions.cpp - DisplayAccounts*
 
 You won't be implementing this function but note that the parameters are
@@ -254,7 +189,6 @@ In this case, we use =const= to take advantage of the pass-by-reference
 efficiency AND also make sure that the values cannot be changed within the
 function.
 
-#+INCLUDE: "../../../latex/new-paragraph.org"
 *** *bank.cpp - main()*
 
 Back in the main() function, after the BankAccount accounts are created,

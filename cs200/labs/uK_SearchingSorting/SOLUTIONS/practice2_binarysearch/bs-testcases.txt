@@ -1,0 +1,3 @@
+TEST    INPUTS                                            OUTPUTS        PASSED?
+1.      dog aardvark bird cat dog elephant                Found at 2
+2.      pan bread loaf muffin                             NOT FOUND

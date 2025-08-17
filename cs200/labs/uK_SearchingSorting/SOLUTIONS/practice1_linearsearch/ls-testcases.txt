@@ -1,0 +1,7 @@
+TEST    INPUTS                                            OUTPUTS        PASSED?
+1.      cat catwalk vacate dogpark locate donuts cathode  0: catwalk
+                                                          1: vacate
+                                                          3: locate
+                                                          5: cathode
+
+2.      pan bread loaf baguette                           0 matches

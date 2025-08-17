@@ -1,32 +1,40 @@
-* *Practice 1 - Pet*
+--------------------------------------------------------------------------------
+* *Reference* - Answer these questions to help you complete the lab!
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
-** *Example output*
+- What is the ssyntax to declare a class with member variables and functions?
+  \vspace{2cm}
+- What does =public= and =private= mean?
+  \vspace{1cm}
+- What does the definition of a class' member function look like?
+  \vspace{2cm}
+- What is the syntax to declare an object-variable whose type is a class?
+  \vspace{1cm}
+- What is the syntax to call a function that belongs to a class via an
+  object-variable?
+  \vspace{1cm}
+- What is the syntax to declare a *constructor* function in a class?
+  \vspace{1cm}
+- What is the syntax to define a *constructor* function?
+  \vspace{1cm}
+- What is the syntax to declare a *destructor* function in a class?
+  \vspace{1cm}
+- What is the syntax to define a *destructor* function?
+  \vspace{1cm}
 
-#+BEGIN_SRC terminal
+--------------------------------------------------------------------------------
+
+* *uI Lab Practice 1 - Pet*
+
+\begin{lstlisting}[style=terminal]
   -- MY PET --
   NAME:   Luna
   AGE:    5
   ANIMAL: Cat
   BREED:  Gremlin
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-Declaring a variable whose type is a class:
-
-#+BEGIN_SRC form
-  CLASSNAME VARNAME;
-#+END_SRC
-
-Calling a function that belongs to the class, via the object:
-
-#+BEGIN_SRC form
-  VARNAME.FUNCNAME( ARGUMENTS );
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 In this program the =Pet= class has already been created. Look at the Pet.h and
 Pet.cpp files for reference.
@@ -39,11 +47,9 @@ You'll be modifying the main.cpp file. Within this file, do the following:
 
 --------------------------------------------------------------------
 
-* *Practice 2 - Ingredient*
+* *uI Lab Practice 2 - Ingredient*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   BREAD RECIPE
 
   Ingredients
@@ -52,10 +58,7 @@ You'll be modifying the main.cpp file. Within this file, do the following:
   * 2.25 Teaspoons of Instant Yeast
   * 1.66 Cups of Water
   * 2.5 Teaspoons of Table Salt
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 Within main.cpp the program is currently using separate variables to store
 the ingredients for a recipe.
@@ -68,11 +71,9 @@ Display function.
 
 --------------------------------------------------------------------
 
-* *Practice 3 - Constructors*
+* *uI Lab Practice 3 - Constructors*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   $ ./a.out 1
   FILE MANAGER
   ------------
@@ -126,20 +127,15 @@ Display function.
           return 0;
   }
    ------------------------------------
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
+\end{lstlisting}
 
 Concatenate strings with the + operator:
 
-#+BEGIN_SRC form
+\begin{lstlisting}[style=cppform]
   string1 + string2
   string1 + "literal"
-#+END_SRC
+\end{lstlisting}
 
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
 
 Within File.cpp you'll implement the three different constructors.
 
@@ -163,38 +159,24 @@ Also call =SetContents=, and pass in =other.m_contents=.
 
  -------------------------------------------------------------------
 
-* *Practice 4 - Destructor*
-
-** *Example output*
+* *uI Lab Practice 4 - Destructor*
 
 program output:
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
   $ ./a.out
   SmartFile constructor (notes.txt)
   SmartFile Write (Hello world!)
   SmartFile Write (Goodbye!)
   SmartFile destructor
-#+END_SRC
+\end{lstlisting}
 
 notes.txt output:
 
-#+BEGIN_SRC file
+\begin{lstlisting}[style=file]
   Hello world!
   Goodbye!
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-Declaration of a destructor (cannot be overloaded):
-
-#+BEGIN_SRC form
-  ~CLASSNAME();
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 - Within the constructor =SmartFile::SmartFile( string filename )=,
   call the =open= function on the member variable =m_file=,

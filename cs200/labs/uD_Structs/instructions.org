@@ -1,11 +1,27 @@
 # -*- mode: org -*-
 
 # -----------------------------------------------------------------
-* *Practice 1 - Bus Stop struct*
+--------------------------------------------------------------------------------
+* *Reference* - Answer these questions to help you complete the lab!
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
-** *Example output*
+- What is the syntax to declare a =struct=?
+  \vspace{1cm}
+- What is the syntax to declare an object-variable whose type is some struct?
+  \vspace{1cm}
+- What is the syntax to access a member of the struct via that object-variable?
+  \vspace{1cm}
+- What is the syntax to declare a =struct=, which contains /a different struct/
+  as a memeber variable's type? (e.g., Ingredient within Recipe)
+  \vspace{1cm}
 
-#+BEGIN_SRC terminal
+--------------------------------------------------------------------------------
+
+* *uD Lab Practice 1 - Bus Stop struct*
+
+\begin{lstlisting}[style=terminal]
 -- BUS STOP PROGRAM --
 ID        LATITUDE       LONGITUDE      STOP NAME
 -------------------------------------------------------------------
@@ -14,44 +30,13 @@ ID        LATITUDE       LONGITUDE      STOP NAME
 23515     39.06          -94.54         ON 35TH AT CLEVELAND WESTBOUND
 
 -- GOODBYE! --
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-Declaration of a struct:
-
-#+BEGIN_SRC form
-struct STRUCTNAME
-{
-    // Member variables
-    string STRVAR;
-
-    float FLOATVAR;
-    int INTVAR;
-}; // semicolon reqiured!
-#+END_SRC
-
-Declaring a variable whose type is that struct:
-
-#+BEGIN_SRC form
-STRUCTNAME VARIABLENAME;
-#+END_SRC
-
-Accessing members of the struct via the variable:
-
-#+BEGIN_SRC form
-VARIABLENAME.STRVAR = "string";
-cout << VARIABLENAME.FLOATVAR << endl;
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 With this program the =BusStop= struct has already been declared above =main()=.
 
 Beneath the =// TODO: Create BusStop variables= note, create 3 variables
-whose data types are =BusStop=. Set up each of the variables as follows:
+whose data types are =BusStop=. Set up each of the variables as follows
+(Or you can customize the data if you want!)
 
 #+ATTR_LATEX: :mode table :align |l|l|p{0.3\textwidth}|l|l|
 |------------+--------+---------------------------------+-----------+------------|
@@ -64,25 +49,21 @@ whose data types are =BusStop=. Set up each of the variables as follows:
 | stop3      |  23515 | ON 35TH AT CLEVELAND WESTBOUND  | 39.062246 | -94.539234 |
 |------------+--------+---------------------------------+-----------+------------|
 
-(Or you can customize the data if you want!)
-
 Further down, I've coded the header of a table:
 
-#+BEGIN_SRC cpp
+\begin{lstlisting}[style=cpp]
 cout << left
-     << setw( 10 ) << "ID"
-     << setw( 15 ) << "LATITUDE"
-     << setw( 15 ) << "LONGITUDE"
-     << setw( 50 ) << "STOP NAME"
+     << setw( 10 ) << "ID"           << setw( 15 ) << "LATITUDE"
+     << setw( 15 ) << "LONGITUDE"    << setw( 50 ) << "STOP NAME"
      << endl << string( 80, '-' ) << endl;
-#+END_SRC
+\end{lstlisting}
 
 When the program is run, it will look like this:
 
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ID        LATITUDE       LONGITUDE      STOP NAME
 -------------------------------------------------------------------
-#+END_SRC
+\end{lstlisting}
 
 The =setw= function sets the column width of each field, and =left= sets it
 to left align (the default is right aligned). Below this section of code,
@@ -92,11 +73,9 @@ like ="ID"=, ="LATITUDE"=, etc, write each BusStop variable's data, like
 
 ------------------------------------------------------------------
 
-* *Practice 2 - Recipe and Ingredient structs*
+* *uD Lab Practice 2 - Recipe and Ingredient structs*
 
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ./recipe.exe 3
 
 -- COOKIE PROGRAM --
@@ -108,25 +87,7 @@ INGREDIENTS (3.00 batches)
 3. 3.00 total of egg
 
 -- GOODBYE! --
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-Accessing a normal member variable of a struct-object:
-
-#+BEGIN_SRC form
-MYSTRUCT.MYVAR = 100;
-#+END_SRC
-
-Accessing a variable inside a struct-object inside a struct-object:
-
-#+BEGIN_SRC form
-MYSTRUCT.SUBSTRUCT.MYVAR = "Hello";
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 In this program two structs are declared at the top. The =Ingredient= struct
 contains the following members:
@@ -143,11 +104,12 @@ Ingredient data. If you want, you can use this example recipe:
 
 Recipe name: Peanut butter cookies
 
+#+ATTR_LATEX: :mode table :align | c | l | c | l |
 | *Ingredient* | *Name*        | *Amount* | *Unit* |
-|--------------+---------------+---------+--------|
-| ing1         | peanut butter |       1 | cups   |
-| ing2         | sugar         |     0.5 | cups   |
-| ing3         | egg           |       1 | total  |
+|--------------+---------------+----------+--------|
+| ing1         | peanut butter |        1 | cups   |
+| ing2         | sugar         |      0.5 | cups   |
+| ing3         | egg           |        1 | total  |
 
 After setting up all of the data, display the recipe and its ingredients
 to the screen. See the example output below.

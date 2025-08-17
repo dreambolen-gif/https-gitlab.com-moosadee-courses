@@ -1,45 +1,21 @@
-* *Practice 1 - Alphabet*
+--------------------------------------------------------------------------------
+# * *Reference* - Answer these questions to help you complete the lab!
+#    :PROPERTIES:
+#    :UNNUMBERED: notoc
+#    :END:
+#
+# \newpage
+# --------------------------------------------------------------------------------
 
-** *Example output*
+* *uJ Lab Practice 1 - Alphabet*
 
-With program arguments:
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
 
-#+BEGIN_SRC terminal
-$ ./debug.exe
-NOT ENOUGH ARGUMENTS!
-Option 1: ./debug.exe LETTERSTART LETTEREND
-Option 2: ./debug.exe test
+*Test cases:*
 
-$ ./debug.exe L S
-Start at 'L' end at 'S'
-ITERATIVE: LMNOPQRS
-RECURSIVE: LMNOPQRS
-
-$ ./debug.exe test
-Run tester...
-  * [PASS] Functions   - Alphabet
-  ** [PASS] Alphabet_Iterative(a,g)   - Should be abcdefg
-  ** [PASS] Alphabet_Iterative(L,P)   - Should be LMNOP
-  ** [PASS] Alphabet_Recursive(a,g)   - Should be abcdefg
-  ** [PASS] Alphabet_Recursive(L,P)   - Should be LMNOP
-
-  * RESULT
-  #-------------------------------------------------
- TESTING COMPLETE.
- TOTAL TESTS: 4, PASS:  4, FAIL:  0
- ******************   PERFECT!   *******************
-  #-------------------------------------------------
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-- Build the program with the =make= command.
-- Run the tests with =./debug.exe test=
-- Run the program with =./debug.exe LETTERSTART LETTEREND=
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\begin{lstlisting}[style=file]
+\end{lstlisting}
 
 #+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
 | *Parameter* | *Type* | *Description*                     |
@@ -56,46 +32,22 @@ solution - you will change it to a /recursive/ solution.
    but with slightly different arguments.
   We can keep the =end= as-is, how can we adjust the =start=...?
 
+*Building and running the program:*
+- Use the =make= command to build the project, instead of =g++=.
+- Run the tests with =./debug.exe test=
+- Run the program with =./debug.exe LETTERSTART LETTEREND=
+
 --------------------------------------------------------------------
 
-* *Practice 2 - Factorial*
+* *uJ Lab Practice 2 - Factorial*
 
-** *Example output*
+\begin{lstlisting}[style=terminal]
+\end{lstlisting}
 
-With program arguments:
+*Test cases:*
 
-#+BEGIN_SRC terminal
-$ ./debug.exe
-NOT ENOUGH ARGUMENTS!
-Option 1: ./debug.exe n
-Option 2: ./debug.exe test
-
-$ ./debug.exe 5
-ITERATIVE: 120
-RECURSIVE: 120
-
-$ ./debug.exe test
-Run tester...
-  * [PASS] Functions   - Factorial
-  ** [PASS] Factorial_Iterative(5)   - Should be 120
-
-  * RESULT
-  #-------------------------------------------------
- TESTING COMPLETE.
- TOTAL TESTS: 1, PASS:  1, FAIL:  0
- ******************   PERFECT!   *******************
-  #-------------------------------------------------
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-- Build the program with the =make= command.
-- Run the tests with =./debug.exe test=
-- Run the program with =./debug.exe N=
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\begin{lstlisting}[style=file]
+\end{lstlisting}
 
 #+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
 | *Parameter* | *Type* | *Description*                     |
@@ -112,3 +64,8 @@ $$ n! = n \cdot (n-1) \cdot ... \cdot 2 \cdot 1 $$
   do we have a concrete value of /n!/ for?
 - Recursive case hint - How do you write /n!/ recursively? It's /n/ times
   what...?
+
+*Building and running the program:*
+- Use the =make= command to build the project, instead of =g++=.
+- Run the tests with =./debug.exe test=
+- Run the program with =./debug.exe N=

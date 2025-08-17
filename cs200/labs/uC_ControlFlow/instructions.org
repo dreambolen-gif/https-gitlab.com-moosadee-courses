@@ -6,20 +6,30 @@
    :END:
 
 - What is the syntax for an =if= statement?
+  \vspace{1cm}
 - What is the syntax for an =if/else= statement?
+  \vspace{1cm}
 - What is the syntax for an =if/else if= statement?
+  \vspace{1cm}
 - How do you write a *nested* set of if statements?
+  \vspace{1cm}
 - What is the syntax for a =switch= statement?
+  \vspace{1cm}
 - What is the syntax for a =while= loop?
+  \vspace{1cm}
 - What is the syntax for a =for= loop?
+  \vspace{1cm}
 - What is the AND operator?
+  \vspace{1cm}
 - What is the OR operator?
+  \vspace{1cm}
 - What is the NOT operator?
+  \vspace{1cm}
 
 \newpage
 --------------------------------------------------------------------------------
 
-* *Practice 1 - if*
+* *uC Lab Practice 1 - if*
 
 \begin{lstlisting}[style=terminal]
 $ ./bank.exe 50 25
@@ -52,7 +62,7 @@ bank account, and =balance= how much money is in the account.
 
 ------------------------------------------------------------------
 
-* *Practice 2 - if/else*
+* *uC Lab Practice 2 - if/else*
 
 \begin{lstlisting}[style=terminal]
 $ ./isneg.exe 5
@@ -84,7 +94,7 @@ should show "NEGATIVE" if the number is negative. Otherwise, it should show
 \newpage
 ------------------------------------------------------------------
 
-* *Practice 3 - if/else if*
+* *uC Lab Practice 3 - if/else if*
 
 \begin{lstlisting}[style=terminal]
 $ ./grade.exe 50
@@ -122,7 +132,7 @@ The program input argument here is =grade=. Based on the value of the
 
 -------------------------------------------------------------------
 
-* *Practice 4 - switch*
+* *uC Lab Practice 4 - switch*
 
 \begin{lstlisting}[style=terminal]
 ./trans.exe h
@@ -155,7 +165,7 @@ Here the user will provide an input argument letter to represent a language,
 \newpage
 -------------------------------------------------------------------
 
-* *Practice 5 - Compound statements*
+* *uC Lab Practice 5 - Compound statements*
 
 \begin{lstlisting}[style=terminal]
 $ ./shop.exe 50 y
@@ -201,7 +211,7 @@ and how much they're spending.
 \newpage
 ------------------------------------------------------------------
 
-* *Practice 6 - Program loop*
+* *uC Lab Practice 6 - Program loop*
 
 \begin{lstlisting}[style=terminal]
 ./favorites.exe
@@ -263,7 +273,7 @@ menu, until the user selects the Exit option.
 \newpage
 ------------------------------------------------------------------
 
-* *Practice 7 - Validation loop*
+* *uC Lab Practice 7 - Validation loop*
 
 \begin{lstlisting}[style=terminal]
 ./verify.exe
@@ -304,7 +314,7 @@ before allowing the program to continue.
 
 --------------------------------------------------------------------
 
-* *Practice 8 - Count up*
+* *uC Lab Practice 8 - Count up*
 
 \begin{lstlisting}[style=terminal]
 ./count.exe 5 15

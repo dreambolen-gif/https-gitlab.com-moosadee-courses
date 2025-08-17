@@ -1,10 +1,20 @@
-# -*- mode: org -*-
+--------------------------------------------------------------------------------
+* *Reference* - Answer these questions to help you complete the lab!
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
-* *Practice 1 - Inheritance*
+- What is the syntax to have a child class inherit from a parent class?
+  \vspace{1cm}
+- Composition is where one class contains another class-object as a member
+  variable.
+  \vspace{1cm}
 
-** *Example output*
+--------------------------------------------------------------------------------
 
-#+BEGIN_SRC terminal
+* *uL Lab Practice 1 - Inheritance*
+
+\begin{lstlisting}[style=terminal]
 --------------------------------------------------------------------------------
 PEOPLE:
 Type: PERSON        Name: Maryam
@@ -27,25 +37,7 @@ Transactions:
 Type: CUSTOMER      Name: Manuel
 Transactions:
 0. $100.00
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
-
-To have a child class inherit from a parent class, its declaration will look
-like this:
-
-#+BEGIN_SRC form
-class CHILD : public PARENT
-{
-};
-#+END_SRC
-
-The *PARENT*'s *public* and *protected* member variables and functions will
-be inherited and availabe to the CHILD class.
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Instructions*
+\end{lstlisting}
 
 Within *People.h* the =Person= base-class is declared
 and two child classes, =Employee= and =Customer=.
@@ -115,14 +107,22 @@ objects, and =Employee= objects.
 
 Set up the variables by using their Set functions:
 
+#+ATTR_LATEX: :mode table :align | l | l | l | l | c |
+|----------------+----------+---------+----------------+------|
 | Object         | Type     | Name    | Transactions   | Wage |
 |----------------+----------+---------+----------------+------|
 | =people[0]=    | Person   | Maryam  |                |      |
+|----------------+----------+---------+----------------+------|
 | =people[1]=    | Person   | Jazmine |                |      |
+|----------------+----------+---------+----------------+------|
 | =customers[0]= | Customer | Jay     | 10, 20, and 30 |      |
+|----------------+----------+---------+----------------+------|
 | =customers[1]= | Customer | Manuel  | 100            |      |
+|----------------+----------+---------+----------------+------|
 | =employees[0]= | Employee | Erin    |                |   15 |
+|----------------+----------+---------+----------------+------|
 | =employees[1]= | Employee | Aaron   |                |   14 |
+|----------------+----------+---------+----------------+------|
 
 Remember that the =Customer= class has a vector of transactions, so you will
 call the =AddTransaction= function several times to add multiple transactions.
@@ -131,12 +131,9 @@ Afterwards in main each Person-family object will be Displayed.
 
 ----------------------------------------------------------------------
 
-* *Practice 2 - Composition*
+* *uL Lab Practice 2 - Composition*
 
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Example output*
-
-#+BEGIN_SRC terminal
+\begin{lstlisting}[style=terminal]
 ./quiche.exe 2
 RECIPE: Quiche (2 batches)
 
@@ -155,23 +152,10 @@ INGREDIENTS:
 - 0.5 package of Chopped spinach
 - 6 total of Large eggs
 - 1 cups of Milk
-#+END_SRC
-
-#+INCLUDE: "../../../latex/new-paragraph.org"
-** *Reference*
+\end{lstlisting}
 
 A class can contain a second class as a member variable object; this is known
 as composition.
-
-#+BEGIN_SRC form
-class CLASS1
-{
-  private:
-  CLASS2 obj;
-};
-#+END_SRC
-
-** *Instructions*
 
 The =Ingredient= class is already declared,
 as is the =Recipe= class, which contains a vector of =Ingredient= objects.
