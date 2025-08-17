@@ -1,0 +1,220 @@
+# -*- mode: org -*-
+
+* *Practice 1 - Inheritance*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+--------------------------------------------------------------------------------
+PEOPLE:
+Type: PERSON        Name: Maryam
+Type: PERSON        Name: Jazmine
+
+--------------------------------------------------------------------------------
+EMPLOYEES:
+Type: EMPLOYEE      Name: Erin          Wage: $15.000000
+Type: EMPLOYEE      Name: Aaron         Wage: $14.000000
+
+--------------------------------------------------------------------------------
+CUSTOMERS:
+
+Type: CUSTOMER      Name: Jay
+Transactions:
+0. $10.00
+1. $20.00
+2. $30.00
+
+Type: CUSTOMER      Name: Manuel
+Transactions:
+0. $100.00
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+To have a child class inherit from a parent class, its declaration will look
+like this:
+
+#+BEGIN_SRC form
+class CHILD : public PARENT
+{
+};
+#+END_SRC
+
+The *PARENT*'s *public* and *protected* member variables and functions will
+be inherited and availabe to the CHILD class.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Within *People.h* the =Person= base-class is declared
+and two child classes, =Employee= and =Customer=.
+
+#+ATTR_LATEX: :mode table :align | l |
+|----------------------------------------|
+| *Person*                               |
+|----------------------------------------|
+| # =m_name= : string                    |
+|----------------------------------------|
+| + SetName( newName : string ) : void ) |
+| + GetName() const : string             |
+| + Display() const : void               |
+|----------------------------------------|
+
+#+ATTR_LATEX: :mode table :align | l |
+|-------------------------------------|
+| *Employee*                          |
+|-------------------------------------|
+| # =m_hourlyWage= : float            |
+|-------------------------------------|
+| + SetWage( newWage : float ) : void |
+| + GetWage() const : float           |
+| + Display() const : void            |
+|-------------------------------------|
+
+#+ATTR_LATEX: :mode table :align | l |
+|-------------------------------------------|
+| *Customer*                                |
+|-------------------------------------------|
+| # =m_transactions= : vector<float>        |
+|-------------------------------------------|
+| + AddTransaction( amount : float ) : void |
+| + Display() const : void                  |
+|-------------------------------------------|
+
+
+You don't need to change the Person.h file but you will update the Person.cpp
+file to implement the functions.
+
+*** *=void Person::SetName( string newName )=*
+
+Set the corresponding member variable to the value passed in as the parameter.
+
+*** *=string Person::GetName() const=*
+
+Return the corresponding member variable.
+
+*** *=void Employee::SetWage( float newWage )=*
+
+If the new wage given (the input parameter) is greater than 7.25 then update
+the corresponding member variable. Otherwise, display an error message that
+the wage cannot be beneath /minimum wage/.
+
+*** *=float Employee::GetWage() const=*
+
+Return the corresponding member variable.
+
+*** *=void Customer::AddTransaction( float amount )=*
+
+Return the corresponding member variable.
+
+*** *=main()=*
+
+Within the main function we have a vector of =Person= objects, =Customer=
+objects, and =Employee= objects.
+
+Set up the variables by using their Set functions:
+
+| Object         | Type     | Name    | Transactions   | Wage |
+|----------------+----------+---------+----------------+------|
+| =people[0]=    | Person   | Maryam  |                |      |
+| =people[1]=    | Person   | Jazmine |                |      |
+| =customers[0]= | Customer | Jay     | 10, 20, and 30 |      |
+| =customers[1]= | Customer | Manuel  | 100            |      |
+| =employees[0]= | Employee | Erin    |                |   15 |
+| =employees[1]= | Employee | Aaron   |                |   14 |
+
+Remember that the =Customer= class has a vector of transactions, so you will
+call the =AddTransaction= function several times to add multiple transactions.
+
+Afterwards in main each Person-family object will be Displayed.
+
+----------------------------------------------------------------------
+
+* *Practice 2 - Composition*
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Example output*
+
+#+BEGIN_SRC terminal
+./quiche.exe 2
+RECIPE: Quiche (2 batches)
+
+INGREDIENTS:
+- 8 cups of Shredded cheddar cheese
+- 2 package of Chopped spinach
+- 24 total of Large eggs
+- 4 cups of Milk
+
+
+./quiche.exe 0.5
+RECIPE: Quiche (0.5 batches)
+
+INGREDIENTS:
+- 2 cups of Shredded cheddar cheese
+- 0.5 package of Chopped spinach
+- 6 total of Large eggs
+- 1 cups of Milk
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+A class can contain a second class as a member variable object; this is known
+as composition.
+
+#+BEGIN_SRC form
+class CLASS1
+{
+  private:
+  CLASS2 obj;
+};
+#+END_SRC
+
+** *Instructions*
+
+The =Ingredient= class is already declared,
+as is the =Recipe= class, which contains a vector of =Ingredient= objects.
+
+#+ATTR_LATEX: :mode table :align | l |
+|-----------------------------------------------------------------------------|
+| *Ingredient*                                                                |
+|-----------------------------------------------------------------------------|
+| - =m_name= : string                                                         |
+| - =m_amount= : float                                                        |
+| - =m_unitType= : string                                                     |
+|-----------------------------------------------------------------------------|
+| + Ingredient()                                                              |
+| + Ingredient( newName : string, newAmount : float, newUnitType : string )   |
+| + Setup( newName : string, newAmount : float, newUnitType : string ) : void |
+| + GetName() const : string                                                  |
+| + GetAmount() const : float                                                 |
+| + GetUnit() const : string                                                  |
+|-----------------------------------------------------------------------------|
+
+#+ATTR_LATEX: :mode table :align | l |
+|------------------------------------------------------|
+| *Recipe*                                             |
+|------------------------------------------------------|
+| - =m_name= : string                                  |
+| - =m_ingredients= : vector<Ingredient>               |
+|------------------------------------------------------|
+| + SetName( newName : string ) : void                 |
+| + AddIngredient( newIngredient : Ingredient ) : void |
+| + GetName() const : string                           |
+| + Display( batches : int ) const : void              |
+|------------------------------------------------------|
+
+Within *Recipe.cpp* you will update the following functions:
+
+*** *=void Recipe::AddIngredient( Ingredient newIngredient )=*
+
+Take the input parameter =newIngredient= and push it to the member vector
+=m_ingredients=.
+
+*** *=void Recipe::Display( int batches ) const=*
+
+Use a for loop to iterate over all of the =m_ingredients=. Within the loop,
+display each Ingredient's amount (=GetAmount()=), unit (=GetUnit()=),
+and name (=GetName()=). Make sure to multiple the amount by the =batches= given.
+

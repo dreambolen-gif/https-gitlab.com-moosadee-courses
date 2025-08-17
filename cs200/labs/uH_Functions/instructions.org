@@ -1,0 +1,266 @@
+* *Practice 1 - No inputs / No output*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+1. Add item          2. Checkout
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+ Function definition, no inputs, no outputs:
+
+#+BEGIN_SRC form
+void FUNCTIONNAME()
+{
+}
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+*Function:*
+Implement the =DisplayMenu= function definition below.
+This function has NO input parameters so its parentheses ( ) will be empty,
+and it has NO output return so its return type will be =void=.
+
+Within this function, display the numbered menu like in the example output
+above.
+
+*main:*
+
+Within =main()=, call the =DisplayMenu= function.
+The function call will just be the function name and empty parentheses,
+with a semicolon ; at the end.
+
+
+--------------------------------------------------------------------
+
+* *Practice 2 - No inputs / Yes output*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+Enter an amount of money: 5.3
+$5.30
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Function definition, yes inputs, no outputs:
+
+#+BEGIN_SRC form
+void FUNCTIONNAME( TYPE1 VARIABLE1 )
+{
+}
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+*Function:*
+Implement the DisplayTotal function definition. This function HAS input
+parameters so its parentheses ( ) will contain: =float price= and it has NO
+output return so its return type will be =void=.
+
+Within this function, set =cout << fixed << setprecision(2);=,
+and then use cout to display the =price= passed in as a dollar amount.
+
+*main:*
+Within =main()=, call the =DisplayTotal= function.
+The function call will just be the function name and the =user_money=
+variable passed in as an argument. The function call will have a
+semicolon ; at the end.
+
+--------------------------------------------------------------------
+
+* *Practice 3 - No inputs / Yes output*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+Tax rate is: 9.61
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+#+BEGIN_SRC form
+RETURNTYPE FUNCTIONNAME()
+{
+}
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+*Function:*
+
+Implement the =GetTaxPercent= function.
+This function has NO input parameters so its parentheses ( ) will be empty
+and it has a float output RETURN so its return type is =float=.
+
+Within this function, return the number 9.61.
+
+*main:*
+Within =main()=, set the =taxRate= variable to the result from calling
+the =GetTaxPercent= function. Afterward the tax rate will be displayed to
+the screen.
+
+
+--------------------------------------------------------------------
+
+* *Practice 4 - Yes inputs / Yes output*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+Enter price: $3.5
+Enter tax: %9.58
+Updated price: $3.8353
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Function definition, yes inputs, yes outputs:
+
+#+BEGIN_SRC form
+RETURNTYPE FUNCTIONNAME( TYPE1 VARIABLE1, TYPE2 VARIABLE2 )
+{
+}
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+*Function:*
+
+Implement the =CalculatePricePlusTax= function below.
+This function HAS input parameters so its parentheses ( ) will contain
+the following: =float original_price= and =float tax_percent=.
+The function has a float output RETURN so its return type is =float=.
+
+Within this function we need to calculate the following:
+1. Tax as a decimal: take =tax_percent / 100= and store it in a float variable.
+2. Add on price: take =original_price= and multiply it by the "tax as a
+   decimal" amount and store it in a float variable.
+3. New price: take =original_place= and add the "add on price". Return the
+   new price as the function result.
+
+*main:*
+
+Within =main()=, set the =updated_price= variable to the result from calling
+the =GetPricePlusTax= function. Afterwards the updated price will be displayed
+to the screen.
+
+--------------------------------------------------------------------
+
+* *Practice 5 - Pass-by-reference*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+## BANK PRORGAM ################################################################
+
+New checking and saving accounts created for account #5000.
+New checking and saving accounts created for account #5001.
+
+-- VIEW ACCOUNTS ---------------------------------------------------------------
+
+MEM ID    TYPE           BALANCE
+-----------------------------------
+5000      CHECKING       865.00
+5000      SAVINGS        294.00
+-----------------------------------
+5001      CHECKING       846.00
+5001      SAVINGS        954.00
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+*** *Building multiple source file types*
+
+To build a program with .h and .cpp files, you can do that quickly
+with:
+
+#+BEGIN_SRC form
+g++ *.h *.cpp
+#+END_SRC
+
+*** *Generating a random number*
+
+To generate a random integer between 0 and 999, you can use:
+
+#+BEGIN_SRC form
+int randval = rand() % 1000;
+#+END_SRC
+
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Within the BankAccount.h the following struct is declared:
+
+#+BEGIN_SRC cpp
+struct BankAccount
+{
+    int memberId;
+    float balance;
+};
+#+END_SRC
+
+Within the Functions.h file two functions are declared:
+
+#+BEGIN_SRC cpp
+void NewAccount( int& lastAccount, BankAccount& checking, BankAccount& savings );
+void DisplayAccounts( const BankAccount& checking, const BankAccount& savings );
+#+END_SRC
+
+You will be working with these while implementing the functions for this
+program.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Functions.cpp - NewAccount*
+
+Within Functions.cpp you will be implementing the NewAccount function.
+
+| *Parameter* | *Type*          | *Description*                         |
+|-------------+-----------------+---------------------------------------|
+| lastAccount | int ref         | The last used account number          |
+| checking    | BankAccount ref | The checking account we're setting up |
+| savings     | BankAccount ref | The savings account we're setting up  |
+
+All three parameters are passed *by-reference*, denoted by the =&= after the
+data-type. That means that this function has direct access to the arguments
+that were passed in, so any changes within this function will also be
+preserved within =main()= with the original variables.
+
+Do the following:
+- Set the checking and savings account balances to random values.
+- Set the checking and savings member IDs to the =lastAccount= value.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *Note - Functions.cpp - DisplayAccounts*
+
+You won't be implementing this function but note that the parameters are
+passed as *const pass-by-reference*. Passing by reference is more efficient
+for larger data-types (such as struct objects) than passing by-value (copy),
+but sometimes we don't want to allow changes to be made within the function.
+In this case, we use =const= to take advantage of the pass-by-reference
+efficiency AND also make sure that the values cannot be changed within the
+function.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+*** *bank.cpp - main()*
+
+Back in the main() function, after the BankAccount accounts are created,
+make two separate calls to the =NewAccount= function, first passing in
+one pair (=myChecking=, =mySavings=), and then the second for the second
+function call (=yourChecking=, =yourSavings=).
+
+This will set up the accounts and use the =lastAccount= number so that the
+member IDs will be incremented by 1, so they don't have the same value.

@@ -1,0 +1,203 @@
+* *Practice 1 - Pet*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+  -- MY PET --
+  NAME:   Luna
+  AGE:    5
+  ANIMAL: Cat
+  BREED:  Gremlin
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Declaring a variable whose type is a class:
+
+#+BEGIN_SRC form
+  CLASSNAME VARNAME;
+#+END_SRC
+
+Calling a function that belongs to the class, via the object:
+
+#+BEGIN_SRC form
+  VARNAME.FUNCNAME( ARGUMENTS );
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+In this program the =Pet= class has already been created. Look at the Pet.h and
+Pet.cpp files for reference.
+
+You'll be modifying the main.cpp file. Within this file, do the following:
+
+1. Declare a new Pet variable.
+2. Use the SetName, SetAge, SetAnimal, and SetBreed functions to set up the pet.
+3. Call the pet's Display() function.
+
+--------------------------------------------------------------------
+
+* *Practice 2 - Ingredient*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+  BREAD RECIPE
+
+  Ingredients
+  * 4.5 Cups of Flour
+  * 1 Tablespoons of Sugar
+  * 2.25 Teaspoons of Instant Yeast
+  * 1.66 Cups of Water
+  * 2.5 Teaspoons of Table Salt
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Within main.cpp the program is currently using separate variables to store
+the ingredients for a recipe.
+
+At the top, replace each ingredient with an =Ingredient= object. Use its
+Setup function in order to set up its member variables.
+
+Down below, replace the =cout= statements with a call to each Ingredient's
+Display function.
+
+--------------------------------------------------------------------
+
+* *Practice 3 - Constructors*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+  $ ./a.out 1
+  FILE MANAGER
+  ------------
+
+  #    FILENAME            SIZE
+  1.   new_file.txt        (0 Bytes)
+  2.   Homework.cpp        (25 Bytes)
+  3.   Homework.cpp (copy) (25 Bytes)
+
+  Opening file # 1...
+
+  new_file.txt (0B)
+   ------------------------------------
+
+   ------------------------------------
+
+  $ ./a.out 2
+  FILE MANAGER
+  ------------
+
+  #    FILENAME            SIZE
+  1.   new_file.txt        (0 Bytes)
+  2.   Homework.cpp        (25 Bytes)
+  3.   Homework.cpp (copy) (25 Bytes)
+
+  Opening file # 2...
+
+  Homework.cpp (25B)
+   ------------------------------------
+  int main()
+  {
+          return 0;
+  }
+   ------------------------------------
+
+  $ ./a.out 3
+  FILE MANAGER
+  ------------
+
+  #    FILENAME            SIZE
+  1.   new_file.txt        (0 Bytes)
+  2.   Homework.cpp        (25 Bytes)
+  3.   Homework.cpp (copy) (25 Bytes)
+
+  Opening file # 3...
+
+  Homework.cpp (copy) (25B)
+   ------------------------------------
+  int main()
+  {
+          return 0;
+  }
+   ------------------------------------
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Concatenate strings with the + operator:
+
+#+BEGIN_SRC form
+  string1 + string2
+  string1 + "literal"
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+Within File.cpp you'll implement the three different constructors.
+
+**** *Default constructor: File()*
+
+Within this function, call =SetName= and pass in a default value of
+="new_file.txt"=. Also call
+=SetContents=, and just pass in an empty string.
+
+**** *Parameterized constructor: File( string newName, string newContents )*
+
+Within this function call the =SetName= and =SetContents= functions, passing
+in the corresponding parameters (=newName=, =newContents=).
+
+**** *Copy constructor: File( const File& other )*
+
+Within this function, call the =SetName= function. Pass in =other.m_name=, plus
+" (copy)" at the end of the string.
+
+Also call =SetContents=, and pass in =other.m_contents=.
+
+ -------------------------------------------------------------------
+
+* *Practice 4 - Destructor*
+
+** *Example output*
+
+program output:
+
+#+BEGIN_SRC terminal
+  $ ./a.out
+  SmartFile constructor (notes.txt)
+  SmartFile Write (Hello world!)
+  SmartFile Write (Goodbye!)
+  SmartFile destructor
+#+END_SRC
+
+notes.txt output:
+
+#+BEGIN_SRC file
+  Hello world!
+  Goodbye!
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Declaration of a destructor (cannot be overloaded):
+
+#+BEGIN_SRC form
+  ~CLASSNAME();
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+- Within the constructor =SmartFile::SmartFile( string filename )=,
+  call the =open= function on the member variable =m_file=,
+  passing in the =filename= parameter.
+- Within the destructor =SmartFile::~SmartFile()=,
+  call the =close= function on the member variable =m_file=.

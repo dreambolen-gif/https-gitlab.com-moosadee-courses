@@ -1,0 +1,317 @@
+* *Practice 1 - Old array*
+** *Example output*
+
+#+BEGIN_SRC terminal
+MY CLASSES v1
+
+Getting input:
+Enter class #0: CS 134
+Enter class #1: CS 200
+Enter class #2: CS 235
+Enter class #3: CS 250
+Enter class #4: ASL 120
+
+Resulting array:
+0 = CS 134
+1 = CS 200
+2 = CS 235
+3 = CS 250
+4 = ASL 120
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+C-style array declaration:
+
+#+BEGIN_SRC form
+TYPE ARRAYNAME[SIZE];
+#+END_SRC
+
+Accessing an element at *index* i:
+
+#+BEGIN_SRC form
+cout << ARRAYNAME[i];
+#+END_SRC
+
+Notes:
+- "Element of the array at position i" means use ARRAYNAME[i] to access a
+  specific element.
+- =size_t= is short for =unsigned int=. Sizes of arrays cannot be negative, so
+  using =unsigned= means the integer can be 0 to some MAX INT value.
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+1. Near the top of `main()`, declare an array of strings. Its size should
+   be `ARRAY_SIZE`.
+
+2. Within the for loop after "Getting input:", the message "Enter class #"
+   is displayed. Afterwards, get the user's input from the keyboard and store
+   it in your array, at position `[i]`.
+
+3. After the text "Resulting array:", write a new for loop like the previous
+   one. Within the loop, display each index `i` and each element at that
+   position, `ARRAYNAME[i]`.
+
+--------------------------------------------------------------------
+
+* *Practice 2 - Dynamic array*
+** *Example output*
+
+#+BEGIN_SRC terminal
+MY CLASSES v2
+
+How many classes do you have? 3
+
+Getting input:
+
+Enter class #0: CS 210
+
+Enter class #1: CS 200
+
+Enter class #2: ASL 120
+
+Resulting array:
+0 = CS 210
+1 = CS 200
+2 = ASL 120
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Create a dynamic array:
+
+#+BEGIN_SRC form
+  TYPE* ARRAYNAME = new TYPE[SIZE];
+#+END_SRC
+
+Free array's memory:
+
+#+BEGIN_SRC form
+  delete [] ARRAYNAME;
+#+END_SRC
+
+Iterate through an array, given some SIZE:
+
+#+BEGIN_SRC form
+for ( size_t i = 0; i < SIZE; i++ )
+{
+    // index is i
+    // element is ARRAYNAME[i]
+}
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+1. After the user enters =total_classes=, create a dynamic array of strings.
+   Use =total_classes= as the size.
+
+2. After the "Getting input:" text, write a for loop that goes from =i=0= to
+   the size of the array =total_classes=, incrementing by 1 each time. Within
+   the loop, do the following:
+    a. Display "Enter class #" and the value of =i=.
+    b. Get the user's input from the keyboard and store it in the array element
+    at position =i=.
+
+3. After the "Resulting array" text, within this second for loop, display the
+   value of =i= (the index) and the element's value at that position.
+
+4. Before =return 0;=, make sure to free the array's memory.
+
+--------------------------------------------------------------------
+
+* *Practice 3 - Vector*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+MY CLASSES v3
+
+Enter class #0: CS 134
+Enter another? (Y/N): y
+
+Enter class #1: CS 210
+Enter another? (Y/N): y
+
+Enter class #2: ASL 120
+Enter another? (Y/N): n
+
+
+Resulting array:
+0 = CS 134
+1 = CS 210
+2 = ASL 120
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Declaring a vector:
+#+BEGIN_SRC form
+  vector<TYPE> VECTORNAME;
+#+END_SRC
+
+Accessing a vector's size:
+#+BEGIN_SRC form
+  VECTORNAME.size()
+#+END_SRC
+
+Pushing a new item into the vector:
+#+BEGIN_SRC form
+  VECTORNAME.push_back( DATA );
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+1. Near the top of =main()=, declare a vector of strings named =my_classes=.
+
+2. Within the do/while loop, after the getline statement, push the
+   =new_class= variable into the =my_classes= vector.
+
+3. After the "Resulting array:" text, create a for loop that iterates over all
+   the elements of the =my_classes= vector. Within the for loop, display the
+   index and the value of that element.
+
+--------------------------------------------------------------------
+
+* *Practice 4 - Variable index*
+** *Example output*
+
+#+BEGIN_SRC terminal
+TACO PLACE
+
+MENU
+0. Bean Burrito ($1.99)
+1. Crunchy Taco ($1.79)
+2. Baja Blast ($1.29)
+
+What do you want to eat? 1
+
+You chose:
+
+Product: Crunchy Taco
+Cost: $1.79
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Accessing an array element's member variable:
+
+#+BEGIN_SRC form
+ARRAYNAME[INDEX].VARIABLE
+#+END_SRC
+
+Displaying an array element's member variable:
+
+#+BEGIN_SRC form
+cout << ARRAYNAME[INDEX].VARIABLE;
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+1. Under the "Product:" text, display the =name= of the =product_list= element
+   at index =index=.
+
+2. Under the "Cost: $" text, display the =price= of the =product_list= element
+   at index =index=.
+
+--------------------------------------------------------------------
+
+* *Practice 5 - 2D arrays*
+
+** *Example output*
+
+Image 1:
+
+#+BEGIN_SRC terminal
+./draw.exe image1.txt
+
+-- IMAGE DRAWER --
+- - O - -
+- / | \ -
+- - | - -
+- | - | -
+- n - n -
+
+-- GOODBYE! --
+#+END_SRC
+
+Image 2:
+
+#+BEGIN_SRC terminal
+./draw.exe image2.txt
+
+-- IMAGE DRAWER --
+. _ . _ .
+/ . v . \
+| . . . |
+. \ . / .
+. . v . .
+
+-- GOODBYE! --
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Declaring a 2D array:
+
+#+BEGIN_SRC form
+  TYPE ARRNAME[SIZE1][SIZE2];
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+After the =WIDTH= and =HEIGHT= named constants are declared, declare an array
+of =char= items using the =HEIGHT= and the =WIDTH=. (Rows, the height, should
+go first, then width, the columns, should go second.)
+
+After the image is loaded into the array, write a nested for loop pair to
+iterate over all of the characters and draw each one.
+
+1. *Outer loop:* From y = 0 to =HEIGHT=...
+   1. *Inner loop:* From x = 0 to =WIDTH=...
+      1. *Inside:* Output =image[y][x]=, no endl.
+   2. *After inner loop, before outer loop ends:* cout an endl.
+
+--------------------------------------------------------------------
+
+* *Practice 6 - Array of structures*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+-- SALARY PROGRAM --
+YEAR      NAME                POSITION                      SALARY
+--------------------------------------------------------------------------------
+2023      Droo                President                     391567
+2023      Barry               VP/Academic Affairs           202022
+2023      Flan                Associate Professor           141140
+2023      Zebra               Assistant Dean                115973
+2023      Berra               Associate Professor           103906
+2023      Arrdu               Associate Professor           85835
+2023      Maure               Associate Professor           81470
+
+-- GOODBYE! --
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+- Accessing a vector's size: =VECTOR.size()=
+- Accessing a specific index from a vector: =VECTOR[INDEX]=
+- Accessing a member variable from a vector element: =VECTOR[INDEX].MEMBER=
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+An =Employee= struct has already been declared and a vector of =employees=
+has been created. Complete the program by writing a for loop to display
+all of the employee information in a table.

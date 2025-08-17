@@ -1,0 +1,153 @@
+# -*- mode: org -*-
+
+# -----------------------------------------------------------------
+* *Practice 1 - Bus Stop struct*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+-- BUS STOP PROGRAM --
+ID        LATITUDE       LONGITUDE      STOP NAME
+-------------------------------------------------------------------
+510192    38.95          -95.26         KU LAWRENCE - BECKER DRIVE #375
+25053     39.02          -94.57         ON TROOST AT 61ST SOUTHBOUND
+23515     39.06          -94.54         ON 35TH AT CLEVELAND WESTBOUND
+
+-- GOODBYE! --
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Declaration of a struct:
+
+#+BEGIN_SRC form
+struct STRUCTNAME
+{
+    // Member variables
+    string STRVAR;
+
+    float FLOATVAR;
+    int INTVAR;
+}; // semicolon reqiured!
+#+END_SRC
+
+Declaring a variable whose type is that struct:
+
+#+BEGIN_SRC form
+STRUCTNAME VARIABLENAME;
+#+END_SRC
+
+Accessing members of the struct via the variable:
+
+#+BEGIN_SRC form
+VARIABLENAME.STRVAR = "string";
+cout << VARIABLENAME.FLOATVAR << endl;
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+With this program the =BusStop= struct has already been declared above =main()=.
+
+Beneath the =// TODO: Create BusStop variables= note, create 3 variables
+whose data types are =BusStop=. Set up each of the variables as follows:
+
+#+ATTR_LATEX: :mode table :align |l|l|p{0.3\textwidth}|l|l|
+|------------+--------+---------------------------------+-----------+------------|
+| *Variable* |   *id* | *name*                          |     *lat* |      *lon* |
+|------------+--------+---------------------------------+-----------+------------|
+| stop1      | 510192 | KU LAWRENCE - BECKER DRIVE #375 | 38.945608 | -95.262773 |
+|------------+--------+---------------------------------+-----------+------------|
+| stop2      |  25053 | ON TROOST AT 61ST SOUTHBOUND    | 39.016731 | -94.574434 |
+|------------+--------+---------------------------------+-----------+------------|
+| stop3      |  23515 | ON 35TH AT CLEVELAND WESTBOUND  | 39.062246 | -94.539234 |
+|------------+--------+---------------------------------+-----------+------------|
+
+(Or you can customize the data if you want!)
+
+Further down, I've coded the header of a table:
+
+#+BEGIN_SRC cpp
+cout << left
+     << setw( 10 ) << "ID"
+     << setw( 15 ) << "LATITUDE"
+     << setw( 15 ) << "LONGITUDE"
+     << setw( 50 ) << "STOP NAME"
+     << endl << string( 80, '-' ) << endl;
+#+END_SRC
+
+When the program is run, it will look like this:
+
+#+BEGIN_SRC terminal
+ID        LATITUDE       LONGITUDE      STOP NAME
+-------------------------------------------------------------------
+#+END_SRC
+
+The =setw= function sets the column width of each field, and =left= sets it
+to left align (the default is right aligned). Below this section of code,
+follow the same cout statement style but instead of writing string literals
+like ="ID"=, ="LATITUDE"=, etc, write each BusStop variable's data, like
+=stop1.id=, =stop1.lat=, and so on.
+
+------------------------------------------------------------------
+
+* *Practice 2 - Recipe and Ingredient structs*
+
+** *Example output*
+
+#+BEGIN_SRC terminal
+./recipe.exe 3
+
+-- COOKIE PROGRAM --
+RECIPE: Peanut butter cookies
+
+INGREDIENTS (3.00 batches)
+1. 3.00 cups of peanut butter
+2. 1.50 cups of sugar
+3. 3.00 total of egg
+
+-- GOODBYE! --
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+Accessing a normal member variable of a struct-object:
+
+#+BEGIN_SRC form
+MYSTRUCT.MYVAR = 100;
+#+END_SRC
+
+Accessing a variable inside a struct-object inside a struct-object:
+
+#+BEGIN_SRC form
+MYSTRUCT.SUBSTRUCT.MYVAR = "Hello";
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+In this program two structs are declared at the top. The =Ingredient= struct
+contains the following members:
+
+- =string name= - the name of the ingredient (e.g., Peanut Butter)
+- =float amount= - the amount of the ingredient to use (e.g., 1)
+- =string unit= - the name of the measurement unit (e.g., "cups")
+
+Beneath it is the =Recipe= struct. It has its own =name=, as well as 3
+=Ingredient= variables /inside/ of it. The Recipe /contains/ three Ingredients.
+
+Within =main()=, declare a =Recipe= variable and set up its name and its
+Ingredient data. If you want, you can use this example recipe:
+
+Recipe name: Peanut butter cookies
+
+| *Ingredient* | *Name*        | *Amount* | *Unit* |
+|--------------+---------------+---------+--------|
+| ing1         | peanut butter |       1 | cups   |
+| ing2         | sugar         |     0.5 | cups   |
+| ing3         | egg           |       1 | total  |
+
+After setting up all of the data, display the recipe and its ingredients
+to the screen. See the example output below.

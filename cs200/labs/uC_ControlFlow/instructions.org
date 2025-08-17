@@ -1,0 +1,329 @@
+# -*- mode: org -*-
+--------------------------------------------------------------------------------
+* *Reference* - Answer these questions to help you complete the lab!
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+- What is the syntax for an =if= statement?
+- What is the syntax for an =if/else= statement?
+- What is the syntax for an =if/else if= statement?
+- How do you write a *nested* set of if statements?
+- What is the syntax for a =switch= statement?
+- What is the syntax for a =while= loop?
+- What is the syntax for a =for= loop?
+- What is the AND operator?
+- What is the OR operator?
+- What is the NOT operator?
+
+\newpage
+--------------------------------------------------------------------------------
+
+* *Practice 1 - if*
+
+\begin{lstlisting}[style=terminal]
+$ ./bank.exe 50 25
+-- BANK BALANCE PROGRAM --
+Balance: $-25.00 (OVERDRAWN)
+\end{lstlisting}
+
+For this practice program I will describe the program's behavior. You can
+implement the program and build it. *Reference* the =bank-testcases.txt= to
+view the list of *test cases*, run the program for each of those tests and
+check the input against the expected output. If any tests fail, double check
+your code for logic errors. Once they all pass, make sure to update
+=bank-testcases.txt= to indicate that they're passing.
+
+\begin{lstlisting}[style=file]
+TEST    INPUTS                EXPECTED OUTPUT             PASSES?
+1.      ./bank.exe 50 100     Balance: $50
+2.      ./bank.exe 25 10      Balance: $-15 (OVERDRAWN)
+\end{lstlisting}
+
+The program input arguments are =withdraw=, how much money to withdraw from the
+bank account, and =balance= how much money is in the account.
+
+1. Calculate how much money will be left in the account after the withdraw takes
+   place. Use =withdraw= and =balance= variables, and store the result in the
+    =remaining= variable.
+2. Display "Balance: $" and the =remaining= amount.
+3. If the account is now overdrawn, also display "(OVERDRAWN)".
+
+
+------------------------------------------------------------------
+
+* *Practice 2 - if/else*
+
+\begin{lstlisting}[style=terminal]
+$ ./isneg.exe 5
+-- NEGATIVITY DETECTOR --
+POSITIVE OR ZERO
+
+$ ./isneg.exe -10
+-- NEGATIVITY DETECTOR --
+NEGATIVE
+\end{lstlisting}
+
+After implementing the program go through each of these test cases in
+=isneg-testcases.txt=. Mark each one off as passing. (If something doesn't pass,
+double check your program code!)
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST    INPUTS                EXPECTED OUTPUT             PASSES?
+1.      ./isneg.exe 5         POSITIVE OR ZERO
+2.      ./isneg.exe 0         POSITIVE OR ZERO
+3.      ./isneg.exe -5        NEGATIVE
+\end{lstlisting}
+
+A =number= is passed into this program as a program argument. This program
+should show "NEGATIVE" if the number is negative. Otherwise, it should show
+"POSITIVE OR ZERO".
+
+\newpage
+------------------------------------------------------------------
+
+* *Practice 3 - if/else if*
+
+\begin{lstlisting}[style=terminal]
+$ ./grade.exe 50
+-- GRADING PROGRAM --
+Grade: F
+
+$ ./grade.exe 90
+-- GRADING PROGRAM --
+Grade: A
+\end{lstlisting}
+
+After implementing the program go through each of these test cases in
+=grade-testcases.txt=. Mark each one off as passing. (If something doesn't
+pass, double check your program code!)
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST    INPUTS                EXPECTED OUTPUT             PASSES?
+1.      ./grade 90            Grade: A
+2.      ./grade 85            Grade: B
+3.      ./grade 74            Grade: C
+4.      ./grade 60            Grade: D
+5.      ./grade 59            Grade: F
+\end{lstlisting}
+
+The program input argument here is =grade=. Based on the value of the
+=grade= (percent) variable you will display one of the following letter grades.
+
+#+ATTR_LATEX: :mode table :align |c|c|c|c|c|
+| A               | B            | C            | D            | F            |
+|-----------------+--------------+--------------+--------------+--------------|
+| grade $\geq$ 90 | $g \geq 80$  | $g \geq 70$  | $g \geq 60$  | $g \geq 50$  |
+|                 | and $g < 90$ | and $g < 80$ | and $g < 70$ | and $g < 60$ |
+
+-------------------------------------------------------------------
+
+* *Practice 4 - switch*
+
+\begin{lstlisting}[style=terminal]
+./trans.exe h
+-- TRANSLATION PROGRAM --
+English: cat, Hindi: billee
+-- GOODBYE! --
+\end{lstlisting}
+
+After implementing the program go through each of these test cases in
+=trans-testcases.txt=. Mark each one off as passing. (If something doesn't
+pass, double check your program code!)
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST    INPUTS                EXPECTED OUTPUT             PASSES?
+1.      ./trans e             cat = kato
+2.      ./trans s             cat = gato
+3.      ./trans m             cat = mao
+4.      ./trans h             cat = billee
+5.      ./trans q             cat = ?
+\end{lstlisting}
+
+Here the user will provide an input argument letter to represent a language,
+=char language=. Based on this letter, set the value of =languageName= and
+=translated=, which will then be displayed at the end of the program.
+
+*For this assignment use a switch statement!*
+
+\newpage
+-------------------------------------------------------------------
+
+* *Practice 5 - Compound statements*
+
+\begin{lstlisting}[style=terminal]
+$ ./shop.exe 50 y
+-- SHOP DISCOUNT PROGRAM --
+MEMBER DISCOUNT: 10% OFF!
+You will pay: $45.00
+
+$ ./shop.exe 200 y
+-- SHOP DISCOUNT PROGRAM --
+MEMBER DISCOUNT, PURCHASE OVER $100: 15% OFF!
+You will pay: $170.00
+
+$ ./shop.exe 200 n
+-- SHOP DISCOUNT PROGRAM --
+MEMBER DISCOUNT, PURCHASE OVER $100: 15% OFF!
+You will pay: $170.00
+\end{lstlisting}
+
+After implementing the program go through each of these test cases in
+=shop-testcases.txt=. Mark each one off as passing. (If something doesn't
+pass, double check your program code!)
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST    INPUTS                   EXPECTED OUTPUT          PASSES?
+1.      ./shop 30 y              final price is $27
+2.      ./shop 150 y             final price is 127.50
+3.      ./shop 150 n             final price is 150.00
+\end{lstlisting}
+
+For this program the user specifies how much they're spending on a purchase
+(=price=) and whether they're a deals member (=member=). =member= will be ='y'=
+or ='n'=. Their final price will be calculated based on their membership status
+and how much they're spending.
+
+*Use nested if or if/else statements to solve this.*
+
+1. Spending over $100 as a member: 15% off the price.
+2. Spending $100 or less as a member: 10% off the price.
+3. Not a member: No discount.
+
+\newpage
+------------------------------------------------------------------
+
+* *Practice 6 - Program loop*
+
+\begin{lstlisting}[style=terminal]
+./favorites.exe
+
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: 1
+You chose 1
+Masters of Doom
+
+-- MAIN MENU --
+1. Display my favorite book
+2. Display my favorite movie
+3. Display my favorite game
+4. Exit program
+
+SELECTION: 4
+You chose 4
+
+Goodbye.
+\end{lstlisting}
+
+No file to update for this one, but you can use these test cases to check all
+states and verify that your logic is correct.
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST PROGRAM          INPUTS  EXPECTED OUTPUT
+1.   ./favorites.exe  1       Shows fav. book
+                              (then returns to main menu)
+
+2.   ./favorites.exe  2       Shows fav. movie
+                              (then returns to main menu)
+
+3.   ./favorites.exe  3       Shows fav. game
+                              (then returns to main menu)
+
+4.   ./favorites.exe  4       Program ends
+\end{lstlisting}
+
+This program has a main menu. If the user selects 1, 2, or 3, the program will
+display a favorite book, movie, or game, and then it quits.
+
+We're going to modify the program so it /keeps running/, going back to the main
+menu, until the user selects the Exit option.
+
+- Update the =cout= statements within the =case= statements to have your
+   favorite book, movie, and game.
+- Surround the menu and switch statement in a =while= loop, while the program
+   is running...
+- Add a =case= statement to the switch statement... in case =choice= is 4, then
+   set =running= to =false=.
+
+\newpage
+------------------------------------------------------------------
+
+* *Practice 7 - Validation loop*
+
+\begin{lstlisting}[style=terminal]
+./verify.exe
+min: 1, max: 10
+Enter a number within the range: 100
+Invalid input
+Enter a number within the range: -5
+Invalid input
+Enter a number within the range: 5
+You entered: 5
+\end{lstlisting}
+
+No file to update for this one, but you can use these test cases to check all
+states and verify that your logic is correct.
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST    INPUTS                EXPECTED OUTPUT             PASSES?
+1.      ./verify.exe, 100     Invalid input (asks again)
+2.      ./verify.exe, -5      Invalid input (asks again)
+3.      ./verify.exe, 5       Valid input (program ends)
+\end{lstlisting}
+
+For this program we're going to ask the user to enter a number within
+a =min= and =max= range. You'll add a while loop to *validate their input*
+before allowing the program to continue.
+
+- After the =choice= statement, create a while loop. We're going to
+   keep making the user re-enter their selection /while/ their input
+    is invalid.
+- The input is invalid if it's outside of the =min=/=max= range.
+  (=choice= is less than min, OR =choice= is greater than max.)
+  - Within the loop, display an error that their input is invalid.
+    Ask them to enter their selection again.
+  - Use a =cin= statement to get their selection and store it in the
+    =choice= variable.
+
+--------------------------------------------------------------------
+
+* *Practice 8 - Count up*
+
+\begin{lstlisting}[style=terminal]
+./count.exe 5 15
+
+LOOPING WITH WHILE LOOP:
+5 7 9 11 13 15
+
+LOOPING WITH FOR LOOP:
+5 7 9 11 13 15
+\end{lstlisting}
+
+For this program the user will give a =low= and =high= value as program
+arguments. The program should display the numbers in between (going up by 2
+each time) twice, once using a while loop and once using a for loop.
+
+\begin{lstlisting}[style=file]
+TEST CASES
+
+TEST    INPUTS          EXPECTED OUTPUT        PASSES?
+1.      ./count 2 6     2 4 6
+2.      ./count 10 20   10 12 14 16 18 20
+\end{lstlisting}

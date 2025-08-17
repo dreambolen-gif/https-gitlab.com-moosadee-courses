@@ -1,0 +1,114 @@
+* *Practice 1 - Alphabet*
+
+** *Example output*
+
+With program arguments:
+
+#+BEGIN_SRC terminal
+$ ./debug.exe
+NOT ENOUGH ARGUMENTS!
+Option 1: ./debug.exe LETTERSTART LETTEREND
+Option 2: ./debug.exe test
+
+$ ./debug.exe L S
+Start at 'L' end at 'S'
+ITERATIVE: LMNOPQRS
+RECURSIVE: LMNOPQRS
+
+$ ./debug.exe test
+Run tester...
+  * [PASS] Functions   - Alphabet
+  ** [PASS] Alphabet_Iterative(a,g)   - Should be abcdefg
+  ** [PASS] Alphabet_Iterative(L,P)   - Should be LMNOP
+  ** [PASS] Alphabet_Recursive(a,g)   - Should be abcdefg
+  ** [PASS] Alphabet_Recursive(L,P)   - Should be LMNOP
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 4, PASS:  4, FAIL:  0
+ ******************   PERFECT!   *******************
+  #-------------------------------------------------
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+- Build the program with the =make= command.
+- Run the tests with =./debug.exe test=
+- Run the program with =./debug.exe LETTERSTART LETTEREND=
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type* | *Description*                     |
+|-------------+--------+-----------------------------------|
+| start       | char   | The letter to begin the string at |
+| end         | char   | The letter to end the string at   |
+
+The function generates a string from the =start= character to the =end=
+character, inclusive. Currently, the function contains the /iterative/
+solution - you will change it to a /recursive/ solution.
+
+- Terminating case hint - When is =start= past the =end=...?
+- Recursive case hint - Recursive call should call the Alphabet function
+   but with slightly different arguments.
+  We can keep the =end= as-is, how can we adjust the =start=...?
+
+--------------------------------------------------------------------
+
+* *Practice 2 - Factorial*
+
+** *Example output*
+
+With program arguments:
+
+#+BEGIN_SRC terminal
+$ ./debug.exe
+NOT ENOUGH ARGUMENTS!
+Option 1: ./debug.exe n
+Option 2: ./debug.exe test
+
+$ ./debug.exe 5
+ITERATIVE: 120
+RECURSIVE: 120
+
+$ ./debug.exe test
+Run tester...
+  * [PASS] Functions   - Factorial
+  ** [PASS] Factorial_Iterative(5)   - Should be 120
+
+  * RESULT
+  #-------------------------------------------------
+ TESTING COMPLETE.
+ TOTAL TESTS: 1, PASS:  1, FAIL:  0
+ ******************   PERFECT!   *******************
+  #-------------------------------------------------
+#+END_SRC
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Reference*
+
+- Build the program with the =make= command.
+- Run the tests with =./debug.exe test=
+- Run the program with =./debug.exe N=
+
+#+INCLUDE: "../../../latex/new-paragraph.org"
+** *Instructions*
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type* | *Description*                     |
+|-------------+--------+-----------------------------------|
+| n           | int    | The n value for /n!/ to calculate |
+
+The =Factorial= function takes in one parameter: =n=. The function will
+return the product of all numbers from =n= to =1=, for example:
+
+$$ 5! = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 $$
+$$ n! = n \cdot (n-1) \cdot ... \cdot 2 \cdot 1 $$
+
+- Terminating case hint - When are we done with the "loop"? What value(s)
+  do we have a concrete value of /n!/ for?
+- Recursive case hint - How do you write /n!/ recursively? It's /n/ times
+  what...?

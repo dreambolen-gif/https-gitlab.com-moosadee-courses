@@ -1,0 +1,312 @@
+** ./cutest
+** ./u02_ProgramsAndVariables
+** ./u03_ControlFlow
+** ./cutest
+** ./u02_ProgramsAndVariables
+** ./u03_ControlFlow
+** ./u04_Structs
+** ./u05_StringsAndFileIO
+** ./u06_Pointers
+** ./u07_ArraysVectors
+** ./u08_Functions
+** ./u09_SearchingSorting
+** ./u10_Recursion
+** ./u11_Classes
+** ./u12_CompositionInheritance
+** ./u13_Project
+** ./cutest
+** ./u02_ProgramsAndVariables
+** ./u03_ControlFlow
+** ./u04_Structs
+** ./u05_StringsAndFileIO
+** ./u06_Pointers
+** ./u07_ArraysVectors
+** ./u08_Functions
+** ./u09_SearchingSorting
+** ./u10_Recursion
+** ./u11_Classes
+** ./u12_CompositionInheritance
+** ./u13_Project
+** ./cutest
+** ./u02_ProgramsAndVariables
+** ./u03_ControlFlow
+** ./u04_Structs
+** ./u05_StringsAndFileIO
+** ./u06_Pointers
+** ./u07_ArraysVectors
+** ./u08_Functions
+** ./u09_SearchingSorting
+** ./u10_Recursion
+** ./u11_Classes
+** ./u12_CompositionInheritance
+** ./u13_Project
+** ./cutest
+** ./u02_ProgramsAndVariables
+** ./u03_ControlFlow
+** ./u04_Structs
+** ./u05_StringsAndFileIO
+** ./u06_Pointers
+** ./u07_ArraysVectors
+** ./u08_Functions
+** ./u09_SearchingSorting
+** ./u10_Recursion
+** ./u11_Classes
+** ./u12_CompositionInheritance
+** ./u13_Project
+** ./cutest
+** ./u02_ProgramsAndVariables
+** ./u03_ControlFlow
+** ./u04_Structs
+** ./u05_StringsAndFileIO
+** ./u06_Pointers
+** ./u07_ArraysVectors
+** ./u08_Functions
+** ./u09_SearchingSorting
+** ./u10_Recursion
+** ./u11_Classes
+** ./u12_CompositionInheritance
+** ./u13_Project
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** =./cutest=
+** =./u02_ProgramsAndVariables=
+** =./u03_ControlFlow=
+** =./u04_Structs=
+** =./u05_StringsAndFileIO=
+** =./u06_Pointers=
+** =./u07_ArraysVectors=
+** =./u08_Functions=
+** =./u09_SearchingSorting=
+** =./u10_Recursion=
+** =./u11_Classes=
+** =./u12_CompositionInheritance=
+** =./u13_Project=
+** Lab: =./cutest=
+** Lab: =./u02_ProgramsAndVariables=
+** Lab: =./u03_ControlFlow=
+** Lab: =./u04_Structs=
+** Lab: =./u05_StringsAndFileIO=
+** Lab: =./u06_Pointers=
+** Lab: =./u07_ArraysVectors=
+** Lab: =./u08_Functions=
+** Lab: =./u09_SearchingSorting=
+** Lab: =./u10_Recursion=
+** Lab: =./u11_Classes=
+** Lab: =./u12_CompositionInheritance=
+** Lab: =./u13_Project=
+---------------------------
+** Lab: =./cutest=
+---------------------------
+** Lab: =./u02_ProgramsAndVariables=
+---------------------------
+** Lab: =./u03_ControlFlow=
+---------------------------
+** Lab: =./u04_Structs=
+---------------------------
+** Lab: =./u05_StringsAndFileIO=
+---------------------------
+** Lab: =./u06_Pointers=
+---------------------------
+** Lab: =./u07_ArraysVectors=
+---------------------------
+** Lab: =./u08_Functions=
+---------------------------
+** Lab: =./u09_SearchingSorting=
+---------------------------
+** Lab: =./u10_Recursion=
+---------------------------
+** Lab: =./u11_Classes=
+---------------------------
+** Lab: =./u12_CompositionInheritance=
+---------------------------
+** Lab: =./u13_Project=
+---------------------------
+** Lab: =./cutest=
+---------------------------
+** Lab: =./u02_ProgramsAndVariables=
+---------------------------
+** Lab: =./u03_ControlFlow=
+---------------------------
+** Lab: =./u04_Structs=
+---------------------------
+** Lab: =./u05_StringsAndFileIO=
+---------------------------
+** Lab: =./u06_Pointers=
+---------------------------
+** Lab: =./u07_ArraysVectors=
+---------------------------
+** Lab: =./u08_Functions=
+---------------------------
+** Lab: =./u09_SearchingSorting=
+---------------------------
+** Lab: =./u10_Recursion=
+---------------------------
+** Lab: =./u11_Classes=
+---------------------------
+** Lab: =./u12_CompositionInheritance=
+---------------------------
+** Lab: =./u13_Project=
+---------------------------
+** Lab: =./cutest=
+---------------------------
+** Lab: =./u02_ProgramsAndVariables=
+---------------------------
+** Lab: =./u03_ControlFlow=
+---------------------------
+** Lab: =./cutest=
+---------------------------
+** Lab: =./u02_ProgramsAndVariables=
+---------------------------
+** Lab: =./cutest=
+---------------------------
+** Lab: =./u02_ProgramsAndVariables=
+---------------------------
+** Lab: =./u03_ControlFlow=
+---------------------------
+** Lab: =./u04_Structs=
+---------------------------
+** Lab: =./u05_StringsAndFileIO=
+---------------------------
+** Lab: =./u06_Pointers=
+---------------------------
+** Lab: =./u07_ArraysVectors=
+---------------------------
+** Lab: =./u08_Functions=
+---------------------------
+** Lab: =./u09_SearchingSorting=
+---------------------------
+** Lab: =./u10_Recursion=
+---------------------------
+** Lab: =./u11_Classes=
+---------------------------
+** Lab: =./u12_CompositionInheritance=
+---------------------------
+** Lab: =./u13_Project=
+---------------------------
+** Lab: =./cutest=
+---------------------------
+** Lab: =./u02_ProgramsAndVariables=
+---------------------------
+** Lab: =./u03_ControlFlow=
+---------------------------
+** Lab: =./u04_Structs=
+---------------------------
+** Lab: =./u05_StringsAndFileIO=
+---------------------------
+** Lab: =./u06_Pointers=
+---------------------------
+** Lab: =./u07_ArraysVectors=
+---------------------------
+** Lab: =./u08_Functions=
+---------------------------
+** Lab: =./u09_SearchingSorting=
+---------------------------
+** Lab: =./u10_Recursion=
+---------------------------
+** Lab: =./u11_Classes=
+---------------------------
+** Lab: =./u12_CompositionInheritance=
+---------------------------
+** Lab: =./u13_Project=
