@@ -887,59 +887,67 @@ Link: \href{\uLINTROcompinherit}{\uLINTROcompinherit}
 # ------------------------------------------------------------------ Labs
 ** *Lab instructions*
 
+| \includegraphics[width=0.3\textwidth]{../images/reference/vscode/vscode_open1b.png} | \includegraphics[width=0.6\textwidth]{../images/reference/vscode/vscode_openfolder.png} |
+
+In VS Codium or VS Code, go to the *File* dropdown menu and then choose
+*Open Folder*. Each lab has several sub-programs, so for this one you will
+open the =practice1_PROGNAME= folder, which is inside the
+LAB's folder. Each subprogram you work on you will need to do
+*Open Folder* to begin.
+
 *** uB Lab: Programs and Variables
-Link: \href{\uBLABprogvar}{\uBLABprogvar}
-#+INCLUDE: "labs/u02_ProgramsAndVariables/instructions.org"
+- Link: \href{\uBLABprogvar}{\uBLABprogvar}
+#+INCLUDE: "labs/uB_ProgramsAndVariables/instructions.org"
 \newpage
 
 *** uC Lab: Control flow
 Link: \href{\uCLABctrlflo}{\uCLABctrlflo}
-#+INCLUDE: "labs/u03_ControlFlow/instructions.org"
+#+INCLUDE: "labs/uC_ControlFlow/instructions.org"
 \newpage
 
 *** uD Lab: Structs
 Link: \href{\uDLABstructs}{\uDLABstructs}
-#+INCLUDE: "labs/u04_Structs/instructions.org"
+#+INCLUDE: "labs/uD_Structs/instructions.org"
 \newpage
 
 *** uE Lab: Strings and File I/O
 Link: \href{\uELABstrfile}{\uELABstrfile}
-#+INCLUDE: "labs/u05_StringsAndFileIO/instructions.org"
+#+INCLUDE: "labs/uE_StringsAndFileIO/instructions.org"
 \newpage
 
 *** uF Lab: Arrays and vectors
 Link: \href{\uFLABarrvect}{\uFLABarrvect}
-#+INCLUDE: "labs/u07_ArraysVectors/instructions.org"
+#+INCLUDE: "labs/uF_ArraysVectors/instructions.org"
 \newpage
 
 *** uG Lab: Pointers
 Link: \href{\uGLABpointer}{\uGLABpointer}
-#+INCLUDE: "labs/u06_Pointers/instructions.org"
+#+INCLUDE: "labs/uG_Pointers/instructions.org"
 \newpage
 
 *** uH Lab: Functions
 Link: \href{\uHLABfunctio}{\uHLABfunctio}
-#+INCLUDE: "labs/u08_Functions/instructions.org"
+#+INCLUDE: "labs/uH_Functions/instructions.org"
 \newpage
 
 *** uI Lab: Classes
 Link: \href{\uILABclasses}{\uILABclasses}
-#+INCLUDE: "labs/u11_Classes/instructions.org"
+#+INCLUDE: "labs/uI_Classes/instructions.org"
 \newpage
 
 *** uJ Lab: Recursion
 Link: \href{\uJLABrecursi}{\uJLABrecursi}
-#+INCLUDE: "labs/u10_Recursion/instructions.org"
+#+INCLUDE: "labs/uJ_Recursion/instructions.org"
 \newpage
 
 *** uK Lab: Searching and sorting
 Link: \href{\uKLABsearchs}{\uKLABsearchs}
-#+INCLUDE: "labs/u09_SearchingSorting/instructions.org"
+#+INCLUDE: "labs/uK_SearchingSorting/instructions.org"
 \newpage
 
 *** uL Lab: Composition and inheritance with classes
 Link: \href{\uLLABinherit}{\uLLABinherit}
-#+INCLUDE:"labs/u12_CompositionInheritance/instructions.org"
+#+INCLUDE:"labs/uL_CompositionInheritance/instructions.org"
 
 \newpage
 # ---------------------------------------------------------------- Tech literacy
