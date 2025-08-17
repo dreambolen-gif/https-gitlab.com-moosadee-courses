@@ -10,11 +10,23 @@
 * *uJ Lab Practice 1 - Alphabet*
 
 \begin{lstlisting}[style=terminal]
+./abc.exe a g
+Start at 'a' end at 'g'
+ITERATIVE: abcdefg
+RECURSIVE: abcdefg
+
+./abc/exe L P
+Start at 'L' end at 'P'
+ITERATIVE: LMNOP
+RECURSIVE: LMNOP
 \end{lstlisting}
 
 *Test cases:*
 
 \begin{lstlisting}[style=file]
+TEST    INPUTS         OUTPUTS        PASSED?
+1.      a g            abcdefg
+2.      L P            LMNOP
 \end{lstlisting}
 
 #+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
@@ -32,21 +44,22 @@ solution - you will change it to a /recursive/ solution.
    but with slightly different arguments.
   We can keep the =end= as-is, how can we adjust the =start=...?
 
-*Building and running the program:*
-- Use the =make= command to build the project, instead of =g++=.
-- Run the tests with =./debug.exe test=
-- Run the program with =./debug.exe LETTERSTART LETTEREND=
-
 --------------------------------------------------------------------
 
 * *uJ Lab Practice 2 - Factorial*
 
 \begin{lstlisting}[style=terminal]
+./fac.exe 5
+ITERATIVE: 120
+RECURSIVE: 120
 \end{lstlisting}
 
 *Test cases:*
 
 \begin{lstlisting}[style=file]
+TEST    INPUTS         OUTPUTS        PASSED?
+1.      5              120
+2.      4              24
 \end{lstlisting}
 
 #+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
@@ -64,8 +77,3 @@ $$ n! = n \cdot (n-1) \cdot ... \cdot 2 \cdot 1 $$
   do we have a concrete value of /n!/ for?
 - Recursive case hint - How do you write /n!/ recursively? It's /n/ times
   what...?
-
-*Building and running the program:*
-- Use the =make= command to build the project, instead of =g++=.
-- Run the tests with =./debug.exe test=
-- Run the program with =./debug.exe N=

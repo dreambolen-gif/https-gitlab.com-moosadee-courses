@@ -3,8 +3,6 @@
 #include <string>
 using namespace std;
 
-#include "../../cutest/TesterBase.h"
-
 int Factorial_Iterative( int n )
 {
     int product = n;
@@ -19,33 +17,19 @@ int Factorial_Iterative( int n )
 int Factorial_Recursive( int n )
 {
     // TODO: Write the recursive version of the Factorial function.
+    return 0; // TODO: Remove this line!
 }
 
 // ------------------------- //
 // -- DO NOT CHANGE MAIN! -- //
 // ------------------------- //
 
-class Tester : public cutest::TesterBase
-{
-public:
-    Tester() : cutest::TesterBase( "test-results.org" ) { }
-    void RunAll();
-};
-
 int main( int argCount, char* args[] )
 {
-    // ARGUMENT CHECK:
-    if ( argCount == 2 && string( args[1] ) == "test" )
-    {
-        cout << "Run tester..." << endl;
-        Tester tester; tester.RunAll();
-        return 0;
-    }
-    else if ( argCount < 2 )
+    if ( argCount < 2 )
     {
         cout << "NOT ENOUGH ARGUMENTS!" << endl;
-        cout << "Option 1: " << args[0] << " n" << endl;
-        cout << "Option 2: " << args[0] << " test" << endl;
+        cout << "EXPECTED: " << args[0] << " n" << endl;
         return 1;
     }
 
@@ -56,24 +40,4 @@ int main( int argCount, char* args[] )
     cout << "RECURSIVE: " << result << endl;
 
     return 0;
-}
-
-void Tester::RunAll()
-{
-    m_classTest.Begin("Functions", "Factorial");
-
-    {
-        auto& test = m_classTest.subtests["Iterative1"];
-        int input_n = 5;
-        int expect = 120;
-        int actual = Factorial_Iterative( input_n );
-
-        test.Begin( "Factorial_Iterative(" + to_string( input_n ) + ")",
-                    "Should be " + to_string(expect) );
-        test.Result( to_string(expect), to_string(actual) );
-        test.End();
-    }
-
-    m_classTest.End();
-    ReportResults();
 }

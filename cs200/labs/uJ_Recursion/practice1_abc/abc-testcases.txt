@@ -1,0 +1,3 @@
+TEST    INPUTS         OUTPUTS        PASSED?
+1.      a g            abcdefg
+2.      L P            LMNOP
