@@ -187,25 +187,25 @@
 #+INCLUDE: "labs/uF_ArraysVectors/practice1_oldArray/oldarray.cpp" src cpp
 #+END_FRAMED
 
-*** practice 2 - dynamic array
-**** ptrarray.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice2_dynamicArray/ptrarray.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - vector
+*** practice 2 - vector
 **** stlvector.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice3_vector/stlvector.cpp" src cpp
+#+INCLUDE: "labs/uF_ArraysVectors/practice2_vector/stlvector.cpp" src cpp
 #+END_FRAMED
 
-*** practice 4 - variable index
+*** practice 3 - variable index
 **** shop.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice4_variableindex/shop.cpp" src cpp
+#+INCLUDE: "labs/uF_ArraysVectors/practice3_variableindex/shop.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - structures and arrays
+**** employees.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/uF_ArraysVectors/practice4_structureArray/employees.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - 2d array
@@ -213,13 +213,6 @@
 
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/uF_ArraysVectors/practice5_2darray/draw.cpp" src cpp
-#+END_FRAMED
-
-*** practice 6 - structures and arrays
-**** employees.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice6_structureArray/employees.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
@@ -263,6 +256,13 @@
 
 #+BEGIN_FRAMED
 #+INCLUDE: "labs/uG_Pointers/practice5_classptr/classes.cpp" src cpp
+#+END_FRAMED
+
+*** practice 6 - dynamic array
+**** ptrarray.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/uG_Pointers/practice6_dynamicArray/ptrarray.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------

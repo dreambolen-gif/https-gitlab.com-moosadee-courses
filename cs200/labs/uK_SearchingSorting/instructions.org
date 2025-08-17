@@ -70,6 +70,9 @@ NOT FOUND
 *Test cases:*
 
 \begin{lstlisting}[style=file]
+TEST    INPUTS                                            OUTPUTS        PASSED?
+1.      dog aardvark bird cat dog elephant                Found at 2
+2.      pan bread loaf muffin                             NOT FOUND
 \end{lstlisting}
 
 For the binary search we are going to return the index of the first item we
@@ -92,51 +95,35 @@ Implement the binary search by doing the following:
    4. Otherwise (the data matches):
       - Return =mid=.
 
+\newpage
 ------------------------------------------------------------------------------
 
-* *uK Lab Practice 3 - Bubble sort*
+* *uK Lab Practice 3 through 5*
+
+Each of these programs will look pretty much the same:
 
 \begin{lstlisting}[style=terminal]
+./bsort.exe c i h y l l
+Before sort:
+0 = c	1 = i	2 = h	3 = y	4 = l	5 = l
+After sort:
+0 = c	1 = h	2 = i	3 = l	4 = l	5 = y
+
+chilly
 \end{lstlisting}
 
-*Test cases:*
+and have the same *test cases*:
 
 \begin{lstlisting}[style=file]
+TEST    INPUTS         OUTPUTS        PASSED?
+1.      c i h y l l    chilly
+2.      s c e c s a    access
 \end{lstlisting}
 
-Implement Bubble Sort.
 You can reference the textbook or Wikipedia for general forms of these
-functions.
+sorting algorithms.
 
---------------------------------------------------------------------
-
-* *Practice 4 - Insertion sort*
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-*Test cases:*
-
-\begin{lstlisting}[style=file]
-\end{lstlisting}
-
-Implement Insertion Sort.
-You can reference the textbook or Wikipedia for general forms of these
-functions.
-
---------------------------------------------------------------------
-
-* *uK Lab Practice 5 - Selection sort*
-
-\begin{lstlisting}[style=terminal]
-\end{lstlisting}
-
-*Test cases:*
-
-\begin{lstlisting}[style=file]
-\end{lstlisting}
-
-Implement Insertion Sort.
-You can reference the textbook or Wikipedia for general forms of these
-functions.
+- *Program 3:* Implement Bubble Sort.
+- *Program 4:* Implement Insertion Sort.
+- *Program 5:* Implement Selection Sort.*
 

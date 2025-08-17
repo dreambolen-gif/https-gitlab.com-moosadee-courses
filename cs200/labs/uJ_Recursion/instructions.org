@@ -44,6 +44,7 @@ solution - you will change it to a /recursive/ solution.
    but with slightly different arguments.
   We can keep the =end= as-is, how can we adjust the =start=...?
 
+\newpage
 --------------------------------------------------------------------
 
 * *uJ Lab Practice 2 - Factorial*
