@@ -887,14 +887,43 @@ Link: \href{\uLINTROcompinherit}{\uLINTROcompinherit}
 # ------------------------------------------------------------------ Labs
 ** *Lab instructions*
 
+- About: :: Lab assignments are to help you practice coding with the new topic.
+  The solutions for each practice program are included in the
+  "SOLUTIONS" subfolder that comes with the starter code.
+
+- Turning in on Canvas: :: Submit the source code files - DO NOT ZIP THEM!
+
+
+
+\dirsection{Opening a lab practice program:}
+
 | \includegraphics[width=0.3\textwidth]{../images/reference/vscode/vscode_open1b.png} | \includegraphics[width=0.6\textwidth]{../images/reference/vscode/vscode_openfolder.png} |
 
-In VS Codium or VS Code, go to the *File* dropdown menu and then choose
-*Open Folder*. Each lab has several sub-programs, so for this one you will
-open the =practice1_PROGNAME= folder, which is inside the
-LAB's folder. Each subprogram you work on you will need to do
-*Open Folder* to begin.
+Use *File -> Open Folder* and go INSIDE the lab folder and OPEN a *practice*
+program folder.
 
+\dirsection{Building your source code into a program:}
+
+In VS Codium/Code, open the *Terminal* by going to *View -> Terminal*.
+Use the =g++= program to compile the source code:
+
+| *Single file*         | =g++ FILE.cpp=             |
+| *Multiple files*      | =g++ *.h *.cpp=            |
+| *Set custom exe name* | =g++ BLAH.cpp -o NAME.exe= |
+
+If no =-o= flag is set, the default program name will be =a.exe= (Windows) or
+=a.out= (Linux/Mac).
+If there are syntax errors they will be reported after this command. If nothing
+is displayed then that means the build was successful.
+
+\dirsection{Running your program:}
+
+Run your program in the terminal with:
+
+| *No arguments* | =./PROGRAM.exe=                |
+| *Arguments*    | =./PROGRAM.exe arg1 arg2 arg3= |
+
+\newpage
 *** uB Lab: Programs and Variables
 - Link: \href{\uBLABprogvar}{\uBLABprogvar}
 #+INCLUDE: "labs/uB_ProgramsAndVariables/instructions.org"
