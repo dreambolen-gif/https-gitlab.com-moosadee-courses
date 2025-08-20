@@ -16,15 +16,15 @@
 
 *** (CS 200) Course 2: Core C++
 
-- Textbook / Course content: *[[file:cs200/book.pdf][PDF format]]*
+- Textbook / Course content: *[[file:cs200/book.pdf][PDF format]]* | *[[file:cs200/web.html][HTML format]]*
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
 
-- Textbook / Course content: *[[file:cs235/book.pdf][PDF format]]*
+- Textbook / Course content: *[[file:cs235/book.pdf][PDF format]]* | *HTML format*
 
 *** (CS 250) Course 4: Data Structures with C++
 
-- Textbook / Course content: *[[file:cs250/book.pdf][PDF format]]*
+- Textbook / Course content: *[[file:cs250/book.pdf][PDF format]]* | *HTML format*
 
 *** Semester changelog
 I make changes to the courses each semester. You can see the [[https://gitlab.com/moosadee/courses/-/blob/main/changelog.org?ref_type=heads][changelog here]].

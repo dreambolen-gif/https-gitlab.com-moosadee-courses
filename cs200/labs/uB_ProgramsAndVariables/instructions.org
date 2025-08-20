@@ -29,8 +29,8 @@
   keyboard and store it in a string variable?
   \vspace{1cm}
 
-\newpage
 --------------------------------------------------------------------------------
+\newpage
 
 * *uB Lab Practice 1 - Greetings*
 

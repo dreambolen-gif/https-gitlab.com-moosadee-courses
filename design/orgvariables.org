@@ -1,5 +1,21 @@
 # -*- mode: org -*-
 
+
+
+
+#+HTML_HEAD: <script>
+#+HTML_HEAD: data = { "KEY" : "VALUE" };
+
+#+HTML_HEAD: window.addEventListener( "load", (event) => {
+#+HTML_HEAD: things = document.querySelectorAll( "b" );
+#+HTML_HEAD: for ( var i = 0; i < things.length; i++ ) {
+#+HTML_HEAD:   var key = things[i].innerHTML;
+#+HTML_HEAD:   things[i].innerHTML = data[key];
+#+HTML_HEAD: }
+#+HTML_HEAD: } );
+
+#+HTML_HEAD: </script>
+
 #+LATEX_HEADER: \def\VARIABLEC{VALUE3}
 #+LATEX_HEADER: \def\URL{http://www.asdf.com}
 
@@ -29,6 +45,14 @@
 #+LATEX.HEADER: \def\PROJECT.A{https://canvas.jccc.edu/courses/81038/assignments/2061148}
 #+LATEX.HEADER: \def\PROJECT.B{https://canvas.jccc.edu/courses/81038/assignments/2061180}
 #+LATEX.HEADER: \def\PROJECT.C{https://canvas.jccc.edu/courses/81038/assignments/2061187}
+
+HTML testing? Gotta use JavaScript... *KEY*
+
+TEST LINK, could import in HTML or PDF:
+#+INCLUDE: "testlink.org"
+
+
+
 
 These work, I think I can't have numbers in the varname.
 

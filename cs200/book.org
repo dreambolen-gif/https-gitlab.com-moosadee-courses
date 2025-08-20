@@ -1,6 +1,6 @@
 # -*- mode: org -*-
 #+TITLE: CS 200: Concepts of Programming using C++ (Fall 2025)
-#+AUTHOR: Rachel Wil Sha Singh
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
 
 #+OPTIONS: toc:3
 
@@ -16,27 +16,8 @@
 #+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 #+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 
-#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../css/style.css" />
-#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
-
 # --------------------------------------------------------------------
-# STYLING
-#+LATEX_HEADER: \newcommand{\dirsection}[1]{~\\ \textbf{#1}}
-#+LATEX_HEADER: \newcommand{\treestyle}{|p{0.1\textwidth}|p{0.4\textwidth}|p{0.4\textwidth}|}
-#+LATEX_HEADER: \newcommand{\treestyleB}{|p{0.1\textwidth}|p{0.8\textwidth}|}
-#+LATEX_HEADER: \newcommand{\workinprogress}{\begin{center} \large \color{red} \textbf{WORK IN PROGRESS!} \color{black} \normalsize \end{center}}
-
-#+LATEX_HEADER: \newcommand{\icoNEW}{\includegraphics[width=16px]{../images/icons/new.png}\ }
-#+LATEX_HEADER: \newcommand{\icoSET}{\includegraphics[width=16px]{../images/icons/tools.png}\ }
-#+LATEX_HEADER: \newcommand{\icoTLD}{\includegraphics[width=16px]{../images/icons/discuss.png}\ }
-#+LATEX_HEADER: \newcommand{\icoSUP}{\includegraphics[width=16px]{../images/icons/status.png}\ }
-#+LATEX_HEADER: \newcommand{\icoPRJ}{\includegraphics[width=16px]{../images/icons/project.png}\ }
-#+LATEX_HEADER: \newcommand{\icoLAB}{\includegraphics[width=16px]{../images/icons/lab.png}\ }
-#+LATEX_HEADER: \newcommand{\icoHYA}{\includegraphics[width=16px]{../images/icons/wave.png}\ }
-
-# --------------------------------------------------------------------
-# VARIABLES
-
+# VARIABLES - CS 200 on Tuesdays/Thursdays
 #+LATEX_HEADER: \def\weekI{\texttt{AUG 26}}
 #+LATEX_HEADER: \def\weekII{\texttt{SEP 02}}
 #+LATEX_HEADER: \def\weekIII{\texttt{SEP 09}}
@@ -71,91 +52,22 @@
 #+LATEX_HEADER: \def\unitZ{Unit Z:}
 
 # --------------------------------------------------------------------
-# ASSIGNMENT LINKS
+# STYLING
+#+LATEX_HEADER: \newcommand{\dirsection}[1]{~\\ \textbf{#1}}
+#+LATEX_HEADER: \newcommand{\treestyle}{|p{0.1\textwidth}|p{0.4\textwidth}|p{0.4\textwidth}|}
+#+LATEX_HEADER: \newcommand{\treestyleB}{|p{0.1\textwidth}|p{0.8\textwidth}|}
+#+LATEX_HEADER: \newcommand{\workinprogress}{\begin{center} \large \color{red} \textbf{WORK IN PROGRESS!} \color{black} \normalsize \end{center}}
 
-#+LATEX_HEADER: \def\CANVAS{https://canvas.jccc.edu/courses/85335}
-#+LATEX_HEADER: \def\SYLLABUS{https://canvas.jccc.edu/courses/85335/assignments/syllabus}
+#+LATEX_HEADER: \newcommand{\icoNEW}{\includegraphics[width=16px]{../images/icons/new.png}\ }
+#+LATEX_HEADER: \newcommand{\icoSET}{\includegraphics[width=16px]{../images/icons/tools.png}\ }
+#+LATEX_HEADER: \newcommand{\icoTLD}{\includegraphics[width=16px]{../images/icons/discuss.png}\ }
+#+LATEX_HEADER: \newcommand{\icoSUP}{\includegraphics[width=16px]{../images/icons/status.png}\ }
+#+LATEX_HEADER: \newcommand{\icoPRJ}{\includegraphics[width=16px]{../images/icons/project.png}\ }
+#+LATEX_HEADER: \newcommand{\icoLAB}{\includegraphics[width=16px]{../images/icons/lab.png}\ }
+#+LATEX_HEADER: \newcommand{\icoHYA}{\includegraphics[width=16px]{../images/icons/wave.png}\ }
 
-#+LATEX_HEADER: \def\EXAMCORE{https://canvas.jccc.edu/courses/85335/assignments/2062045}
-#+LATEX_HEADER: \def\EXAMANALYSIS{https://canvas.jccc.edu/courses/85335/assignments/2062044}
-#+LATEX_HEADER: \def\EXAMINTERVIEW{https://canvas.jccc.edu/courses/85335/assignments/2062046}
-
-#+LATEX_HEADER: \def\uAPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062034}
-#+LATEX_HEADER: \def\uBPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062080}
-#+LATEX_HEADER: \def\uCPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062087}
-#+LATEX_HEADER: \def\uDPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062090}
-#+LATEX_HEADER: \def\uEPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062095}
-#+LATEX_HEADER: \def\uFPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062099}
-#+LATEX_HEADER: \def\uGPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062103}
-#+LATEX_HEADER: \def\uHPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062108}
-#+LATEX_HEADER: \def\uIPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062113}
-#+LATEX_HEADER: \def\uKPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062119}
-#+LATEX_HEADER: \def\uMPROJECT{https://canvas.jccc.edu/courses/85335/assignments/2062122}
-
-#+LATEX_HEADER: \def\uDISCUSSintros{https://canvas.jccc.edu/courses/85335/assignments/2062043}
-#+LATEX_HEADER: \def\uADISCUSSstudy{https://canvas.jccc.edu/courses/85335/assignments/2062035}
-#+LATEX_HEADER: \def\uCDISCUSSerror{https://canvas.jccc.edu/courses/85335/assignments/2062036}
-#+LATEX_HEADER: \def\uEDISCUSSsecur{https://canvas.jccc.edu/courses/85335/assignments/2062042}
-#+LATEX_HEADER: \def\uGDISCUSSfmeta{https://canvas.jccc.edu/courses/85335/assignments/2062037}
-#+LATEX_HEADER: \def\uIDISCUSSdbias{https://canvas.jccc.edu/courses/85335/assignments/2062040}
-#+LATEX_HEADER: \def\uKDISCUSSpsaas{https://canvas.jccc.edu/courses/85335/assignments/2062039}
-#+LATEX_HEADER: \def\uMDISCUSStrend{https://canvas.jccc.edu/courses/85335/assignments/2062041}
-#+LATEX_HEADER: \def\uZDISCUSSpract{https://canvas.jccc.edu/courses/85335/assignments/2062094}
-
-#+LATEX_HEADER: \def\uBLABprogvar{https://canvas.jccc.edu/courses/85335/assignments/2062079}
-#+LATEX_HEADER: \def\uCLABctrlflo{https://canvas.jccc.edu/courses/85335/assignments/2062086}
-#+LATEX_HEADER: \def\uDLABstructs{https://canvas.jccc.edu/courses/85335/assignments/2062089}
-#+LATEX_HEADER: \def\uELABstrfile{https://canvas.jccc.edu/courses/85335/assignments/2062094}
-#+LATEX_HEADER: \def\uFLABarrvect{https://canvas.jccc.edu/courses/85335/assignments/2062098}
-#+LATEX_HEADER: \def\uGLABpointer{https://canvas.jccc.edu/courses/85335/assignments/2062102}
-#+LATEX_HEADER: \def\uHLABfunctio{https://canvas.jccc.edu/courses/85335/assignments/2062107}
-#+LATEX_HEADER: \def\uILABclasses{https://canvas.jccc.edu/courses/85335/assignments/2062112}
-#+LATEX_HEADER: \def\uJLABrecursi{https://canvas.jccc.edu/courses/85335/assignments/2062115}
-#+LATEX_HEADER: \def\uKLABsearchs{https://canvas.jccc.edu/courses/85335/assignments/2062118}
-#+LATEX_HEADER: \def\uLLABinherit{https://canvas.jccc.edu/courses/85335/assignments/2062121}
-
-#+LATEX_HEADER: \def\uAINTROAwelcome{https://canvas.jccc.edu/courses/85335/assignments/2062071}
-#+LATEX_HEADER: \def\uAINTROBoverview{https://canvas.jccc.edu/courses/85335/assignments/2062073}
-#+LATEX_HEADER: \def\uASETUPgitlab{https://canvas.jccc.edu/courses/85335/assignments/2062127}
-#+LATEX_HEADER: \def\uBSETUPwin{https://canvas.jccc.edu/courses/85335/assignments/2062130}
-#+LATEX_HEADER: \def\uBSETUPmac{https://canvas.jccc.edu/courses/85335/assignments/2062129}
-#+LATEX_HEADER: \def\uBSETUPnix{https://canvas.jccc.edu/courses/85335/assignments/2062128}
-#+LATEX_HEADER: \def\uBSETUPgit{https://canvas.jccc.edu/courses/85335/assignments/2062131}
-#+LATEX_HEADER: \def\uBINTROAmain{https://canvas.jccc.edu/courses/85335/assignments/2062074}
-#+LATEX_HEADER: \def\uBINTROBvars{https://canvas.jccc.edu/courses/85335/assignments/2062075}
-#+LATEX_HEADER: \def\uBINTROCcout{https://canvas.jccc.edu/courses/85335/assignments/2062076}
-#+LATEX_HEADER: \def\uBINTRODcin{https://canvas.jccc.edu/courses/85335/assignments/2062077}
-#+LATEX_HEADER: \def\uBINTROEargs{https://canvas.jccc.edu/courses/85335/assignments/2062078}
-#+LATEX_HEADER: \def\uCINTROAboolean{https://canvas.jccc.edu/courses/85335/assignments/2062081}
-#+LATEX_HEADER: \def\uCINTROBifelse{https://canvas.jccc.edu/courses/85335/assignments/2062082}
-#+LATEX_HEADER: \def\uCINTROCswitch{https://canvas.jccc.edu/courses/85335/assignments/2062083}
-#+LATEX_HEADER: \def\uCINTRODwhile{https://canvas.jccc.edu/courses/85335/assignments/2062084}
-#+LATEX_HEADER: \def\uCINTROEfor{https://canvas.jccc.edu/courses/85335/assignments/2062085}
-#+LATEX_HEADER: \def\uDINTROstructs{https://canvas.jccc.edu/courses/85335/assignments/2062088}
-#+LATEX_HEADER: \def\uEINTROAstring{https://canvas.jccc.edu/courses/85335/assignments/2062091}
-#+LATEX_HEADER: \def\uEINTROBofstream{https://canvas.jccc.edu/courses/85335/assignments/2062092}
-#+LATEX_HEADER: \def\uEINTROCifstream{https://canvas.jccc.edu/courses/85335/assignments/2062093}
-#+LATEX_HEADER: \def\uFINTROAarrays{https://canvas.jccc.edu/courses/85335/assignments/2062096}
-#+LATEX_HEADER: \def\uFINTROBstlarr{https://canvas.jccc.edu/courses/85335/assignments/2062097}
-#+LATEX_HEADER: \def\uGINTROApointer{https://canvas.jccc.edu/courses/85335/assignments/2062100}
-#+LATEX_HEADER: \def\uGINTROBdynarr{https://canvas.jccc.edu/courses/85335/assignments/2062101}
-#+LATEX_HEADER: \def\uHINTROAfunctions{https://canvas.jccc.edu/courses/85335/assignments/2062104}
-#+LATEX_HEADER: \def\uHINTROBfuncstruct{https://canvas.jccc.edu/courses/85335/assignments/2062105}
-#+LATEX_HEADER: \def\uHINTROCfuncarray{https://canvas.jccc.edu/courses/85335/assignments/2062106}
-#+LATEX_HEADER: \def\uIINTROAoop{https://canvas.jccc.edu/courses/85335/assignments/2062109}
-#+LATEX_HEADER: \def\uIINTROBclass{https://canvas.jccc.edu/courses/85335/assignments/2062110}
-#+LATEX_HEADER: \def\uIINTROCmoreclass{https://canvas.jccc.edu/courses/85335/assignments/2062111}
-#+LATEX_HEADER: \def\uJINTROrecursion{https://canvas.jccc.edu/courses/85335/assignments/2062114}
-#+LATEX_HEADER: \def\uKINTROAsearch{https://canvas.jccc.edu/courses/85335/assignments/2062116}
-#+LATEX_HEADER: \def\uKINTROBsort{https://canvas.jccc.edu/courses/85335/assignments/2062117}
-#+LATEX_HEADER: \def\uLINTROcompinherit{https://canvas.jccc.edu/courses/85335/assignments/2062120}
-
-#+LATEX_HEADER: \def\uABSTATUS{https://canvas.jccc.edu/courses/85335/assignments/2062059}
-#+LATEX_HEADER: \def\uCDESTATUS{https://canvas.jccc.edu/courses/85335/assignments/2062061}
-#+LATEX_HEADER: \def\uFGSTATUS{https://canvas.jccc.edu/courses/85335/assignments/2062062}
-#+LATEX_HEADER: \def\uHISTATUS{https://canvas.jccc.edu/courses/85335/assignments/2062064}
-#+LATEX_HEADER: \def\uJKLSTATUS{https://canvas.jccc.edu/courses/85335/assignments/2062066}
-
+# --------------------------------------------------------------------
+# VARIABLES - CS 200 on Tuesdays/Thursdays
 
 --------------------------------------------------------------------
 # - *I will be updating this book with semester content as the semester
@@ -180,7 +92,7 @@
 * Fall 2025
 
 ** Navigating the course and this book
-#+INCLUDE: "course-nav.org"
+#+INCLUDE: "../share/course-nav.org"
 \newpage
 
 ** Tentative schedule
@@ -190,496 +102,523 @@
 ** Syllabus
 #+INCLUDE: "syllabus.org"
 
+\newpage
+** JCCC resources for students
+#+INCLUDE: "../share/resources.org"
+
 
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
 \newpage
 * Weekly directory
-** Week 01 (\weekI) \unitA
+** Week 01 (*\weekI*) \unitA
 
-
-#+ATTR_LATEX: :mode table :align l p{0.7\textwidth}
-| \includegraphics[width=50px]{../images/rw/greet.png}  | Welcome to CS 200! This "Weekly directory" section is meant to be where we come to each week to find the contents and assignments. |
-
-The red "Canvas" text links to the website,
-the blue "Textbook" text links to locations within the book.
+Welcome to CS 200! This "Weekly directory" section is meant to be where we come
+to each week to find the contents and assignments.
+The red URLs link to the assignments on the Canvas website,
+the blue "jump" links to locations within this book PDF.
 You can also view the Table of Contents to quickly find items.
-
-
 
 \dirsection{Before class}
 
-#+ATTR_LATEX: :mode table :align \treestyle
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
-| *Links*                                  | *Item*                                                  | *About*                                                                                        |
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
-| [[*Syllabus][Textbook]]                                 | Syllabus                                                | Course information                                                                             |
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
-| \href{\uAINTROAwelcome}{Canvas} [[*uA Intro 1: Welcome to CS 200!][Textbook]] | \icoNEW uA Intro 1: Welcome to CS 200! (HyFlex section) | An overview of policies                                                                        |
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
-| \href{\uDISCUSSintros}{Canvas}           | \icoHYA uA Setup: Introductions!                      | Let's get to know each other!                                                                  |
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
-| \href{\uASETUPgitlab}{Canvas}            | \icoSET uA Setup: Gitlab username                       | Set up your GitLab account and let me know the username so I can finish getting you set up. :) |
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
-| \href{\EXAMCORE}{Canvas}                 | Pre-test                                                | By taking the test early you can better see your growth over time in the course!               |
-|------------------------------------------+---------------------------------------------------------+------------------------------------------------------------------------------------------------|
+• Syllabus ([[*Syllabus][Textbook jump]])
 
-\dirsection{Tuesday}
+• \icoNEW uA Intro 1: Welcome to CS 200! (HyFlex section)
 
-#+ATTR_LATEX: :mode table :align \treestyle
-|-------------------------------------------+-----------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------|
-| *Links*                                   | *Item*                                                                      | *About*                                                                                                                           |
-|-------------------------------------------+-----------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------|
-|                                           | (in-class) Course overview and discussion                                   | Course information and discussion about policies                                                                                  |
-|-------------------------------------------+-----------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------|
-| \href{\uADISCUSSstudy}{Canvas}            | \icoTLD uA Discussion: Study skills and course success overview           | Study skills and tips for this course                                                                                             |
-|-------------------------------------------+-----------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------|
-| \href{\uAINTROBoverview}{Canvas} [[*uA Intro 2: High-level overview][Textbook]] | \icoNEW uA Intro 2: High-level overview of programming and software development | We're going to talk about software development and core parts of programming to start from a design PoV before getting technical. |
-|-------------------------------------------+-----------------------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------|
+#+INCLUDE: "vars/introUA1welcome.org"
 
-\dirsection{Thursday}
+• \icoHYA uA Setup: Introductions!
 
-#+ATTR_LATEX: :mode table :align \treestyle
-|------------------------------------+------------------------+-------------------------|
-| *Links*                            | *Item*                 | *About*                 |
-|------------------------------------+------------------------+-------------------------|
-|                                    | Looking at APIs        |                         |
-|------------------------------------+------------------------+-------------------------|
-|                                    | UML Overview           |                         |
-|------------------------------------+------------------------+-------------------------|
-| \href{\uAPROJECT}{Canvas} [[*uA Project: Design models][Textbook]] | \icoPRJ Project part 1: Design | Designing some objects! |
-|------------------------------------+------------------------+-------------------------|
+#+INCLUDE: "vars/discussIntros.org"
+
+• \icoSET uA Setup: Gitlab username
+
+#+INCLUDE: "vars/setupUAgitlab.org"
+
+• Pre-test
+
+#+INCLUDE: "vars/exam1.org"
+
+\dirsection{Tuesday in-class}
+
+• Course overview and discussion
+
+• \icoTLD uA Discussion: Study skills and course success overview
+
+#+INCLUDE: "vars/discussUAstudy.org"
+
+• \icoNEW uA Intro 2: High-level overview of programming and software development
+
+#+INCLUDE: "vars/introUA2overview.org"
+
+\dirsection{Thursday in-class}
+
+• Looking at APIs
+
+• UML overview
+
+• Project part 1: Design ([[*uA Project: Design models][Textbook jump]])
+
+#+INCLUDE: "vars/projectA.org"
+
+
 
 
 \newpage
 ** Week 02 (\weekII) \unitB
 
-\dirsection{Before class}
+\workinprogress
 
-For Concept *Intros*, the Textbook reading has the same content as the Canvas
-assignment, though in some cases the Textbook goes into more detail.
-
-#+ATTR_LATEX: :mode table :align \treestyle
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-| *Links*                               | *Item*                                          | *About*                             |
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-| \href{\uBINTROAmain}{Canvas} [[*uB Intro 1: main() - Creating a C++ program][Textbook]] | \icoNEW uB Intro 1: main() - Creating a C++ program | The starting point of C++ programs. |
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-| \href{\uBINTROBvars}{Canvas} [[*uB Intro 2: Variables and data types][Textbook]] | \icoNEW uB Intro 2: Variables and data types        | Storing data in variables.          |
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-| \href{\uBINTROCcout}{Canvas} [[*uB Intro 3: cout - Console output][Textbook]] | \icoNEW uB Intro 3: cout - Character output         | Displaying text to the screen.      |
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-| \href{\uBINTRODcin}{Canvas} [[*uB Intro 4: cin - Console input][Textbook]]  | \icoNEW uB Intro 4: cin - Character input           | Getting input from the keyboard.    |
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-| \href{\uBINTROEargs}{Canvas} [[*uB Intro 5: Program arguments][Textbook]] | \icoNEW uB Intro 5: Program arguments               | Program inputs.                     |
-|---------------------------------------+-------------------------------------------------+-------------------------------------|
-
-\dirsection{Tuesday}
-
-You don't need to do ALL operating system setups - just for whatever system
-you're using!
-
-#+ATTR_LATEX: :mode table :align \treestyle
-|---------------------------------------+----------------------------------------+-----------------------------------|
-| *Links*                               | *Item*                                 | *About*                           |
-|---------------------------------------+----------------------------------------+-----------------------------------|
-| \href{\uBSETUPwin}{Canvas} [[*uB Setup 1: Windows - IDE, Source Control, and Dev Tools][Textbook]]   | \icoSET Windows setup                  | Only if you're on Windows.        |
-|---------------------------------------+----------------------------------------+-----------------------------------|
-| \href{\uBSETUPmac}{Canvas} [[*uB Setup 1: Mac - IDE, Source Control, and Dev Tools][Textbook]]   | \icoSET Mac setup                      | Only if you're on Mac.            |
-|---------------------------------------+----------------------------------------+-----------------------------------|
-| \href{\uBSETUPnix}{Canvas} [[*uB Setup 1: Linux - IDE, Source Control, and Dev Tools][Textbook]]   | \icoSET Linux setup                    | Only if you're on Linux.          |
-|---------------------------------------+----------------------------------------+-----------------------------------|
-| \href{\uBSETUPgit}{Canvas} [[*uB Setup 2: Git][Textbook]]   | \icoSET Git setup                      | ALL students need to do this one. |
-|---------------------------------------+----------------------------------------+-----------------------------------|
-| \href{\uBLABprogvar}{Canvas} [[*uB Lab: Programs and Variables][Textbook]] | \icoLAB uB Lab: Programs and Variables | Practice C++ basics.              |
-|---------------------------------------+----------------------------------------+-----------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyle
-|----------------------------------+-----------------------------+-------------------------------------------------|
-| *Links*                          | *Item*                      | *About*                                         |
-|----------------------------------+-----------------------------+-------------------------------------------------|
-| \href{\CANVAS}{Canvas}, [[*uB Project: Setup and build][Textbook]] | \icoPRJ uB Project: Setup and build | Getting the project downloaded, built, and run. |
-|----------------------------------+-----------------------------+-------------------------------------------------|
-
-
-\newpage
+# ... #\dirsection{Before class}
+# ... #
+# ... #For Concept *Intros*, the Textbook reading has the same content as the Canvas
+# ... #assignment, though in some cases the Textbook goes into more detail.
+# ... #
+# ... ##+ATTR_LATEX: :mode table :align \treestyle
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #| *Links*                               | *Item*                                          | *About*                             |
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #| \href{\uBINTROAmain}{Canvas} [[*uB Intro 1: main() - Creating a C++ program][Textbook]] | \icoNEW uB Intro 1: main() - Creating a C++ program | The starting point of C++ programs. |
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #| \href{\uBINTROBvars}{Canvas} [[*uB Intro 2: Variables and data types][Textbook]] | \icoNEW uB Intro 2: Variables and data types        | Storing data in variables.          |
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #| \href{\uBINTROCcout}{Canvas} [[*uB Intro 3: cout - Console output][Textbook]] | \icoNEW uB Intro 3: cout - Character output         | Displaying text to the screen.      |
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #| \href{\uBINTRODcin}{Canvas} [[*uB Intro 4: cin - Console input][Textbook]]  | \icoNEW uB Intro 4: cin - Character input           | Getting input from the keyboard.    |
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #| \href{\uBINTROEargs}{Canvas} [[*uB Intro 5: Program arguments][Textbook]] | \icoNEW uB Intro 5: Program arguments               | Program inputs.                     |
+# ... #|---------------------------------------+-------------------------------------------------+-------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... #
+# ... #You don't need to do ALL operating system setups - just for whatever system
+# ... #you're using!
+# ... #
+# ... ##+ATTR_LATEX: :mode table :align \treestyle
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #| *Links*                               | *Item*                                 | *About*                           |
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #| \href{\uBSETUPwin}{Canvas} [[*uB Setup 1: Windows - IDE, Source Control, and Dev Tools][Textbook]]   | \icoSET Windows setup                  | Only if you're on Windows.        |
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #| \href{\uBSETUPmac}{Canvas} [[*uB Setup 1: Mac - IDE, Source Control, and Dev Tools][Textbook]]   | \icoSET Mac setup                      | Only if you're on Mac.            |
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #| \href{\uBSETUPnix}{Canvas} [[*uB Setup 1: Linux - IDE, Source Control, and Dev Tools][Textbook]]   | \icoSET Linux setup                    | Only if you're on Linux.          |
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #| \href{\uBSETUPgit}{Canvas} [[*uB Setup 2: Git][Textbook]]   | \icoSET Git setup                      | ALL students need to do this one. |
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #| \href{\uBLABprogvar}{Canvas} [[*uB Lab: Programs and Variables][Textbook]] | \icoLAB uB Lab: Programs and Variables | Practice C++ basics.              |
+# ... #|---------------------------------------+----------------------------------------+-----------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyle
+# ... #|----------------------------------+-----------------------------+-------------------------------------------------|
+# ... #| *Links*                          | *Item*                      | *About*                                         |
+# ... #|----------------------------------+-----------------------------+-------------------------------------------------|
+# ... #| \href{\CANVAS}{Canvas}, [[*uB Project: Setup and build][Textbook]] | \icoPRJ uB Project: Setup and build | Getting the project downloaded, built, and run. |
+# ... #|----------------------------------+-----------------------------+-------------------------------------------------|
+# ... #
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # ----------------------------------------------------------------- CONTROL FLOW
 ** Week 03 (\weekIII) \unitC
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------------+---------------------------------------------------------------------------|
-| *Links*                                  | *Item*                                                                    |
-|------------------------------------------+---------------------------------------------------------------------------|
-| \href{\uABSTATUS}{Canvas}                | \icoSUP Status Update: Units A-B  - Let me know how the first few units went! |
-|------------------------------------------+---------------------------------------------------------------------------|
-| \href{\uCINTROAboolean}{Canvas} [[*uC Intro 1: Boolean logic][Textbook]] | \icoNEW uC Intro 1: Boolean logic                                             |
-|------------------------------------------+---------------------------------------------------------------------------|
-| \href{\uCINTROBifelse}{Canvas} [[*uC Intro 2: If/else if/else statements][Textbook]]  | \icoNEW uC Intro 2: If/else if/else statements                                |
-|------------------------------------------+---------------------------------------------------------------------------|
-| \href{\uCINTROCswitch}{Canvas} [[*uC Intro 3: switch statements][Textbook]]  | \icoNEW uC Intro 3: switch statements                                         |
-|------------------------------------------+---------------------------------------------------------------------------|
-| \href{\uCINTRODwhile}{Canvas} [[*uC Intro 4: While loops][Textbook]]   | \icoNEW uC Intro 4: While loops                                               |
-|------------------------------------------+---------------------------------------------------------------------------|
-| \href{\uCINTROEfor}{Canvas} [[*uC Intro 5: For loops][Textbook]]     | \icoNEW uC Intro 5: For loops                                                 |
-|------------------------------------------+---------------------------------------------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyle
-|-----------------------------------------+--------------------------------------|
-| *Links*                                 | *Item*                               |
-|-----------------------------------------+--------------------------------------|
-| \href{\uCDISCUSSerror}{Canvas} [[*uC Discussion: Deadly errors][Textbook]] | \icoTLD uC Discussion: Deadly errors |
-|-----------------------------------------+--------------------------------------|
-| \href{\uCLABctrlflo}{Canvas} [[*uC Lab: Control flow][Textbook]]   | \icoLAB uC Lab: Control flow         |
-|-----------------------------------------+--------------------------------------|
-
-\dirsection{Thursday} 💾
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+----------------------------------|
-| *Links*                            | *Item*                           |
-|------------------------------------+----------------------------------|
-| \href{\uCPROJECT}{Canvas} [[*uC Project: Control flow][Textbook]] | \icoPRJ uC Project: Control flow |
-|------------------------------------+----------------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| *Links*                                  | *Item*                                                                    |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| \href{\uABSTATUS}{Canvas}                | \icoSUP Status Update: Units A-B  - Let me know how the first few units went! |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| \href{\uCINTROAboolean}{Canvas} [[*uC Intro 1: Boolean logic][Textbook]] | \icoNEW uC Intro 1: Boolean logic                                             |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| \href{\uCINTROBifelse}{Canvas} [[*uC Intro 2: If/else if/else statements][Textbook]]  | \icoNEW uC Intro 2: If/else if/else statements                                |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| \href{\uCINTROCswitch}{Canvas} [[*uC Intro 3: switch statements][Textbook]]  | \icoNEW uC Intro 3: switch statements                                         |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| \href{\uCINTRODwhile}{Canvas} [[*uC Intro 4: While loops][Textbook]]   | \icoNEW uC Intro 4: While loops                                               |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #| \href{\uCINTROEfor}{Canvas} [[*uC Intro 5: For loops][Textbook]]     | \icoNEW uC Intro 5: For loops                                                 |
+# ... #|------------------------------------------+---------------------------------------------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyle
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #| *Links*                                 | *Item*                               |
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #| \href{\uCDISCUSSerror}{Canvas} [[*uC Discussion: Deadly errors][Textbook]] | \icoTLD uC Discussion: Deadly errors |
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #| \href{\uCLABctrlflo}{Canvas} [[*uC Lab: Control flow][Textbook]]   | \icoLAB uC Lab: Control flow         |
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #
+# ... #\dirsection{Thursday} 💾
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+----------------------------------|
+# ... #| *Links*                            | *Item*                           |
+# ... #|------------------------------------+----------------------------------|
+# ... #| \href{\uCPROJECT}{Canvas} [[*uC Project: Control flow][Textbook]] | \icoPRJ uC Project: Control flow |
+# ... #|------------------------------------+----------------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # ---------------------------------------------------------------------- STRUCTS
 ** Week 04 (\weekIV) \unitD
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-----------------------------------------+-----------------------|
-| *Links*                                 | *Item*                |
-|-----------------------------------------+-----------------------|
-| \href{\uDINTROstructs}{Canvas} [[*uD Intro: Structs][Textbook]] | \icoNEW uD Intro: Structs |
-|-----------------------------------------+-----------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------+-------------------------|
-| *Links*                               | *Item*                  |
-|---------------------------------------+-------------------------|
-| \href{\uDLABstructs}{Canvas} [[*uD Lab: Structs][Textbook]] | \icoLAB uD Lab: Structs |
-|---------------------------------------+-------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+------------------------------|
-| *Links*                            | *Item*                       |
-|------------------------------------+------------------------------|
-| \href{\uDPROJECT}{Canvas} [[*uD Project: Structs][Textbook]] | \icoPRJ  uD Project: Structs |
-|------------------------------------+------------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-----------------------------------------+-----------------------|
+# ... #| *Links*                                 | *Item*                |
+# ... #|-----------------------------------------+-----------------------|
+# ... #| \href{\uDINTROstructs}{Canvas} [[*uD Intro: Structs][Textbook]] | \icoNEW uD Intro: Structs |
+# ... #|-----------------------------------------+-----------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------+-------------------------|
+# ... #| *Links*                               | *Item*                  |
+# ... #|---------------------------------------+-------------------------|
+# ... #| \href{\uDLABstructs}{Canvas} [[*uD Lab: Structs][Textbook]] | \icoLAB uD Lab: Structs |
+# ... #|---------------------------------------+-------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+------------------------------|
+# ... #| *Links*                            | *Item*                       |
+# ... #|------------------------------------+------------------------------|
+# ... #| \href{\uDPROJECT}{Canvas} [[*uD Project: Structs][Textbook]] | \icoPRJ  uD Project: Structs |
+# ... #|------------------------------------+------------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # ------------------------------------------------------------ STRINGS, FILE I/O
 ** Week 05 (\weekV) \unitE
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-------------------------------------------+-------------------------------------------------------------------|
-| *Links*                                   | *Item*                                                            |
-|-------------------------------------------+-------------------------------------------------------------------|
-| \href{\uCDSTATUS}{Canvas}                 | \icoSUP Status Update: Units C-D                                  |
-|-------------------------------------------+-------------------------------------------------------------------|
-| \href{\uEINTROAstring}{Canvas} [[*uE Intro 1: Strings][Textbook]]   | \icoNEW uE Intro 1: String library                                |
-|-------------------------------------------+-------------------------------------------------------------------|
-| \href{\uEINTROBofstream}{Canvas} [[*uE Intro 2: File output with ofstream][Textbook]] | \icoNEW uE Intro 2: ofstream - Saving to text files with ofstream |
-|-------------------------------------------+-------------------------------------------------------------------|
-| \href{\uEINTROCifstream}{Canvas} [[*uE Intro 3: File input with ifstream][Textbook]] | \icoNEW uE Intro 3: ifstream - Loading text from files            |
-|-------------------------------------------+-------------------------------------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-----------------------------------------+-----------------------------------------------------------|
-| *Links*                                 | *Item*                                                    |
-|-----------------------------------------+-----------------------------------------------------------|
-| \href{\uEDISCUSSsecur}{Canvas} [[*uE Dicussion: Software security and data privacy][Textbook]] | \icoTLD uE Discussion: Software security and data privacy |
-|-----------------------------------------+-----------------------------------------------------------|
-| \href{\uELABstrfile}{Canvas} [[*uE Lab: Strings and File I/O][Textbook]]   | \icoLAB uE Lab: Strings and file I/O                      |
-|-----------------------------------------+-----------------------------------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+------------------------------|
-| *Links*                            | *Item*                       |
-|------------------------------------+------------------------------|
-| \href{\uEPROJECT}{Canvas} [[*uE Project: File I/O][Textbook]] | \icoPRJ uE Project: File I/O |
-|------------------------------------+------------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-------------------------------------------+-------------------------------------------------------------------|
+# ... #| *Links*                                   | *Item*                                                            |
+# ... #|-------------------------------------------+-------------------------------------------------------------------|
+# ... #| \href{\uCDSTATUS}{Canvas}                 | \icoSUP Status Update: Units C-D                                  |
+# ... #|-------------------------------------------+-------------------------------------------------------------------|
+# ... #| \href{\uEINTROAstring}{Canvas} [[*uE Intro 1: Strings][Textbook]]   | \icoNEW uE Intro 1: String library                                |
+# ... #|-------------------------------------------+-------------------------------------------------------------------|
+# ... #| \href{\uEINTROBofstream}{Canvas} [[*uE Intro 2: File output with ofstream][Textbook]] | \icoNEW uE Intro 2: ofstream - Saving to text files with ofstream |
+# ... #|-------------------------------------------+-------------------------------------------------------------------|
+# ... #| \href{\uEINTROCifstream}{Canvas} [[*uE Intro 3: File input with ifstream][Textbook]] | \icoNEW uE Intro 3: ifstream - Loading text from files            |
+# ... #|-------------------------------------------+-------------------------------------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-----------------------------------------+-----------------------------------------------------------|
+# ... #| *Links*                                 | *Item*                                                    |
+# ... #|-----------------------------------------+-----------------------------------------------------------|
+# ... #| \href{\uEDISCUSSsecur}{Canvas} [[*uE Dicussion: Software security and data privacy][Textbook]] | \icoTLD uE Discussion: Software security and data privacy |
+# ... #|-----------------------------------------+-----------------------------------------------------------|
+# ... #| \href{\uELABstrfile}{Canvas} [[*uE Lab: Strings and File I/O][Textbook]]   | \icoLAB uE Lab: Strings and file I/O                      |
+# ... #|-----------------------------------------+-----------------------------------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+------------------------------|
+# ... #| *Links*                            | *Item*                       |
+# ... #|------------------------------------+------------------------------|
+# ... #| \href{\uEPROJECT}{Canvas} [[*uE Project: File I/O][Textbook]] | \icoPRJ uE Project: File I/O |
+# ... #|------------------------------------+------------------------------|
+# ... #
+# ... #\newpage
 ** Week 06 (\weekVI) Break week :)
 
-#+ATTR_LATEX: :mode table :align \treestyleB
-|----------------------------+------------------------------------|
-| *Links*                    | *Item*                             |
-|----------------------------+------------------------------------|
-| \href{\uCDESTATUS}{Canvas} | \icoSUP Status Update: Units C-D-E |
-|----------------------------+------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-Maybe I'll play a documentary about algorithms??
-
-\dirsection{Thursday}
-Coworking day??
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|----------------------------+------------------------------------|
+# ... #| *Links*                    | *Item*                             |
+# ... #|----------------------------+------------------------------------|
+# ... #| \href{\uCDESTATUS}{Canvas} | \icoSUP Status Update: Units C-D-E |
+# ... #|----------------------------+------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... #Maybe I'll play a documentary about algorithms??
+# ... #
+# ... #\dirsection{Thursday}
+# ... #Coworking day??
 
 # ------------------------------------------------------------------------------
 # ------------------------------------------------------------- ARRAYS, POINTERS
-** Week 07 (\weekVII) \unitF \unitG
+** Week 07 (\weekVII) \unitF ,  \unitG
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------------+------------------------------------------------------------------|
-| *Links*                                  | *Item*                                                           |
-|------------------------------------------+------------------------------------------------------------------|
-| \href{\uFINTROAarrays}{Canvas} [[*uF Intro 1: Traditional arrays and storing lists of data][Textbook]]  | \icoNEW uF Intro 1: Traditional arrays and storing lists of data |
-|------------------------------------------+------------------------------------------------------------------|
-| \href{\uFINTROBstlarr}{Canvas} [[*uF Intro 2: STL Array and STL Vector][Textbook]]  | \icoNEW uF Intro 2: STL Array and STL Vector                     |
-|------------------------------------------+------------------------------------------------------------------|
-| \href{\uGINTROApointer}{Canvas} [[*uG Intro 1: Pointers and memory][Textbook]] | \icoNEW uG Intro 1: Pointers and memory                          |
-|------------------------------------------+------------------------------------------------------------------|
-| \href{\uGINTROBdynarr}{Canvas} [[*uG Intro 2: Dynamic arrays][Textbook]]  | \icoNEW uG Intro 2: Dynamic arrays                               |
-|------------------------------------------+------------------------------------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-----------------------------------------+---------------------------------------------------|
-| *Links*                                 | *Item*                                            |
-|-----------------------------------------+---------------------------------------------------|
-| \href{\uGDISCUSSfmeta}{Canvas} [[*uG Discussion: Case study: Facebook/Meta][Textbook]] | \icoTLD uG Discussion:  Case study: Facebook/Meta |
-|-----------------------------------------+---------------------------------------------------|
-| \href{\uFLABarrvect}{Canvas} [[*uF Lab: Arrays and vectors][Textbook]]   | \icoLAB uF Lab: Arrays and vectors                |
-|-----------------------------------------+---------------------------------------------------|
-| \href{\uFLABarrvect}{Canvas} [[*uG Lab: Pointers][Textbook]]   | \icoLAB uG Lab: Pointers                          |
-|-----------------------------------------+---------------------------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+------------------------------------------|
-| *Links*                            | *Item*                                   |
-|------------------------------------+------------------------------------------|
-| \href{\uGPROJECT}{Canvas} [[*uG Project: Arrays and pointers][Textbook]] | \icoPROJ uG Project: Arrays and pointers |
-|------------------------------------+------------------------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------------+------------------------------------------------------------------|
+# ... #| *Links*                                  | *Item*                                                           |
+# ... #|------------------------------------------+------------------------------------------------------------------|
+# ... #| \href{\uFINTROAarrays}{Canvas} [[*uF Intro 1: Traditional arrays and storing lists of data][Textbook]]  | \icoNEW uF Intro 1: Traditional arrays and storing lists of data |
+# ... #|------------------------------------------+------------------------------------------------------------------|
+# ... #| \href{\uFINTROBstlarr}{Canvas} [[*uF Intro 2: STL Array and STL Vector][Textbook]]  | \icoNEW uF Intro 2: STL Array and STL Vector                     |
+# ... #|------------------------------------------+------------------------------------------------------------------|
+# ... #| \href{\uGINTROApointer}{Canvas} [[*uG Intro 1: Pointers and memory][Textbook]] | \icoNEW uG Intro 1: Pointers and memory                          |
+# ... #|------------------------------------------+------------------------------------------------------------------|
+# ... #| \href{\uGINTROBdynarr}{Canvas} [[*uG Intro 2: Dynamic arrays][Textbook]]  | \icoNEW uG Intro 2: Dynamic arrays                               |
+# ... #|------------------------------------------+------------------------------------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-----------------------------------------+---------------------------------------------------|
+# ... #| *Links*                                 | *Item*                                            |
+# ... #|-----------------------------------------+---------------------------------------------------|
+# ... #| \href{\uGDISCUSSfmeta}{Canvas} [[*uG Discussion: Case study: Facebook/Meta][Textbook]] | \icoTLD uG Discussion:  Case study: Facebook/Meta |
+# ... #|-----------------------------------------+---------------------------------------------------|
+# ... #| \href{\uFLABarrvect}{Canvas} [[*uF Lab: Arrays and vectors][Textbook]]   | \icoLAB uF Lab: Arrays and vectors                |
+# ... #|-----------------------------------------+---------------------------------------------------|
+# ... #| \href{\uFLABarrvect}{Canvas} [[*uG Lab: Pointers][Textbook]]   | \icoLAB uG Lab: Pointers                          |
+# ... #|-----------------------------------------+---------------------------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+------------------------------------------|
+# ... #| *Links*                            | *Item*                                   |
+# ... #|------------------------------------+------------------------------------------|
+# ... #| \href{\uGPROJECT}{Canvas} [[*uG Project: Arrays and pointers][Textbook]] | \icoPROJ uG Project: Arrays and pointers |
+# ... #|------------------------------------+------------------------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # -------------------------------------------------------------------- FUNCTIONS
 ** Week 08 (\weekVIII) \unitH
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------------+--------------------------------------------|
-| *Links*                                     | *Item*                                     |
-|---------------------------------------------+--------------------------------------------|
-| \href{\uFGSTATUS}{Canvas}                   | \icoSUP Status Update: Units F-G           |
-|---------------------------------------------+--------------------------------------------|
-| \href{\uHINTROAfunctions}{Canvas} [[*uH Intro 1: Functions][Textbook]]  | \icoNEW uH Intro 1: Functions              |
-|---------------------------------------------+--------------------------------------------|
-| \href{\uHINTROBfuncstruct}{Canvas} [[*uH Intro 2: Functions with structs][Textbook]] | \icoNEW uH Intro 2: Functions with structs |
-|---------------------------------------------+--------------------------------------------|
-| \href{\uHINTROCfuncarray}{Canvas} [[*uH Intro 3: Functions with arrays][Textbook]]  | \icoNEW uH Intro 3: Functions with arrays  |
-|---------------------------------------------+--------------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------+---------------------------|
-| *Links*                               | *Item*                    |
-|---------------------------------------+---------------------------|
-| \href{\uHLABfunctio}{Canvas} [[*uH Lab: Functions][Textbook]] | \icoLAB uH Lab: Functions |
-|---------------------------------------+---------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+-------------------------------|
-| *Links*                            | *Item*                        |
-|------------------------------------+-------------------------------|
-| \href{\uHPROJECT}{Canvas} [[*uH Project: Functions][Textbook]] | \icoPRJ uH Project: Functions |
-|------------------------------------+-------------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------------+--------------------------------------------|
+# ... #| *Links*                                     | *Item*                                     |
+# ... #|---------------------------------------------+--------------------------------------------|
+# ... #| \href{\uFGSTATUS}{Canvas}                   | \icoSUP Status Update: Units F-G           |
+# ... #|---------------------------------------------+--------------------------------------------|
+# ... #| \href{\uHINTROAfunctions}{Canvas} [[*uH Intro 1: Functions][Textbook]]  | \icoNEW uH Intro 1: Functions              |
+# ... #|---------------------------------------------+--------------------------------------------|
+# ... #| \href{\uHINTROBfuncstruct}{Canvas} [[*uH Intro 2: Functions with structs][Textbook]] | \icoNEW uH Intro 2: Functions with structs |
+# ... #|---------------------------------------------+--------------------------------------------|
+# ... #| \href{\uHINTROCfuncarray}{Canvas} [[*uH Intro 3: Functions with arrays][Textbook]]  | \icoNEW uH Intro 3: Functions with arrays  |
+# ... #|---------------------------------------------+--------------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------+---------------------------|
+# ... #| *Links*                               | *Item*                    |
+# ... #|---------------------------------------+---------------------------|
+# ... #| \href{\uHLABfunctio}{Canvas} [[*uH Lab: Functions][Textbook]] | \icoLAB uH Lab: Functions |
+# ... #|---------------------------------------+---------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+-------------------------------|
+# ... #| *Links*                            | *Item*                        |
+# ... #|------------------------------------+-------------------------------|
+# ... #| \href{\uHPROJECT}{Canvas} [[*uH Project: Functions][Textbook]] | \icoPRJ uH Project: Functions |
+# ... #|------------------------------------+-------------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # -------------------------------------------------------------------- CLASSES I
 ** Week 09 (\weekIX) \unitI
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|----------------------------------------+-------------------------------------------------|
-| *Links*                                | *Item*                                          |
-|----------------------------------------+-------------------------------------------------|
-| \href{\uIINTROAoop}{Canvas} [[*uI Intro 1: Object Oriented Programming][Textbook]]   | \icoNEW uI Intro 1: Object Oriented Programming |
-|----------------------------------------+-------------------------------------------------|
-| \href{\uIINTROBclass}{Canvas} [[*uI Intro 2: Classes][Textbook]] | \icoNEW uI Intro 2: Class basics                |
-|----------------------------------------+-------------------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------+---------------------|
-| *Links*                               | *Item*              |
-|---------------------------------------+---------------------|
-| \href{\uILABclasses}{Canvas} [[*uI Lab: Classes][Textbook]] | \icoLAB uI Lab: Classes |
-|---------------------------------------+---------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+-----------------------------|
-| *Links*                            | *Item*                      |
-|------------------------------------+-----------------------------|
-| \href{\uIPROJECT}{Canvas} [[*uI Project: Classes][Textbook]] | \icoPRJ uI Project: Classes |
-|------------------------------------+-----------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|----------------------------------------+-------------------------------------------------|
+# ... #| *Links*                                | *Item*                                          |
+# ... #|----------------------------------------+-------------------------------------------------|
+# ... #| \href{\uIINTROAoop}{Canvas} [[*uI Intro 1: Object Oriented Programming][Textbook]]   | \icoNEW uI Intro 1: Object Oriented Programming |
+# ... #|----------------------------------------+-------------------------------------------------|
+# ... #| \href{\uIINTROBclass}{Canvas} [[*uI Intro 2: Classes][Textbook]] | \icoNEW uI Intro 2: Class basics                |
+# ... #|----------------------------------------+-------------------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------+---------------------|
+# ... #| *Links*                               | *Item*              |
+# ... #|---------------------------------------+---------------------|
+# ... #| \href{\uILABclasses}{Canvas} [[*uI Lab: Classes][Textbook]] | \icoLAB uI Lab: Classes |
+# ... #|---------------------------------------+---------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+-----------------------------|
+# ... #| *Links*                            | *Item*                      |
+# ... #|------------------------------------+-----------------------------|
+# ... #| \href{\uIPROJECT}{Canvas} [[*uI Project: Classes][Textbook]] | \icoPRJ uI Project: Classes |
+# ... #|------------------------------------+-----------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # ------------------------------------------------------------------- CLASSES II
 ** Week 10 (\weekX) \unitI (Continued)
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|--------------------------------------------+-----------------------------------------|
-| *Links*                                    | *Item*                                  |
-|--------------------------------------------+-----------------------------------------|
-| \href{\uIINTROCmoreclass}{Canvas} [[*uI Intro 3: More with classes][Textbook]] | \icoNEW uI Intro 3: More class features |
-|--------------------------------------------+-----------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-----------------------------------------+------------------------------------|
-| *Links*                                 | *Item*                             |
-|-----------------------------------------+------------------------------------|
-| \href{\uIDISCUSSdbias}{Canvas} [[*uI Discussion: Design bias][Textbook]] | \icoTLD uI Discussion: Design bias |
-|-----------------------------------------+------------------------------------|
-| \href{\uILABclasses}{Canvas} [[*uI Lab: Classes][Textbook]]   | \icoLAB uI Lab: Classes            |
-|-----------------------------------------+------------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+-----------------------------|
-| *Links*                            | *Item*                      |
-|------------------------------------+-----------------------------|
-| \href{\uIPROJECT}{Canvas} [[*uI Project: Classes][Textbook]] | \icoPRJ uI Project: Classes |
-|------------------------------------+-----------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|--------------------------------------------+-----------------------------------------|
+# ... #| *Links*                                    | *Item*                                  |
+# ... #|--------------------------------------------+-----------------------------------------|
+# ... #| \href{\uIINTROCmoreclass}{Canvas} [[*uI Intro 3: More with classes][Textbook]] | \icoNEW uI Intro 3: More class features |
+# ... #|--------------------------------------------+-----------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-----------------------------------------+------------------------------------|
+# ... #| *Links*                                 | *Item*                             |
+# ... #|-----------------------------------------+------------------------------------|
+# ... #| \href{\uIDISCUSSdbias}{Canvas} [[*uI Discussion: Design bias][Textbook]] | \icoTLD uI Discussion: Design bias |
+# ... #|-----------------------------------------+------------------------------------|
+# ... #| \href{\uILABclasses}{Canvas} [[*uI Lab: Classes][Textbook]]   | \icoLAB uI Lab: Classes            |
+# ... #|-----------------------------------------+------------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+-----------------------------|
+# ... #| *Links*                            | *Item*                      |
+# ... #|------------------------------------+-----------------------------|
+# ... #| \href{\uIPROJECT}{Canvas} [[*uI Project: Classes][Textbook]] | \icoPRJ uI Project: Classes |
+# ... #|------------------------------------+-----------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # -------------------------------------------------------------------- RECURSION
 ** Week 11 (\weekXI) \unitJ
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-------------------------------------------+----------------------------------|
-| *Links*                                   | *Item*                           |
-|-------------------------------------------+----------------------------------|
-| \href{\uHISTATUS}{Canvas}                 | \icoSUP Status Update: Units H-I |
-|-------------------------------------------+----------------------------------|
-| \href{\uJINTROrecursion}{Canvas} [[*uJ Intro: Recursion][Textbook]] | \icoNEW uJ Intro: Recursion      |
-|-------------------------------------------+----------------------------------|
-
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------+----------------------------------|
-| *Links*                               | *Item*                           |
-|---------------------------------------+----------------------------------|
-| \href{\uJLABrecursi}{Canvas} [[*uJ Lab: Recursion][Textbook]] | \icoLAB uJ Lab: Recursion basics |
-|---------------------------------------+----------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------+--------+
-| *Links*                         | *Item* |
-|---------------------------------+--------+
-# | \href{\}{Canvas} [[*][Textbook] |        |
-|---------------------------------+--------+
 \workinprogress
 
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-------------------------------------------+----------------------------------|
+# ... #| *Links*                                   | *Item*                           |
+# ... #|-------------------------------------------+----------------------------------|
+# ... #| \href{\uHISTATUS}{Canvas}                 | \icoSUP Status Update: Units H-I |
+# ... #|-------------------------------------------+----------------------------------|
+# ... #| \href{\uJINTROrecursion}{Canvas} [[*uJ Intro: Recursion][Textbook]] | \icoNEW uJ Intro: Recursion      |
+# ... #|-------------------------------------------+----------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------+----------------------------------|
+# ... #| *Links*                               | *Item*                           |
+# ... #|---------------------------------------+----------------------------------|
+# ... #| \href{\uJLABrecursi}{Canvas} [[*uJ Lab: Recursion][Textbook]] | \icoLAB uJ Lab: Recursion basics |
+# ... #|---------------------------------------+----------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------+--------+
+# ... #| *Links*                         | *Item* |
+# ... #|---------------------------------+--------+
+# ... ## | \href{\}{Canvas} [[*][Textbook] |        |
+# ... #|---------------------------------+--------+
+# ... #\workinprogress
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # ------------------------------------------------------------------ SEARCH/SORT
 ** Week 12 (\weekXII) \unitK
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-----------------------------------------+--------------------------------------|
-| *Links*                                 | *Item*                               |
-|-----------------------------------------+--------------------------------------|
-| \href{\uKINTROAsearch}{Canvas} [[*uK Intro 1: Searching algorithms][Textbook]] | 🆕 uK Intro 1: Searching algorithms |
-|-----------------------------------------+--------------------------------------|
-| \href{\uKINTROBsort}{Canvas} [[*uK Intro 2: Sorting algorithms][Textbook]]   | 🆕 uK Intro 2: Sorting algorithms   |
-|-----------------------------------------+--------------------------------------|
+\workinprogress
 
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|-----------------------------------------+----------------------------------------------|
-| *Links*                                 | *Item*                                       |
-|-----------------------------------------+----------------------------------------------|
-| \href{\uKDISCUSSpsaas}{Canvas} [[*uK Discussion: Product as a Service][Textbook]] | 💬 uK Discussion: Product as a Service      |
-|-----------------------------------------+----------------------------------------------|
-| \href{\uKLABsearchs}{Canvas} [[*uK Lab: Searching and sorting][Textbook]]   | 💾 uK Lab: Searching and Sorting algorithms |
-|-----------------------------------------+----------------------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------+---------------------------------------|
-| *Links*                            | *Item*                                |
-|------------------------------------+---------------------------------------|
-| \href{\uKPROJECT}{Canvas} [[*uK Project: Searching and sorting][Textbook]] | 💻 uK Project: Searching and sorting |
-|------------------------------------+---------------------------------------|
-
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #| *Links*                                 | *Item*                               |
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #| \href{\uKINTROAsearch}{Canvas} [[*uK Intro 1: Searching algorithms][Textbook]] | 🆕 uK Intro 1: Searching algorithms |
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #| \href{\uKINTROBsort}{Canvas} [[*uK Intro 2: Sorting algorithms][Textbook]]   | 🆕 uK Intro 2: Sorting algorithms   |
+# ... #|-----------------------------------------+--------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|-----------------------------------------+----------------------------------------------|
+# ... #| *Links*                                 | *Item*                                       |
+# ... #|-----------------------------------------+----------------------------------------------|
+# ... #| \href{\uKDISCUSSpsaas}{Canvas} [[*uK Discussion: Product as a Service][Textbook]] | 💬 uK Discussion: Product as a Service      |
+# ... #|-----------------------------------------+----------------------------------------------|
+# ... #| \href{\uKLABsearchs}{Canvas} [[*uK Lab: Searching and sorting][Textbook]]   | 💾 uK Lab: Searching and Sorting algorithms |
+# ... #|-----------------------------------------+----------------------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------+---------------------------------------|
+# ... #| *Links*                            | *Item*                                |
+# ... #|------------------------------------+---------------------------------------|
+# ... #| \href{\uKPROJECT}{Canvas} [[*uK Project: Searching and sorting][Textbook]] | 💻 uK Project: Searching and sorting |
+# ... #|------------------------------------+---------------------------------------|
+# ... #
+# ... #\newpage
 # ------------------------------------------------------------------------------
 # ----------------------------------------------------------------- COMP/INHERIT
 ** Week 13 (\weekXIII) \unitL
 
-\dirsection{Before class}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------------+--------------------------------------------------------|
-| *Links*                                     | *Item*                                                 |
-|---------------------------------------------+--------------------------------------------------------|
-| \href{\uLINTROcompinherit}{Canvas} [[*uL Intro: Composition and inheritance with classes][Textbook]] | 🆕 uL Intro: Composition and inheritance with classes |
-|---------------------------------------------+--------------------------------------------------------|
-
-\dirsection{Tuesday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------------------------------------+------------------------------------------------------|
-| *Links*                               | *Item*                                               |
-|---------------------------------------+------------------------------------------------------|
-| \href{\uLLABinherit}{Canvas} [[*uL Lab: Composition and inheritance with classes][Textbook]] | 💾 uL Lab: Composition and inheritance with classes |
-|---------------------------------------+------------------------------------------------------|
-
-\dirsection{Thursday}
-#+ATTR_LATEX: :mode table :align \treestyleB
-|---------+--------|
-| *Links* | *Item* |
-|---------+--------|
 \workinprogress
 
-\newpage
+# ... #\dirsection{Before class}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------------+--------------------------------------------------------|
+# ... #| *Links*                                     | *Item*                                                 |
+# ... #|---------------------------------------------+--------------------------------------------------------|
+# ... #| \href{\uLINTROcompinherit}{Canvas} [[*uL Intro: Composition and inheritance with classes][Textbook]] | 🆕 uL Intro: Composition and inheritance with classes |
+# ... #|---------------------------------------------+--------------------------------------------------------|
+# ... #
+# ... #\dirsection{Tuesday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------------------------------------+------------------------------------------------------|
+# ... #| *Links*                               | *Item*                                               |
+# ... #|---------------------------------------+------------------------------------------------------|
+# ... #| \href{\uLLABinherit}{Canvas} [[*uL Lab: Composition and inheritance with classes][Textbook]] | 💾 uL Lab: Composition and inheritance with classes |
+# ... #|---------------------------------------+------------------------------------------------------|
+# ... #
+# ... #\dirsection{Thursday}
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|---------+--------|
+# ... #| *Links* | *Item* |
+# ... #|---------+--------|
+# ... #\workinprogress
+# ... #
+# ... #\newpage
 ** Week 14 (\weekXIV) Thanksgiving week
 
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------------+-------------------------------------------|
-| *Links*                                  | *Item*                                    |
-|------------------------------------------+-------------------------------------------|
-| \href{\uJKLSTATUS}{Canvas}               | 🙆 Status Update: Units J-K-L            |
-|------------------------------------------+-------------------------------------------|
-| \href{\uMDISCUSStrend}{Canvas}  [[*uM Discussion: Current trends in Tech][Textbook]] | 💬 uM Discussion: Current trends in Tech |
-|------------------------------------------+-------------------------------------------|
-
 \workinprogress
+
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------------+-------------------------------------------|
+# ... #| *Links*                                  | *Item*                                    |
+# ... #|------------------------------------------+-------------------------------------------|
+# ... #| \href{\uJKLSTATUS}{Canvas}               | 🙆 Status Update: Units J-K-L            |
+# ... #|------------------------------------------+-------------------------------------------|
+# ... #| \href{\uMDISCUSStrend}{Canvas}  [[*uM Discussion: Current trends in Tech][Textbook]] | 💬 uM Discussion: Current trends in Tech |
+# ... #|------------------------------------------+-------------------------------------------|
 
 ** Week 15 (\weekXV) Exam week
-#+ATTR_LATEX: :mode table :align \treestyleB
-|------------------------------------------+-----------------------------------------------|
-| *Links*                                  | *Item*                                        |
-|------------------------------------------+-----------------------------------------------|
-| \href{\uZDISCUSSpract}{Canvas}  [[*uZ Discussion: Practice between semesters][Textbook]] | 💬 uZ Discussion: Practice between semesters |
-|------------------------------------------+-----------------------------------------------|
 
 \workinprogress
 
+# ... ##+ATTR_LATEX: :mode table :align \treestyleB
+# ... #|------------------------------------------+-----------------------------------------------|
+# ... #| *Links*                                  | *Item*                                        |
+# ... #|------------------------------------------+-----------------------------------------------|
+# ... #| \href{\uZDISCUSSpract}{Canvas}  [[*uZ Discussion: Practice between semesters][Textbook]] | 💬 uZ Discussion: Practice between semesters |
+# ... #|------------------------------------------+-----------------------------------------------|
+
 ** Week 16 (\weekXVI) FINALS WEEK
+
 \workinprogress
 
 \newpage
@@ -693,194 +632,206 @@ Coworking day??
 ** *Concept introductions*
 
 *** uA Intro 1: Welcome to CS 200!
-Link: \href{\uAINTROAwelcome}{\uAINTROAwelcome}
+#+INCLUDE:"vars/introUA1welcome.org"
 #+INCLUDE:"../share/intros/RWCourse.org"
 \newpage
 
 *** uA Intro 2: High-level overview
-Link: \href{\uAINTROBoverview}{\uAINTROBoverview}
+#+INCLUDE:"vars/introUA2overview.org"
 \workinprogress
 \newpage
 
 *** uA Setup: GitLab
-Link: \href{\uASETUPgitlab}{\uASETUPgitlab}
+#+INCLUDE:"vars/setupUAgitlab.org"
 \workinprogress
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uB Setup 1: Windows - IDE, Source Control, and Dev Tools
+#+INCLUDE:"vars/setupUB1win.org"
 Link: \href{\uBSETUPwin}{\uBSETUPwin}
 - [ ] TODO: uB Setup 1 Windows
 \workinprogress
 \newpage
 
-*** uB Setup 1: Mac - IDE, Source Control, and Dev Tools
-Link: \href{\uBSETUPmac}{\uBSETUPmac}
-- [ ] TODO: uB Setup 1 Mac
-\workinprogress
-\newpage
-
 *** uB Setup 1: Linux - IDE, Source Control, and Dev Tools
+#+INCLUDE:"vars/setupUB2nix.org"
 Link: \href{\uBSETUPnix}{\uBSETUPnix}
 - [ ] TODO: uB Setup 1 Linux
 \workinprogress
 \newpage
 
+*** uB Setup 1: Mac - IDE, Source Control, and Dev Tools
+#+INCLUDE:"vars/setupUB3mac.org"
+Link: \href{\uBSETUPmac}{\uBSETUPmac}
+- [ ] TODO: uB Setup 1 Mac
+\workinprogress
+\newpage
+
 *** uB Setup 2: Git
+#+INCLUDE:"vars/setupUB4git.org"
 Link: \href{\uBSETUPgit}{\uBSETUPgit}
 - [ ] TODO: uB Setup Git
 \workinprogress
 \newpage
 
 *** uB Intro 1: main() - Creating a C++ program
-Link: \href{\uBINTROAmain}{\uBINTROAmain}
+#+INCLUDE:"vars/introUB1main.org"
 #+INCLUDE:"intros/CPPBasics_1_main.org"
 \newpage
 
 *** uB Intro 2: Variables and data types
-Link: \href{\uBINTROBvars}{\uBINTROBvars}
+#+INCLUDE:"vars/introUB2variables.org"
 #+INCLUDE:"intros/CPPBasics_2_Variables.org"
 \newpage
 
 *** uB Intro 3: cout - Console output
-Link: \href{\uBINTROCcout}{\uBINTROCcout}
+#+INCLUDE:"vars/introUB3cout.org"
 #+INCLUDE:"intros/CPPBasics_3_cout.org"
 \newpage
 
 *** uB Intro 4: cin - Console input
-Link: \href{\uBINTRODcin}{\uBINTRODcin}
+#+INCLUDE:"vars/introUB4cin.org"
 #+INCLUDE:"intros/CPPBasics_3_cin.org"
 \newpage
 
 *** uB Intro 5: Program arguments
-Link: \href{\uBINTROEargs}{\uBINTROEargs}
+#+INCLUDE:"vars/introUB5args.org"
 #+INCLUDE:"intros/ProgramArguments.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 
 *** uC Intro 1: Boolean logic
-Link: \href{\uCINTROAboolean}{\uCINTROAboolean}
+#+INCLUDE:"vars/introUC1boolexpr.org"
 #+INCLUDE:"intros/BooleanLogic.org"
 \newpage
 
 *** uC Intro 2: If/else if/else statements
-Link: \href{\uCINTROBifelse}{\uCINTROBifelse}
+#+INCLUDE:"vars/introUC2ifelse.org"
 #+INCLUDE:"intros/IfStatements.org"
 \newpage
 
 *** uC Intro 3: switch statements
-Link: \href{\uCINTROCswitch}{\uCINTROCswitch}
+#+INCLUDE:"vars/introUC3switch.org"
 #+INCLUDE:"intros/SwitchStatements.org"
 \newpage
 
 *** uC Intro 4: While loops
-Link: \href{\uCINTRODwhile}{\uCINTRODwhile}
+#+INCLUDE:"vars/introUC4while.org"
 #+INCLUDE:"intros/WhileLoops.org"
 \newpage
 
 *** uC Intro 5: For loops
-Link: \href{\uCINTROEfor}{\uCINTROEfor}
+#+INCLUDE:"vars/introUC5for.org"
 #+INCLUDE:"intros/ForLoops.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uD Intro: Structs
-Link: \href{\uDINTROstructs}{\uDINTROstructs}
+#+INCLUDE:"vars/introUDstructs.org"
 #+INCLUDE:"intros/Structs.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uE Intro 1: Strings
-Link: \href{\uEINTROAstring}{\uEINTROAstring}
+#+INCLUDE:"vars/introUE1string.org"
 #+INCLUDE:"intros/Strings.org"
 \newpage
 
 *** uE Intro 2: File output with ofstream
-Link: \href{\uEINTROBofstream}{\uEINTROBofstream}
+#+INCLUDE:"vars/introUE2ofstream.org"
 #+INCLUDE:"intros/FileIO.org"
 \newpage
 
 *** uE Intro 3: File input with ifstream
-Link: \href{\uEINTROCifstream}{\uEINTROCifstream}
+#+INCLUDE:"vars/introUE3ifstream.org"
 \workinprogress
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uF Intro 1: Traditional arrays and storing lists of data
+#+INCLUDE:"vars/introUF1arrays.org"
 Link: \href{\uFINTROAarrays}{\uFINTROAarrays}
 #+INCLUDE:"intros/TraditionalArrays.org"
 \newpage
 
 *** uF Intro 2: STL Array and STL Vector
+#+INCLUDE:"vars/introUF2stl.org"
 Link: \href{\uFINTROBstlarr}{\uFINTROBstlarr}
 #+INCLUDE:"intros/STLArraysVectors.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uG Intro 1: Pointers and memory
+#+INCLUDE:"vars/introUG1pointers.org"
 Link: \href{\uGINTROApointer}{\uGINTROApointer}
 #+INCLUDE:"../share/intros/PointerBasics.org"
 \newpage
 
 
 *** uG Intro 2: Dynamic arrays
+#+INCLUDE:"vars/introUG2dynarr.org"
 Link: \href{\uHINTROAfunctions}{\uHINTROAfunctions}
 #+INCLUDE:"intros/Functions.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uH Intro 1: Functions
+#+INCLUDE:"vars/introUH1functions.org"
 Link: \href{\uHINTROAfunctions}{\uHINTROAfunctions}
 #+INCLUDE:"intros/Functions.org"
 \newpage
 
 *** uH Intro 2: Functions with structs
+#+INCLUDE:"vars/introUH2funcstruct.org"
 Link: \href{\uHINTROBfuncstruct}{\uHINTROBfuncstruct}
 \workinprogress
 \newpage
 
 *** uH Intro 3: Functions with arrays
+#+INCLUDE:"vars/introUH3funcarray.org"
 Link: \href{\uHINTROCfuncarray}{\uHINTROCfuncarray}
 \workinprogress
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uI Intro 1: Object Oriented Programming
-Link: \href{\uIINTROAoop}{\uIINTROAoop}
+#+INCLUDE:"vars/introUI1oop.org"
 #+INCLUDE:"intros/OOPandUML.org"
 \newpage
 
 *** uI Intro 2: Classes
-Link: \href{\uIINTROBclass}{\uIINTROBclass}
+#+INCLUDE:"vars/introUI2classes.org"
 #+INCLUDE:"intros/Classes.org"
 \newpage
 
 *** uI Intro 3: More with classes
-Link: \href{\uIINTROCmoreclass}{\uIINTROCmoreclass}
+#+INCLUDE:"vars/introUI3moreclasses.org"
 \workinprogress
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uJ Intro: Recursion
-Link: \href{\uJINTROrecursion}{\uJINTROrecursion}
+#+INCLUDE:"vars/introUJrecursion.org"
 #+INCLUDE:"../share/intros/RecursionBasics.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uK Intro 1: Searching algorithms
-Link: \href{\uKINTROAsearch}{\uKINTROAsearch}
+#+INCLUDE:"vars/introUK1search.org"
 #+INCLUDE:"intros/Search.org"
 \newpage
 
 *** uK Intro 2: Sorting algorithms
+#+INCLUDE:"vars/introUK2sort.org"
 Link: \href{\uKINTROBsort}{\uKINTROBsort}
 #+INCLUDE:"intros/Sort.org"
 \newpage
 
 # ------------------------------------------------------------------------------
 *** uL Intro: Composition and inheritance with classes
-Link: \href{\uLINTROcompinherit}{\uLINTROcompinherit}
+#+INCLUDE:"vars/introULinherit.org"
 #+INCLUDE:"intros/Inheritance.org"
 
 \newpage
@@ -925,57 +876,57 @@ Run your program in the terminal with:
 
 \newpage
 *** uB Lab: Programs and Variables
-- Link: \href{\uBLABprogvar}{\uBLABprogvar}
+#+INCLUDE: "vars/labUBvariables.org"
 #+INCLUDE: "labs/uB_ProgramsAndVariables/instructions.org"
 \newpage
 
 *** uC Lab: Control flow
-Link: \href{\uCLABctrlflo}{\uCLABctrlflo}
+#+INCLUDE: "vars/labUCcontrolflow.org"
 #+INCLUDE: "labs/uC_ControlFlow/instructions.org"
 \newpage
 
 *** uD Lab: Structs
-Link: \href{\uDLABstructs}{\uDLABstructs}
+#+INCLUDE: "vars/labUDstructs.org"
 #+INCLUDE: "labs/uD_Structs/instructions.org"
 \newpage
 
 *** uE Lab: Strings and File I/O
-Link: \href{\uELABstrfile}{\uELABstrfile}
+#+INCLUDE: "vars/labUEstringsfileio.org"
 #+INCLUDE: "labs/uE_StringsAndFileIO/instructions.org"
 \newpage
 
 *** uF Lab: Arrays and vectors
-Link: \href{\uFLABarrvect}{\uFLABarrvect}
+#+INCLUDE: "vars/labUFarrays.org"
 #+INCLUDE: "labs/uF_ArraysVectors/instructions.org"
 \newpage
 
 *** uG Lab: Pointers
-Link: \href{\uGLABpointer}{\uGLABpointer}
+#+INCLUDE: "vars/labUGpointers.org"
 #+INCLUDE: "labs/uG_Pointers/instructions.org"
 \newpage
 
 *** uH Lab: Functions
-Link: \href{\uHLABfunctio}{\uHLABfunctio}
+#+INCLUDE: "vars/labUHfunctions.org"
 #+INCLUDE: "labs/uH_Functions/instructions.org"
 \newpage
 
 *** uI Lab: Classes
-Link: \href{\uILABclasses}{\uILABclasses}
+#+INCLUDE: "vars/labUIclasses.org"
 #+INCLUDE: "labs/uI_Classes/instructions.org"
 \newpage
 
 *** uJ Lab: Recursion
-Link: \href{\uJLABrecursi}{\uJLABrecursi}
+#+INCLUDE: "vars/labUJrecursion.org"
 #+INCLUDE: "labs/uJ_Recursion/instructions.org"
 \newpage
 
 *** uK Lab: Searching and sorting
-Link: \href{\uKLABsearchs}{\uKLABsearchs}
+#+INCLUDE: "vars/labUKsearchsort.org"
 #+INCLUDE: "labs/uK_SearchingSorting/instructions.org"
 \newpage
 
 *** uL Lab: Composition and inheritance with classes
-Link: \href{\uLLABinherit}{\uLLABinherit}
+#+INCLUDE: "vars/labULinherit.org"
 #+INCLUDE:"labs/uL_CompositionInheritance/instructions.org"
 
 \newpage
@@ -983,49 +934,49 @@ Link: \href{\uLLABinherit}{\uLLABinherit}
 ** *Tech literacy*
 
 *** uA Discussion: Study skills and course success overview
-Link: \href{\uADISCUSSstudy}{\uADISCUSSstudy}
+#+INCLUDE: "vars/discussUAstudy.org"
 - [ ] TODO: Discussion: Study skills and course success overview
 \workinprogress
 # \newpage
 
 *** uC Discussion: Deadly errors
-Link: \href{\uCDISCUSSerror}{\uCDISCUSSerror}
+#+INCLUDE: "vars/discussUCerrors.org"
 - [ ] TODO: uC Discussion: Deadly errors
 \workinprogress
 # \newpage
 
 *** uE Dicussion: Software security and data privacy
-Link: \href{\uEDISCUSSsecur}{\uEDISCUSSsecur}
+#+INCLUDE: "vars/discussUEsecurity.org"
 - [ ] TODO: uE Dicussion: Software security and data privacy
 \workinprogress
 # \newpage
 
 *** uG Discussion: Case study: Facebook/Meta
-Link: \href{\uGDISCUSSfmeta}{\uGDISCUSSfmeta}
+#+INCLUDE: "vars/discussUGmeta.org"
 - [ ] TODO: uG Discussion: Case study: Facebook/Meta
 \workinprogress
 # \newpage
 
 *** uI Discussion: Design bias
-Link: \href{\uIDISCUSSdbias}{\uIDISCUSSdbias}
+#+INCLUDE: "vars/discussUIbias.org"
 - [ ] TODO: uI Discussion: Design bias
 \workinprogress
 # \newpage
 
 *** uK Discussion: Product as a Service
-Link: \href{\uKDISCUSSpsaas}{\uKDISCUSSpsaas}
+#+INCLUDE: "vars/discussUKsaas.org"
 - [ ] TODO: uK Discussion: Product as a Service
 \workinprogress
 # \newpage
 
 *** uM Discussion: Current trends in Tech
-Link: \href{\uMDISCUSStrend}{\uMDISCUSStrend}
+#+INCLUDE: "vars/discussUMtrends.org"
 - [ ] TODO: uM Discussion: Current trends in Tech
 \workinprogress
 # \newpage
 
 *** uZ Discussion: Practice between semesters
-Link: \href{\uZDISCUSSpract}{\uZDISCUSSpract}
+#+INCLUDE: "vars/discussPractice.org"
 - [ ] TODO: uZ Discussion: Practice between semesters
 \workinprogress
 
@@ -1036,61 +987,62 @@ Link: \href{\uZDISCUSSpract}{\uZDISCUSSpract}
 - Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
 
 *** uA Project: Design models
-Link: \href{\uAPROJECT}{\uAPROJECT}
+#+INCLUDE: "vars/projectA.org"
 # #+INCLUDE: "projects/milestone01.org"
 - [ ] TODO: uA Project: Design models
 \workinprogress
 \newpage
 
 *** uB Project: Setup and build
-Link: \href{\uBPROJECT}{\uBPROJECT}
+#+INCLUDE: "vars/projectB.org"
 - [ ] TODO: uB Project: Setup and build
 \workinprogress
 \newpage
 
 *** uC Project: Control flow
-Link: \href{\uCPROJECT}{\uCPROJECT}
+#+INCLUDE: "vars/projectC.org"
 - [ ] TODO: uC Project: Control flow
 \workinprogress
 \newpage
 
 *** uD Project: Structs
-Link: \href{\uDPROJECT}{\uDPROJECT}
+#+INCLUDE: "vars/projectD.org"
 - [ ] TODO: uD Project: Structs
 \workinprogress
 \newpage
 
 *** uE Project: File I/O
-Link: \href{\uEPROJECT}{\uEPROJECT}
+#+INCLUDE: "vars/projectE.org"
 - [ ] TODO: uE Project: File I/O
 \workinprogress
 \newpage
 
 *** uG Project: Arrays and pointers
-Link: \href{\uGPROJECT}{\uGPROJECT}
+#+INCLUDE: "vars/projectG.org"
 - [ ] TODO: uG Project: Arrays and pointers
 \workinprogress
 \newpage
 
 *** uH Project: Functions
-Link: \href{\uHPROJECT}{\uHPROJECT}
+#+INCLUDE: "vars/projectH.org"
 - [ ] TODO: uH Project: Functions
 \workinprogress
 \newpage
 
 *** uI Project: Classes
-Link: \href{\uIPROJECT}{\uIPROJECT}
+#+INCLUDE: "vars/projectI.org"
 - [ ] TODO: uI Project: Classes
 \workinprogress
 \newpage
 
 *** uK Project: Searching and sorting
-Link: \href{\uKPROJECT}{\uKPROJECT}
+#+INCLUDE: "vars/projectK.org"
 - [ ] TODO: uK Project: Searching and sorting
 \workinprogress
 \newpage
 
 *** uM Project: WIP
+#+INCLUDE: "vars/projectM.org"
 - [ ] TODO: uM Project: WIP
 \workinprogress
 \newpage

@@ -1,27 +1,13 @@
 # -*- mode: org -*-
 #+TITLE: CS 200: Concepts of Programming using C++ (Fall 2025)
-#+AUTHOR: Rachel Wil Sha Singh
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
 
 #+OPTIONS: toc:3
-
-# #+LaTeX_CLASS_OPTIONS: [a4paper,twoside]
-#+LATEX_HEADER: \usepackage{../latex/rwlatex}
-#+LATEX_HEADER: \usepackage[utf8]{inputenc}
-#+LATEX_HEADER: \usepackage{graphicx}
-#+LATEX_HEADER: \usepackage{titlesec}
-#+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
-#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
-
-#+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
-#+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
 --------------------------------------------------------------------
-# - *I will be updating this book with semester content as the semester
-# goes on.* By the end of this semester, you will be able to download this
-# PDF as an archive of the class topics.
 - Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh
    is licensed under CC BY 4.0. To view a copy of this license,
    visit http://creativecommons.org/licenses/by/4.0/
