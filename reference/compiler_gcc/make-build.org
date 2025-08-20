@@ -1,5 +1,15 @@
+# -*- mode: org -*-
+#+TITLE: RW's courses - Quick reference
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
 
-*How to build from the terminal using Makefiles:*
+#+OPTIONS: toc:nil
+#+OPTIONS: num:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+
+* How to build from the terminal using Makefiles:
 
 [[file:../../images/reference/gcc/build_terminal_makefile_openterminal.png]]
 

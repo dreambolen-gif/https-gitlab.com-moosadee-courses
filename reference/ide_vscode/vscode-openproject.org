@@ -1,4 +1,14 @@
+# -*- mode: org -*-
+#+TITLE: RW's courses - Quick reference
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
 
+#+OPTIONS: toc:nil
+#+OPTIONS: num:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+* How to open your "project" in VS Code
 - *Open in VS Code:*
   #+ATTR_LATEX: :width 0.6\textwidth
   [[file:../../images/reference/vscode/vscode_open1.png]]

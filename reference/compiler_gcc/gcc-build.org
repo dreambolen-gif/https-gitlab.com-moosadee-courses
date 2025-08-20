@@ -1,3 +1,14 @@
+# -*- mode: org -*-
+#+TITLE: RW's courses - Quick reference
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
+
+#+OPTIONS: toc:nil
+#+OPTIONS: num:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+* Building your program with g++
 Make sure your terminal is in the correct directory that contains your
 C++ source files. Use the =ls= command to check what files are available:
 

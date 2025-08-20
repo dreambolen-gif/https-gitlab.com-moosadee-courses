@@ -2,176 +2,253 @@
 #+TITLE: CS 200: Concepts of Programming using C++ (Fall 2025)
 #+AUTHOR: Rachel Wil Sha "Moose" Singh
 
-#+OPTIONS: toc:3
+#+OPTIONS: toc:nil
+#+OPTIONS: num:nil
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
 --------------------------------------------------------------------
-- Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh
-   is licensed under CC BY 4.0. To view a copy of this license,
-   visit http://creativecommons.org/licenses/by/4.0/
-- Digital textbooks: https://moosadee.gitlab.io/courses/
-- These course documents are written in *emacs orgmode* and the files can
-  be found here:
-  https://gitlab.com/moosadee/courses
-- Dedicated to a better world, and those who work to try to create one.
---------------------------------------------------------------------
 
-* Fall 2025
+* Homepage
 
-- [[file:course-nav.org][Navigating the course and this book]]
-- [[file:schedule.org][Tentative schedule]]
+** Jump to week
+
+Week 01 (Aug 26)
+Week 02 (Sept 02)
+
+|------+---------+----------------------------------------------|
+| Week | Tuesday | Topics                                       |
+|------+---------+----------------------------------------------|
+|    1 | AUG 26  | Unit 00: Welcome, high-level overview        |
+|------+---------+----------------------------------------------|
+|    2 | SEP 02  | Unit 01: Setup, programs, variables, I/O     |
+|------+---------+----------------------------------------------|
+|    3 | SEP 09  | Unit 02: Control flow - Branching and looping |
+|------+---------+----------------------------------------------|
+|    4 | SEP 16  | Unit 03: Structs                             |
+|------+---------+----------------------------------------------|
+|    5 | SEP 23  | Unit 04: Strings, file I/O                   |
+|------+---------+----------------------------------------------|
+|    6 | SEP 30  | Break week :)                                |
+|------+---------+----------------------------------------------|
+|    7 | OCT 07  | Unit 05: Arrays and vectors, Unit 06: Pointers |
+|------+---------+----------------------------------------------|
+|    8 | OCT 14  | Unit 07: Functions                           |
+|------+---------+----------------------------------------------|
+|    9 | OCT 21  | Unit 08: Classes                             |
+|------+---------+----------------------------------------------|
+|   10 | OCT 28  | Unit 08: Classes (continued)                 |
+|------+---------+----------------------------------------------|
+|   11 | NOV 04  | Unit 09: Recursion basics                    |
+|------+---------+----------------------------------------------|
+|   12 | NOV 11  | Unit 10: Searching and sorting algorithms    |
+|------+---------+----------------------------------------------|
+|   13 | NOV 18  | Unit 11: Composition and inheritance         |
+|------+---------+----------------------------------------------|
+|   14 | NOV 25  | Thanksgiving week                            |
+|------+---------+----------------------------------------------|
+|   15 | DEC 02  | Exam week                                    |
+|------+---------+----------------------------------------------|
+|   16 | DEC 09  | Finals week                                  |
+|------+---------+----------------------------------------------|
 
 
---------------------------------------------------------------------
+# --------------------------------------------------------------------
 
-* Course contents
 
-# ------------------------------------------------------------------ Intros
 
-** Concept introductions
 
-- [[file:../share/intros/RWCourse.org][Unit 1 Intro: Welcome to the course!]]
-- [[file:../share/intros/AcademicHonesty.org][Unit 1 Intro: Ethics and Academic Honesty]]
-- [[file:../share/intros/Setup.org][Unit 1 Intro: Setup]]
-- [[file:intros/CPPBasics_1_main.org][Unit 2 Intro: main() - Structure of a C++ program]]
-- [[file:intros/CPPBasics_2_Variables.org][Unit 2 Intro: Variables and data types]]
-- [[file:intros/CPPBasics_3_cout.org][Unit 2 Intro: cout - Console output]]
-- [[file:intros/CPPBasics_3_cin.org][Unit 2 Intro: cin - Console input]]
-- [[file:intros/ProgramArguments.org][Unit 2 Intro: Program arguments]]
-- [[file:intros/BooleanLogic.org][Unit 3 Intro: Boolean logic]]
-- [[file:intros/IfStatements.org][Unit 3 Intro: If/else if/else statements]]
-- [[file:intros/SwitchStatements.org][Unit 3 Intro: switch statements]]
-- [[file:intros/WhileLoops.org][Unit 3 Intro: While loops]]
-- [[file:intros/ForLoops.org][Unit 3 Intro: For loops]]
-- [[file:intros/Structs.org][Unit 4 Intro: Structs]]
-- [[file:intros/Strings.org][Unit 5 Intro: Strings]]
-- [[file:intros/FileIO.org][Unit 5 Intro: File input/output with ifstream and ofstream]]
-- [[file:../share/intros/PointerBasics.org][Unit 6 Intro: Pointers and memory]]
-- [[file:intros/TraditionalArrays.org][Unit 7 Intro: Traditional arrays and storing lists of data]]
-- [[file:intros/STLArraysVectors.org][Unit 7 Intro: STL Array and STL Vector]]
-- [[file:intros/DynamicArrays.org][Unit 7 Intro: Dynamic arrays]]
-- [[file:intros/Functions.org][Unit 8 Intro: Functions]]
-- [[file:intros/Search.org][Unit 9 Intro: Searching algorithms]]
-- [[file:intros/Sort.org][Unit 9 Intro: Sorting algorithms]]
-- [[file:../share/intros/RecursionBasics.org][Unit 10 Intro: Recursion]]
-- [[file:intros/OOPandUML.org][Unit 11 Intro: Object Oriented Programming]]
-- [[file:intros/Classes.org][Unit 11 Intro: Classes]]
-- [[file:intros/Inheritance.org][Unit 12 Intro: Composition and inheritance with classes]]
 
---------------------------------------------------------------------
 
-** Lab instructions
 
-- [[file:labs/u02_ProgramsAndVariables/instructions.org][Unit 2 Lab: Programs and Variables]]
-- [[file:labs/u03_ControlFlow/instructions.org][Unit 3 Lab: Control flow]]
-- [[file:labs/u04_Structs/instructions.org][Unit 4 Lab: Structs]]
-- [[file:labs/u05_StringsAndFileIO/instructions.org][Unit 5 Lab: Strings and File I/O]]
-- [[file:labs/u06_Pointers/instructions.org][Unit 6 Lab: Pointers]]
-- [[file:labs/u07_ArraysVectors/instructions.org][Unit 7 Lab: Arrays and vectors]]
-- [[file:labs/u08_Functions/instructions.org][Unit 8 Lab: Functions]]
-- [[file:labs/u09_SearchingSorting/instructions.org][Unit 9 Lab: Searching and sorting]]
-- [[file:labs/u10_Recursion/instructions.org][Unit 10 Lab: Recursion]]
-- [[file:labs/u11_Classes/instructions.org][Unit 11 Lab: Classes]]
-- [[file:labs/u12_CompositionInheritance/instructions.org][Unit 12 Lab: Composition and inheritance with classes]]
 
---------------------------------------------------------------------
 
-** Tech literacy
 
-- Study skills *!! UPDATE ME !!*
-- Roles in tech *!! UPDATE ME !!*
-- Professional networking *!! UPDATE ME !!*
-- Current trends in tech *!! UPDATE ME !!*
-- Case study: *!! UPDATE ME !!*
-- Case study: *!! UPDATE ME !!*
-- Case study: *!! UPDATE ME !!*
-- Case study: *!! UPDATE ME !!*
 
---------------------------------------------------------------------
-
-** Semester project
-
-- Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
-- [[file:projects/milestone01.org][Milestone 01: Design models (Aug 25-31)]]
-- [[file:projects/milestone01.org][Milestone 02: Setup and build (Sept 1-7)]]
-- [[file:projects/milestone01.org][Milestone 04: Model structs (Sept 15-21)]]
-- [[file:projects/milestone01.org][Milestone 05: File I/O (Sept 22-28)]]
-- [[file:projects/milestone01.org][Milestone 06: Pointers (Sept 29-Oct 5)]]
-- [[file:projects/milestone01.org][Milestone 07: Vectors (Oct 6-12)]]
-- [[file:projects/milestone01.org][Milestone 08: Functions (Oct 13-19)]]
-- [[file:projects/milestone01.org][Milestone 09: Sorting (Oct 20-26)]]
-- [[file:projects/milestone01.org][Milestone 11: Classes (Nov 3-9)]]
-
---------------------------------------------------------------------
-
-** About semester exams
-
-- Core concepts (70%): Multiple choice questions and such covering
-  basic concepts and vocabulary.
-- Coding and analysis (15%): Write-in coding and debugging problems.
-- Mock interview (15%): Schedule 15 minutes with the instructor
-  in person or via Zoom to demonstrate course knowledge.
-
---------------------------------------------------------------------
-
-* Additional resources
-
-** Style guides
-
-- Filesystem style guide *!! UPDATE ME !!*
-- Code style guide *!! UPDATE ME !!*
-- Interface style guide *!! UPDATE ME !!*
-
-** VS Code
-
-- [[file:../reference/ide_vscode/vscode-openproject.org][How to open your project]]
-- [[file:../reference/ide_vscode/vscode-buildrun.org][How to build and run your program]]
-- [[file:../reference/ide_vscode/vscode-clonerepo.org][How to *clone* your GitLab repository in VS Code]]
-- [[file:../reference/ide_vscode/vscode-commitsync.org][How to *add, commit, and sync* changes to GitLab in VS Code]]
-- [[file:../reference/ide_vscode/vscode-branch.org][Checking out a different GitLab *branch* to work on]]
-- [[file:../reference/ide_vscode/vscode-errors.org][Common errors]]
-
-** GitLab
-
-- How to view and claim tickets (issues) *!! UPDATE ME !!*
-- How to review a merge request *!! UPDATE ME !!*
-- How to create a new ticket (issue) *!! UPDATE ME !!*
-- [[file:../reference/git_gitlab/git-errors.org][Common errors]]
-
-** g++ and make
-
-- [[file:../reference/compiler_gcc/gcc-build.org][Build in the terminal with g++]]
-- [[file:../reference/compiler_gcc/make-build.org][Build in the terminal with make]]
-- [[file:../reference/compiler_gcc/gcc-errors.org][Common errors]]
-
-** Debuggers gdb and lldb
-
-- How to use gdb (Win/Linux) *!! UPDATE ME !!*
-- How to use lldb (Mac/Linux) *!! UPDATE ME !!*
-
-** Additional
-
-- UML diagrams *!! UPDATE ME !!*
-
---------------------------------------------------------------------
-
-** Syllabus
-- [[file:syllabus.org][Syllabus page]]
-
---------------------------------------------------------------------
-
-* Appendix: Lab starter code
-
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u02_ProgramsAndVariables?ref_type=heads][u02 Programs and Variables]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u03_ControlFlow?ref_type=heads][u03 Control Flow]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u04_Structs?ref_type=heads][u04 Structs]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u05_StringsAndFileIO?ref_type=heads][u05 Strings and file I/O]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u06_Pointers?ref_type=heads][u06 Pointers]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u07_ArraysVectors?ref_type=heads][u07 Arrays and vectors]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u08_Functions?ref_type=heads][u08 Functions]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u09_SearchingSorting?ref_type=heads][u09 Searching and sorting]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u10_Recursion?ref_type=heads][u10 Recursion]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u11_Classes?ref_type=heads][u11 Classes]]
-- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u12_CompositionInheritance?ref_type=heads][u12 Composition and inheritance]]
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #- Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh
+# ... BACKUP ... #   is licensed under CC BY 4.0. To view a copy of this license,
+# ... BACKUP ... #   visit http://creativecommons.org/licenses/by/4.0/
+# ... BACKUP ... #- Digital textbooks: https://moosadee.gitlab.io/courses/
+# ... BACKUP ... #- These course documents are written in *emacs orgmode* and the files can
+# ... BACKUP ... #  be found here:
+# ... BACKUP ... #  https://gitlab.com/moosadee/courses
+# ... BACKUP ... #- Dedicated to a better world, and those who work to try to create one.
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #* Fall 2025
+# ... BACKUP ... #
+# ... BACKUP ... #** Navigating the course and this book
+# ... BACKUP ... #- [[file:../share/course-nav.html][Navigating the course and this book]]
+# ... BACKUP ... #
+# ... BACKUP ... #** Tentative schedule
+# ... BACKUP ... ##+INCLUDE: "schedule.org"
+# ... BACKUP ... #
+# ... BACKUP ... #** Syllabus
+# ... BACKUP ... #- [[file:syllabus.html][Syllabus]]
+# ... BACKUP ... #
+# ... BACKUP ... #** JCCC resources for students
+# ... BACKUP ... #- [[file:"../share/resources.html"][JCCC resources for students]]
+# ... BACKUP ... #
+# ... BACKUP ... #
+# ... BACKUP ... ## --------------------------------------------------------------------
+# ... BACKUP ... ## --------------------------------------------------------------------
+# ... BACKUP ... ## --------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #* Weekly directory
+# ... BACKUP ... #
+# ... BACKUP ... #
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #* Course contents
+# ... BACKUP ... #
+# ... BACKUP ... ## ------------------------------------------------------------------ Intros
+# ... BACKUP ... #
+# ... BACKUP ... #** Concept introductions
+# ... BACKUP ... #
+# ... BACKUP ... #- [[file:../share/intros/RWCourse.org][Unit 1 Intro: Welcome to the course!]]
+# ... BACKUP ... #- [[file:../share/intros/AcademicHonesty.org][Unit 1 Intro: Ethics and Academic Honesty]]
+# ... BACKUP ... #- [[file:../share/intros/Setup.org][Unit 1 Intro: Setup]]
+# ... BACKUP ... #- [[file:intros/CPPBasics_1_main.org][Unit 2 Intro: main() - Structure of a C++ program]]
+# ... BACKUP ... #- [[file:intros/CPPBasics_2_Variables.org][Unit 2 Intro: Variables and data types]]
+# ... BACKUP ... #- [[file:intros/CPPBasics_3_cout.org][Unit 2 Intro: cout - Console output]]
+# ... BACKUP ... #- [[file:intros/CPPBasics_3_cin.org][Unit 2 Intro: cin - Console input]]
+# ... BACKUP ... #- [[file:intros/ProgramArguments.org][Unit 2 Intro: Program arguments]]
+# ... BACKUP ... #- [[file:intros/BooleanLogic.org][Unit 3 Intro: Boolean logic]]
+# ... BACKUP ... #- [[file:intros/IfStatements.org][Unit 3 Intro: If/else if/else statements]]
+# ... BACKUP ... #- [[file:intros/SwitchStatements.org][Unit 3 Intro: switch statements]]
+# ... BACKUP ... #- [[file:intros/WhileLoops.org][Unit 3 Intro: While loops]]
+# ... BACKUP ... #- [[file:intros/ForLoops.org][Unit 3 Intro: For loops]]
+# ... BACKUP ... #- [[file:intros/Structs.org][Unit 4 Intro: Structs]]
+# ... BACKUP ... #- [[file:intros/Strings.org][Unit 5 Intro: Strings]]
+# ... BACKUP ... #- [[file:intros/FileIO.org][Unit 5 Intro: File input/output with ifstream and ofstream]]
+# ... BACKUP ... #- [[file:../share/intros/PointerBasics.org][Unit 6 Intro: Pointers and memory]]
+# ... BACKUP ... #- [[file:intros/TraditionalArrays.org][Unit 7 Intro: Traditional arrays and storing lists of data]]
+# ... BACKUP ... #- [[file:intros/STLArraysVectors.org][Unit 7 Intro: STL Array and STL Vector]]
+# ... BACKUP ... #- [[file:intros/DynamicArrays.org][Unit 7 Intro: Dynamic arrays]]
+# ... BACKUP ... #- [[file:intros/Functions.org][Unit 8 Intro: Functions]]
+# ... BACKUP ... #- [[file:intros/Search.org][Unit 9 Intro: Searching algorithms]]
+# ... BACKUP ... #- [[file:intros/Sort.org][Unit 9 Intro: Sorting algorithms]]
+# ... BACKUP ... #- [[file:../share/intros/RecursionBasics.org][Unit 10 Intro: Recursion]]
+# ... BACKUP ... #- [[file:intros/OOPandUML.org][Unit 11 Intro: Object Oriented Programming]]
+# ... BACKUP ... #- [[file:intros/Classes.org][Unit 11 Intro: Classes]]
+# ... BACKUP ... #- [[file:intros/Inheritance.org][Unit 12 Intro: Composition and inheritance with classes]]
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #** Lab instructions
+# ... BACKUP ... #
+# ... BACKUP ... #- [[file:labs/u02_ProgramsAndVariables/instructions.org][Unit 2 Lab: Programs and Variables]]
+# ... BACKUP ... #- [[file:labs/u03_ControlFlow/instructions.org][Unit 3 Lab: Control flow]]
+# ... BACKUP ... #- [[file:labs/u04_Structs/instructions.org][Unit 4 Lab: Structs]]
+# ... BACKUP ... #- [[file:labs/u05_StringsAndFileIO/instructions.org][Unit 5 Lab: Strings and File I/O]]
+# ... BACKUP ... #- [[file:labs/u06_Pointers/instructions.org][Unit 6 Lab: Pointers]]
+# ... BACKUP ... #- [[file:labs/u07_ArraysVectors/instructions.org][Unit 7 Lab: Arrays and vectors]]
+# ... BACKUP ... #- [[file:labs/u08_Functions/instructions.org][Unit 8 Lab: Functions]]
+# ... BACKUP ... #- [[file:labs/u09_SearchingSorting/instructions.org][Unit 9 Lab: Searching and sorting]]
+# ... BACKUP ... #- [[file:labs/u10_Recursion/instructions.org][Unit 10 Lab: Recursion]]
+# ... BACKUP ... #- [[file:labs/u11_Classes/instructions.org][Unit 11 Lab: Classes]]
+# ... BACKUP ... #- [[file:labs/u12_CompositionInheritance/instructions.org][Unit 12 Lab: Composition and inheritance with classes]]
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #** Tech literacy
+# ... BACKUP ... #
+# ... BACKUP ... #- Study skills *!! UPDATE ME !!*
+# ... BACKUP ... #- Roles in tech *!! UPDATE ME !!*
+# ... BACKUP ... #- Professional networking *!! UPDATE ME !!*
+# ... BACKUP ... #- Current trends in tech *!! UPDATE ME !!*
+# ... BACKUP ... #- Case study: *!! UPDATE ME !!*
+# ... BACKUP ... #- Case study: *!! UPDATE ME !!*
+# ... BACKUP ... #- Case study: *!! UPDATE ME !!*
+# ... BACKUP ... #- Case study: *!! UPDATE ME !!*
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #** Semester project
+# ... BACKUP ... #
+# ... BACKUP ... #- Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 01: Design models (Aug 25-31)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 02: Setup and build (Sept 1-7)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 04: Model structs (Sept 15-21)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 05: File I/O (Sept 22-28)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 06: Pointers (Sept 29-Oct 5)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 07: Vectors (Oct 6-12)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 08: Functions (Oct 13-19)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 09: Sorting (Oct 20-26)]]
+# ... BACKUP ... #- [[file:projects/milestone01.org][Milestone 11: Classes (Nov 3-9)]]
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #** About semester exams
+# ... BACKUP ... #
+# ... BACKUP ... #- Core concepts (70%): Multiple choice questions and such covering
+# ... BACKUP ... #  basic concepts and vocabulary.
+# ... BACKUP ... #- Coding and analysis (15%): Write-in coding and debugging problems.
+# ... BACKUP ... #- Mock interview (15%): Schedule 15 minutes with the instructor
+# ... BACKUP ... #  in person or via Zoom to demonstrate course knowledge.
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #* Additional resources
+# ... BACKUP ... #
+# ... BACKUP ... #** Style guides
+# ... BACKUP ... #
+# ... BACKUP ... #- Filesystem style guide *!! UPDATE ME !!*
+# ... BACKUP ... #- Code style guide *!! UPDATE ME !!*
+# ... BACKUP ... #- Interface style guide *!! UPDATE ME !!*
+# ... BACKUP ... #
+# ... BACKUP ... #** VS Code
+# ... BACKUP ... #
+# ... BACKUP ... #- [[file:../reference/ide_vscode/vscode-openproject.org][How to open your project]]
+# ... BACKUP ... #- [[file:../reference/ide_vscode/vscode-buildrun.org][How to build and run your program]]
+# ... BACKUP ... #- [[file:../reference/ide_vscode/vscode-clonerepo.org][How to *clone* your GitLab repository in VS Code]]
+# ... BACKUP ... #- [[file:../reference/ide_vscode/vscode-commitsync.org][How to *add, commit, and sync* changes to GitLab in VS Code]]
+# ... BACKUP ... #- [[file:../reference/ide_vscode/vscode-branch.org][Checking out a different GitLab *branch* to work on]]
+# ... BACKUP ... #- [[file:../reference/ide_vscode/vscode-errors.org][Common errors]]
+# ... BACKUP ... #
+# ... BACKUP ... #** GitLab
+# ... BACKUP ... #
+# ... BACKUP ... #- How to view and claim tickets (issues) *!! UPDATE ME !!*
+# ... BACKUP ... #- How to review a merge request *!! UPDATE ME !!*
+# ... BACKUP ... #- How to create a new ticket (issue) *!! UPDATE ME !!*
+# ... BACKUP ... #- [[file:../reference/git_gitlab/git-errors.org][Common errors]]
+# ... BACKUP ... #
+# ... BACKUP ... #** g++ and make
+# ... BACKUP ... #
+# ... BACKUP ... #- [[file:../reference/compiler_gcc/gcc-build.org][Build in the terminal with g++]]
+# ... BACKUP ... #- [[file:../reference/compiler_gcc/make-build.org][Build in the terminal with make]]
+# ... BACKUP ... #- [[file:../reference/compiler_gcc/gcc-errors.org][Common errors]]
+# ... BACKUP ... #
+# ... BACKUP ... #** Debuggers gdb and lldb
+# ... BACKUP ... #
+# ... BACKUP ... #- How to use gdb (Win/Linux) *!! UPDATE ME !!*
+# ... BACKUP ... #- How to use lldb (Mac/Linux) *!! UPDATE ME !!*
+# ... BACKUP ... #
+# ... BACKUP ... #** Additional
+# ... BACKUP ... #
+# ... BACKUP ... #- UML diagrams *!! UPDATE ME !!*
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #** Syllabus
+# ... BACKUP ... #- [[file:syllabus.org][Syllabus page]]
+# ... BACKUP ... #
+# ... BACKUP ... #--------------------------------------------------------------------
+# ... BACKUP ... #
+# ... BACKUP ... #* Appendix: Lab starter code
+# ... BACKUP ... #
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u02_ProgramsAndVariables?ref_type=heads][u02 Programs and Variables]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u03_ControlFlow?ref_type=heads][u03 Control Flow]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u04_Structs?ref_type=heads][u04 Structs]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u05_StringsAndFileIO?ref_type=heads][u05 Strings and file I/O]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u06_Pointers?ref_type=heads][u06 Pointers]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u07_ArraysVectors?ref_type=heads][u07 Arrays and vectors]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u08_Functions?ref_type=heads][u08 Functions]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u09_SearchingSorting?ref_type=heads][u09 Searching and sorting]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u10_Recursion?ref_type=heads][u10 Recursion]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u11_Classes?ref_type=heads][u11 Classes]]
+# ... BACKUP ... #- [[https://gitlab.com/moosadee/courses/-/tree/main/cs200/labs/u12_CompositionInheritance?ref_type=heads][u12 Composition and inheritance]]
+# ... BACKUP ... #

@@ -1,3 +1,12 @@
+# -*- mode: org -*-
+#+TITLE: RW's courses - Quick reference
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
+
+#+OPTIONS: toc:nil
+#+OPTIONS: num:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
 * VSCode: Please clean your repository working tree before checkout.
 This means you have pending changes that you have not yet committed and thus
