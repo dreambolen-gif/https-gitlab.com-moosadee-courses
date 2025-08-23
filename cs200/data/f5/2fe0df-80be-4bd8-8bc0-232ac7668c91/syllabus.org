@@ -1,0 +1,426 @@
+# -*- mode: org -*-
+#+OPTIONS: html-postamble:nil
+#+LATEX_HEADER: \usepackage{../latex/rwlatex}
+#+LATEX_HEADER: \usepackage{graphicx}
+#+LATEX_HEADER: \usepackage{titlesec}
+#+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
+#+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
+#+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
+#+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
+
+* JOHNSON COUNTY COMMUNITY COLLEGE
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*COURSE SYLLABUS*
+
+*Division Department of /(Computer Science/Information Technology)/*
+
+*CS 200: Concepts of Programming Algorithms Using C++*
+
+*/Fall 2025/*
+
+** Instructor
+
+#+ATTR_LATEX: :mode table :align  p{0.2\textwidth} p{0.75\textwidth}
+| Office:       | *RC 348H*                                                       |
+|               |                                                                 |
+| Office phone: | *(913) 799-3671*                                                |
+|               |                                                                 |
+| Email:        | *rsingh13@jccc.edu* (PLEASE EMAIL VIA CANVAS INBOX INSTEAD!)    |
+|               |                                                                 |
+| Office hours: | *RC 348H or via Zoom: https://jccc.zoom.us/my/rachelsingh*      |
+|               | *Tuesdays, 3:00 - 5:30 pm / Thursdays, 12:30 - 3:00 pm*         |
+|               | *This time is meant for students to drop in and ask questions.* |
+|               | *You do not need to schedule a time with me beforehand.*        |
+|               | *If you'd like to meet at a /different/ time, please email me*  |
+|               | *via Canvas to set up a meeting.*                               |
+
+** Course Description
+
+This course emphasizes problem solving using a high-level programming language and the software development process. Algorithm design and development, programming style, documentation, testing and debugging will be presented. Standard algorithms and data structures will be introduced. Data abstraction and an introduction to object-oriented programming will be studied and used to implement algorithms. 3 hrs. lecture, 2 hrs. lab by arrangement/wk.
+
+** Course Objectives
+
+1. Describe computer systems and examine ethics.
+2. Solve problems using a disciplined approach to software development.
+3. Utilize fundamental programming language features.
+4. Implement procedures.
+5. Employ fundamental data structures and algorithms.
+6. Write code using object-oriented techniques.
+7. Write code according to commonly accepted programming standards.
+8. Utilize a professional software development environment.
+
+Full course catalog and course competencies:
+
+[[https://catalog.jccc.edu/coursedescriptions/cs/#CS_200]]
+
+** Course Information
+
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+| Class Meeting                  | *Section 400, CRN 80880*                                                                                                                                                                                                                                       |
+| Times and Location:            | *HyFlex delivery*                                                                                                                                                                                                                                              |
+|                                | *Tuesdays/Thursdays, 11:00am - 12:15 pm, RC 361*                                                                                                                                                                                                               |
+|                                |                                                                                                                                                                                                                                                                |
+| Credit Hours:                  | *4 credit hours*                                                                                                                                                                                                                                               |
+|                                |                                                                                                                                                                                                                                                                |
+| Prerequisites  / corequisites: | (CS 134 with a grade of "C" or higher or CIS 142 with a grade of "C" or higher or department waiver test and MATH 131 or higher) or MATH 241 or Department approval.                                                                                           |
+|                                |                                                                                                                                                                                                                                                                |
+| Textbook:                      | [[https://moosadee.gitlab.io/courses/]]                                                                                                                                                                                                                            |
+|                                | (Free PDF/HTML based textbook by the instructor)                                                                                                                                                                                                               |
+|                                |                                                                                                                                                                                                                                                                |
+| Supplies:                      | *Instructions for set up will be part of the first week or two of class.*                                                                                                                                                                                      |
+|                                | *Zoom* (for remote class or office hours)                                                                                                                                                                                                                      |
+|                                | *IDE: [[https://vscodium.com/][VS Codium]] or [[https://code.visualstudio.com/][VS Code]]* or vim or emacs if you have experience with those. (We will be building from the terminal, so Visual Studio won't be appropriate.)                                                                                                 |
+| Windows Tools:                 | *MinGW Compiler (g++), make, gdb debugger, git*                                                                                                                                                                                                                |
+| Mac Tools:                     | *XCode (g++/clang compiler), make, lldb debugger, git*                                                                                                                                                                                                         |
+| Linux Tools:                   | *g++, make, gdb/lldb, git*                                                                                                                                                                                                                                     |
+| Account:                       | *GitLab ([[https://gitlab.com]]) for semester project*                                                                                                                                                                                                             |
+|                                |                                                                                                                                                                                                                                                                |
+| Computer skills:               | *Installing software, running software, locating files on your filesystem, writing text documents/exporting to PDF, taking and saving screenshots, editing .txt and plaintext files, navigating websites, using links, sending emails, uploading attachments.* |
+|                                |                                                                                                                                                                                                                                                                |
+| Learning skills:               | *Breaking down problems into smaller parts, organizing your notes, keeping track of due dates, reading, brainstorming, recognizing when additional resources are needed, time management.*                                                                     |
+|                                |                                                                                                                                                                                                                                                                |
+| How to ask questions:          | *What assignment are you on? What is not happening? What have you tried so far? Provide screenshots.*                                                                                                                                                          |
+
+\newpage
+* Course policies
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+** Attendance
+
+*** First week of class
+
+- The instructor is required to take attendance for the first week of class and
+  enter it into the JCCC system. Any students marked as /not in attendance/
+  during this first week get auto-dropped by the system. If this occurs, you
+  will need to file a /Reinstatement/ request.
+
+- View more information on non-attendance and reinstatement here:
+
+  [[https://www.jccc.edu/admissions/enrollment/reinstatement.html]]
+
+- *Attendance for the first week of class in my courses count as completing the*
+  *following assignments:*
+  1. *U01 Setup 🛠️ Gitlab username*,
+  2. *U01 Intro 1 🆕 Welcome to CS 200!*,
+  3. *U01 Discussion 1 👋 Introductions!*, and
+  4. *U01 Discussion 2 💬 Study skills and course success overview*.
+
+*** General attendance
+- For a *HyFlex* course there is a scheduled class time and students may choose
+  to attend (A) in person in the classroom, (B) remotely via Zoom, or (C) not
+  attend the class but watch the archived class Zoom from Canvas.
+- I generally count attendance as assignments being completed and turned in
+  *on Canvas*.
+- You should work towards staying on-track in the course and not
+  fall too far behind - falling behind will make it harder to catch up.
+
+*** Extended absenses and Faculty Initiated Withdrawal
+
+- For short absenses, such as missing one class or one week, you don't need
+  to report that to the instructor.
+  For longer-term absenses you should reach out and let the instructor know
+  how long you'll be away so that a catch-up plan can be set up.
+- *If a student fails to complete assignments for three weeks in a row,*
+  *the instructor /may/ do a Faculty Initiated Withdrawal.*
+  *The instructor will send a warning to the student via Canvas Inbox*
+  *at least one week before a Faculty Initiated Withdrawal.*
+- For more information see the Student Attendance Operating Procedure:
+
+  [[https://www.jccc.edu/about/leadership-governance/policies/students/academic/procedure-attendance.html][jccc.edu/about/leadership-governance/policies/students/academic/procedure-attendance.html]]
+
+** Late Work and Makeup Policy
+
+- Assignments on Canvas are given a *due date* and an *available-until date*.
+  Students may still turn in assignments after the /due date/. Once the
+  /available-until date/ passes, the assignment will close.
+- Assignments turned in after the due date will receive a /-1%/ per day penalty
+  to maximum grade.
+- Students can resubmit their *labs and projects* for re-grading as long as the
+  /available-until/ date has not passed. If the lab/project was originally
+  submitted /before/ the due date (as a good-faith effort), then any subsequent
+  submissions after the due date will have the /late penalty waived/.
+- Students can retake the *concept introduction* assignments as many times
+  as they would like. Highest score is saved.
+
+** Methods of Evaluation and Grading Scale
+
+- Assignment *types* are given *weights*, the sum of all of those assignments
+  count toward a portion of your grade. For example, "exercise" assignments are
+  worth 10% total, so if you scored 100% on every /exercise/ assignment, then
+  you will have +10% to your overall final grade in the course.
+- The final grade you end up with in the course is determined based on the sum
+  of all assignments and their given weights.
+
+#+ATTR_LATEX: :mode table :align | c | c | c |
+|----------------+-----------------------+-----------------------|
+| *Letter grade* | *Minimum (Inclusive)* | *Maximum (Exclusive)* |
+|----------------+-----------------------+-----------------------|
+| A              |                 89.5% |                no cap |
+|----------------+-----------------------+-----------------------|
+| B              |                 79.5% |                 89.5% |
+|----------------+-----------------------+-----------------------|
+| C              |                 69.5% |                 79.5% |
+|----------------+-----------------------+-----------------------|
+| D              |                 59.5% |                  9.5% |
+|----------------+-----------------------+-----------------------|
+| F              |                    0% |                 59.5% |
+|----------------+-----------------------+-----------------------|
+
+- If you complete all coursework you will probably end up with an /A/ or /B/.
+  Generally, students that score lower are missing a significant amount of
+  their coursework.
+
+\newpage
+*** Assignment types and weights
+
+#+ATTR_LATEX: :mode table :align | c | l | p{0.6\textwidth} |
+|----------+------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| *Weight* | *Assignment type*      | *Description*                                                                                                                                                                                                 |
+|----------+------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|      40% | Mastery checks (exams) |                                                                                                                                                                                                               |
+|          | - Core concepts        | Concepts, vocabulary; multiple-choice style exam.                                                                                                                                                             |
+|          | - Coding and analysis  | Diagnosing, debugging, coding problems.                                                                                                                                                                       |
+|          | - Mock interview       | A mock job interview with the instructor to assess knowledge of topics one-on-one.                                                                                                                            |
+|----------+------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|      20% | Semester project       | A codebase meant to emulate a real-world application; the instructor acts as the project lead and students work together in GitLab to claim tickets, submit and review merge requests, and complete features. |
+|----------+------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|      25% | Weekly labs            |                                                                                                                                                                                                               |
+|          | - Concept intros       | Reading and quiz questions.                                                                                                                                                                                   |
+|          | - Coding labs          | Practice programming labs for new topics.                                                                                                                                                                     |
+|----------+------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|      15% | Exercises              |                                                                                                                                                                                                               |
+|          | - Status updates       | Short text submissions on how things are going in the course.                                                                                                                                                 |
+|          | - Tech literacy        | Reading and discussion boards on tech related topics.                                                                                                                                                         |
+|----------+------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+*** Semester Incompletes
+
+*"Can I get an "incomplete" and complete the work after the semester?"*
+
+Per the JCCC incomplete policy ([[https://www.jccc.edu/student-resources/records/grades.html]]):
+
+#+BEGIN_QUOTE
+"Students who have experienced a severe extenuating circumstance that prevents
+completion of the course on time may request an “I” (incomplete) grade from the
+professor. In order to be considered, the student must have completed a
+significant portion of the course and have a passing grade at the time of the
+request. In certain courses, an incomplete grade cannot be given due to the
+nature of the course material or teaching methodology. Incomplete grades will
+be granted only for exceptional circumstances and are granted strictly at the
+discretion of the professor."
+#+END_QUOTE
+
+*Additionally:*
+
+- I *do not* give Incompletes for Summer/8-week semesters.
+- Students must turn in the following with their email to me requesting
+  an incomplete:
+  - A statement as to why they need an incomplete for the course, as well as
+    student understanding that they will need to self-study and work
+    independently to make sure the work gets done.
+  - A spreadsheet of the remaining assignments not yet done and their
+    road-map and schedule for getting it done when emailing me for their
+    incomplete plan; I want to see that you've thought through the remaining
+    coursework and checked your own schedule for what is viable.
+  - A contact plan for checking in with me periodically to update me on their
+    progress; they will be responsible for reaching out, I won't be "pinging"
+    them for these updates.
+
+** Tentative Course Schedule
+
+#+INCLUDE: "schedule.org"
+
+
+** Academic Integrity, Cheating, or Plagiarism
+
+- *Student Code of Conduct* Students are bound by all sections of the
+   [[https://www.jccc.edu/about/leadership-governance/policies/students/student-code-of-conduct/student-code-conduct.html][JCCC Student Code of Conduct]] as well as the [[https://www.jccc.edu/student-resources/student-handbook.html][Student Handbook]].
+
+*Additionally:*
+
+- Assignments provided are meant to help the student build up their knowledge
+  of the topics over time, starting from easier, step-by-step work to more
+  challenging work that combines multiple topics. Nothing here is intended
+  as "busy work", and effort has been made to try to keep the assignment
+  quantity down to the minimal required to cover all required and important
+  topics, according to the teacher's expertise.
+- The instructor is always willing to help out, answer questions, give hints,
+  and generally guide students in their learning process. The Academic
+  Achievement Center also provides programming tutors.
+- Brainstorming with peers is also an important skill to build up, as long
+  as copying work or other plagiarism is happening.
+- Doing independent research is also an important skill, and the instructor
+  assumes that you will probably be looking at other resources, documentation,
+  and guides in an /academically honest manner/.
+- During the Core Concepts and Coding and Analysis exams, the instructor
+  expects that you will have your IDE open (such as VS Code) to test out
+  code before submitting questions and that you will be referencing your
+  class notes and the textbook and class resources during these exams.
+  *However, the instructor also expects that you work on the exams alone
+  and write your own code without the use of AI tools.*
+- *Plagiarism in this course includes: Copying another student's work,*
+  *searching for past answers to the course online/elseware, copy/pasting*
+  *code from an AI or person and presenting that work as your own.*
+
+*Academic dishonesty reporting*
+
+- *I do not use "AI detection" tools as they frequently provide false positives.*
+- First catch: If I have reason to believe that a submission of yours is
+  plagiarised, I will give that assignment a 0% and leave a note in the
+  assignment feedback. *You may email me in order for us to set up a time*
+  *to discuss the assignment*.
+- Second catch: If I find a second instance of plagiarism, beyond the 0% score
+  on the assignment I will then also report the incident and my collected proof
+  to the appropriate JCCC channels.
+
+
+** How to be successful in this course
+
+- *I need to achieve a certain grade for my financial aid or student
+  visa. What do I need to plan on?*
+  - If you need to get a certain grade, such as an A for this course,
+    to maintain your financial aid or student visa, then you need to
+    set your mindset for this course immediately. You should
+    prioritize working on assignments early and getting them in
+    ahead of time so that you have the maximum amount of time to
+    ask questions and get help. You should not be panicking at
+    the end of the semester because you have a grade less than
+    what you need. From week 1, make sure you're committed to
+    staying on top of things.
+- *How do I contact the instructor?*
+  - The best way to contact the instructor is via Canvas' email system.
+    You can also email the instructor at rsingh13@jccc.edu, however,
+    emails are more likely to be lost in the main inbox, since that's
+    where all the instructor's work-related email goes. You can also
+    attend Zoom office hours to ask questions.
+- *What are some suggestions for approaching studying and assignments
+  for this course?*
+  - Each week is generally designed with this "path" in mind:
+    - Watch lecture videos, read assigned reading.
+    - Work on Concept Introduction assignment(s).
+    - Work on Programming Lab assignment.
+    - Work on Project.
+  - Those are the core topics for the class. The Tech Literacy
+    assignments can be done a bit more casually.
+  - More information on the course exams will be available during the semester.
+- *Where do I find feedback on my work?*
+  - Canvas should send you an email when there is feedback on your
+    work, but you can also locate assignment feedback by going to
+    your Grades view on Canvas, locating the assignment, and
+    clicking on the speech balloon icon to open up comments.
+    These will be important to look over during the semester,
+    especially if you want to resubmit an assignment for a better grade.
+- *How do I find a tutor?*
+  - [[https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/][JCCC's Academic Achievement Center]]
+    provides tutoring services for our area. Make sure to look for the
+    expert tutor service and you can learn more about getting a tutor.
+- *How do I keep track of assignments and due dates so I don't forget
+  something?*
+  - Canvas has a CALENDAR view, but it might also be useful to utilize
+    something like Google Calendar, which can text and email you
+    reminders, or even keeping a paper day planner that you check every day.
+
+
+
+\newpage
+* Additional school information
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*** ADA Compliance
+
+If you are a student with a disability in need of accommodations or services,
+it is your responsibility to contact Access Services and make a formal request.
+To schedule an appointment with an Access Advisor or for additional information,
+email Access Services or call 913-469-3521.
+Access Services is located on the 2nd floor of the Student Center (SC 202).
+
+You can view the full [[https://www.jccc.edu/about/leadership-governance/policies/accessibility-statement.html][JCCC Accessibility Statement]] on the website and
+report an accessibility issue as needed.
+
+*** Counseling Resources
+
+For academic, career, and personal counseling, visit the JCCC Counseling Center
+on the second floor of the Student Center.
+
+[[https://www.jccc.edu/student-resources/counseling/academic-counseling/]]
+
+*** Additional Resources
+
+- *[[https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/][Academic Achievement Center (AAC)]]:*
+  Find help with study skills, specific concepts (even programming!), schedule
+  a time with a tutor.
+- *[[https://www.jccc.edu/student-resources/career-development/][Career Develoment Center (CDC)]]:*
+  Utilize free resources for your career - training, mock interviews, job
+  searching, and more!
+- *[[https://www.jccc.edu/campus-life/student-life-leadership/basic-needs-center/][Student Basic Needs Center]]:*
+  Access the food and supplies pantry, get resources for help with
+  housing insecurity and more.
+- *[[https://www.jccc.edu/about/leadership-governance/administration/report-issue/ethics-line.html][Ethics Report Line]]*:
+  Report ethical issues and inappropriate activites.
+- *[[https://www.jccc.edu/student-resources/][Student resources directory]]* for links to more resources.
+
+*** Drop Deadlines
+
+- View the drop deadlines for this course:
+
+  [[https://www.jccc.edu/admissions/enrollment/drop/]]
+
+- After the 100% refund date, you will be financially responsible for the
+  tuition charges: for details, search on Student Financial Responsibility on
+  the JCCC web page. Changing your schedule may reduce eligibility for financial
+  aid and other third-party funding. Courses not dropped will be graded. For
+  questions about dropping courses, contact the Student Success Center at
+  913-469-3803.
+
+*** Campus Health and Safety Measures
+
+- Follow all College Wellness and Safety guidelines.
+
+  [[https://www.jccc.edu/media-resources/wellness-safety/]]
+
+*** Campus Safety
+
+- Information regarding student safety can be found at
+
+  [[http://www.jccc.edu/studentsafety]].
+
+Classroom and campus safety are of paramount importance at Johnson County
+Community College and are the shared responsibility of the entire campus
+population. Please review the following:
+
+- *Report Emergencies:*
+  - to Campus Police (available 24 hours a day)
+  - In person at the Midwest Trust Center (MTC 115)
+  - Call 913-469-2500 (direct line) – /Tip: program in your cell phone/
+  - Phone app – download the JCCC Guardian free campus safety app ([[http://www.jccc.edu/guardian]])
+    - Instant panic button and texting capability to Campus Police
+    - Edit your account to specify language (English/Spanish) for alerts
+  - Anonymous reports to KOPS-Watch – “If you see something…say something”
+    - KOPS-Watch Reporting Site ([[http://www.jccc.edu/kops-watch]])
+    - or 888-258-3230
+- *Be Alert:*
+  - Be an extra set of eyes and ears to help maintain campus safety
+  - Trust your instincts
+  - Report suspicious or unusual behavior/circumstances to Campus Police (see above)
+- *Be Prepared:*
+  - Identify the red/white stripe Building Emergency Response floorplan posters
+    ([[https://www.jccc.edu/about/campus/maps/buildings]])
+    throughout campus and online that show egress routes, shelter, and equipment
+  - View ALICE training (critical incident response training – Alert, Lockdown,
+    Inform, Counter and/or Evacuate) – Student training video
+    ([[http://www.jccc.edu/alice]]).
+  - Familiarize yourself with the College Emergency Response Plan
+    ([[http://www.jccc.edu/emergencyresponse]]).
+- *During an Emergency:* Notifications/Alerts (emergencies and inclement weather)
+  are sent to all employees and students using email and text messaging
+  - students are automatically enrolled, see JCCC Alert –
+    Emergency Notification ([[http://www.jccc.edu/alert]]).
+    - My JCCC/Links/JCCC Alert (RAVE) and keep your information current.
+    - Edit your profile to receive alerts in English/Spanish.
