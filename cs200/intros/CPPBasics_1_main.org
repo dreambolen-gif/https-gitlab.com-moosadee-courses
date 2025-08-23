@@ -1,4 +1,17 @@
 # -*- mode: org -*-
+#+TITLE: CS200 - Intro - C++ programs
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
+
+#+OPTIONS: toc:nil
+#+OPTIONS: num:nil
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+[[file:../../images/coursenav/ico-home32.png]]
+[[file:../web/index.html][Home]]
+> [[file:../web/unit02.html][Unit 02]]
+
 
 *Overview:*
 
