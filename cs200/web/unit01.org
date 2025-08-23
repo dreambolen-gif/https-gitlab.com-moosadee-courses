@@ -37,7 +37,7 @@ Course overview and discussion (Syllabus)
 *[[https://canvas.jccc.edu/courses/85481/assignments/2094141][U01 Discussion 2 💬 Study skills and course success overview]]*
 
 #+ATTR_HTML: :target _blank
-*[[https://canvas.jccc.edu/courses/85481/assignments/2094145/][U01 Intro 2 🆕 High-level overview (CS200)]]*
+*U01 Intro 2 🆕 High-level overview (CS200): [[https://canvas.jccc.edu/courses/85481/assignments/2094145/][Canvas assignment]] / [[../intros/HighLevelOverview.html][Reading]]*
 
 ** Thursday
 
