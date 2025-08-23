@@ -1,5 +1,5 @@
 # -*- mode: org -*-
-#+TITLE: Week 1 - August 26, 28
+#+TITLE: CS250 - Week 1 - August 25
 #+AUTHOR: Rachel Wil Sha "Moose" Singh
 
 #+OPTIONS: toc:nil

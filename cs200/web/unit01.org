@@ -1,5 +1,5 @@
 # -*- mode: org -*-
-#+TITLE: Week 1 - August 26, 28
+#+TITLE: CS200 - Week 1 - August 26, 28
 #+AUTHOR: Rachel Wil Sha "Moose" Singh
 
 #+OPTIONS: toc:nil
@@ -16,20 +16,19 @@
 
 ** Before class
 
-- Syllabus
-- Introductions
-- Intro to class
-- Gitlab setup
-- Pre-test
+- [[https://canvas.jccc.edu/courses/85481/assignments/syllabus][Syllabus]]
+- [[https://canvas.jccc.edu/courses/85481/assignments/2094144/][U01 Intro 1 🆕 Welcome to CS 200! (HyFlex section)]]
+- [[https://canvas.jccc.edu/courses/85481/assignments/2094143][U01 Discussion 1 👋 Introductions!]]
+- [[https://canvas.jccc.edu/courses/85481/assignments/2094146/][U01 Setup 🛠️ Gitlab username]]
 
 ** Tuesday
 
-- Course overview and discussion
-- Study skills and course success
-- High-level overview
++ [[https://canvas.jccc.edu/courses/85481/assignments/2094141][U01 Discussion 2 💬 Study skills and course success overview]]
++ Course overview and discussion (Syllabus)
++ [[https://canvas.jccc.edu/courses/85481/assignments/2094145/][U01 Intro 2 🆕 High-level overview (CS200)]]
 
 ** Thursday
 
 - Looking at APIs
 - UML overview
-- Project part 1
+- [[https://canvas.jccc.edu/courses/85481/assignments/2094142][U01 Project 💻 Design (CS200)]]
