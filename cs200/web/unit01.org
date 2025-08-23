@@ -16,19 +16,36 @@
 
 ** Before class
 
-- [[https://canvas.jccc.edu/courses/85481/assignments/syllabus][Syllabus]]
-- [[https://canvas.jccc.edu/courses/85481/assignments/2094144/][U01 Intro 1 🆕 Welcome to CS 200! (HyFlex section)]]
-- [[https://canvas.jccc.edu/courses/85481/assignments/2094143][U01 Discussion 1 👋 Introductions!]]
-- [[https://canvas.jccc.edu/courses/85481/assignments/2094146/][U01 Setup 🛠️ Gitlab username]]
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/syllabus][Syllabus]]:* Look through the for course information and policies
+
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/2094144/][U01 Intro 1 🆕 Welcome to CS 200! (HyFlex section)]]*
+
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/2094143][U01 Discussion 1 👋 Introductions!]]*
+
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/2094146/][U01 Setup 🛠️ Gitlab username]]*
 
 ** Tuesday
 
-+ [[https://canvas.jccc.edu/courses/85481/assignments/2094141][U01 Discussion 2 💬 Study skills and course success overview]]
-+ Course overview and discussion (Syllabus)
-+ [[https://canvas.jccc.edu/courses/85481/assignments/2094145/][U01 Intro 2 🆕 High-level overview (CS200)]]
+#+ATTR_HTML: :target _blank
+Course overview and discussion (Syllabus)
+
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/2094141][U01 Discussion 2 💬 Study skills and course success overview]]*
+
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/2094145/][U01 Intro 2 🆕 High-level overview (CS200)]]*
 
 ** Thursday
 
-- Looking at APIs
-- UML overview
-- [[https://canvas.jccc.edu/courses/85481/assignments/2094142][U01 Project 💻 Design (CS200)]]
+#+ATTR_HTML: :target _blank
+Looking at APIs
+
+#+ATTR_HTML: :target _blank
+UML overview
+
+#+ATTR_HTML: :target _blank
+*[[https://canvas.jccc.edu/courses/85481/assignments/2094142][U01 Project 💻 Design (CS200)]]*
