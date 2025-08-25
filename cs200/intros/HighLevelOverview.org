@@ -1,0 +1,28 @@
+# -*- mode: org -*-
+#+TITLE: CS200 - Intro: High-level Overview
+#+AUTHOR: Rachel Wil Sha "Moose" Singh
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+#+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+
+[[file:../web/index.html][Home]] > [[file:../web/unit01.html][Unit 01]]
+
+- *Terms to know:*
+
+* About software development
+
+Building software takes teams of people and organized processes, it usually
+isn't purely solo development (unless /maybe/ you're a contractor - even then,
+you're going to need to talk to your client and translate their
+requirements into actionable tasks).
+
+In this part I'm going to highlight the average software development
+process, which you'd be likely to see if working at a company as a
+software developer.
+
+** Software development lifecycle
+
+
+
+** Roles in software development
+* About programming

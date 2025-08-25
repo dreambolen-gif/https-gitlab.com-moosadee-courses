@@ -175,23 +175,23 @@ teacher side, it says "End Date" so sometimes I call it that).
      questions so each time might be a little different.
 
 #+INCLUDE: "../../latex/new-paragraph.org"
-* *Grading style*
-
-#+CAPTION: A line chart. X-axis is date, Y-axis is grade percent. The lines represent different students' progress throughout the semester.
-#+ATTR_LATEX: :width 0.7\textwidth
-[[file:../../images/coursenav/example-grade-breakdown.png]]
-
-In my courses I set all assignments for all students to at 0% score
-at the start of the semester. Every student starts at a 0% grade.
-As you work on assignments, your grade will continue going up -
-it won't ever go down! You can watch course progress throughout the
-semester. I attempt to do all the grading once a week and then update
-this graph. You will be working up toward the final grade that you
-want to get.
-
-Note that certain assignment types are worth more than others; the
-exam is 40% of your grade, so even getting 50% on the exam will make
-your grade go up by +20%.
+# ... # * *Grading style*
+# ... # 
+# ... # #+CAPTION: A line chart. X-axis is date, Y-axis is grade percent. The lines represent different students' progress throughout the semester.
+# ... # #+ATTR_LATEX: :width 0.7\textwidth
+# file:../../images/coursenav/example-grade-breakdown.png]]
+# ... # 
+# ... # In my courses I set all assignments for all students to at 0% score
+# ... # at the start of the semester. Every student starts at a 0% grade.
+# ... # As you work on assignments, your grade will continue going up -
+# ... # it won't ever go down! You can watch course progress throughout the
+# ... # semester. I attempt to do all the grading once a week and then update
+# ... # this graph. You will be working up toward the final grade that you
+# ... # want to get.
+# ... # 
+# ... # Note that certain assignment types are worth more than others; the
+# ... # exam is 40% of your grade, so even getting 50% on the exam will make
+# ... # your grade go up by +20%.
 
 
 -------------------------------------
