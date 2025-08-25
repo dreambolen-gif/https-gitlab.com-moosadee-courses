@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-25 Mon 09:24 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<p class="subheader">
+<b>C++ basics</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+Starter C++ program:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">WITHOUT ARGUMENTS     // WITH ARGUMENTS</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>               <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">argCount</span>, <span style="color: #ba2f59; font-weight: bold;">char</span>* <span style="color: #FF0779; font-weight: bold;">args</span><span style="color: #93a8c6;">[]</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>                        <span style="color: #93a8c6;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;                <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #93a8c6;">}</span>                        <span style="color: #8c8c8c;">}</span>
+</pre>
+</div></li>
+
+<li><p>
+Declare a variable: <code>DATATYPE VARIABLENAME;</code>
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">myNumber</span>;      <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">myString</span>;      <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">myFloat</span>;
+</pre>
+</div></li>
+
+<li><p>
+Declare a variable and initialize it: <code>DATATYPE VAR = VALUE;</code>
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">myNumber</span> = <span style="color: #6a5acd;">10</span>;   <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">myString</span> = <span style="color: #ff6347;">"Hello!"</span>;    <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">myFloat</span> = <span style="color: #6a5acd;">9.99</span>;
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">myChar</span> = <span style="color: #ff6347;">'a'</span>;   <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #FF0779; font-weight: bold;">myBool</span> = <span style="color: #6a5acd;">true</span>;
+</pre>
+</div></li>
+
+<li><p>
+Declare a named constant: <code>const DATATYPE NAME = VALUE;</code>
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">NUMBER</span> = <span style="color: #6a5acd;">10</span>;      <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">STATE</span> = <span style="color: #ff6347;">"Missouri"</span>;
+</pre>
+</div></li>
+
+<li><p>
+Assign a value to a variable that has already been declared: <code>VAR = VALUE;</code>
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">myNumber = <span style="color: #6a5acd;">100</span>;             myString = <span style="color: #ff6347;">"Goodbye"</span>;
+</pre>
+</div></li>
+
+<li><p>
+Copy a value from one variable to another: <code>RECEIVER = COPYME;</code>
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">vipStudent = student3;
+</pre>
+</div></li>
+
+<li>Output text to the console: <code>cout &lt;&lt; ITEM &lt;&lt; ITEM &lt;&lt; endl;</code>
+<ul class="org-ul">
+<li>You can mix variables (<code>VAR</code>) and string literals (<code>"HI"</code>), as long as the stream operator <code>&lt;&lt;</code> is between each item.</li>
+</ul></li>
+
+<li>Get input from the keyboard and store it in a variable: <code>cin &gt;&gt; VAR;</code></li>
+
+<li><p>
+Get a full line of text and store in a string: <code>getline( cin, VAR );</code>
+</p>
+<ul class="org-ul">
+<li>Only works with <b>string variables</b>.</li>
+<li>Note that if you have a <code>cin &gt;&gt;</code> statement immediately before the getline statement, your input will get skipped.
+In this case you need to add a <code>cin.ignore()</code> statement:</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">cin &gt;&gt; myNumber;
+cin.ignore<span style="color: #8c8c8c;">()</span>;
+getline<span style="color: #8c8c8c;">(</span> cin, myString <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div></li>
+</ul>
+
+<p>
+\newpage
+</p>
+
+<p class="subheader">
+<b>Branching</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+If statements:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">IF STATEMENT                   // IF/ELSE STATEMENT</span>
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> a == <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>                     <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> a == <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>                                 <span style="color: #93a8c6;">{</span>
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Executes when a == 1           // Executes when a == 1</span>
+<span style="color: #93a8c6;">}</span>                                 <span style="color: #8c8c8c;">}</span>
+                                  <span style="color: #3a81c3; font-weight: bold;">else</span>
+                                  <span style="color: #8c8c8c;">{</span>
+                                    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Executes when a != 1</span>
+                                  <span style="color: #8c8c8c;">}</span>
+
+
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">IF/ELSE IF STATEMENT           // IF/ELSE IF/ELSE STATEMENT</span>
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> a == <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>                     <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> a == <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>                                 <span style="color: #93a8c6;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Executes when a == 1         // Executes when a == 1</span>
+<span style="color: #93a8c6;">}</span>                                 <span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> a == <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">)</span>                <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> a == <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>                                 <span style="color: #93a8c6;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Executes when a != 1         // Executes when a != 1</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">and a == 2                   // and a == 2</span>
+<span style="color: #93a8c6;">}</span>                                 <span style="color: #8c8c8c;">}</span>
+                                  <span style="color: #3a81c3; font-weight: bold;">else</span>
+                                  <span style="color: #8c8c8c;">{</span>
+                                    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Executes when a != 1</span>
+                                    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">and a != 2</span>
+                                  <span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+<ul class="org-ul">
+<li><b>If:</b> If the condition evaluates to true, then execute the code within the if statement. Otherwise, skip that code completely.</li>
+<li><b>If/else:</b> If the condition from if statement results to false, then the code in the else case is executed instead. No condition is written with the else case.</li>
+<li><b>If/else if statement:</b> Checks each condition in order. If one is true, then subsequent <code>else if</code> statements are ignored.</li>
+<li><b>If/else if/else statement:</b> Similar to above, but if all <code>if</code> and <code>else if</code> statements are false, then <code>else</code> is executed.</li>
+</ul></li>
+</ul>
+
+
+
+<p>
+\newpage
+</p>
+
+<p class="subheader">
+<b>Switch statements</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+Switch statement: <code>switch( VARIABLE ) { case VALUE: break; }</code>
+</p>
+<ul class="org-ul">
+<li>The switch variable can be int, char, but not string.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">switch</span><span style="color: #8c8c8c;">(</span> myNumber <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">case</span> <span style="color: #6a5acd;">1</span>:  cout &lt;&lt; <span style="color: #ff6347;">"It's one!"</span> &lt;&lt; endl; <span style="color: #3a81c3; font-weight: bold;">break</span>;
+  <span style="color: #3a81c3; font-weight: bold;">case</span> <span style="color: #6a5acd;">2</span>:  cout &lt;&lt; <span style="color: #ff6347;">"It's two!"</span> &lt;&lt; endl; <span style="color: #3a81c3; font-weight: bold;">break</span>;
+  <span style="color: #3a81c3; font-weight: bold;">default</span>: cout &lt;&lt; <span style="color: #ff6347;">"I don't know what it is!"</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div></li>
+</ul>
+
+
+<p class="subheader">
+<b>Looping</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+Conditional loops:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">WHILE LOOP                   // DO...WHILE LOOP</span>
+<span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #8c8c8c;">(</span> a &lt; b <span style="color: #8c8c8c;">)</span>                 <span style="color: #3a81c3; font-weight: bold;">do</span>
+<span style="color: #8c8c8c;">{</span>                               <span style="color: #93a8c6;">{</span>
+  cout &lt;&lt; a &lt;&lt; endl;              cout &lt;&lt; <span style="color: #ff6347;">"Enter a number: "</span>;
+  a++;                            cin &gt;&gt; input;
+<span style="color: #93a8c6;">}</span>                               <span style="color: #8c8c8c;">}</span> <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">input</span> <span style="color: #93a8c6;">&lt;</span> <span style="color: #6a5acd;">0</span> || input <span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">max</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+<ul class="org-ul">
+<li>Looping with While Loops: <code>while ( CONDITION ) { }</code>
+<ul class="org-ul">
+<li>Runs 0 or more times, depending on whether the CONDITION is true.</li>
+</ul></li>
+<li>Looping with Do&#x2026;While Loops: <code>do { } while ( CONDITION );</code>
+<ul class="org-ul">
+<li>Runs <i>at least once</i> and then continues looping if the condition is true.</li>
+</ul></li>
+</ul></li>
+
+<li><p>
+For loops:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">TRADITIONAL FOR LOOP                // RANGE-BASED FOR LOOP</span>
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; <span style="color: #6a5acd;">10</span>; i++ <span style="color: #8c8c8c;">)</span>         <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">myVec</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">4</span> <span style="color: #8c8c8c;">}</span>;
+<span style="color: #8c8c8c;">{</span>                                      <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">element</span> : myVec <span style="color: #93a8c6;">)</span>
+  cout &lt;&lt; i &lt;&lt; endl;                   <span style="color: #93a8c6;">{</span>
+<span style="color: #93a8c6;">}</span>                                        cout &lt;&lt; element &lt;&lt; endl;
+                                       <span style="color: #8c8c8c;">}</span>
+
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Traditional for loops: <code>for ( INIT; CONDITION; UPDATE ) { }</code>
+<ul class="org-ul">
+<li>Iterate some amount of times through the loop based on your counter variable and range.</li>
+</ul></li>
+<li>Range-based for loops: <code>for ( INIT : RANGE ) { }</code>
+<ul class="org-ul">
+<li>Iterates over all elements in a collection. Only moves forward, doesn't give access to index</li>
+</ul></li>
+</ul></li>
+</ul>
+
+
+<p>
+\newpage
+</p>
+
+<p class="subheader">
+<b>Arrays</b>
+</p>
+
+<ul class="org-ul">
+<li>Declare a traditional C-style array: <code>DATA_TYPE ARRAY_NAME[SIZE];</code>
+<ul class="org-ul">
+<li>When declaring a vanilla array, you need to set its size. You can either hard-code the size with a number or use a named constant.</li>
+</ul></li>
+
+<li>Declare an STL array object: <code>array&lt;DATA_TYPE, SIZE&gt; ARRAY_NAME;</code>
+<ul class="org-ul">
+<li>Remember that you will need <code>#include &lt;array&gt;</code> at the top of your file to use the array object.</li>
+<li>Use the array documentation (<a href="https://cplusplus.com/reference/array/array/">https://cplusplus.com/reference/array/array/</a>) for info on its functions.</li>
+</ul></li>
+
+<li>Declare an STL vector object: <code>vector&lt;DATA_TYPE&gt; VECTOR_NAME;</code>
+<ul class="org-ul">
+<li>Use the vector documentation (<a href="https://cplusplus.com/reference/vector/">https://cplusplus.com/reference/vector/</a>) for info on its functions.</li>
+</ul></li>
+
+<li><p>
+Initialize array/vector with an initializer list:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">cats3</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #ff6347;">"Kabe"</span>, <span style="color: #ff6347;">"Luna"</span>, <span style="color: #ff6347;">"Pixel"</span>, <span style="color: #ff6347;">"Korra"</span> <span style="color: #8c8c8c;">}</span>;
+</pre>
+</div></li>
+
+<li><p>
+Iterate over an array/vector:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">STL Array and STL Vector:</span>
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; bankBalances.size<span style="color: #93a8c6;">()</span>; i++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"index: "</span> &lt;&lt; i &lt;&lt; <span style="color: #ff6347;">", value: "</span> &lt;&lt; students<span style="color: #93a8c6;">[</span>i<span style="color: #93a8c6;">]</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+<ul class="org-ul">
+<li><code>size_t</code> is another name for an <code>unsigned int</code>, which allows values of 0 and above - no negatives.</li>
+</ul></li>
+</ul>
+
+
+<p class="subheader">
+<b>File input and output</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+Reading and writing with ifstream and ofstream:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">WRITE OUT TO A TEXT FILE        // READ IN FROM A TEXT FILE</span>
+<span style="color: #ba2f59; font-weight: bold;">ofstream</span> <span style="color: #FF0779; font-weight: bold;">output</span>;                   <span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span>;
+output.open<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"file.txt"</span> <span style="color: #8c8c8c;">)</span>;         input.open<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"file.txt"</span> <span style="color: #8c8c8c;">)</span>;
+                                   <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> input.fail<span style="color: #93a8c6;">()</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Write to text file              {</span>
+output &lt;&lt; <span style="color: #ff6347;">"Hello, world!"</span>;           cout &lt;&lt; <span style="color: #ff6347;">"ERROR!"</span> &lt;&lt; endl;
+                                   <span style="color: #88090B;">}</span>
+                                   <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">buffer</span>;
+
+                                   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">read a word</span>
+                                   input &gt;&gt; buffer;
+
+                                   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">read a line</span>
+                                   getline<span style="color: #88090B;">(</span> input, buffer <span style="color: #88090B;">)</span>;
+
+</pre>
+</div></li>
+<li>Create an output file and write with <code>ofstream</code> (output file stream)</li>
+<li>Create an input file and read with <code>ifstream</code> (input file stream)
+<ul class="org-ul">
+<li><code>INFILE &gt;&gt; VAR;</code> to read one word at a time</li>
+<li><code>getline( INFILE, VAR );</code> to read one line at a time</li>
+</ul></li>
+<li>Make sure to have <code>#include &lt;fstream&gt;</code> in any files using <code>ifstream</code> or <code>ofstream</code>!</li>
+</ul>
+
+
+
+<ul class="org-ul">
+<li><p>
+Prevent file duplication with <b>File Guards</b>: When creating .h/.hpp files, it is important to include these lines to prevent file duplication, which happens if you #include this file in more than one place.
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _FILENAME_H <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">LABEL SHOULD BE UNIQUE FOR EACH .h FILE!</span>
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_FILENAME_H</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Code goes here</span>
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div></li>
+
+<li><p>
+Function declaration: A function declaration contains the function header and no body. It declares that the function exists and will be defined elseware.
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">NO output return          // int output return</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">NO input parameters       // two int input parameters</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">DisplayMenu</span><span style="color: #8c8c8c;">()</span>;          <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">Sum</span><span style="color: #8c8c8c;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">b</span><span style="color: #8c8c8c;">)</span>;
+</pre>
+</div></li>
+
+<li><p>
+Function definition: A function definition defines how the function operates. It includes the function header and a function body, which has commands in it.
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">DisplayMenu</span><span style="color: #8c8c8c;">()</span>                      <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">Sum</span><span style="color: #8c8c8c;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">b</span><span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>                                       <span style="color: #93a8c6;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"1. Deposit"</span> &lt;&lt; endl;           <span style="color: #3a81c3; font-weight: bold;">return</span> a + b;
+  cout &lt;&lt; <span style="color: #ff6347;">"2. Withdraw"</span> &lt;&lt; endl;        <span style="color: #93a8c6;">}</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"3. Quit"</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div></li>
+
+<li><p>
+Calling a function: Calling a function requires invoking the function's name and passing in any arguments.
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">DisplayMenu<span style="color: #8c8c8c;">()</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">result</span> = Sum<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Passing in literal values</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">num1</span> = <span style="color: #6a5acd;">2</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">num2</span> = <span style="color: #6a5acd;">5</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">result</span> = Sum<span style="color: #8c8c8c;">(</span> num1, num2 <span style="color: #8c8c8c;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Passing in variable values</span>
+</pre>
+</div></li>
+</ul>
+
+
+
+<p>
+\newpage
+</p>
+
+<p class="subheader">
+<b>Classes</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+Declaring a class: Remember that classes must end with <code>;</code> on their closing curly brace!
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">EXAMPLE              // STUDENT CLASS</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">CLASSNAME</span>         <span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Student</span>
+<span style="color: #8c8c8c;">{</span>                       <span style="color: #93a8c6;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">public</span>:             <span style="color: #3a81c3; font-weight: bold;">public</span>:
+                          <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Constructor functions</span>
+                          <span style="color: #FF0779; font-weight: bold;">Student</span><span style="color: #b0b1a3;">()</span>;
+    <span style="color: #3a81c3; font-weight: bold;">protected</span>:            <span style="color: #FF0779; font-weight: bold;">Student</span><span style="color: #b0b1a3;">(</span> string new_name, <span style="color: #ba2f59; font-weight: bold;">float</span> new_gpa <span style="color: #b0b1a3;">)</span>;
+
+                          <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Member functions</span>
+    <span style="color: #3a81c3; font-weight: bold;">private</span>:              <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #FF0779; font-weight: bold;">Setup</span><span style="color: #b0b1a3;">(</span> string new_name, <span style="color: #ba2f59; font-weight: bold;">float</span> new_gpa <span style="color: #b0b1a3;">)</span>;
+                          <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #FF0779; font-weight: bold;">Display</span><span style="color: #b0b1a3;">()</span>;
+<span style="color: #93a8c6;">}</span>;
+                        <span style="color: #3a81c3; font-weight: bold;">private</span>:
+                          <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Member variables</span>
+                          <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+                          <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">gpa</span>;
+                        <span style="color: #8c8c8c;">}</span>;
+</pre>
+</div></li>
+
+<li><p>
+Defining a class member function (method): <code>RETURNTYPE CLASSNAME::FUNCTIONNAME( PARAMETERS )</code>
+</p>
+<ul class="org-ul">
+<li>A class' member functions must be <b>declared</b> within the class declaration. Then, you <b>define</b> the member function within a .cpp file.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Function definition</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Student</span>::<span style="color: #ff00ff; font-weight: bold;">Setup</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">gpa</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  m_name = name;
+  m_gpa = gpa;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div></li>
+</ul>
+
+<p>
+\newpage
+</p>
+
+<ul class="org-ul">
+<li>Getter function, aka Accessor:
+<ul class="org-ul">
+<li>Doesn't take in any inputs (parameters)</li>
+<li>Returns the value of the member variable (return type should match the member variable)</li>
+<li>Getter functions can be good for formatting data before returning it</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Basic getter function     // Example of formatting before returning data</span>
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #6a5acd;">Student</span>::<span style="color: #ff00ff; font-weight: bold;">GetGPA</span><span style="color: #8c8c8c;">()</span>      <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #6a5acd;">Person</span>::<span style="color: #ff00ff; font-weight: bold;">GetFullName</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>                            <span style="color: #93a8c6;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> m_gpa;                <span style="color: #3a81c3; font-weight: bold;">return</span> m_lastname + <span style="color: #ff6347;">", "</span> + m_firstname;
+<span style="color: #93a8c6;">}</span>                            <span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Setter function, aka Mutator:
+<ul class="org-ul">
+<li>Takes in an input value for a new value for the member variable - parameter should have the same data type as the member variable</li>
+<li>Doesn't return any data - void return type</li>
+<li>Setter functions should include any needed error checking and reject invalid data</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Basic setter function                // Example of data validity check</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Student</span>::<span style="color: #ff00ff; font-weight: bold;">SetGPA</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">newGpa</span> <span style="color: #8c8c8c;">)</span>    <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6a5acd;">Student</span>::<span style="color: #ff00ff; font-weight: bold;">SetGPA</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">newGpa</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>                                       <span style="color: #93a8c6;">{</span>
+  m_gpa = newGpa;                         <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> <span style="color: #ba2f59; font-weight: bold;">newGpa</span> <span style="color: #97b098;">&lt;</span> <span style="color: #6a5acd;">0</span> || newGpa <span style="color: #97b098;">&gt;</span> <span style="color: #6a5acd;">4</span> <span style="color: #b0b1a3;">)</span>
+<span style="color: #93a8c6;">}</span>                                         <span style="color: #93a8c6;">{</span>
+                                            cout &lt;&lt; <span style="color: #ff6347;">"Error! Invalid GPA!"</span> &lt;&lt; endl;
+                                            <span style="color: #3a81c3; font-weight: bold;">return</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Return without saving data</span>
+                                          <span style="color: #93a8c6;">}</span>
+                                          <span style="color: #3a81c3; font-weight: bold;">else</span>
+                                          <span style="color: #93a8c6;">{</span>
+                                            m_gpa = newGpa;
+                                          <span style="color: #93a8c6;">}</span>
+                                        <span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<p class="subheader">
+<b>Pointers</b>
+</p>
+
+<ul class="org-ul">
+<li>Declare a pointer: <code>DATATYPE* PTRNAME = nullptr;</code></li>
+<li>Assign an address to a pointer: <code>PTRNAME = &amp;VARIABLE;</code>
+<ul class="org-ul">
+<li>Pointer variables store addresses as their value. To get the address of a variable, prefix the variable name with the address-of operator <code>&amp;</code>.</li>
+</ul></li>
+<li>Dereference a pointer: <code>*PTRNAME</code></li>
+<li>Dereference an object pointer and access a member variable: <code>PTRNAME-&gt;MEMBER</code></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">DECLARING POINTERS</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> * <span style="color: #FF0779; font-weight: bold;">ptrInt</span> = <span style="color: #6a5acd;">nullptr</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> * <span style="color: #FF0779; font-weight: bold;">ptrString</span> = <span style="color: #6a5acd;">nullptr</span>;
+
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">SETTING POINTERS TO ADDRESSES</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span> = <span style="color: #ff6347;">"Bob"</span>;      <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Normal variable</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> * <span style="color: #FF0779; font-weight: bold;">ptrName</span> = &amp;name; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Pointer</span>
+
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">DEREFERENCING POINTERS</span>
+cout &lt;&lt; *ptrName; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Display contents that pointer is pointing to</span>
+cin &gt;&gt; *ptrName; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Overwrite contents that pointer is pointing to</span>
+
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">POINTERS TO OBJECTS</span>
+<span style="color: #ba2f59; font-weight: bold;">Student</span>* <span style="color: #FF0779; font-weight: bold;">newStudent</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Student</span>;
+newStudent-&gt;name = <span style="color: #ff6347;">"Hikaru"</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"Student name: "</span> &lt;&lt; newStudent-&gt;name &lt;&lt; endl;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">CHECKING IF POINTER IS SAFE</span>
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> ptrName != <span style="color: #6a5acd;">nullptr</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Pointer is safe to use...</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<ul class="org-ul">
+<li>Allocate memory for a single variable: <code>DATATYPE* PTRNAME = NEW DATATYPE;</code></li>
+<li>Deallocate memory of a single variable: <code>DELETE PTRNAME;</code></li>
+<li>Allocate memory for an array: <code>DATATYPE* PTRNAME = new DATATYPE[ SIZE ];</code></li>
+<li>Deallocate memory of an array: <code>DELETE [] PTRNAME;</code></li>
+</ul>
+
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">ALLOCATE MEMORY                        // DEALLOCATE MEMORY</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">FOR A SINGLE VARIABLE                  // FOR A SINGLE VARIABLE</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> * <span style="color: #FF0779; font-weight: bold;">num</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">int</span>;                      <span style="color: #3a81c3; font-weight: bold;">delete</span> num;
+<span style="color: #ba2f59; font-weight: bold;">Node</span>* <span style="color: #FF0779; font-weight: bold;">newNode</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Node</span>;                 <span style="color: #3a81c3; font-weight: bold;">delete</span> newNode;
+
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">ALLOCATE SPACE FOR AN ARRAY            // DEALLOCATE SPACE FOR AN ARRAY</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> * <span style="color: #FF0779; font-weight: bold;">numList</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">100</span><span style="color: #8c8c8c;">]</span>;             <span style="color: #3a81c3; font-weight: bold;">delete</span> <span style="color: #8c8c8c;">[]</span> numList;
+<span style="color: #ba2f59; font-weight: bold;">Node</span>* <span style="color: #FF0779; font-weight: bold;">nodeList</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">]</span>;            <span style="color: #3a81c3; font-weight: bold;">delete</span> <span style="color: #8c8c8c;">[]</span> nodeList;
+</pre>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-25 Mon 09:24</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>
