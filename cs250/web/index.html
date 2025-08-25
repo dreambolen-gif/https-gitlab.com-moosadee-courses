@@ -3,146 +3,170 @@
           "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
     <head>
-        <!-- 2025-08-20 Wed 15:57 -->
         <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Basic Data Structures using C++ (Fall 2025)</title>
-        <meta name="author" content="Rachel Wil Sha &quot;Moose&quot; Singh" />
+        <title> Data Structures with C++ - MOOS-A-DEE 🫎 🏳️‍⚧️</title>
+        <meta name="author" content="Rachel Wil Sha Singh" />
         <meta name="generator" content="Org Mode" />
-
-        <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+        <link rel="stylesheet" href="../../css/moosadee.css">
         <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
     </head>
-    <body>
+    <body class="framed-page">
+        <section id="page-container">
+            <section id="full-content">
 
-        <h1>Basic Data Structures using C++ (Fall 2025)</h1>
+                <div class="sub-content cf" id="welcome"><a name="welcome"></a>
+                    <h2>Course contents</h2>
 
-        <h2> Course contents </h2>
+                    <p> During Fall 2025 semester I'm working on making my
+                        course contents available on the web. </p>
 
-        <div class="course-nav cs250 cf">
+                    <div class="banner-gallery">
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-welcome.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="unit01.html">High-level overview</a></p>
+                                <p class="description"> An introduction to what this course is about. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 01 - Aug 25</span>
-                <div class="unit-card"> <span class="top">Unit 01</span> <a href="week01.html"><img src="../../images/coursenav/unit-welcome.png"      role="presentation"><span class="bottom">Welcome, high-level overview</span></a> </div>
-                <div class="unit-card"> <span class="top">Unit 02</span> <a href="week01.html"><img src="../../images/coursenav/unit-terminal.png"     role="presentation"><span class="bottom">Tools setup, CS 200 review</span></a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-terminal.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Tools setup, core C++ concepts review</a></p>
+                                <p class="description"> Getting your IDE, compiler, and other tools setup. Core C++ topics review. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 02 - Sep 01</span>
-                <div class="unit-card"> <span class="top">Unit 03</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-templates.png"    role="presentation"><span class="bottom">Templates</span> </a> </div>
-                <div class="unit-card"> <span class="top">Unit 04</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-friends.png"      role="presentation"><span class="bottom">Friends</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-arrays.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#"> Array structure </a></p>
+                                <p class="description"> Wrapping arrays in a class. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 03 - Sep 08</span>
-                <div class="unit-card"> <span class="top">Unit 05</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-stl.png"          role="presentation"><span class="bottom">Standard Template Library</span> </a> </div>
-                <div class="unit-card"> <span class="top">Unit 06</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-exceptions.png"   role="presentation"><span class="bottom">Exceptions</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-hashtable.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Hash Table structure</a></p>
+                                <p class="description"> Key-value pairs and mapping/hash-table data structure. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 04 - Sep 15</span>
-                <div class="unit-card"> <span class="top">Unit 07</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-testing.png"      role="presentation"><span class="bottom">Testing</span> </a> </div>
-                <div class="unit-card"> <span class="top">Unit 08</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-debugging.png"    role="presentation"><span class="bottom">Debugging</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-linkedlist.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Linked List structure</a></p>
+                                <p class="description"> Creating a List structure using linked nodes. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 05 - Sep 22</span>
-                <div class="unit-card"> <span class="top">Unit 09</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-hashtable.png"     role="presentation"><span class="bottom">Hash Table structure</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-algeff.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Algorithm efficiency</a></p>
+                                <p class="description"> Calculating efficiency of algorithms </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 06 - Sep 29</span>
-                <div class="unit-card"> <span class="top"> &nbsp;</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-break.png"        role="presentation"><span class="bottom">BREAK WEEK!</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-stackqueue.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Stack and Queue structures</a></p>
+                                <p class="description"> Restricted-access data types. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 07 - Oct 06</span>
-                <div class="unit-card"> <span class="top">Unit 10</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-polymorphism.png" role="presentation"><span class="bottom">Polymorphism</span> </a> </div>
-                <div class="unit-card"> <span class="top">Unit 11</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-static.png"       role="presentation"><span class="bottom">Static</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-recursion.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#"> Recursion and Recursive Algorithms </a></p>
+                                <p class="description"> Recursive algorithms.  </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 08 - Oct 13</span>
-                <div class="unit-card"> <span class="top">Unit 12</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-linkedlist.png"   role="presentation"><span class="bottom">Linked List, Stack, and Queue structures</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-searchsort.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#"> Searching and Sorting algorithms </a></p>
+                                <p class="description"> Searching and Sorting algorithms. </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 09 - Oct 20</span>
-                <p>Continuing Unit 12</p>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-tree.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Introduction to Trees</a></p>
+                                <p class="description"> Introduction to tree structures.  </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 10 - Oct 27</span>
-                <div class="unit-card"> <span class="top">Unit 13</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-overloading.png"  role="presentation"><span class="bottom">Overloading</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-bst.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Binary Search Tree structure</a></p>
+                                <p class="description">  </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 11 - Nov 03</span>
-                <div class="unit-card"> <span class="top">Unit 14</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-algeff.png"       role="presentation"><span class="bottom">Algorithm efficiency</span> </a> </div>
-                <div class="unit-card"> <span class="top">Unit 15</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-recursion.png"    role="presentation"><span class="bottom">Recursive, searching, & sorting algorithms</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-heap.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Heaps</a></p>
+                                <p class="description">  </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 12 - Nov 10</span>
-                <div class="unit-card"> <span class="top">Unit 16</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-bst.png"          role="presentation"><span class="bottom">Binary Search Tree structure</span> </a> </div>
-            </div>
+                        <div class="banner cf">
+                            <span class="image"><img src="../../images/coursenav/unit-pq.png" role="presentation"></span>
+                            <div class="content">
+                                <p class="topic-link"><a href="#">Priority Queues</a></p>
+                                <p class="description">  </p>
+                            </div> <!-- content -->
+                        </div> <!-- banner -->
 
-            <div class="week-card cf">
-                <span class="top">Week 13 - Nov 17</span>
-                <div class="unit-card"> <span class="top">Unit 17</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-heappq.png"       role="presentation"><span class="bottom">Heap and Priority Queue structures</span> </a> </div>
-            </div>
+                    </div> <!-- banner-gallery -->
 
-            <div class="week-card cf">
-                <span class="top">Week 14 - Nov 24</span>
-                <div class="unit-card"> <span class="top"> &nbsp;</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-turkey.png"       role="presentation"><span class="bottom">Thanksgiving week (catch-up time)</span> </a> </div>
-            </div>
+                </div> <!-- .sub-content #welcome -->
 
-            <div class="week-card cf">
-                <span class="top">Week 15 - Dec 1 - 15</span>
-                <div class="unit-card"> <span class="top"> &nbsp;</span> <a href="weekxy.html"><img src="../../images/coursenav/unit-exams.png"        role="presentation"><span class="bottom">Exams</span> </a> </div>
-            </div>
-
-        </div>
-
-        <h2> Additional resources </h2>
-
-        <ul>
-            <li> <strong> VS Code </strong>
-                <ul>
-                    <li><a href="../../reference/ide_vscode/vscode-openproject.html" target="_blank">How to open your project</a></li>
-                    <li><a href="../../reference/ide_vscode/vscode-buildrun.html" target="_blank">How to build and run your program</a></li>
-                    <li><a href="../../reference/ide_vscode/vscode-clonerepo.html" target="_blank">How to CLONE a Git repository in VS Code</a></li>
-                    <li><a href="../../reference/ide_vscode/vscode-commitsync.html" target="_blank">How to ADD, COMMIT, and SYNC changes to Git in VS Code</a></li>
-                    <li><a href="../../reference/ide_vscode/vscode-branch.html" target="_blank">How to check out a different BRANCH in VS Code</a></li>
-                    <li><a href="../../reference/ide_vscode/vscode-errors.html" target="_blank">Common errors in VS Code</a></li>
-                </ul>
-            </li>
-            <li> <strong> Git </strong>
-                <ul>
-                    <li><a href="../../reference/git_gitlab/git-errors.html" target="_blank">Common errors with Git</a></li>
-                </ul>
-            </li>
-            <li> <strong> GitLab </strong>
-                <ul>
-                    <li><a href="" target="_blank">How to view and claim tickets (issues) 🛑 WIP</a></li>
-                </ul>
-            </li>
-            <li> <strong> g++ and make </strong>
-                <ul>
-                    <li><a href="../../reference/compiler_gcc/gcc-build.html" target="_blank">Build in the terminal with g++</a></li>
-                    <li><a href="../../reference/compiler_gcc/make-build.html" target="_blank">Build in the terminal with make</a></li>
-                    <li><a href="../../reference/compiler_gcc/gcc-errors.html" target="_blank">Common errors with g++</a></li>
-                </ul>
-            </li>
-            <li> <strong> Debuggers gdb and lldb </strong>
-                <ul>
-                    <li><a href="" target="_blank"> 🛑 WIP</a></li>
-                </ul>
-            </li>
-        </ul>
-
-        <h2> Course map </h2>
-        <p> 🛑 WIP </p>
-
+                <div class="sub-content" id="lessons"><a name="lessons"></a>
+                    <h2>Additional resources</h2>
+                    <ul>
+                        <li> <strong> VS Code </strong>
+                            <ul>
+                                <li><a href="../../reference/ide_vscode/vscode-openproject.html" target="_blank">How to open your project</a></li>
+                                <li><a href="../../reference/ide_vscode/vscode-buildrun.html" target="_blank">How to build and run your program</a></li>
+                                <li><a href="../../reference/ide_vscode/vscode-clonerepo.html" target="_blank">How to CLONE a Git repository in VS Code</a></li>
+                                <li><a href="../../reference/ide_vscode/vscode-commitsync.html" target="_blank">How to ADD, COMMIT, and SYNC changes to Git in VS Code</a></li>
+                                <li><a href="../../reference/ide_vscode/vscode-branch.html" target="_blank">How to check out a different BRANCH in VS Code</a></li>
+                                <li><a href="../../reference/ide_vscode/vscode-errors.html" target="_blank">Common errors in VS Code</a></li>
+                            </ul>
+                        </li>
+                        <li> <strong> Git </strong>
+                            <ul>
+                                <li><a href="../../reference/git_gitlab/git-errors.html" target="_blank">Common errors with Git</a></li>
+                            </ul>
+                        </li>
+                        <li> <strong> GitLab </strong>
+                            <ul>
+                                <li><a href="" target="_blank">How to view and claim tickets (issues) 🛑 WIP</a></li>
+                            </ul>
+                        </li>
+                        <li> <strong> g++ and make </strong>
+                            <ul>
+                                <li><a href="../../reference/compiler_gcc/gcc-build.html" target="_blank">Build in the terminal with g++</a></li>
+                                <li><a href="../../reference/compiler_gcc/make-build.html" target="_blank">Build in the terminal with make</a></li>
+                                <li><a href="../../reference/compiler_gcc/gcc-errors.html" target="_blank">Common errors with g++</a></li>
+                            </ul>
+                        </li>
+                        <li> <strong> Debuggers gdb and lldb </strong>
+                            <ul>
+                                <li><a href="" target="_blank"> 🛑 WIP</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div> <!-- .sub-content #lessons -->
+            </section> <!-- #content -->
+        </section> <!-- #page-container -->
     </body>
-</html>
