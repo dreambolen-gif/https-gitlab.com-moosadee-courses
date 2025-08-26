@@ -26,7 +26,7 @@ int main()
     // Initializing a vector with values:
     vector<string> courses = {
         "CS 134", "ENGL 121", "MATH 171", "WEB 110",
-        "CIS 204", "CS 200", "IT 141", "COMS 120",
+        "CIS 204", "Cs 200", "IT 141", "COMS 120",
         "CIS 242", "CIS 260", "CS 235", "WEB 114",
         "CIS 264", "CIS 275", "CS 250" };
     string newCourse = "";
