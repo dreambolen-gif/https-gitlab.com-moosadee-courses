@@ -11,7 +11,10 @@ A friend function or class has access to any private or protected
 members of the class.
 
 ----------------------------------------------------------------------
-* Friend function:
+* Friend function
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 The friend function will be declared within the class' declaration:
 
@@ -39,7 +42,10 @@ void PrintMyClass( const MyClass& item )
 #+END_SRC
 
 ----------------------------------------------------------------------
-* Friend class:
+* Friend class
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 A friend class is the same sort of thing except that any member
 function of our friend class has access to any private members of
@@ -79,6 +85,9 @@ classB class.
 
 ----------------------------------------------------------------------
 * Application of friends
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 Usually the best design is to keep member variables private - no
 exceptions. By exposing member data externally, that means the data

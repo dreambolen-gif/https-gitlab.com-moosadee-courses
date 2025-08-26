@@ -4,6 +4,9 @@
 [[file:../../images/bytopic/templates/template.png]]
 
 * Before Templates
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 Templates don't exist in C++'s precursor, C. Because of this, if you
 had a function like - for example - =SumTwoNumbers= - that you wanted
@@ -33,6 +36,9 @@ quads, rendered with OpenGL.
 
 ----------------------------------------------------------------------
 * What are Templates?
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 With C++ and other languages like C# and Java, we can now use
 *Templates* with our functions and classes. A Template allows us to
@@ -57,6 +63,9 @@ reusable code.
 
 
 ** Templated functions
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 We can write a standalone function with templated parameters or a
 templated return type or both. For example, here's a simple function
@@ -109,6 +118,9 @@ alpha + bet = alphabet
 #+END_SRC
 
 ** Templated classes
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 More frequently, you will be using templates to create classes for
 data structures that can store *any kind of data*. The C++ Standard
@@ -145,6 +157,9 @@ definitions as well.
 
 ----------------------------------------------------------------------
 * Example templated class
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 Here's a small example of a templated class declaration.
 
