@@ -1,0 +1,1475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:29 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org50ddb34">1. <b>Introduction to searching and sorting</b></a></li>
+<li><a href="#orgbd24e38">2. <b>Searching</b></a>
+<ul>
+<li>
+<ul>
+<li><a href="#orgc7e4a56">2.0.1. <b>Linear search</b></a></li>
+<li><a href="#org4be1787">2.0.2. <b>Linear search - Returning multiple matches</b></a></li>
+<li><a href="#org94a32bf">2.0.3. <b>Binary search</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org68f7445">3. <b>Sorting</b></a>
+<ul>
+<li>
+<ul>
+<li><a href="#orgf662522">3.0.1. <b>Bubble Sort</b></a></li>
+<li><a href="#org8f92e9f">3.0.2. <b>Insertion Sort</b></a></li>
+<li><a href="#orgd9103a5">3.0.3. <b>Selection Sort</b></a></li>
+<li><a href="#orgc21d6cb">3.0.4. <b>Merge Sort</b></a></li>
+<li><a href="#orgad059c6">3.0.5. <b>Quick Sort</b></a></li>
+<li><a href="#org1910b92">3.0.6. <b>Radix Sort</b></a></li>
+<li><a href="#org3d694de">3.0.7. <b>Heap Sort</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org50ddb34" class="outline-2">
+<h2 id="org50ddb34"><span class="section-number-2">1.</span> <b>Introduction to searching and sorting</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="org52e8c8a" class="figure">
+<p><img src="../../images/bytopic/searchsort/algorithms.png" alt="algorithms.png" />
+</p>
+</div>
+
+<p>
+Searching and sorting algorithms are things that we'll study in college,
+and perhaps see during job interviews, but for the most part in the daily
+life of an average developer we may not be implementing these algorithms
+from scratch.
+</p>
+
+<p>
+Like data structures, these algorithms have already been implemented
+and are available in various forms, usually already tested and optimized
+by someone else, and you can use them in your programs by adding in
+third party libraries.
+</p>
+
+<p>
+I'm just saying this because a some of this functionality of sorting
+algorithms may not make "intuitive" sense, and I find the code pretty
+ugly for a lot of these, but you won't have to worry about these in
+the real world. Unless you decide to go for a masters degree and
+sorting algorithms are your special area of study, but why would
+you do such a thing? :/
+</p>
+
+<div class="LATEX" id="org716946e">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgbd24e38" class="outline-2">
+<h2 id="orgbd24e38"><span class="section-number-2">2.</span> <b>Searching</b></h2>
+<div class="outline-text-2" id="text-2">
+
+<div id="org10628ba" class="figure">
+<p><img src="../../images/bytopic/searchsort/goose.png" alt="goose.png" />
+</p>
+</div>
+
+<p>
+We're going to keep this section short for now because we're mostly
+going to be focusing on sorting algorithms.
+</p>
+
+<div class="LATEX" id="org70f27fc">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgc7e4a56" class="outline-4">
+<h4 id="orgc7e4a56"><span class="section-number-4">2.0.1.</span> <b>Linear search</b></h4>
+<div class="outline-text-4" id="text-2-0-1">
+<p>
+When we're searching for items in an <b><i>unsorted</i> linear structure</b>
+there's not much we can do to speed up the process. We can basically
+either start at the beginning and move forward, or start and the end
+and move backward, checking each item in the structure for what
+you're looking for.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">LinearSearch</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">findme</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">size</span> = arr.size<span style="color: #6c3163;">()</span>;
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; size; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span> == findme <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">return</span> i; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Item was found at this index</span>
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #4e3163;">1</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Item was not found; return an invalid index</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>We begin at the first index 0 and iterate until we hit the last
+index. Within the loop, if the element at index <code>i</code> matches
+what we're looking for, we return this index.</li>
+<li>If the loop completes and we haven't returned an index yet that
+means we've searched the entire structure and have not found
+the item. In this case, it is not in the structure and we can
+throw an exception to be dealt with elseware or return something
+like -1 to symbolize "no valid index".</li>
+</ul>
+
+<p>
+This search algorithm's growth rate is <i>O(n)</i> &#x2013; the more items in
+the structure, the time linearly increases to search through it. Not
+much we can do about that, which is why we have different types of
+data structures that sort data as it is inserted - more on those later on.
+</p>
+
+<div class="LATEX" id="org33c7564">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+(Note, instead of -1, if you want to return a <code>size_t</code> to avoid compiler
+warnings, you could instead return the max value of <code>size_t</code> by using
+<code>numeric_limits&lt;size_t&gt;::max</code> from the <code>&lt;limits&gt;</code> library.)
+</p>
+
+<div class="LATEX" id="org75ef6ad">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org4be1787" class="outline-4">
+<h4 id="org4be1787"><span class="section-number-4">2.0.2.</span> <b>Linear search - Returning multiple matches</b></h4>
+<div class="outline-text-4" id="text-2-0-2">
+<p>
+We could also adjust this linear search so that it returns an array
+of matches - either matching indices or matching values. This might
+be useful if we're doing a partial search on a term and want to find
+all strings that contain our search term. For this, we create an
+array/vector of matches within the function and add to it when the
+search term is found. We return this "matches" vector at the end of
+the function, so it may contain 0 items (nothing found), one item,
+or multiple items.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #6c3163; font-weight: bold;">LinearSearch</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">original</span>, <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">findme</span><span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">matches</span>;
+
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span><span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; original.size<span style="color: #2d9574;">()</span>; i++<span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+        <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span>StringContains<span style="color: #67b11d;">(</span>original<span style="color: #b1951d;">[</span>i<span style="color: #b1951d;">]</span>, findme<span style="color: #67b11d;">)</span><span style="color: #2d9574;">)</span>
+        <span style="color: #2d9574;">{</span>
+            matches.push_back<span style="color: #67b11d;">(</span>original<span style="color: #b1951d;">[</span>i<span style="color: #b1951d;">]</span><span style="color: #67b11d;">)</span>;
+        <span style="color: #2d9574;">}</span>
+    <span style="color: #6c3163;">}</span>
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> matches;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+(Note: You could also return <code>vector&lt;size_t</code>, to return all indices
+where a match was found.)
+</p>
+
+<div class="LATEX" id="org16ae991">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org94a32bf" class="outline-4">
+<h4 id="org94a32bf"><span class="section-number-4">2.0.3.</span> <b>Binary search</b></h4>
+<div class="outline-text-4" id="text-2-0-3">
+<p>
+<b>OK, but what if the structure <i>is</i> sorted?</b>
+</p>
+
+<p>
+We're going to be learning about sorting algorithms, so what if we
+happen to have a structure that <i>is</i> sorted? How can we more
+intelligently look for some <i>value</i> in the structure?
+</p>
+
+
+<p>
+Let's say we have a simple array like this:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Value:</td>
+<td class="org-right">"aardvark"</td>
+<td class="org-right">"bat"</td>
+<td class="org-right">"cat"</td>
+<td class="org-right">"dog"</td>
+<td class="org-right">"elephant"</td>
+<td class="org-right">"fox"</td>
+</tr>
+
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+And we want to see if <code>"dog"</code> is in the array. We could investigate
+what the first item is (Hm, starts with an <code>"a"</code>)
+and the last item (<code>"f"</code>), and realize that <code>"d"</code> is about halfish
+way between both values. Maybe we should start in the middle and
+move left or right?
+</p>
+
+
+<ul class="org-ul">
+<li>Index 0 is <code>"aardvark"</code>. Index 5 is <code>"fox"</code>.
+Middle value \(\frac{0+5}{2}\) is 2.5 (or 2, for integer division).
+What is at position 2? &#x2013; <code>"cat"</code>.
+If arr[2] \(<\) findme, move left (investigate arr[1] next)
+Or if arr[2] \(>\) findme, move right (investigate arr[3] next).</li>
+<li><code>"d"</code> is greater than <code>"c"</code> so we'll move right&#x2026;
+Index 3 gives us <code>"dog"</code> - we've found the item! Return 3.</li>
+</ul>
+
+
+<p>
+In this case, we basically have two iterations of a loop to find
+"dog" and return its index. If we were searching linearly, we would
+have to go from 0 to 1 to 2 to 3, so four iterations.
+</p>
+
+
+<p>
+This still isn't the most efficient way to search this array - just
+starting at the midpoint and moving left or moving right each time.
+However, we can build a better search that imitates that first step:
+Checking the mid-way point each time.
+</p>
+
+<p>
+Here is the code:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">BinarySearch</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">findme</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">size</span> = arr.size<span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">left</span> = <span style="color: #4e3163;">0</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">right</span> = size - <span style="color: #4e3163;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> left &lt;= right <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">mid</span> = <span style="color: #2d9574;">(</span> left + right <span style="color: #2d9574;">)</span> / <span style="color: #4e3163;">2</span>;
+
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>mid<span style="color: #67b11d;">]</span> &lt; findme <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+      left = mid + <span style="color: #4e3163;">1</span>;
+    <span style="color: #2d9574;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>mid<span style="color: #67b11d;">]</span> &gt; findme <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+      right = mid - <span style="color: #4e3163;">1</span>;
+    <span style="color: #2d9574;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>mid<span style="color: #67b11d;">]</span> == findme <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">return</span> mid;
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #4e3163;">1</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">not found</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+With the binary search we look at the left-most index, right-most
+index, and mid-point. Each iteration of the loop, we look at our
+search value <code>findme</code> &#x2013; is its value greater than the middle or
+less than the middle?
+</p>
+
+
+<div class="LATEX" id="org4522468">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+<ol class="org-ol">
+<li><a id="org4814b8a"></a><b>Example: Binary search on a sorted array</b><br />
+<div class="outline-text-5" id="text-2-0-3-1">
+<p>
+Let's say we have this array, and we are searching for <code>'p'</code>.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Value:</td>
+<td class="org-right"><code>'a'</code></td>
+<td class="org-right"><code>'c'</code></td>
+<td class="org-right"><code>'e'</code></td>
+<td class="org-right"><code>'h'</code></td>
+<td class="org-right"><code>'i'</code></td>
+<td class="org-right"><code>'k'</code></td>
+<td class="org-right"><code>'m'</code></td>
+<td class="org-right"><code>'o'</code></td>
+<td class="org-right"><code>'p'</code></td>
+<td class="org-right"><code>'r'</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-right">9</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org1d7d4c1">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<hr />
+<p>
+<b>Step 1:</b> <code>left</code> is at 0, <code>right</code> is at 9, <code>mid</code> is \(\frac{0+9}{2}\) = 4 (integer division).
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Value:</td>
+<td class="org-left"><code>'a'</code></td>
+<td class="org-right"><code>'c'</code></td>
+<td class="org-right"><code>'e'</code></td>
+<td class="org-right"><code>'h'</code></td>
+<td class="org-left"><code>'i'</code></td>
+<td class="org-right"><code>'k'</code></td>
+<td class="org-right"><code>'m'</code></td>
+<td class="org-right"><code>'o'</code></td>
+<td class="org-right"><code>'p'</code></td>
+<td class="org-left"><code>'r'</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-left">9</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">left</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">mid</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">right</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Next we compare <code>i</code> to <code>'p'</code>. <code>'p'</code> comes later in the alphabet (so <code>p &gt; i</code>),
+so next we're going to change the <code>left</code> value to look at <code>mid+1</code>
+and keep <code>right</code> as it is.
+</p>
+
+<div class="LATEX" id="org23e473d">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<hr />
+<p>
+<b>Step 2:</b> <code>left</code> is at 5, <code>right</code> is at 9, <code>mid</code> is \(\frac{5+9}{2} = \frac{14}{2}\) = 7.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Value:</td>
+<td class="org-right"><code>'a'</code></td>
+<td class="org-right"><code>'c'</code></td>
+<td class="org-right"><code>'e'</code></td>
+<td class="org-right"><code>'h'</code></td>
+<td class="org-right"><code>'i'</code></td>
+<td class="org-left"><code>'k'</code></td>
+<td class="org-right"><code>'m'</code></td>
+<td class="org-left"><code>'o'</code></td>
+<td class="org-right"><code>'p'</code></td>
+<td class="org-left"><code>'r'</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-left">5</td>
+<td class="org-right">6</td>
+<td class="org-left">7</td>
+<td class="org-right">8</td>
+<td class="org-left">9</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">left</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">mid</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">right</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Now we compare the item at <code>arr[mid]</code> <code>'o'</code> to what we're searching
+for (<code>'p'</code>). <code>p &gt; o</code> so we adjust our left point again to our current midpoint.
+</p>
+
+<div class="LATEX" id="orga35fced">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<hr />
+<p>
+<b>Step 3:</b> <code>left</code> is at 7, <code>right</code> is at 9, <code>mid</code> is \(\frac{7+9}{2} = \frac{16}{2}\) = 8.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Value:</td>
+<td class="org-right"><code>'a'</code></td>
+<td class="org-right"><code>'c'</code></td>
+<td class="org-right"><code>'e'</code></td>
+<td class="org-right"><code>'h'</code></td>
+<td class="org-right"><code>'i'</code></td>
+<td class="org-right"><code>'k'</code></td>
+<td class="org-right"><code>'m'</code></td>
+<td class="org-left"><code>'o'</code></td>
+<td class="org-left"><code>'p'</code></td>
+<td class="org-left"><code>'r'</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-left">7</td>
+<td class="org-left">8</td>
+<td class="org-left">9</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">left</td>
+<td class="org-left">mid</td>
+<td class="org-left">right</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Now we compare the item at <code>arr[mid]</code> (<code>'p'</code>) to what we're searching
+for (<code>'p'</code>). The values match! So the result is <code>mid</code> as the index
+where we found our item.
+</p>
+
+<p>
+Each step through the process we <b>cut out half the search area</b> by
+investigating mid and deciding to ignore everything either <i>before it</i>
+(like our example) or <i>after it</i>. We do this every iteration, cutting
+out half the search region each time, effectively giving us an
+efficiency of \(O(log(n))\) - the inverse of an exponential increase.
+</p>
+
+<div class="LATEX" id="orga0c8489">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+<div id="outline-container-org68f7445" class="outline-2">
+<h2 id="org68f7445"><span class="section-number-2">3.</span> <b>Sorting</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+I'll update the text here later for next semester but I never liked
+sorting algorithms. I always found the approach to studying them really
+tedious in uni. I'm not going to make you have to figure out these
+algorithms yourself - the algorithms are online.
+</p>
+
+<p>
+I'm just going to give you the code and we can visually step through
+how they work. It's possible you'll be asked to implement some sorting
+algorithms in a job interview if the company is really annoying, but
+for the most part you're going to be using sorting algorithms already
+implemented in your day-to-day life rather than implementing these
+yourself from scratch each time.
+</p>
+
+<p>
+You'll find animations and stuff on the class webpage that hopefully
+illustrate it better than we could in a typewritten format.
+</p>
+
+<div class="LATEX" id="org1a91ff1">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Sorting algorithm efficiency</b> (From <a href="https://www.bigocheatsheet.com/">https://www.bigocheatsheet.com/</a>)
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Algorithm</th>
+<th scope="col" class="org-left">Best time</th>
+<th scope="col" class="org-left">Average time</th>
+<th scope="col" class="org-left">Worst time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Bubble Sort</td>
+<td class="org-left">\(\Omega(n)\)</td>
+<td class="org-left">\(\Theta(n^{2})\)</td>
+<td class="org-left">\(O(n^{2})\)</td>
+</tr>
+
+<tr>
+<td class="org-left">Insertion Sort</td>
+<td class="org-left">\(\Omega(n)\)</td>
+<td class="org-left">\(\Theta(n^{2})\)</td>
+<td class="org-left">\(O(n^{2})\)</td>
+</tr>
+
+<tr>
+<td class="org-left">Selection Sort</td>
+<td class="org-left">\(\Omega(n^{2})\)</td>
+<td class="org-left">\(\Theta(n^{2})\)</td>
+<td class="org-left">\(O(n^{2})\)</td>
+</tr>
+
+<tr>
+<td class="org-left">Merge Sort</td>
+<td class="org-left">\(\Omega(n log(n))\)</td>
+<td class="org-left">\(\Theta(n log(n))\)</td>
+<td class="org-left">\(O(n log(n))\)</td>
+</tr>
+
+<tr>
+<td class="org-left">Quick Sort</td>
+<td class="org-left">\(\Omega(n log(n))\)</td>
+<td class="org-left">\(\Theta(n log(n))\)</td>
+<td class="org-left">\(O(n^{2})\)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<div class="LATEX" id="org10dd548">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgf662522" class="outline-4">
+<h4 id="orgf662522"><span class="section-number-4">3.0.1.</span> <b>Bubble Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-1">
+<p>
+<b>Note that the code you are implementing in class may use different
+variable names.</b>
+</p>
+
+<ul class="org-ul">
+<li>Visualization of Bubble Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=Cq7SMsQBEUw">https://www.youtube.com/watch?v=Cq7SMsQBEUw</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">BubbleSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; arr.size<span style="color: #2d9574;">()</span> - <span style="color: #4e3163;">1</span>; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #2d9574;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">j</span> = <span style="color: #4e3163;">0</span>; j &lt; arr.size<span style="color: #67b11d;">()</span> - i - <span style="color: #4e3163;">1</span>; j++ <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #67b11d;">(</span> arr<span style="color: #b1951d;">[</span>j<span style="color: #b1951d;">]</span> &gt; arr<span style="color: #b1951d;">[</span>j+<span style="color: #4e3163;">1</span><span style="color: #b1951d;">]</span> <span style="color: #67b11d;">)</span>
+      <span style="color: #67b11d;">{</span>
+        swap<span style="color: #b1951d;">(</span> arr<span style="color: #3a81c3;">[</span>j<span style="color: #3a81c3;">]</span>, arr<span style="color: #3a81c3;">[</span>j+<span style="color: #4e3163;">1</span><span style="color: #3a81c3;">]</span> <span style="color: #b1951d;">)</span>;
+      <span style="color: #67b11d;">}</span>
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org8c501cc">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org8f92e9f" class="outline-4">
+<h4 id="org8f92e9f"><span class="section-number-4">3.0.2.</span> <b>Insertion Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-2">
+<ul class="org-ul">
+<li>Visualization of Insertion Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=8oJS1BMKE64">https://www.youtube.com/watch?v=8oJS1BMKE64</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">InsertionSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #715ab1;">arraySize</span> = arr.size<span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> i &lt; arraySize <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">j</span> = i;
+    <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #2d9574;">(</span> j &gt; <span style="color: #4e3163;">0</span> &amp;&amp; arr<span style="color: #67b11d;">[</span>j-<span style="color: #4e3163;">1</span><span style="color: #67b11d;">]</span> &gt; arr<span style="color: #67b11d;">[</span>j<span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+        swap<span style="color: #67b11d;">(</span> arr<span style="color: #b1951d;">[</span>j<span style="color: #b1951d;">]</span>, arr<span style="color: #b1951d;">[</span>j-<span style="color: #4e3163;">1</span><span style="color: #b1951d;">]</span> <span style="color: #67b11d;">)</span>;
+        j = j - <span style="color: #4e3163;">1</span>;
+    <span style="color: #2d9574;">}</span>
+
+    i = i + <span style="color: #4e3163;">1</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orge459631">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgd9103a5" class="outline-4">
+<h4 id="orgd9103a5"><span class="section-number-4">3.0.3.</span> <b>Selection Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-3">
+<ul class="org-ul">
+<li>Visualization of Selection Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=92BfuxHn2XE">https://www.youtube.com/watch?v=92BfuxHn2XE</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">SelectionSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">arraySize</span> = arr.size<span style="color: #6c3163;">()</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; arraySize - <span style="color: #4e3163;">1</span>; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">minIndex</span> = i;
+
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #2d9574;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #715ab1;">j</span> = i + <span style="color: #4e3163;">1</span>; j &lt; arraySize; j++ <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #67b11d;">(</span> arr<span style="color: #b1951d;">[</span>j<span style="color: #b1951d;">]</span> &lt; arr<span style="color: #b1951d;">[</span>minIndex<span style="color: #b1951d;">]</span> <span style="color: #67b11d;">)</span>
+      <span style="color: #67b11d;">{</span>
+          minIndex = j;
+      <span style="color: #67b11d;">}</span>
+    <span style="color: #2d9574;">}</span>
+
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> minIndex != i <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      swap<span style="color: #67b11d;">(</span> arr<span style="color: #b1951d;">[</span>i<span style="color: #b1951d;">]</span>, arr<span style="color: #b1951d;">[</span>minIndex<span style="color: #b1951d;">]</span> <span style="color: #67b11d;">)</span>;
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org2a22444">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgc21d6cb" class="outline-4">
+<h4 id="orgc21d6cb"><span class="section-number-4">3.0.4.</span> <b>Merge Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-4">
+<ul class="org-ul">
+<li>Visualization of Merge Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=ZRPoEKHXTJg">https://www.youtube.com/watch?v=ZRPoEKHXTJg</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Declarations</span>
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">MergeSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">MergeSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">left</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">right</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Merge</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">left</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">mid</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">right</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Definitions</span>
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">MergeSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  MergeSort<span style="color: #6c3163;">(</span> arr, <span style="color: #4e3163;">0</span>, arr.size<span style="color: #2d9574;">()</span> - <span style="color: #4e3163;">1</span> <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">MergeSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">left</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">right</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> left &lt; right <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">mid</span> = <span style="color: #2d9574;">(</span> left + right <span style="color: #2d9574;">)</span> / <span style="color: #4e3163;">2</span>;
+
+    MergeSort<span style="color: #2d9574;">(</span> arr, left, mid <span style="color: #2d9574;">)</span>;
+    MergeSort<span style="color: #2d9574;">(</span> arr, mid+<span style="color: #4e3163;">1</span>, right <span style="color: #2d9574;">)</span>;
+    Merge<span style="color: #2d9574;">(</span> arr, left, mid, right <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Merge</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">left</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">mid</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">right</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n1</span> = mid - left + <span style="color: #4e3163;">1</span>;
+  <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n2</span> = right - mid;
+
+  <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">leftVec</span>;
+  <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">rightVec</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; n1; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    leftVec.push_back<span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>left + i<span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">j</span> = <span style="color: #4e3163;">0</span>; j &lt; n2; j++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    rightVec.push_back<span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>mid + <span style="color: #4e3163;">1</span> + j<span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">j</span> = <span style="color: #4e3163;">0</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">k</span> = left;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> i &lt; n1 &amp;&amp; j &lt; n2 <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> leftVec<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span> &lt;= rightVec<span style="color: #67b11d;">[</span>j<span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      arr<span style="color: #67b11d;">[</span>k<span style="color: #67b11d;">]</span> = leftVec<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span>;
+      i++;
+    <span style="color: #2d9574;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span>
+    <span style="color: #2d9574;">{</span>
+      arr<span style="color: #67b11d;">[</span>k<span style="color: #67b11d;">]</span> = rightVec<span style="color: #67b11d;">[</span>j<span style="color: #67b11d;">]</span>;
+      j++;
+    <span style="color: #2d9574;">}</span>
+    k++;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> i &lt; n1 <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    arr<span style="color: #2d9574;">[</span>k<span style="color: #2d9574;">]</span> = leftVec<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span>;
+    i++;
+    k++;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> j &lt; n2 <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    arr<span style="color: #2d9574;">[</span>k<span style="color: #2d9574;">]</span> = rightVec<span style="color: #2d9574;">[</span>j<span style="color: #2d9574;">]</span>;
+    j++;
+    k++;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org24feea6">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgad059c6" class="outline-4">
+<h4 id="orgad059c6"><span class="section-number-4">3.0.5.</span> <b>Quick Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-5">
+<ul class="org-ul">
+<li>Visualization of Quick Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=8hEyhs3OV1w">https://www.youtube.com/watch?v=8hEyhs3OV1w</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Declarations</span>
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">QuickSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">QuickSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">low</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">high</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Partition</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">low</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">high</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Definitions</span>
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">QuickSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  QuickSort<span style="color: #6c3163;">(</span> arr, <span style="color: #4e3163;">0</span>, arr.size<span style="color: #2d9574;">()</span> - <span style="color: #4e3163;">1</span> <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">QuickSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">low</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">high</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> low &lt; high <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">partIndex</span> = Partition<span style="color: #2d9574;">(</span> arr, low, high <span style="color: #2d9574;">)</span>;
+    QuickSort<span style="color: #2d9574;">(</span> arr, low, partIndex - <span style="color: #4e3163;">1</span> <span style="color: #2d9574;">)</span>;
+    QuickSort<span style="color: #2d9574;">(</span> arr, partIndex + <span style="color: #4e3163;">1</span>, high <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Partition</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">low</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">high</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">pivotValue</span> = arr<span style="color: #6c3163;">[</span>high<span style="color: #6c3163;">]</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = low - <span style="color: #4e3163;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">j</span> = low; j &lt;= high - <span style="color: #4e3163;">1</span>; j++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>j<span style="color: #67b11d;">]</span> &lt;= pivotValue <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      i++;
+      swap<span style="color: #67b11d;">(</span> arr<span style="color: #b1951d;">[</span>i<span style="color: #b1951d;">]</span>, arr<span style="color: #b1951d;">[</span>j<span style="color: #b1951d;">]</span> <span style="color: #67b11d;">)</span>;
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+
+  swap<span style="color: #6c3163;">(</span> arr<span style="color: #2d9574;">[</span>i+<span style="color: #4e3163;">1</span><span style="color: #2d9574;">]</span>, arr<span style="color: #2d9574;">[</span>high<span style="color: #2d9574;">]</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">return</span> i + <span style="color: #4e3163;">1</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgdb5cd45">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org1910b92" class="outline-4">
+<h4 id="org1910b92"><span class="section-number-4">3.0.6.</span> <b>Radix Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-6">
+<ul class="org-ul">
+<li>Visualization of Radix Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=LyRWppObda4">https://www.youtube.com/watch?v=LyRWppObda4</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Adapted from https://www.geeksforgeeks.org/radix-sort/</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">CountSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">exp</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> * <span style="color: #715ab1;">output</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">[</span>n<span style="color: #6c3163;">]</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">count</span><span style="color: #6c3163;">[</span><span style="color: #4e3163;">10</span><span style="color: #6c3163;">]</span> = <span style="color: #6c3163;">{</span> <span style="color: #4e3163;">0</span> <span style="color: #6c3163;">}</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; n; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    count<span style="color: #2d9574;">[</span> <span style="color: #67b11d;">(</span>arr<span style="color: #b1951d;">[</span>i<span style="color: #b1951d;">]</span> / exp <span style="color: #67b11d;">)</span> % <span style="color: #4e3163;">10</span> <span style="color: #2d9574;">]</span>++;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">1</span>; i &lt; <span style="color: #4e3163;">10</span>; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    count<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span> += count<span style="color: #2d9574;">[</span>i-<span style="color: #4e3163;">1</span><span style="color: #2d9574;">]</span>;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = n-<span style="color: #4e3163;">1</span>; i &gt;= <span style="color: #4e3163;">0</span>; i-- <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    output<span style="color: #2d9574;">[</span> count<span style="color: #67b11d;">[</span> <span style="color: #b1951d;">(</span>arr<span style="color: #3a81c3;">[</span>i<span style="color: #3a81c3;">]</span> / exp <span style="color: #b1951d;">)</span> % <span style="color: #4e3163;">10</span> <span style="color: #67b11d;">]</span> - <span style="color: #4e3163;">1</span><span style="color: #2d9574;">]</span> = arr<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span>;
+    count<span style="color: #2d9574;">[</span> <span style="color: #67b11d;">(</span>arr<span style="color: #b1951d;">[</span>i<span style="color: #b1951d;">]</span> / exp <span style="color: #67b11d;">)</span> % <span style="color: #4e3163;">10</span> <span style="color: #2d9574;">]</span>--;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; n; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    arr<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span> = output<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span>;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">delete</span> <span style="color: #6c3163;">[]</span> output;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">GetMax</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">max_value</span> = arr<span style="color: #6c3163;">[</span><span style="color: #4e3163;">0</span><span style="color: #6c3163;">]</span>;
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">1</span>; i &lt; arr.size<span style="color: #2d9574;">()</span>; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span> &gt; max_value <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      max_value = arr<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span>;
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> max_value;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">RadixSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">max_value</span> = GetMax<span style="color: #6c3163;">(</span> arr <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">exponent</span> = <span style="color: #4e3163;">1</span>; max_value / exponent &gt; <span style="color: #4e3163;">0</span>; exponent *= <span style="color: #4e3163;">10</span> <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    CountSort<span style="color: #2d9574;">(</span> arr, arr.size<span style="color: #67b11d;">()</span>, exponent <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org4c24d8f">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org3d694de" class="outline-4">
+<h4 id="org3d694de"><span class="section-number-4">3.0.7.</span> <b>Heap Sort</b></h4>
+<div class="outline-text-4" id="text-3-0-7">
+<ul class="org-ul">
+<li>Visualization of Heap Sort by Timo Bingmann:
+<a href="https://www.youtube.com/watch?v=_bkow6IykGM">https://www.youtube.com/watch?v=_bkow6IykGM</a></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">https://en.wikipedia.org/wiki/Heapsort</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">LeftChildIndex</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">2</span> * index + <span style="color: #4e3163;">1</span>;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">RightChildIndex</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">2</span> * index + <span style="color: #4e3163;">2</span>;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">ParentIndex</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">(</span> <span style="color: #2d9574;">(</span> index - <span style="color: #4e3163;">1</span> <span style="color: #2d9574;">)</span> / <span style="color: #4e3163;">2</span> <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">SiftDown</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">root</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">end</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> LeftChildIndex<span style="color: #2d9574;">(</span> root <span style="color: #2d9574;">)</span> &lt; end <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">child</span> = LeftChildIndex<span style="color: #2d9574;">(</span> root <span style="color: #2d9574;">)</span>;
+
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> child + <span style="color: #4e3163;">1</span> &lt; end &amp;&amp; arr<span style="color: #67b11d;">[</span>child<span style="color: #67b11d;">]</span> &lt; arr<span style="color: #67b11d;">[</span>child+<span style="color: #4e3163;">1</span><span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      child++;
+    <span style="color: #2d9574;">}</span>
+
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>root<span style="color: #67b11d;">]</span> &lt; arr<span style="color: #67b11d;">[</span>child<span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      swap<span style="color: #67b11d;">(</span> arr<span style="color: #b1951d;">[</span>root<span style="color: #b1951d;">]</span>, arr<span style="color: #b1951d;">[</span>child<span style="color: #b1951d;">]</span> <span style="color: #67b11d;">)</span>;
+      root = child;
+    <span style="color: #2d9574;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span>
+    <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">return</span>;
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Heapify</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #715ab1;">size</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">start</span> = ParentIndex<span style="color: #6c3163;">(</span> size-<span style="color: #4e3163;">1</span> <span style="color: #6c3163;">)</span> + <span style="color: #4e3163;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> start &gt; <span style="color: #4e3163;">0</span> <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    start--;
+    SiftDown<span style="color: #2d9574;">(</span> arr, start, size <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">HeapSort</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #6c3163;">&gt;</span>&amp; <span style="color: #715ab1;">arr</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  Heapify<span style="color: #6c3163;">(</span> arr, arr.size<span style="color: #2d9574;">()</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">end</span> = arr.size<span style="color: #6c3163;">()</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> end &gt; <span style="color: #4e3163;">1</span> <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    end--;
+    swap<span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>end<span style="color: #67b11d;">]</span>, arr<span style="color: #67b11d;">[</span><span style="color: #4e3163;">0</span><span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>;
+    SiftDown<span style="color: #2d9574;">(</span> arr, <span style="color: #4e3163;">0</span>, end <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:29</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

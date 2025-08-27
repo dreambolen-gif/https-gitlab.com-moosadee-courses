@@ -1,0 +1,1214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 14:45 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org2b53e2c">1. <b>Introduction: Algorithm Efficiency (and why we care)</b></a></li>
+<li><a href="#orged4fc69">2. <b>Example: Fibonacci sequence, iterative and recursive</b></a></li>
+<li><a href="#orga7312ac">3. <b>Big-O Notation and Growth Rates</b></a>
+<ul>
+<li><a href="#orgf44a3a2">3.1. <b>Constant time, \(O(1)\)</b></a></li>
+<li><a href="#orgefbd77a">3.2. <b>Logarithmic time, \(O(log(n))\)</b></a></li>
+<li><a href="#org28c728e">3.3. <b>Linear time, \(O(n)\)</b></a></li>
+<li><a href="#org79f16d9">3.4. <b>Quadratic time, \(O(n^2)\)</b></a></li>
+<li><a href="#orgec9380a">3.5. <b>Cubic time, \(O(n^3)\)</b></a></li>
+<li><a href="#orgf1fc591">3.6. <b>Exponential time, \(O(2^n)\)</b></a></li>
+</ul>
+</li>
+<li><a href="#org55998db">4. <b>Counting commands</b></a>
+<ul>
+<li><a href="#org804c0ae">4.1. <b>Example 1</b></a></li>
+<li><a href="#org462bb37">4.2. <b>Example 2</b></a></li>
+<li><a href="#org881c1bb">4.3. <b>Example 3</b></a></li>
+<li><a href="#org40817d1">4.4. <b>Example 4</b></a></li>
+</ul>
+</li>
+<li><a href="#org9f57b33">5. <b>Identifying growth rates</b></a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org2b53e2c" class="outline-2">
+<h2 id="org2b53e2c"><span class="section-number-2">1.</span> <b>Introduction: Algorithm Efficiency (and why we care)</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+<b>Processing power</b> continues increasing as time moves forward. Many
+things process so quickly that we barely notice it, if at all. That
+doesn't mean we can just write code as inefficiently as possible and
+just let it run because "computers are fast enough, right?" - as
+technology evolves, we crunch more and more data, and as "big data"
+becomes a bigger field, we need to work with this data efficiently -
+because it doesn't matter how powerful a machine is, processing large
+quantities of data with an inefficient algorithm can still take a long time.
+</p>
+
+<p>
+And some computers today are slow.  Not usually the computers that
+the average person is using (Even though it might feel that way if
+they're running Windows). Some computers that handle systems are
+pretty basic, or they're small, and don't have the luxury of having
+great specs. Fitness trackers, dedicated GPS devices, a thermostat,
+etc. For systems like these, processing efficiency is important.
+</p>
+
+<p>
+Let's say our algorithm's time to execute increases quadratically.
+That means, as we increase the amount of items to process (\(n\)), the
+time to process that data goes up quadratically.
+</p>
+
+
+<div id="org85c5af7" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/quadratic.png" alt="quadratic.png" />
+</p>
+</div>
+
+<p>
+For processing 1 piece of data, it takes 1 unit of time (we aren't
+focused so much on the actual unit of time, since each machine runs
+at different speeds) - that's fine. Processing 2 pieces of data? 4
+units of time. 8 pieces of data? 64 units of time. We don't just
+double the amount of time it takes when we double the data - we square it.
+</p>
+
+<p>
+How much data do you think is generated every day on a social media
+website that has millions of users? Now imagine the processing time
+for an algorithm with a quadratic increase&#x2026;
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right"><b>Data to process</b> (<i>n</i>)</th>
+<th scope="col" class="org-left"><b>Time to process</b> ("time units")</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1</td>
+<td class="org-left">1</td>
+</tr>
+
+<tr>
+<td class="org-right">2</td>
+<td class="org-left">4</td>
+</tr>
+
+<tr>
+<td class="org-right">3</td>
+<td class="org-left">9</td>
+</tr>
+
+<tr>
+<td class="org-right">4</td>
+<td class="org-left">16</td>
+</tr>
+
+<tr>
+<td class="org-right">5</td>
+<td class="org-left">25</td>
+</tr>
+
+<tr>
+<td class="org-right">&#x2026;</td>
+<td class="org-left">&#x2026;</td>
+</tr>
+
+<tr>
+<td class="org-right">100</td>
+<td class="org-left">10,000</td>
+</tr>
+
+<tr>
+<td class="org-right">1,000</td>
+<td class="org-left">1,000,000</td>
+</tr>
+
+<tr>
+<td class="org-right">10,000</td>
+<td class="org-left">100,000,000</td>
+</tr>
+
+<tr>
+<td class="org-right">1,000,000</td>
+<td class="org-left">1,000,000,000,000</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+From a design standpoint we also need to know what the efficiency of
+different algorithms are (such as the algorithm to find data in a
+Linked List or the algorithm to resize a dynamic array) in order to
+make design decisions on what is the best option for our software.
+</p>
+
+
+<div class="LATEX" id="orgb672dbf">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orged4fc69" class="outline-2">
+<h2 id="orged4fc69"><span class="section-number-2">2.</span> <b>Example: Fibonacci sequence, iterative and recursive</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+As an example, you shouldn't use a recursive algorithm to generate
+a Fibonacci sequence (Each number \(F_n\) in the sequence is equal to
+the sum of the two previous items: \(F_n = F_{n-1} + F_{n-2}\)). It's
+just not as efficient! Let's look at generating the string of numbers:
+</p>
+
+<div class="LATEX" id="org2c0a779">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+1, 1, 2, 3, 5, 8, 13, 21, 34, 55
+</p>
+
+<div class="LATEX" id="org95b36e6">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+The most efficient way to do this would be with an iterative approach
+using a loop. However, we could also figure it out with a recursive
+approach, though the recursive approach is much less efficient.
+</p>
+
+<div class="LATEX" id="orgebc4be4">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Fibonacci sequence, iterative:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">GetFib_Iterative</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span><span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span>n == <span style="color: #4e3163;">0</span> || n == <span style="color: #4e3163;">1</span><span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">1</span>; <span style="color: #6c3163;">}</span>
+
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n_prev</span> = <span style="color: #4e3163;">1</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n_prevprev</span> = <span style="color: #4e3163;">1</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">result</span> = <span style="color: #4e3163;">0</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">2</span>; i &lt;= n; ++i<span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+      result = n_prev + n_prevprev;
+      n_prevprev = n_prev;
+      n_prev = result;
+    <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> result;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+This algorithm has a simple loop that iterates \(n\) times to find a
+given number of the Fibonacci sequence. The amount of time the loop
+<b>iterates</b> based on \(n\) is:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">n</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-right">9</td>
+<td class="org-right">10</td>
+<td class="org-left">&#x2026;</td>
+<td class="org-right">20</td>
+</tr>
+
+<tr>
+<td class="org-left">iterations</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-right">9</td>
+<td class="org-left">&#x2026;</td>
+<td class="org-right">19</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org1b82a5c">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Fibonacci sequence, recursive:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">GetFib_Recursive</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span><span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span>n == <span style="color: #4e3163;">0</span> || n == <span style="color: #4e3163;">1</span><span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">1</span>; <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> GetFib_Recursive<span style="color: #6c3163;">(</span>n - <span style="color: #4e3163;">1</span><span style="color: #6c3163;">)</span> + GetFib_Recursive<span style="color: #6c3163;">(</span>n - <span style="color: #4e3163;">2</span><span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The way this version is written, any time we call this function with
+any value \(n\), it has to compute the Fibonacci number for \(Fib(n-1)\),
+\(Fib(n-2)\), \(Fib(n-3)\), &#x2026; \(Fib(1)\), \(Fib(0)\) &#x2026; twice. This
+produces duplicate work b ecause it effectively <i>doesn't "remember"</i>
+what \(Fib(3)\) was after it computes it, so for \(Fib(n)\) it has to
+recompute \(Fib(n-1)\) and \(Fib(n-2)\) each time&#x2026;
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">n</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-right">9</td>
+<td class="org-right">10</td>
+<td class="org-left">&#x2026;</td>
+<td class="org-right">20</td>
+</tr>
+
+<tr>
+<td class="org-left">iterations</td>
+<td class="org-right">2</td>
+<td class="org-right">4</td>
+<td class="org-right">7</td>
+<td class="org-right">12</td>
+<td class="org-right">20</td>
+<td class="org-right">33</td>
+<td class="org-right">54</td>
+<td class="org-right">88</td>
+<td class="org-left">&#x2026;</td>
+<td class="org-right">10,945</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org41811d3">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+The growth rate of the iterative version ends up being <b>linear</b>: As
+\(n\) rises linearly, the amount of iterations also goes up <b>linearly</b>.
+The growth rate of the recursive function is <b>exponential</b>: As \(n\)
+rises linearly, the amount of iterations goes up <b>exponentially</b>.
+</p>
+
+
+<div id="orgb894fc7" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/fib.png" alt="fib.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li>Red/solid: Recursive growth rate</li>
+<li>Blue/dashed: Iterative growth rate</li>
+<li>Y scale from 0 to 25 (the 0th, to 25th Fibonacci number to generate).</li>
+</ul>
+
+
+<p>
+For small amounts this might not be too bad. However, if we were generating a Fibonacci number further in the list, it would continue getting even slower&#x2026;
+</p>
+
+
+<div id="org7b8f3df" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/fib2.png" alt="fib2.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li>Red/solid: Recursive growth rate</li>
+<li>Blue/dashed: Iterative growth rate</li>
+<li>Y scale from 0 to 11,000 (the 11,000th Fibonacci number to generate).</li>
+</ul>
+
+<p>
+If we are trying to generate the 11,000th item in the sequence, the
+iterative approach requires 11,000 iterations in a loop. That linear
+increase is still <i>much faster</i> than each \(Fib(n)\) calling \(Fib(n-1)\)
+and \(Fib(n-2)\) recursively.
+</p>
+
+<div class="LATEX" id="org19bcc33">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orga7312ac" class="outline-2">
+<h2 id="orga7312ac"><span class="section-number-2">3.</span> <b>Big-O Notation and Growth Rates</b></h2>
+<div class="outline-text-2" id="text-3">
+
+<div id="org8bbcfbb" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/complexity.png" alt="complexity.png" />
+</p>
+</div>
+
+<p>
+For the most part, we don't care much about the exact amount of times
+a loop runs. After all, while the program is running, <i>n</i> could be
+changing depending on user input, or how much data is stored, or
+other scenarios. Instead, we are more interested in looking at the
+big picture: the generalized <b>growth rate</b> of the algorithm.
+(This can include time-to-process growth or space growth.)
+</p>
+
+<p>
+We use something called "Big-O notation" to indicate the growth rate
+of an algorithm. Some of the rates we care about are:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Constant time</td>
+<td class="org-left"><i>O(1)</i></td>
+</tr>
+
+<tr>
+<td class="org-left">Logarithmic time</td>
+<td class="org-left"><i>O(log(n))</i></td>
+</tr>
+
+<tr>
+<td class="org-left">Linear time</td>
+<td class="org-left"><i>O(n)</i></td>
+</tr>
+
+<tr>
+<td class="org-left">Quadratic time</td>
+<td class="org-left"><i>O(n<sup>2</sup>)</i></td>
+</tr>
+
+<tr>
+<td class="org-left">Cubic time</td>
+<td class="org-left"><i>O(n<sup>3</sup>)</i></td>
+</tr>
+
+<tr>
+<td class="org-left">Exponential time</td>
+<td class="org-left"><i>O(2<sup>n</sup>)</i></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+<div class="LATEX" id="org4892b31">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgf44a3a2" class="outline-3">
+<h3 id="orgf44a3a2"><span class="section-number-3">3.1.</span> <b>Constant time, \(O(1)\)</b></h3>
+<div class="outline-text-3" id="text-3-1">
+
+<div id="org62cd2e9" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/constant.png" alt="constant.png" />
+</p>
+</div>
+
+<p>
+We think of any single command as being constant time. The operation
+<i>a = b + c</i> will take the same amount of computing time no matter
+what the values of <b><i>a</i></b>, <b><i>b</i></b>, and <b><i>c</i></b> are.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">F</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">x</span><span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">3</span> * x + <span style="color: #4e3163;">2</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgb452e13">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgefbd77a" class="outline-3">
+<h3 id="orgefbd77a"><span class="section-number-3">3.2.</span> <b>Logarithmic time, \(O(log(n))\)</b></h3>
+<div class="outline-text-3" id="text-3-2">
+
+<div id="orgcfcf46e" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/log.png" alt="log.png" />
+</p>
+</div>
+
+<p>
+Having an algorithm that halves its range each iteration of the loop
+will result in a logarithmic growth rate.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Search</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">l</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">r</span>,
+           <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">search</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">arr</span><span style="color: #6c3163;">[]</span><span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #6c3163;">(</span> l &lt;= r <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+      <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">m</span> = l + <span style="color: #2d9574;">(</span>r-l<span style="color: #2d9574;">)</span> / <span style="color: #4e3163;">2</span>;
+      <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>m<span style="color: #67b11d;">]</span> == search <span style="color: #2d9574;">)</span>
+        <span style="color: #2d9574;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> m; <span style="color: #2d9574;">}</span>
+      <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>m<span style="color: #67b11d;">]</span> &lt; search <span style="color: #2d9574;">)</span>
+        <span style="color: #2d9574;">{</span> l = m+<span style="color: #4e3163;">1</span>; <span style="color: #2d9574;">}</span>
+      <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> arr<span style="color: #67b11d;">[</span>m<span style="color: #67b11d;">]</span> &gt; search <span style="color: #2d9574;">)</span>
+        <span style="color: #2d9574;">{</span> r = m-<span style="color: #4e3163;">1</span>; <span style="color: #2d9574;">}</span>
+    <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #4e3163;">1</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="org741271b">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org28c728e" class="outline-3">
+<h3 id="org28c728e"><span class="section-number-3">3.3.</span> <b>Linear time, \(O(n)\)</b></h3>
+<div class="outline-text-3" id="text-3-3">
+
+<div id="org572ddf9" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/linear.png" alt="linear.png" />
+</p>
+</div>
+
+<p>
+Having a single loop that iterates over a range will be a linear time increase.
+</p>
+
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Sum</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">sum</span> = <span style="color: #4e3163;">0</span>;
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span>=<span style="color: #4e3163;">1</span>; i&lt;=n; i++<span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+    sum += n;
+  <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> sum;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+If there is some scenario that causes the loop to halve its range each
+time, then its growth rate would be <i>less than linear</i>: as <i>(log(n))</i>.
+</p>
+
+<div class="LATEX" id="org66c5a4c">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org79f16d9" class="outline-3">
+<h3 id="org79f16d9"><span class="section-number-3">3.4.</span> <b>Quadratic time, \(O(n^2)\)</b></h3>
+<div class="outline-text-3" id="text-3-4">
+
+<div id="orgea07082" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/_quadraticB.png" alt="_quadraticB.png" />
+</p>
+</div>
+
+<p>
+Quadratic time comes into play when you have one loop iterating <i>n</i>
+times nested within an other loop that also iterates <i>n</i> times. For
+example, if we were writing out times tables from 1 to 10 (<i>n = 10</i>),
+then we would need 10 rows and 10 columns, giving us <i>10<sup>2</sup> = 100</i> cells.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">TimesTables</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span><span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">y</span>=<span style="color: #4e3163;">1</span>; y&lt;=n; y++<span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #2d9574;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">x</span>=<span style="color: #4e3163;">1</span>; x&lt;=n; x++<span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+      cout &lt;&lt; x &lt;&lt; <span style="color: #2d9574;">"*"</span> &lt;&lt; y &lt;&lt; <span style="color: #2d9574;">"="</span>
+           &lt;&lt; x*y &lt;&lt; <span style="color: #2d9574;">"\t"</span>;
+    <span style="color: #2d9574;">}</span>
+    cout &lt;&lt; endl;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org75074af">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgec9380a" class="outline-3">
+<h3 id="orgec9380a"><span class="section-number-3">3.5.</span> <b>Cubic time, \(O(n^3)\)</b></h3>
+<div class="outline-text-3" id="text-3-5">
+
+<div id="orga80c316" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/cubic.png" alt="cubic.png" />
+</p>
+</div>
+
+<p>
+Just like nesting two loops iterating <i>n</i> times each gives us a <i>n<sup>2</sup></i>
+result, having three nested loops iterating \(n\) times each gives us a
+<i>O(n<sup>3</sup>)</i> growth rate.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">CubicThing</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span><span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">z</span>=<span style="color: #4e3163;">1</span>; z&lt;=n; z++<span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #2d9574;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">y</span>=<span style="color: #4e3163;">1</span>; y&lt;=n; y++<span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #67b11d;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">x</span>=<span style="color: #4e3163;">1</span>; x&lt;=n; x++<span style="color: #67b11d;">)</span> <span style="color: #67b11d;">{</span>
+        cout &lt;&lt; x &lt;&lt; <span style="color: #2d9574;">" "</span>
+             &lt;&lt; y &lt;&lt; <span style="color: #2d9574;">" "</span>
+             &lt;&lt; z &lt;&lt; endl;
+      <span style="color: #67b11d;">}</span>
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+
+<div class="LATEX" id="org6596662">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf1fc591" class="outline-3">
+<h3 id="orgf1fc591"><span class="section-number-3">3.6.</span> <b>Exponential time, \(O(2^n)\)</b></h3>
+<div class="outline-text-3" id="text-3-6">
+
+<div id="org60af300" class="figure">
+<p><img src="../../images/bytopic/algorithm-efficiency/exponential.png" alt="exponential.png" />
+</p>
+</div>
+
+<p>
+With an exponential function, each step <i>increases</i> the complexity
+of the operation. The Fibonacci example is a good illustration:
+Figuring out <code>Fib(0)</code> and <code>Fib(1)</code> are constant, but <code>Fib(2)</code> requires
+calling <code>Fib(0)</code> and <code>Fib(1)</code>, and <code>Fib(3)</code> calls <code>Fib(1)</code> and <code>Fib(2)</code>,
+with <code>Fib(2)</code> calling <code>Fib(0)</code> and <code>Fib(1)</code>, and each iteration adds
+that many more operations.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Fib</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span><span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span>n == <span style="color: #4e3163;">0</span> || n == <span style="color: #4e3163;">1</span><span style="color: #6c3163;">)</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span>
+    Exponential_Fib<span style="color: #6c3163;">(</span>n-<span style="color: #4e3163;">2</span><span style="color: #6c3163;">)</span> +  Exponential_Fib<span style="color: #6c3163;">(</span>n-<span style="color: #4e3163;">1</span><span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+
+<div class="LATEX" id="org6d21326">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org55998db" class="outline-2">
+<h2 id="org55998db"><span class="section-number-2">4.</span> <b>Counting commands</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+We are more interested in generalizations about efficiency, but for
+now let's count concrete commands executed that occur with an algorithm.
+</p>
+
+<p>
+We can treat a single command (like a variable assignment) as a
+constant 1, but once we hit a loop, the internal command is executed
+<i>1 * n</i> times.
+</p>
+
+<p>
+Let's look at how many commands are executed based on (1) the input
+value n, and (2) the amount of commands in the algorithm.
+</p>
+
+<p>
+And note, we don't count the function header and opening/closing
+curly braces as a command. Only the contents of the function.
+</p>
+</div>
+<div id="outline-container-org804c0ae" class="outline-3">
+<h3 id="org804c0ae"><span class="section-number-3">4.1.</span> <b>Example 1</b></h3>
+<div class="outline-text-3" id="text-4-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">3</span> * n; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+How many commands are executed when&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>n = 1 ?</li>
+<li>n = 1 0?</li>
+<li>n = 100 ?</li>
+</ul>
+
+<p>
+This is a <b>constant</b> time, so no matter what <i>n</i> is, we will always
+just be executing <i>one arithmetic command</i>.
+</p>
+</div>
+</div>
+<div id="outline-container-org462bb37" class="outline-3">
+<h3 id="org462bb37"><span class="section-number-3">4.2.</span> <b>Example 2</b></h3>
+<div class="outline-text-3" id="text-4-2">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  n += <span style="color: #4e3163;">1</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> n &gt; <span style="color: #4e3163;">100</span> <span style="color: #6c3163;">)</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> n+<span style="color: #4e3163;">100</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command, or</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> n &gt; <span style="color: #4e3163;">10</span> <span style="color: #6c3163;">)</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> n+<span style="color: #4e3163;">10</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command, or</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> n; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+Given the if/else if statement, note that only one of these will be
+executed. Don't count the if/else if statement itself, just the return commands.
+</p>
+
+<p>
+How many commands are executed when&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>n = 1 ?</li>
+<li>n = 10 ?</li>
+<li>n = 100 ?</li>
+</ul>
+
+<p>
+This is another example of a <b>constant</b> time algorithm. Evaluating
+the "if" statements are essentially negligible, time-complexity-wise.
+</p>
+</div>
+</div>
+<div id="outline-container-org881c1bb" class="outline-3">
+<h3 id="org881c1bb"><span class="section-number-3">4.3.</span> <b>Example 3</b></h3>
+<div class="outline-text-3" id="text-4-3">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; n; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">" "</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command each iteration</span>
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+How many commands are executed when&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>n = 1 ?</li>
+<li>n = 10 ?</li>
+<li>n = 100 ?</li>
+</ul>
+
+<p>
+Since we have a loop in here, it runs <i>n</i> commands, so the amount
+of commands executed <b><i>are</i></b> affected by the <i>n</i> value. In this
+case, with just the one loop, this is a <b>linear</b> time increase.
+</p>
+</div>
+</div>
+<div id="outline-container-org40817d1" class="outline-3">
+<h3 id="org40817d1"><span class="section-number-3">4.4.</span> <b>Example 4</b></h3>
+<div class="outline-text-3" id="text-4-4">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">iterations</span> = <span style="color: #4e3163;">0</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Don't count me</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; n; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #2d9574;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">j</span> = <span style="color: #4e3163;">0</span>; j &lt; n; j++ <span style="color: #2d9574;">)</span>
+    <span style="color: #2d9574;">{</span>
+      cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">","</span> &lt;&lt; j &lt;&lt; endl; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">+1 command each iteration</span>
+      iterations++; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Don't count me</span>
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+  cout &lt;&lt; <span style="color: #2d9574;">"Iterations: "</span> &lt;&lt; iterations &lt;&lt; endl; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Don't count me</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+(You can put this code in an IDE to see the result for different n
+values. Just ignore the items marked <code>// Don't count me</code>.)
+</p>
+
+<p>
+How many commands are executed when&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>n = 1 ?</li>
+<li>n = 10 ?</li>
+<li>n = 100 ?</li>
+</ul>
+
+<p>
+Given some <i>n</i> value the <b>nested</b> loops will cause some command to
+be processed <i>n<sup>2</sup></i> amount of times. This increase is <b>quadratic</b>.
+</p>
+
+
+<div class="LATEX" id="orgb2f9727">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org9f57b33" class="outline-2">
+<h2 id="org9f57b33"><span class="section-number-2">5.</span> <b>Identifying growth rates</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+We were just counting amount of commands or iterations for a function,
+but we aren't concerned with these concrete numbers when we are
+analyzing the efficiency of an algorithm. Instead, we care about
+generalized growth rate.
+</p>
+
+<p>
+Here's a "cheat sheet" for quickly identifying algorithm increases.
+This is for very general cases, so you may need to study an algorithm
+more to figure out its actual growth rate.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Growth rate</th>
+<th scope="col" class="org-left">Big-O notation</th>
+<th scope="col" class="org-left">Identification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Constant</td>
+<td class="org-left"><i>O(1)</i></td>
+<td class="org-left">Single statements</td>
+</tr>
+
+<tr>
+<td class="org-left">Logarithmetic</td>
+<td class="org-left"><i>O(log(n))</i></td>
+<td class="org-left">Algorithm halves its work each iteration</td>
+</tr>
+
+<tr>
+<td class="org-left">Linear</td>
+<td class="org-left"><i>O(n)</i></td>
+<td class="org-left">A for loop</td>
+</tr>
+
+<tr>
+<td class="org-left">Quadratic</td>
+<td class="org-left"><i>O(n<sup>2</sup>)</i></td>
+<td class="org-left">Two for loops nested</td>
+</tr>
+
+<tr>
+<td class="org-left">Exponential</td>
+<td class="org-left"><i>O(2<sup>n</sup>)</i></td>
+<td class="org-left">Algorithm doubles its work each iteration</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 14:45</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

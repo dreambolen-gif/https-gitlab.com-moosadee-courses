@@ -1,14 +1,24 @@
 # -*- mode: org -*-
 
-* Overloading operators
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
-When creating our own classes, we may want to make certain operators mean certain things when used with our class. By default, we can't use math operators (=+=, =-=, =/=, =*=), stream operators (=<<=, =>>=), relational operators (=<=, =<==, =>=, =>==, ====, =!==), the subscript operator =[]=, and the assignment operator (===) with the classes we create. In order to do so, we would have to use *operator overloading* to define our own functions and how these operators work on our class.
+* *Overloading operators*
+
+When creating our own classes, we may want to make certain operators
+mean certain things when used with our class. By default, we can't
+use math operators (=+=, =-=, =/=, =*=), stream operators (=<<=,
+=>>=), relational operators (=<=, =<==, =>=, =>==, ====, =!==), the
+subscript operator =[]=, and the assignment operator (===) with the
+classes we create. In order to do so, we would have to use *operator
+overloading* to define our own functions and how these operators
+work on our class.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
 #+END_LATEX
 
-For example, we could define our own *Fraction* class, without overloaded arithmetic operators we would have to do math like this:
+For example, we could define our own *Fraction* class, without
+overloaded arithmetic operators we would have to do math like this:
 
 *Example:* Hard-to-read code way to add two fractions, using classes:
 
@@ -34,8 +44,11 @@ Frac sum = frac1 + frac2;	 // Add 1/2 + 2/3
 \vspace{1cm}
 #+END_LATEX
 
-** Arithmetic operators
-Arithmetic operators will be *friend functions* of our class. This is because it will take two objects and return a third, so it doesn't "neatly" fit inside one class as a member function.
+** *Arithmetic operators*
+
+Arithmetic operators will be *friend functions* of our class. This
+is because it will take two objects and return a third, so it
+doesn't "neatly" fit inside one class as a member function.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -62,7 +75,9 @@ public:
 \vspace{0.5cm}
 #+END_LATEX
 
-Then the function definition would go in a source file (it could go in /MyClass.cpp/ as well, but it's not a member function so don't prefix =MyClass::= on these functions).
+Then the function definition would go in a source file (it could go
+in /MyClass.cpp/ as well, but it's not a member function so don't
+prefix =MyClass::= on these functions).
 
 *Example:* Defining an arithmetic operator function
 
@@ -80,7 +95,7 @@ MyClass operator+( const MyClass& item1,
 \vspace{1cm}
 #+END_LATEX
 
-** Relational operators
+** *Relational operators*
 Relational operators also operate on two objects so these are also friend functions.
 
 #+BEGIN_LATEX
@@ -122,8 +137,13 @@ bool operator==( const MyClass& item1,
 \vspace{1cm}
 #+END_LATEX
 
-** Stream operators
-Stream operators will take in a stream reference and the object to input or output and return the stream reference of the modified stream. These are also friend functions. We use the =ostream= and =istream= classes as the return type and parameter since this is the parent class of =cout/cin= and =ofstream/ifstream=, as well as other stream types.
+** *Stream operators*
+Stream operators will take in a stream reference and the object to
+input or output and return the stream reference of the modified
+stream. These are also friend functions. We use the =ostream= and
+=istream= classes as the return type and parameter since this is the
+parent class of =cout/cin= and =ofstream/ifstream=, as well as other
+stream types.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -165,14 +185,18 @@ istream& operator>>( istream& in, MyClass& item );
 }
 #+END_SRC
 
-You can output or input multiple items in these functions so that you can get input for all class members, or output all class members, in one statement.
+You can output or input multiple items in these functions so that
+you can get input for all class members, or output all class
+members, in one statement.
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-** Subscript operator
-The subscript operator is usually used when creating a type of list structure so that we can access an element at some position. This function is a member function of the class.
+** *Subscript operator*
+The subscript operator is usually used when creating a type of list
+structure so that we can access an element at some position. This
+function is a member function of the class.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -204,8 +228,11 @@ string& MyClass::operator[]( const int index )
 \vspace{1cm}
 #+END_LATEX
 
-** Assignment operator
-The assignment operator is similar to the copy constructor in that we are telling our class /how/ it will copy the data from another object of the same class. It's up to us to decide which members to copy over as part of this process.
+** *Assignment operator*
+The assignment operator is similar to the copy constructor in that
+we are telling our class /how/ it will copy the data from another
+object of the same class. It's up to us to decide which members to
+copy over as part of this process.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -239,6 +266,11 @@ MyClass& MyClass::operator=( const MyClass& other )
 }
 #+END_SRC
 
-Note the if statement in our assignment operator. This is checking to see if the memory address of "this" class is the same as the "other" class being passed in. We don't want to make a copy if these are actually the same object, so in that case we return "this" (but it must be de-referenced).
+Note the if statement in our assignment operator. This is checking
+to see if the memory address of "this" class is the same as the
+"other" class being passed in. We don't want to make a copy if these
+are actually the same object, so in that case we return "this" (but
+it must be de-referenced).
 
-Otherwise, we can copy whichever member variables we would like, and make sure to return "this" at the end (also de-referenced).
+Otherwise, we can copy whichever member variables we would like, and
+make sure to return "this" at the end (also de-referenced).

@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:27 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgff7a64a">1. <b>What grade do you need? What grade do you want?</b></a></li>
+<li><a href="#orgf9cde1d">2. <b>Delivery methods: Online or HyFlex</b></a></li>
+<li><a href="#orge52904f">3. <b>Course supplies</b></a></li>
+<li><a href="#org4d2c8f3">4. <b>Computer skills and study skills</b></a></li>
+<li><a href="#org5ff7261">5. <b>Course attendance</b></a></li>
+<li><a href="#orgf37ffe8">6. <b>Due dates</b></a></li>
+<li><a href="#org4aba4d3">7. <b>Welcome to a programming course!</b></a>
+<ul>
+<li><a href="#org205f1b9">7.1. <b>Belonging</b></a></li>
+<li><a href="#orgdcf4a64">7.2. <b>Challenge</b></a></li>
+<li><a href="#orgff32aef">7.3. <b>Learning</b></a></li>
+<li><a href="#org7fb4679">7.4. <b>Roadmap</b></a></li>
+<li><a href="#org9d7a0d2">7.5. <b>What is this weird "book"?</b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+
+<div id="orgdcd374e" class="figure">
+<p><img src="../../images/rw/greet.png" alt="greet.png" />
+</p>
+</div>
+
+<p>
+Hi! I'm R.W.! Let's go over some of the aspects of my course and
+policies to get you acquainted with the way I design my courses.
+You can also find more specific details in the course <b>Syllabus</b>.
+</p>
+
+<div class="LATEX" id="org13c3485">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<div id="outline-container-orgff7a64a" class="outline-2">
+<h2 id="orgff7a64a"><span class="section-number-2">1.</span> <b>What grade do you need? What grade do you want?</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Some students have criteria they need to meet in order to get
+financial aid or VA benefits or maintain visa status or other things.
+Keep this in mind - once it's towards the end of the semester, it
+will be harder to catch up on things if you're already really behind!
+</p>
+
+<div class="LATEX" id="orgd6ee75f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>It is pretty easy to get an A in my class.</b>
+</p>
+
+<p>
+Most students who receive F's just don't turn in work all semester.
+Similar for D's, and C's are usually also missing a big chunk of work.
+Completing all of the assignments should at least get you a B, if not an A.
+</p>
+
+<p>
+I try to make sure all my assignments are pertinent and as concise
+as I can make them; I don't just create busy work. All of what I
+design is meant to give you a foundation, scaffolding, and help you
+learn the concepts, learn how to learn, and practice problem solving.
+</p>
+
+<p>
+You can also redo your work. Turn in what you have by the due date -
+even if it's incomplete - and I'll give feedback and you can fix it
+up with no late penalty to the updates.
+</p>
+
+<div class="LATEX" id="org5e5fc32">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf9cde1d" class="outline-2">
+<h2 id="orgf9cde1d"><span class="section-number-2">2.</span> <b>Delivery methods: Online or HyFlex</b></h2>
+<div class="outline-text-2" id="text-2">
+<ul class="org-ul">
+<li><b>Online:</b> These courses don't have set meeting times, though I
+do have links to archived lectures on the topics.</li>
+<li><b>HyFlex:</b> These courses have a scheduled class time. I will be in
+the classroom at the scheduled class time and you can either:
+<ol class="org-ol">
+<li>Attend in person</li>
+<li>Attend via zoom</li>
+<li>Not attend, then watch the archived video later. (Please make
+sure you watch the archived videos to keep up with course
+news and topics we cover!)</li>
+</ol></li>
+</ul>
+
+<div class="LATEX" id="orgb3f214a">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge52904f" class="outline-2">
+<h2 id="orge52904f"><span class="section-number-2">3.</span> <b>Course supplies</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+We'll cover set up in another section, but the supplies for this
+course will be:
+</p>
+<ul class="org-ul">
+<li><b>Textbook:</b> (This document)</li>
+<li><b>Zoom:</b> You can use this to remotely join office hours or, if
+we have a scheduled class, you can removely join that way.</li>
+<li><b>GitLab account:</b> We will be using source control for storing
+source code throughout the semester. I'll have more info on
+setup later on.</li>
+<li><b>Compiler:</b> MinGW for Windows, g++ for Linux, and Mac
+technically uses clang but you can use it through the g++ comamnd.</li>
+<li><b>Debugger:</b> gdb for Windows and Linux, lldb for Mac.</li>
+<li><b>Additional:</b> make and the git software.</li>
+<li><b>IDE:</b> VS Codium (preferred) or VS Code.
+<ul class="org-ul">
+<li>You can use another code editor like vim, emacs, geany, etc.
+if you prefer (please not Visual Studio or Code::Blocks).
+We will be building and debugging our programs from the terminal.</li>
+</ul></li>
+</ul>
+
+<p>
+If you get stuck on any part of setup (covered later), please reach
+out to me <b>immediately</b> so we can get it ironed out! The best way
+to contact me is via the <b>Canvas inbox</b>.
+</p>
+
+<div class="LATEX" id="org7eaa28b">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org4d2c8f3" class="outline-2">
+<h2 id="org4d2c8f3"><span class="section-number-2">4.</span> <b>Computer skills and study skills</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+I expect you to have these base level <b>computer skills.</b> If you do not,
+you can find tutorials online and on YouTube.
+</p>
+
+<ul class="org-ul">
+<li>Navigating your Operating System, including:
+<ul class="org-ul">
+<li>Installing software</li>
+<li>Running software</li>
+<li>Locating saved files on your computer</li>
+<li>Writing text documents, exporting to PDF</li>
+<li>Taking screenshots</li>
+<li>Editing .txt and other plaintext files</li>
+</ul></li>
+<li>Navigating the internet:
+<ul class="org-ul">
+<li>Navigating websites, using links</li>
+<li>Sending emails</li>
+<li>Uploading attachments</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="orga2cd8a6">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+For <b>study skills</b> you'll need to be able to keep up with dates and
+notes that you can reference back while working on assignments.
+You'll be practicing problem solving skills as well. You don't need
+to be a master of these yet, but you will be getting more practice
+this semester:
+</p>
+
+<ul class="org-ul">
+<li>Breaking down problems - Looking at a problem in small pieces and
+tackling them one part at a time.</li>
+<li>Organizing your notes so you can use them for reference while coding.</li>
+<li>Reading an entire part of an assignment before starting - these
+aren't step-by-step to-do lists.</li>
+<li>Learning how to ask a question - Where are you stuck, what are you
+stuck on, what have you tried?</li>
+<li>Recognizing when additional learning resources are needed and
+seeking them out - such as utilizing JCCC's Academic Achievement
+Center tutors.</li>
+<li>Managing your time to give yourself enough time to tackle challenges,
+rather than waiting until the last minute.</li>
+</ul>
+
+<div class="LATEX" id="orgc25feba">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>How to ask questions</b> - When asking questions about a programming
+assignment via email, please include the following information so
+I can answer your question:
+</p>
+
+<ul class="org-ul">
+<li>Be sure to let me know WHICH ASSIGNMENT IT IS, the specific
+assignment name, so I can find it.</li>
+<li>Commit and push your code to the GitLab server so I can view it.</li>
+<li>Include a SCREENSHOT of what's going wrong.</li>
+<li>What have you tried so far?</li>
+</ul>
+
+<div class="LATEX" id="org9a069bd">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org5ff7261" class="outline-2">
+<h2 id="org5ff7261"><span class="section-number-2">5.</span> <b>Course attendance</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+I count attendance as completing one or more assignments assigned
+for a given week.
+</p>
+
+<div class="LATEX" id="org0b06225">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>First week attendance</b>
+</p>
+
+<p>
+During the first week of classes, instructors are required to log
+student attendance. Students who have not attended during the first
+week of classes will get auto-dropped by the system. You can get
+reinstated into a class if this happens.
+</p>
+
+<p>
+(JCCC Reinstatement info:
+<a href="https://www.jccc.edu/admissions/enrollment/reinstatement.html">https://www.jccc.edu/admissions/enrollment/reinstatement.html</a>)
+</p>
+
+<p>
+For my courses, to be counted as "in attendance", you must finish
+the setup assignments.
+</p>
+
+<div class="LATEX" id="org58ac05d">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>No auto-withdrawal</b>
+I do not auto-drop students for non-attendance. Make sure to keep on
+top of the last-withdrawal date and your grade and figure out what
+is best for you.
+</p>
+
+<div class="LATEX" id="org1694e5e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf37ffe8" class="outline-2">
+<h2 id="orgf37ffe8"><span class="section-number-2">6.</span> <b>Due dates</b></h2>
+<div class="outline-text-2" id="text-6">
+
+<div id="org8b19f5b" class="figure">
+<p><img src="../../images/coursenav/duedates.png" alt="duedates.png" />
+</p>
+</div>
+
+<p>
+Assignments have a Due Date and an Available Until Date (on the
+teacher side, it says "End Date" so sometimes I call it that).
+</p>
+
+<ul class="org-ul">
+<li><b>Due dates</b> are set as a guide for when you should have your
+assignments in by.
+<ul class="org-ul">
+<li>Assignments turned in after the due date will have a small daily
+penalty taken from the maximum available score.</li>
+</ul></li>
+<li><b>End dates/available until dates</b> are a hard-stop for when an
+assignment can be turned in. Assignments cannot be turned in after
+ this date.</li>
+<li><b>Resubmissions:</b>
+<ul class="org-ul">
+<li><b>Concept introductions:</b> You can take these as many times as
+you'd like. Highest grade is saved.</li>
+<li><b>Labs:</b> After I've graded your work and given feedback, you can
+go back and fix it up and turn it in again for an improved score.
+If you turned in a good-faith effort originally before the
+due-date then any fixes after the due date will not have the
+late penalty. If you're really stuck, turn in what you have
+and I'll give feedback and you can fix it afterwards.</li>
+<li><b>Project:</b> The project is a single assignment in multiple parts.
+You can turn it in multiple times to get updated scores, working
+ towards the final version.</li>
+<li><b>Exam:</b> The Mastery Check is cumulative and can be taken once a
+week. Highest score is saved. It is built from a pool of
+questions so each time might be a little different.</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="org6b72804">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org4aba4d3" class="outline-2">
+<h2 id="org4aba4d3"><span class="section-number-2">7.</span> <b>Welcome to a programming course!</b></h2>
+<div class="outline-text-2" id="text-7">
+<p>
+It feels weird to start a collection of notes (or a "textbook") without some
+sort of welcome, though at the same time I know that  people are probably <i>not</i>
+going to read the introduction (Unless I put some cute art and interesting
+footnotes, maybe.) I think that I will welcome you to my notes by
+addressing anxiety.
+</p>
+
+
+<div class="LATEX" id="org5954255">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org205f1b9" class="outline-3">
+<h3 id="org205f1b9"><span class="section-number-3">7.1.</span> <b>Belonging</b></h3>
+<div class="outline-text-3" id="text-7-1">
+<p>
+Unfortunately there is a lot of bias in STEM fields and over decades there has
+been a narrative that computer science is <i>for</i> a certain type of person -
+antisocial, nerdy, people who started coding when they were 10 years old.
+</p>
+
+<p>
+Because of this, a lot of people who don't fit this description can be hesitant
+to get into computers or programming because they don't see people like
+themselves in media portrayals. Or perhaps previous professors or peers
+have acted like you're not a <i>real programmer</i> if you didn't start programming
+as a child.
+</p>
+
+<div class="org-center">
+<p>
+If you want to learn about coding, then you belong here.
+</p>
+
+<p>
+There are no prerequisites.
+</p>
+</div>
+
+<p>
+I will say from my own experience, I know developers who fell in love with
+programming by accident as an adult after having to take a computer class for
+a <i>different degree</i>. I know developers who are into all sorts of sports, or
+into photography, or into fashion. There is no specific "type" of programmer.
+You can be any religion, any gender, any color, from any country, and be
+a programmer.
+</p>
+
+
+<div id="org433695c" class="figure">
+<p><img src="../../images/bytopic/welcome/gatekeepingbaby.png" alt="gatekeepingbaby.png" />
+</p>
+<p><span class="figure-number">Figure 1: </span>Don't be like Gatekeeper Baby. You can begin coding at any age!</p>
+</div>
+
+<div class="LATEX" id="org8ff63fd">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgdcf4a64" class="outline-3">
+<h3 id="orgdcf4a64"><span class="section-number-3">7.2.</span> <b>Challenge</b></h3>
+<div class="outline-text-3" id="text-7-2">
+<p>
+Programming can be hard sometimes. There are many aspects of learning
+to write software (or websites, apps, games, etc.) and you <b>will</b>
+get better at it with practice and with time. But I completely understand
+the feeling of hitting your head against a wall wondering <i>why won't this
+work?!</i> and even wondering <i>am I cut out for this?!</i> - Yes, you are.
+</p>
+
+
+
+<p>
+I will tell you right now, I <i>have</i> cried over programming assignments,
+over work, over software. I have taken my laptop with me to a family
+holiday celebration because I <i>couldn't figure out this program</i>
+and I <i>had to</i> get it done!!
+</p>
+
+<p>
+All developers struggle. Software is a really unique field. It's very
+intangible, and there are lots of programming languages, and all sorts
+of tools, and various techniques. Nobody knows everything, and there's
+always more to learn
+</p>
+
+<div class="LATEX" id="orgd27ce64">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+Just because something is <i>hard</i> doesn't mean that it is <i>impossible</i>.
+</p>
+
+
+<div id="org7a23e9b" class="figure">
+<p><img src="../../images/bytopic/welcome/justwork.png" alt="justwork.png" />
+</p>
+</div>
+
+<p>
+It's completely natural to hit roadblocks. To have to step away from
+your program and come back to it later with a clear head. It's natural
+to be confused. It's natural to <i>not know</i>.
+</p>
+
+<p>
+But some skills you will learn to make this process smoother are
+how to plan out your programs, test and verify your programs,
+how to phrase what you don't know as a question, how to ask for help.
+These are all skills that you will build up over time.
+Even if it feels like you're not making progress, I promise that you are,
+and hopefully at the end of our class you can look back to the start of it
+and realize how much you've learned and grown.
+</p>
+
+
+<div class="LATEX" id="orgb36c341">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgff32aef" class="outline-3">
+<h3 id="orgff32aef"><span class="section-number-3">7.3.</span> <b>Learning</b></h3>
+<div class="outline-text-3" id="text-7-3">
+<p>
+First and foremost, I am here to help you <b>learn</b>.
+</p>
+
+<p>
+My teaching style is influenced on all my experiences throughout
+my learning career, my software engineer career, and my teaching career.
+</p>
+
+<p>
+I have personally met teachers who have tried to <i>scare me away</i>
+from computers, I've had teachers who really encouraged me,
+I've had teachers who barely cared, I've had teachers who made
+class really fun and engaging.
+</p>
+
+<p>
+I've worked professionally in software and web development, and
+independently making apps and video games. I know what it's like
+to apply for jobs and work with teams of people and experience
+a software's development throughout its lifecycle.
+</p>
+
+<p>
+And as a teacher I'm always trying to improve my classes -
+making the learning resources easily available and accessible,
+making assignments help build up your knowledge of the topics,
+trying to give feedback to help you design and write good programs.
+</p>
+
+<p>
+As a teacher, I am not here to trick you with silly questions
+or decide whether you're a <i>real programmer</i> or not;
+I am here to help guide you to learn about programming,
+learn about design, learn about testing, and learn how to teach yourself.
+</p>
+
+
+<div id="org991b194" class="figure">
+<p><img src="../../images/bytopic/welcome/buildingblocks.png" alt="buildingblocks.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="org79cc31b">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org7fb4679" class="outline-3">
+<h3 id="org7fb4679"><span class="section-number-3">7.4.</span> <b>Roadmap</b></h3>
+<div class="outline-text-3" id="text-7-4">
+
+<div id="orgf4904f4" class="figure">
+<p><img src="../../images/bytopic/welcome/roadmap.png" alt="roadmap.png" />
+</p>
+</div>
+
+<p>
+When you're just starting out, it can be hard to know what all
+you're going to be learning about. I have certainly read course
+descriptions and just thought to myself "I have no idea what
+any of that meant, but it's required for my degree, so I guess
+I'm taking it!"
+</p>
+
+<p>
+Here's kind of my mental map of how the courses I teach work:
+</p>
+
+<dl class="org-dl">
+<dt>CS 200: Concepts of Programming with C++</dt><dd>You're learning the language.
+Think of it like actually learning a human language; I'm teaching you words
+and the grammar, and at first you're just parroting what I say, but with
+practice you'll be able to build your own sentences.</dd>
+
+<dt>CS 235 Object-Oriented Programming with C++</dt><dd>You're learning more about
+software development practices, design, testing, as well as more advanced
+object oriented concepts.</dd>
+
+<dt>CS 250 Basic Data Structures with C++</dt><dd>You're learning about data, how to
+store data, how to assess how efficient algorithms are. Data data data.</dd>
+</dl>
+
+<p>
+In addition to learning about the language itself, I also try to sprinkle in
+other things I've learned from experience that I think you should know as a
+software developer (or someone who codes for whatever reason), like
+</p>
+
+<ul class="org-ul">
+<li>How do you validate that what you wrote <i>actually works?</i> (Spoilers: How to
+write tests, both manual and automated.)</li>
+<li>What tools can you use to make your programming life easier? (And are used
+in the professional world?)</li>
+<li>How do you design a solution given just some requirements?</li>
+<li>How do you network in the tech field?</li>
+<li>How do you find jobs?</li>
+<li>What are some issues facing tech fields today?</li>
+</ul>
+
+<p>
+Something to keep in mind is that, if you're studying <b>Computer Science</b> as a
+degree (e.g., my Bachelor's degree is in Computer Science), technically that
+field is about <i>"how do computers work?"</i>, not about <i>"how do I write software
+good?"</i> but I still find these topics important to go over.
+</p>
+
+
+
+<div id="orgb413710" class="figure">
+<p><img src="../../images/bytopic/welcome/search.png" alt="search.png" />
+</p>
+</div>
+
+<p>
+That's all I can really think of to write here. If you have any questions,
+let me know. Maybe I'll add on here.
+</p>
+
+<div class="LATEX" id="org47cee4b">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9d7a0d2" class="outline-3">
+<h3 id="org9d7a0d2"><span class="section-number-3">7.5.</span> <b>What is this weird "book"?</b></h3>
+<div class="outline-text-3" id="text-7-5">
+<p>
+In the past I've had all my course content available on the web on separate
+webpages. However, maintaining the HTML, CSS, and JS for this over time is
+cumbersome. Throughout 2023 I've been adapting my course content to
+<i>emacs orgmode</i> documents, which allows me to export the course content to HTML
+and PDF files. I have a few goals with this:
+</p>
+
+<ol class="org-ol">
+<li>All course information is in one singular place</li>
+<li>At the end of the semester, you can download the entire course's "stuff" in
+a single PDF file for easy referencing later on</li>
+<li>Hopefully throughout this semester I'll get everything "moved over" to
+orgmode, and in Summer/Fall 2024 I can have a physical textbook printed for
+the courses, which students can use and take notes in so as to have most of
+their course stuff in one place as well</li>
+<li>It's important to me to make sure that you have access to the course content
+even once you're not my student anymore - this resource is available publicly
+online, whether you're in the course or not. You can always reference
+it later.</li>
+</ol>
+
+<p>
+I know a lot of text can be intimidating at first, but hopefully it will be less
+intimidating as the semester goes and we learn our way around this page.
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:27</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

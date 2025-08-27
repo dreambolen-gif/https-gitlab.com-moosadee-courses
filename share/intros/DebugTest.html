@@ -1,0 +1,1090 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:02 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgee64119">1. <b>Testing: Validating your work</b></a>
+<ul>
+<li><a href="#org44eb7ec">1.1. <b>The role of testing in software development</b></a></li>
+<li><a href="#orgea64f3e">1.2. <b>Designing tests</b></a>
+<ul>
+<li><a href="#orgf1e32da">1.2.1. <b>Test cases</b></a></li>
+</ul>
+</li>
+<li><a href="#orgfc46896">1.3. <b>Manual testing</b></a></li>
+<li><a href="#orgf66c2eb">1.4. <b>Automated unit tests</b></a>
+<ul>
+<li><a href="#org45691bb">1.4.1. <b>Unit tests in the real world</b></a></li>
+<li><a href="#orgbb0d5ee">1.4.2. <b>Other automated tests</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orgce4ae56">2. <b>Using debugging tools</b></a></li>
+<li><a href="#org815454d">3. <b>Researching, designing, and problem solving</b></a></li>
+</ul>
+</div>
+</div>
+
+<div id="org01bbedd" class="figure">
+<p><img src="../../images/bytopic/testing/tests.png" alt="tests.png" />
+</p>
+</div>
+<div id="outline-container-orgee64119" class="outline-2">
+<h2 id="orgee64119"><span class="section-number-2">1.</span> <b>Testing: Validating your work</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+How do you know that your program actually works?
+</p>
+
+<p>
+Sure, you may have manually tested your code, running the program
+and typing in test data and checking the output.
+</p>
+
+<p>
+After a while, manual testing becomes a chore. Maybe you start entering
+"asdjhfklq" as the test data and just make sure nothing
+breaks while running the program.
+</p>
+
+<p>
+But are you sure your program runs, doesn't crash, and gives the correct
+output for <i>all reasonable cases</i>?
+</p>
+
+
+<div id="org909cf9d" class="figure">
+<p><img src="../../images/general/hopeitworks.png" alt="hopeitworks.png" />
+</p>
+</div>
+
+<p>
+A skill that is good to develop as a software developer is how
+to test and validate your work. You can break down parts of your code
+into little transactions of "inputs" and "outputs", and then
+develop <b>test cases</b>.
+</p>
+
+<p>
+<b>Test case:</b> A test case is a single test.
+You specify some <b>input(s)</b> that you will give your program,
+and the <b>expected output(s)</b> it should return.
+</p>
+
+<p>
+When you run the actual program with your inputs, it will return
+<b>actual output(s)</b>. Compare the actual output with the
+expected output to validate whether the program worked as expected.
+</p>
+
+<p>
+Test cases can be built without any of the program built so far.
+In fact, it can be handy to write your tests <i>ahead of time</i>
+so you have a better understanding of how things are supposed to work.
+</p>
+
+<p>
+<b>Example: Bank withdrawals</b>
+In this example, the program keeps track of a bank balance and the
+amount the user wants to withdraw, but it shouldn't let the balance fall
+below 0.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Test case</th>
+<th scope="col" class="org-left">Input(s)</th>
+<th scope="col" class="org-left">Expected output</th>
+<th scope="col" class="org-left">Actual output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1</td>
+<td class="org-left">balance = 100, withdraw = 10</td>
+<td class="org-left">balance is now 90</td>
+<td class="org-left">(enter after testing)</td>
+</tr>
+
+<tr>
+<td class="org-right">2</td>
+<td class="org-left">balance = 0, withdraw = 100</td>
+<td class="org-left">can't withdraw!</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-right">3</td>
+<td class="org-left">balance = 100, withdraw = 100</td>
+<td class="org-left">balance is now 0</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+You would make a list of inputs and what <i>should</i> be the result
+for each case, and then run your program and check each scenario.
+If something doesn't match, it could mean that there's an error in a
+calculation somewhere, or other logic in the program.
+(And yes, sometimes tests can be wrong, too.)
+</p>
+
+
+<div class="LATEX" id="orge06a279">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org44eb7ec" class="outline-3">
+<h3 id="org44eb7ec"><span class="section-number-3">1.1.</span> <b>The role of testing in software development</b></h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+Companies that write big software products will often have
+multiple types of testing that they do to ensure the validity
+of their software.
+</p>
+
+<p>
+<b>QA</b> (Quality Assurance) people generally will be responsible
+for writing <b>test cases and running through *manual tests</b>
+to validate the software works as intended. They might also
+write <b>test scripts</b> that automate going through the UI of
+the software, or automate other parts of testing.
+</p>
+
+<p>
+<b>Software Engineers</b> will regularly need to be able to write
+<b>unit tests</b> along with whatever features they're working on
+in order to validate that their new feature works as intended <i>and</i>
+they will run older unit tests to ensure that their new feature
+<b>doesn't break anything already there</b>.
+</p>
+
+<p>
+Testing is an important part of software development and,
+from a student perspective, it is also a handy tool in ensuring that
+your programming projects work as intended before turning them in.
+</p>
+
+
+
+
+
+
+<div class="LATEX" id="orgc311d3b">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgea64f3e" class="outline-3">
+<h3 id="orgea64f3e"><span class="section-number-3">1.2.</span> <b>Designing tests</b></h3>
+<div class="outline-text-3" id="text-1-2">
+</div>
+<div id="outline-container-orgf1e32da" class="outline-4">
+<h4 id="orgf1e32da"><span class="section-number-4">1.2.1.</span> <b>Test cases</b></h4>
+<div class="outline-text-4" id="text-1-2-1">
+<p>
+When writing out test cases, it's important to try to think
+of valid inputs and invalid inputs that could be entered in,
+and account for how the program will respond to that input.
+</p>
+
+<p>
+There are three main pieces to defining a test case:
+</p>
+
+<ol class="org-ol">
+<li>Inputs entered in.</li>
+<li>What the expected output of the program is.</li>
+<li>What the program <i>actually did</i>.</li>
+</ol>
+
+<p>
+By comparing the <b>expected result</b> with the <b>actual result</b>,
+you can validate whether your program is working as intended.
+If they match - the test passes. If they don't match - the test failed.
+</p>
+
+<p>
+If a test fails, you can investigate the expected output and the actual
+output to help you get an idea of perhaps where it went wrong - perhaps
+a formula is wrong somewhere.
+</p>
+
+
+<div id="orgf50d448" class="figure">
+<p><img src="../../images/bytopic/testing/validation.png" alt="validation.png" />
+</p>
+</div>
+
+
+<p>
+<b>Example: Calculate price plus tax</b>
+When ringing up a product at a store, there will be a price for that product
+and a sales tax that gets added onto it. Using a test case can
+help us make sure that the program's calculations are correct.
+</p>
+
+<p>
+Let's say that the programmer implemented the formula like this: <code>total = price + tax</code>
+</p>
+
+<p>
+We could validate the program's actual output vs. the expected output,
+and see that there's an error.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Test case</th>
+<th scope="col" class="org-left">Input(s)</th>
+<th scope="col" class="org-left">Expected output</th>
+<th scope="col" class="org-left">Actual output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1</td>
+<td class="org-left">price = $10.00, tax = 0.09</td>
+<td class="org-left">total = $10.90</td>
+<td class="org-left">total = $10.09 (FAIL)</td>
+</tr>
+
+<tr>
+<td class="org-right">2</td>
+<td class="org-left">price = $5.45, tax = 0.06</td>
+<td class="org-left">total = $5.78</td>
+<td class="org-left">total = $5.51 (FAIL)</td>
+</tr>
+
+<tr>
+<td class="org-right">3</td>
+<td class="org-left">price = $2.25, tax = 0.095</td>
+<td class="org-left">total = $2.46</td>
+<td class="org-left">total = $2.35 (FAIL)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+What is the problem with the formula? Well, we don't just <i>add tax</i>
+as a flat number; "0.09" is supposed to represent 9%, not 9 cents!
+</p>
+
+<p>
+The correct formula would be: <code>total = price + (price * tax)</code>
+</p>
+
+
+
+
+
+
+<div class="LATEX" id="orgc4fc22a">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgfc46896" class="outline-3">
+<h3 id="orgfc46896"><span class="section-number-3">1.3.</span> <b>Manual testing</b></h3>
+<div class="outline-text-3" id="text-1-3">
+
+<div id="org2b386ff" class="figure">
+<p><img src="../../images/bytopic/testing/dontexplode.png" alt="dontexplode.png" />
+</p>
+</div>
+
+<p>
+You can manually test your program effectively by documenting
+your test cases and running through each of them each time you
+decide to test your program. Of course it can take a while,
+but by using your test cases instead of entering in gibberish
+or only testing one scenario, you make sure your program works,
+even as you keep adding onto it.
+</p>
+
+
+
+
+<div class="LATEX" id="orga729bfd">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf66c2eb" class="outline-3">
+<h3 id="orgf66c2eb"><span class="section-number-3">1.4.</span> <b>Automated unit tests</b></h3>
+<div class="outline-text-3" id="text-1-4">
+
+<div id="org4290042" class="figure">
+<p><img src="../../images/bytopic/testing/inputoutput.png" alt="inputoutput.png" />
+</p>
+</div>
+
+<p>
+Our test cases can be a handy roadmap to follow when running through your program's
+various features and validating it all works manually, but you can
+speed up the process by letting the computer do these checks for you.
+</p>
+
+<p>
+After all, when you manually validate outputs yourself, you're basically asking
+yourself,
+</p>
+
+<p>
+<i>"If the actual output DOES NOT match the expected output, then the test failed."</i>
+</p>
+
+
+<p>
+A test that only validates <b>one function</b> is known as a
+<b>unit test</b>, testing the smallest possible unit of a program.
+You could also write automated tests that checks several functions,
+but unit tests are good to validate each function on its own, independently of the rest.
+</p>
+
+
+
+
+<div class="LATEX" id="orged11223">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org45691bb" class="outline-4">
+<h4 id="org45691bb"><span class="section-number-4">1.4.1.</span> <b>Unit tests in the real world</b></h4>
+<div class="outline-text-4" id="text-1-4-1">
+<blockquote>
+<p>
+<i>"Tests just mean more code to maintain. We don't keep tests."</i>
+</p>
+</blockquote>
+
+<p>
+I was told this at a job interview once. I didn't take the job.
+</p>
+
+
+<p>
+At companies that maintain tests,
+the software engineers will usually write unit tests to validate their work
+as they're adding in new functionality or making modifications to the existing code.
+</p>
+
+<p>
+This means that <i>ideally</i> each feature of the program has one or more
+test to validate that it works.
+</p>
+
+<p>
+This also means that, when adding or modifying features, you can run the
+entire test suite to make sure that <i>all features still work</i>.
+</p>
+
+<p>
+Many software companies have something called <b>Continuous Integration (CI)</b>,
+which is an automated system that kicks off a build of the software and
+runs all the tests each time a developer commits code to the repository.
+</p>
+
+
+
+<p>
+<b>Example: Area function</b>
+Let's say we have a function with the header
+</p>
+
+<p>
+<code>int Area( int width, int length )</code>
+</p>
+
+<p>
+and we don't necessarily know what's in it (we don't need that to test).
+We can write a series of test cases with inputs we specify and outputs
+we know to be correct in order to check the logic of the <code>Area</code> function&#x2026;
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Test case</th>
+<th scope="col" class="org-left">Input(s)</th>
+<th scope="col" class="org-right">Expected output</th>
+<th scope="col" class="org-left">Actual output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1</td>
+<td class="org-left">width = 10, length = 20</td>
+<td class="org-right">120</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-right">2</td>
+<td class="org-left">width = 2, length = 5</td>
+<td class="org-right">10</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+&#x2026;and so on.
+</p>
+
+<p>
+We could use this to manually test by calling <code>Area</code> and checking the output it gives you,
+but you could also <b>write a function to validate it for us</b>&#x2026;
+</p>
+
+
+<div id="org33de24d" class="figure">
+<p><img src="../../images/bytopic/testing/tedious.png" alt="tedious.png" />
+</p>
+</div>
+
+<p>
+Here's some example code of a function that tests <code>Area()</code> for us.
+</p>
+
+<div class="HTML" id="orgefd6cee">
+\begin{lstlisting}[style=cpp]
+void Test_Area()
+{
+  // Variables used for each test
+  int width, length;
+  int expectedOutput;
+  int actualOutput;
+
+  // Test 1
+  width = 10;
+  length = 20;
+  expectedOutput = 200;
+  actualOutput = Area( width, length );
+
+  if ( actualOutput != expectedOutput ) {
+    cout << "Test failed!"
+         << "\n width: " << width
+         << "\n length: " << length
+         << "\n expected output: " << expectedOutput
+         << "\n actual output: " << actualOutput
+         << endl;
+  }
+  else {
+    cout << "Test 1 passed" << endl;
+  }
+}
+\end{lstlisting}
+
+</div>
+
+<p>
+You can add as many tests as you'd like inside one function, testing
+different permutations of inputs against outputs to make sure that
+any reasonable scenarios are covered.
+To test, just call the function in your program, and check the output:
+</p>
+
+<div class="HTML" id="orgb051e1f">
+\begin{lstlisting}[style=terminal]
+Test failed!
+width: 10
+length: 20
+expected output: 200
+actual output: 30
+\end{lstlisting}
+
+</div>
+
+<p>
+If the test fails, you can <code>cout</code> your variables' values
+to help you figure out what might be wrong with the logic.
+</p>
+
+
+<div class="LATEX" id="orga85ac10">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgbb0d5ee" class="outline-4">
+<h4 id="orgbb0d5ee"><span class="section-number-4">1.4.2.</span> <b>Other automated tests</b></h4>
+<div class="outline-text-4" id="text-1-4-2">
+<p>
+<b>Unit tests</b> test the smallest unit of code - a single function.
+</p>
+
+<p>
+(It <i>should</i> be the smallest "unit", if your function is really long you should probably split it up!)
+</p>
+
+<p>
+There are other types of automated tests as well, and software tools to help
+developers create and run those tests.
+</p>
+
+<p>
+An <b>integration test</b> is when you test multiple units together.
+A <i>unit</i> might work fine on its own, but when multiple units are
+put together, the resulting system may not work as intended.
+</p>
+
+<p>
+(Look up "integration test unit test" online for some good gif examples. :))
+</p>
+
+
+<div id="org301e5cf" class="figure">
+<p><img src="../../images/bytopic/testing/integrationtest.png" alt="integrationtest.png" />
+</p>
+</div>
+
+<p>
+Tests can also be written to test <b>user interfaces</b> of a program,
+running a script to drive the cursor around the screen, or defining
+text that should be typed into fields, running through features of
+the program from the user's perspective, and validating that
+data updates and is displayed when some action is performed from the UI.
+</p>
+
+
+
+
+
+<div class="LATEX" id="orgb45969d">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgce4ae56" class="outline-2">
+<h2 id="orgce4ae56"><span class="section-number-2">2.</span> <b>Using debugging tools</b></h2>
+<div class="outline-text-2" id="text-2">
+
+<div id="org2548360" class="figure">
+<p><img src="../../images/general/error-in-main.png" alt="error-in-main.png" />
+</p>
+</div>
+
+<p>
+Utilizing debugging tools are an important part of software development.
+Especially as you begin working in large codebases on the job,
+being able to step through the execution of a program to find
+variable values, how the program flows, and where exceptions are thrown
+is something you will have to do frequently.
+</p>
+
+<p>
+The lab contains more of the steps for learning these tools with your IDE,
+but here is some general information for now.
+</p>
+
+
+
+
+
+
+<div class="LATEX" id="org16bbff0">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<p>
+<b>Breakpoints</b>
+</p>
+
+
+<div id="orga96b60f" class="figure">
+<p><img src="../../images/bytopic/debugging/setbreakpoint.png" alt="setbreakpoint.png" />
+</p>
+</div>
+
+<p>
+A breakpoint can be toggled in your code by clicking to the <i>left</i> of the code screen.
+The exact placement differs between IDEs, but usually a red circle pops up once clicked
+to show that the program execution will <b>stop here</b> once we reach it.
+</p>
+
+<p>
+You can set breakpoints in your program at various places to begin stepping through
+to see where the program goes, if it's "flowing" the way you expect it to, and to
+navigate into other function calls as they're hit.
+</p>
+
+
+<div id="org549d1b7" class="figure">
+<p><img src="../../images/bytopic/debugging/stepover.png" alt="stepover.png" />
+</p>
+</div>
+
+<p>
+The "next line" or "step over" button will let you move to the next line of code execution.
+If your pause line is at a function call, it <i>will not enter the function</i>, and just continue on
+the next line after the function call is done.
+</p>
+
+
+<div id="org045e535" class="figure">
+<p><img src="../../images/bytopic/debugging/stepinto.png" alt="stepinto.png" />
+</p>
+</div>
+
+<p>
+The "step into" button will take you to <i>inside a function</i> if you're currently paused on a line
+that is a function call.
+</p>
+
+
+
+
+
+<div class="LATEX" id="org7b66932">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<p>
+<b>Watch/Local/Auto window</b>
+</p>
+
+
+<div id="orgef9cc0e" class="figure">
+<p><img src="../../images/bytopic/debugging/watchwindow.png" alt="watchwindow.png" />
+</p>
+</div>
+
+<p>
+Watch, Local, and Auto windows do similar things - they all display a variable's name
+and its current value (while paused in the program execution).
+</p>
+
+<p>
+Visual Studio has (and other IDEs may have) an <b>auto</b> view, which shows variables that
+are around the current statement we're paused on. The <b>locals</b> view shows variables that
+are currently in scope. (Information from <a href="https://learn.microsoft.com/en-us/visualstudio/debugger/autos-and-locals-windows?view=vs-2022">https://learn.microsoft.com/en-us/visualstudio/debugger/autos-and-locals-windows?view=vs-2022</a>)
+</p>
+
+
+
+
+
+
+
+<div class="LATEX" id="org19dc9f5">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<p>
+<b>Call stack</b>
+</p>
+
+
+<div id="org81e8a5f" class="figure">
+<p><img src="../../images/bytopic/debugging/callstack.png" alt="callstack.png" />
+</p>
+</div>
+
+<p>
+The call stack will show you all the functions that have been called, leading up until the point
+where you are currently paused at. The current function is listed on the top,
+with the function immediately below it being the one that made the call to the function you're in.
+The function listed at the bottom is the "oldest" function, or the first one called, usually <code>main()</code>.
+</p>
+
+
+
+
+
+
+<div class="LATEX" id="orgc3ad650">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org815454d" class="outline-2">
+<h2 id="org815454d"><span class="section-number-2">3.</span> <b>Researching, designing, and problem solving</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Developers often need to search for references and solutions while working on their company's code.
+Companies often have guidelines on what is and is not appropriate, such as plagiarising (wholesale copy/pasting
+code) from other places like Stack Overflow or ChatGPT is a no-no. Similarly, pasting your company's
+proprietary code to these places is usually a fireable offense. Companies are very serious about their
+"intellectual property".
+</p>
+
+<p>
+When trying to come up with solutions to problems, common techniques for developers are&#x2026;:
+</p>
+
+<ul class="org-ul">
+<li><b>Documentation:</b> When working with third party solutions often
+there is documentation, sometimes you just have to sit down and
+read through it.</li>
+</ul>
+
+
+
+<ul class="org-ul">
+<li><b>Test program:</b> Sometimes when working with a new solution it can
+be helpful to create a separate test project to practice with the
+item in question "in a vacuum".</li>
+</ul>
+
+
+
+<ul class="org-ul">
+<li><b>Web search / Stack Overflow:</b> Doing web searches for error
+messages can be helpful to figure out <i>why</i> an
+error is occuring, though this is mostly useful for programming
+language syntax errors
+or errors with APIs that other people might be using; it's not
+going to help for any internal company errors.</li>
+</ul>
+
+
+
+<ul class="org-ul">
+<li><b>Pair programming:</b> Some IDEs have a mode where both people can be
+in the same code file and see what
+each other is doing at the same time. In the office, developers
+might sit side-by-side and work together.
+This can be useful for having a more experienced developer help
+guide a newer developer to help them learn.
+Can be helpful when troubleshooting and debugging complex issues -
+multiple perspectives can help detect different things.</li>
+</ul>
+
+
+
+<ul class="org-ul">
+<li><b>Rubber duck debugging:</b> Explaining the issue or challenge you're
+having to a rubber duck (or other inanimate object). Sometimes by
+explaining the issue it helps you figure out a solution.</li>
+</ul>
+
+
+
+<ul class="org-ul">
+<li><b>Whiteboarding:</b> Drawing out a design on a whiteboard visually,
+maybe collaborating or getting input from other developers.
+Brainstorming together on a design, workflow, user interface
+style, etc.</li>
+</ul>
+
+
+
+<p>
+(Fun fact, I <i>"Pair Wrote"</i> this with my cousin Rebekah, who is also
+a developer. We <i>brainstormed</i> ideas. :)
+</p>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:02</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

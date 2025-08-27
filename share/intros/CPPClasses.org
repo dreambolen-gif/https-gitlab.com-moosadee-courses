@@ -1,8 +1,6 @@
 # -*- mode: org -*-
 
-#+BEGIN_LATEX
-\newpage
-#+END_LATEX
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
 * *Functions*
 ** *Function headers*

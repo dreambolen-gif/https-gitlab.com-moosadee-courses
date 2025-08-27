@@ -1,17 +1,21 @@
 # -*- mode: org -*-
 
-I want to go over some basic information about software development in the real world
-so that hopefully you can see how some of my course designed is meant to also train
-you for real world tools and processes, and also just so you have some idea of how
-development works before you leave school.
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
-When it comes to building a large software product over time with a bunch of developers
-working on different parts, requirements, planning, and collaborating is required.
-We try to use established software development methodologies to keep everything
-organized and working even while the product is incomplete.
+I want to go over some basic information about software development
+in the real world so that hopefully you can see how some of my
+course designed is meant to also train you for real world tools and
+processes, and also just so you have some idea of how development
+works before you leave school.
 
-You don't necessarily have to have this stuff memorized, but it's here for context
-and for future reference.
+When it comes to building a large software product over time with a
+bunch of developers working on different parts, requirements,
+planning, and collaborating is required. We try to use established
+software development methodologies to keep everything organized and
+working even while the product is incomplete.
+
+You don't necessarily have to have this stuff memorized, but it's
+here for context and for future reference.
 
 #+BEGIN_LATEX
 \vspace{1cm}

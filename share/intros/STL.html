@@ -1,0 +1,975 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:33 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org27c80a6">1. <b>Without the STL: Traditional fixed-length array</b></a>
+<ul>
+<li><a href="#orgddd8a59">1.1. <b>Declaration</b></a></li>
+<li><a href="#orgba36c45">1.2. <b>Accessing elements</b></a></li>
+<li><a href="#org7bed35e">1.3. <b>Iterating over elements</b></a></li>
+</ul>
+</li>
+<li><a href="#org639c5c3">2. <b>Without the STL: Dynamic array</b></a>
+<ul>
+<li><a href="#org7b98c30">2.1. <b>Declaration</b></a></li>
+<li><a href="#org3b0580b">2.2. <b>Iterating over elements</b></a></li>
+<li><a href="#org2ac691e">2.3. <b>Freeing memory</b></a></li>
+</ul>
+</li>
+<li><a href="#orgbf9a03c">3. <b>STL std::array</b></a>
+<ul>
+<li><a href="#orgeb2f6a2">3.1. <b>Accessing the size</b></a></li>
+<li><a href="#org55858ab">3.2. <b>Accessing elements</b></a></li>
+<li><a href="#org627a1f0">3.3. <b>Iterating over elements</b></a></li>
+</ul>
+</li>
+<li><a href="#org6032c85">4. <b>STL std::vector</b></a>
+<ul>
+<li><a href="#org8fb16f1">4.1. <b>Declaration</b></a></li>
+<li><a href="#orge187815">4.2. <b>Accessing the size</b></a></li>
+<li><a href="#org26c4afa">4.3. <b>Accessing elements</b></a></li>
+<li><a href="#orgf956201">4.4. <b>Iterating over elements</b></a></li>
+</ul>
+</li>
+<li><a href="#org88a0544">5. <b>STL std::list</b></a>
+<ul>
+<li><a href="#org7aeea38">5.1. <b>Declaration</b></a></li>
+<li><a href="#org02ea37f">5.2. <b>Accessing the size</b></a></li>
+<li><a href="#orgc1aabcb">5.3. <b>Adding data</b></a></li>
+<li><a href="#orgb59d26d">5.4. <b>Accessing data</b></a></li>
+<li><a href="#org0e83dc4">5.5. <b>Removing data</b></a></li>
+<li><a href="#org4482aeb">5.6. <b>Iterating over elements</b></a></li>
+</ul>
+</li>
+<li><a href="#orgc103529">6. <b>STL std::stack</b></a>
+<ul>
+<li><a href="#orga69c2ba">6.1. <b>Declaration</b></a></li>
+<li><a href="#orgd475ab2">6.2. <b>Accessing the size</b></a></li>
+<li><a href="#org149d229">6.3. <b>Adding data</b></a></li>
+<li><a href="#orgbf13c5d">6.4. <b>Accessing data</b></a></li>
+<li><a href="#org99fa6b8">6.5. <b>Removing data</b></a></li>
+</ul>
+</li>
+<li><a href="#org07a200b">7. <b>STL std::queue</b></a>
+<ul>
+<li><a href="#org8dabd42">7.1. <b>Declaration</b></a></li>
+<li><a href="#orga909121">7.2. <b>Accessing the size</b></a></li>
+<li><a href="#orgc82c967">7.3. <b>Adding data</b></a></li>
+<li><a href="#orgf28faf1">7.4. <b>Accessing data</b></a></li>
+<li><a href="#org8405e52">7.5. <b>Removing data</b></a></li>
+</ul>
+</li>
+<li><a href="#org7cda2e2">8. <b>STL std::map</b></a>
+<ul>
+<li><a href="#org0a9d428">8.1. <b>Declaration</b></a></li>
+<li><a href="#org9f7385b">8.2. <b>Adding data</b></a></li>
+<li><a href="#org75384cb">8.3. <b>Accessing the size</b></a></li>
+<li><a href="#orgcc890bc">8.4. <b>Accessing data</b></a></li>
+<li><a href="#org54cd238">8.5. <b>Iterating over elements</b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<p>
+C++ comes with a bunch of data structures we can use to store sets of data. Each
+of these have different uses and work better for different designs. They all
+have documentation available online so you can learn more about how
+these structures work there as well.
+</p>
+<div id="outline-container-org27c80a6" class="outline-2">
+<h2 id="org27c80a6"><span class="section-number-2">1.</span> <b>Without the STL: Traditional fixed-length array</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+One of the first ways you may have learned to store a sequence of
+data is with a <b>traditional array</b> in C++. These aren't "smart" at
+all, cannot be resized, and you either have to manually keep track
+of the size of the array or do a calculation whenever you want to
+find the size.
+</p>
+</div>
+<div id="outline-container-orgddd8a59" class="outline-3">
+<h3 id="orgddd8a59"><span class="section-number-3">1.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+They come in this form:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">ARRAY_SIZE</span> = <span style="color: #4e3163;">100</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">itemCount</span> = <span style="color: #4e3163;">0</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">myArray</span><span style="color: #3a81c3;">[</span> ARRAY_SIZE <span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+
+<p>
+The <code>ARRAY_SIZE</code> named constant and the <code>itemCount</code> variable are
+optional, however, we have to manually keep track of the size of the
+array and how many items are stored within it - it won't take care
+of that for us.
+</p>
+</div>
+</div>
+<div id="outline-container-orgba36c45" class="outline-3">
+<h3 id="orgba36c45"><span class="section-number-3">1.2.</span> <b>Accessing elements</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+Reading and writing values to this array is simple:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Enter a number: "</span>;
+cin &gt;&gt; myArray<span style="color: #3a81c3;">[</span> <span style="color: #4e3163;">0</span> <span style="color: #3a81c3;">]</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Item #0 is "</span> &lt;&lt; myArray<span style="color: #3a81c3;">[</span><span style="color: #4e3163;">0</span><span style="color: #3a81c3;">]</span> &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org7bed35e" class="outline-3">
+<h3 id="org7bed35e"><span class="section-number-3">1.3.</span> <b>Iterating over elements</b></h3>
+<div class="outline-text-3" id="text-1-3">
+<p>
+And iterating through it requires, again, keeping track of the
+amount of items we've stored in the array with some kind of
+variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; itemCount; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; myArray<span style="color: #6c3163;">[</span>i<span style="color: #6c3163;">]</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org4c1d723">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org639c5c3" class="outline-2">
+<h2 id="org639c5c3"><span class="section-number-2">2.</span> <b>Without the STL: Dynamic array</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+We can create <b>dynamic arrays</b> by using <b>pointers</b>. This allows us
+to define the size of the array at <i>runtime</i>, instead of defining
+the size at <i>compile-time</i> like with our traditional fixed-length
+array. The downside is manually managing the memory - making sure to
+free whatever we have allocated.
+</p>
+</div>
+<div id="outline-container-org7b98c30" class="outline-3">
+<h3 id="org7b98c30"><span class="section-number-3">2.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-2-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">itemCount</span> = <span style="color: #4e3163;">0</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">arraySize</span>;
+
+cout &lt;&lt; <span style="color: #2d9574;">"Enter an array size: "</span>;
+cin &gt;&gt; arraySize;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span>* <span style="color: #715ab1;">myArray</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #3a81c3;">[</span> arraySize <span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+
+<p>
+Reading and writing values to the array is the same as with the
+traditional array. We just have to make sure to free the memory
+before the program ends.
+</p>
+</div>
+</div>
+<div id="outline-container-org3b0580b" class="outline-3">
+<h3 id="org3b0580b"><span class="section-number-3">2.2.</span> <b>Iterating over elements</b></h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+Just like with a traditional array we iterate over elements using a
+for loop, and we need to have an <code>itemCount</code> variable.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; itemCount; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; myArray<span style="color: #6c3163;">[</span>i<span style="color: #6c3163;">]</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org2ac691e" class="outline-3">
+<h3 id="org2ac691e"><span class="section-number-3">2.3.</span> <b>Freeing memory</b></h3>
+<div class="outline-text-3" id="text-2-3">
+<p>
+You need to free the memory you allocate before its pointer loses
+scope - if this happens, you lose the address and that memory is now
+taken up and cannot be freed.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">delete</span> <span style="color: #3a81c3;">[]</span> myArray;
+</pre>
+</div>
+
+<div class="LATEX" id="orgf1b6bf6">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgbf9a03c" class="outline-2">
+<h2 id="orgbf9a03c"><span class="section-number-2">3.</span> <b>STL std::array</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+<b>Documentation:</b> <a href="https://cplusplus.com/reference/array/array/">https://cplusplus.com/reference/array/array/</a>
+</p>
+
+<p>
+The <code>array</code> from the STL is basically a class wrapping our
+traditional array. It allows us to use the array as an object with
+basic <b>functions</b>, so that we don't have to keep track of as much.
+</p>
+
+<p>
+<b>Declaration:</b>
+</p>
+
+<p>
+To create the array you need to specify the <i>data type</i> and <i>size</i>
+within the angle brackets.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #4e3163;">100</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">myArray</span>;
+</pre>
+</div>
+</div>
+<div id="outline-container-orgeb2f6a2" class="outline-3">
+<h3 id="orgeb2f6a2"><span class="section-number-3">3.1.</span> <b>Accessing the size</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+The array object has a <code>.size()</code> function.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Size: "</span> &lt;&lt; myArray.size<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org55858ab" class="outline-3">
+<h3 id="org55858ab"><span class="section-number-3">3.2.</span> <b>Accessing elements</b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+Can access elements just like with a traditional array, using the
+subscript operator and an index.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Enter item 0: "</span>;
+cin &gt;&gt; myArray<span style="color: #3a81c3;">[</span><span style="color: #4e3163;">0</span><span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org627a1f0" class="outline-3">
+<h3 id="org627a1f0"><span class="section-number-3">3.3.</span> <b>Iterating over elements</b></h3>
+<div class="outline-text-3" id="text-3-3">
+<p>
+Same sort of for loop, just use the size function to get the array size.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; myArray.size<span style="color: #6c3163;">()</span>; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; myArray<span style="color: #6c3163;">[</span>i<span style="color: #6c3163;">]</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org6032c85" class="outline-2">
+<h2 id="org6032c85"><span class="section-number-2">4.</span> <b>STL std::vector</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+<b>Documentation:</b> <a href="https://cplusplus.com/reference/vector/vector/">https://cplusplus.com/reference/vector/vector/</a>
+</p>
+
+<p>
+Vectors are <b>dynamic arrays</b> so you can add items to it and it will
+resize - no worries on your part regarding resizing and managing
+memory.
+</p>
+</div>
+<div id="outline-container-org8fb16f1" class="outline-3">
+<h3 id="org8fb16f1"><span class="section-number-3">4.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-4-1">
+<p>
+Specify the <i>data type</i> within the angle brackets. No size needed.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">myVector</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org2ff9ad1">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge187815" class="outline-3">
+<h3 id="orge187815"><span class="section-number-3">4.2.</span> <b>Accessing the size</b></h3>
+<div class="outline-text-3" id="text-4-2">
+<p>
+Vector has a <code>.size()</code> function as well.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Size: "</span> &lt;&lt; myVector.size<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org0432c7d">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org26c4afa" class="outline-3">
+<h3 id="org26c4afa"><span class="section-number-3">4.3.</span> <b>Accessing elements</b></h3>
+<div class="outline-text-3" id="text-4-3">
+<p>
+Because you're generally not pre-allocating space for a vector, you
+need to use the <code>push_back</code> function to add additional items to the
+end of the vector's internal array. After there's an element in the
+vector, you can use the subscript operator to access an item.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Enter item 0: "</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">item</span>;
+cin &gt;&gt; item;
+myVector.push_back<span style="color: #3a81c3;">(</span> item <span style="color: #3a81c3;">)</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Item: "</span> &lt;&lt; myVector<span style="color: #3a81c3;">[</span><span style="color: #4e3163;">0</span><span style="color: #3a81c3;">]</span> &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgf956201" class="outline-3">
+<h3 id="orgf956201"><span class="section-number-3">4.4.</span> <b>Iterating over elements</b></h3>
+<div class="outline-text-3" id="text-4-4">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; myVector.size<span style="color: #6c3163;">()</span>; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; myVector<span style="color: #6c3163;">[</span>i<span style="color: #6c3163;">]</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org88a0544" class="outline-2">
+<h2 id="org88a0544"><span class="section-number-2">5.</span> <b>STL std::list</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+<b>Documentation:</b> <a href="https://cplusplus.com/reference/list/list/">https://cplusplus.com/reference/list/list/</a>
+</p>
+
+<p>
+The list is <i>similar</i> to a vector in that you can store any amount
+of items in it, however you can only ever access the <i>front</i> and the
+<i>back</i> of the list - not random items in the middle. You can still
+iterate over all the items, though.
+</p>
+</div>
+<div id="outline-container-org7aeea38" class="outline-3">
+<h3 id="org7aeea38"><span class="section-number-3">5.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-5-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">list</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">myList</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org02ea37f" class="outline-3">
+<h3 id="org02ea37f"><span class="section-number-3">5.2.</span> <b>Accessing the size</b></h3>
+<div class="outline-text-3" id="text-5-2">
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Size: "</span> &lt;&lt; myList.size<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgc1aabcb" class="outline-3">
+<h3 id="orgc1aabcb"><span class="section-number-3">5.3.</span> <b>Adding data</b></h3>
+<div class="outline-text-3" id="text-5-3">
+<p>
+With a list you can add items to the <i>front</i> or the <i>back</i> of the list.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myList.push_front<span style="color: #3a81c3;">(</span> <span style="color: #4e3163;">1</span> <span style="color: #3a81c3;">)</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Stored at the start of the list</span>
+myList.push_back<span style="color: #3a81c3;">(</span> <span style="color: #4e3163;">10</span> <span style="color: #3a81c3;">)</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Stored at the end of the list</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgb59d26d" class="outline-3">
+<h3 id="orgb59d26d"><span class="section-number-3">5.4.</span> <b>Accessing data</b></h3>
+<div class="outline-text-3" id="text-5-4">
+<p>
+You can't access an element in the middle of the list, but you can
+access the front or last elements.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Front item: "</span> &lt;&lt; myList.get_front<span style="color: #3a81c3;">()</span> &lt;&lt; endl;
+cout &lt;&lt; <span style="color: #2d9574;">"Back item:  "</span> &lt;&lt; myList.get_back<span style="color: #3a81c3;">()</span> &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org0e83dc4" class="outline-3">
+<h3 id="org0e83dc4"><span class="section-number-3">5.5.</span> <b>Removing data</b></h3>
+<div class="outline-text-3" id="text-5-5">
+<p>
+Similarly you can remove items at the front and back.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myList.pop_front<span style="color: #3a81c3;">()</span>;
+myList.pop_back<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org4482aeb" class="outline-3">
+<h3 id="org4482aeb"><span class="section-number-3">5.6.</span> <b>Iterating over elements</b></h3>
+<div class="outline-text-3" id="text-5-6">
+<p>
+You can use a range-based for loop to iterate over all of the items easily.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">auto</span>&amp; <span style="color: #715ab1;">item</span> : myList <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; item &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgc103529" class="outline-2">
+<h2 id="orgc103529"><span class="section-number-2">6.</span> <b>STL std::stack</b></h2>
+<div class="outline-text-2" id="text-6">
+
+<div id="orgd037ff1" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/stack.png" alt="stack.png" />
+</p>
+</div>
+
+<p>
+<b>Documentation:</b> <a href="https://cplusplus.com/reference/stack/stack/">https://cplusplus.com/reference/stack/stack/</a>
+</p>
+
+<p>
+A stack is a type of restricted-access data type. It can store a
+series of items, but you can only add and remove items from the
+<i>top</i>.
+</p>
+</div>
+<div id="outline-container-orga69c2ba" class="outline-3">
+<h3 id="orga69c2ba"><span class="section-number-3">6.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-6-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">stack</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">char</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">myStack</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgd475ab2" class="outline-3">
+<h3 id="orgd475ab2"><span class="section-number-3">6.2.</span> <b>Accessing the size</b></h3>
+<div class="outline-text-3" id="text-6-2">
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Size: "</span> &lt;&lt; myStack.size<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org149d229" class="outline-3">
+<h3 id="org149d229"><span class="section-number-3">6.3.</span> <b>Adding data</b></h3>
+<div class="outline-text-3" id="text-6-3">
+<p>
+The <code>push</code> function will add a new item to the <i>top</i> of the stack.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myStack.push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'A'</span> <span style="color: #3a81c3;">)</span>;
+myStack.push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'B'</span> <span style="color: #3a81c3;">)</span>;
+myStack.push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'C'</span> <span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgbf13c5d" class="outline-3">
+<h3 id="orgbf13c5d"><span class="section-number-3">6.4.</span> <b>Accessing data</b></h3>
+<div class="outline-text-3" id="text-6-4">
+<p>
+Only the <i>top</i>-most element of a stack can be accessed.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Top item is: "</span> &lt;&lt; myStack.top<span style="color: #3a81c3;">()</span> &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org99fa6b8" class="outline-3">
+<h3 id="org99fa6b8"><span class="section-number-3">6.5.</span> <b>Removing data</b></h3>
+<div class="outline-text-3" id="text-6-5">
+<p>
+This removes the <i>top</i>-most item of the stack.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myStack.pop<span style="color: #3a81c3;">()</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Remove top item</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org07a200b" class="outline-2">
+<h2 id="org07a200b"><span class="section-number-2">7.</span> <b>STL std::queue</b></h2>
+<div class="outline-text-2" id="text-7">
+
+<div id="orge751e8d" class="figure">
+<p><img src="../../images/bytopic/datastructure-queue/queue.png" alt="queue.png" />
+</p>
+</div>
+
+<p>
+<b>Documentation:</b> <a href="https://cplusplus.com/reference/queue/queue/">https://cplusplus.com/reference/queue/queue/</a>
+</p>
+
+<p>
+A queue is another type of restricted-access data type. It stores a
+series of items, with items being added at the <i>back</i> of the queue,
+and being removed from the <i>front</i> of the queue, similar to waiting
+in line at the store.
+</p>
+</div>
+<div id="outline-container-org8dabd42" class="outline-3">
+<h3 id="org8dabd42"><span class="section-number-3">7.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-7-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">queue</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">char</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">myQueue</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orga909121" class="outline-3">
+<h3 id="orga909121"><span class="section-number-3">7.2.</span> <b>Accessing the size</b></h3>
+<div class="outline-text-3" id="text-7-2">
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Size: "</span> &lt;&lt; myQueue.size<span style="color: #3a81c3;">()</span> &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgc82c967" class="outline-3">
+<h3 id="orgc82c967"><span class="section-number-3">7.3.</span> <b>Adding data</b></h3>
+<div class="outline-text-3" id="text-7-3">
+<p>
+The <code>push</code> function will add a new item to the <i>back</i> of the queue.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myQueue.push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'A'</span> <span style="color: #3a81c3;">)</span>;
+myQueue.push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'B'</span> <span style="color: #3a81c3;">)</span>;
+myQueue.push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'C'</span> <span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgf28faf1" class="outline-3">
+<h3 id="orgf28faf1"><span class="section-number-3">7.4.</span> <b>Accessing data</b></h3>
+<div class="outline-text-3" id="text-7-4">
+<p>
+Only the <i>front</i>-most item can be accessed in a queue.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"The front item is: "</span> &lt;&lt; myQueue.front<span style="color: #3a81c3;">()</span> &lt;&lt; endl;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org8405e52" class="outline-3">
+<h3 id="org8405e52"><span class="section-number-3">7.5.</span> <b>Removing data</b></h3>
+<div class="outline-text-3" id="text-7-5">
+<p>
+This removes the <i>front</i>-most item in the queue.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myQueue.pop<span style="color: #3a81c3;">()</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Remove front item</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org7cda2e2" class="outline-2">
+<h2 id="org7cda2e2"><span class="section-number-2">8.</span> <b>STL std::map</b></h2>
+<div class="outline-text-2" id="text-8">
+
+<div id="orgd0304dc" class="figure">
+<p><img src="../../images/bytopic/datastructure-hashtable/hashtable.png" alt="hashtable.png" />
+</p>
+</div>
+
+<p>
+<b>Documentation:</b> <a href="https://cplusplus.com/reference/map/map/">https://cplusplus.com/reference/map/map/</a>
+</p>
+
+<p>
+Our traditional arrays have <b>index</b> numbers (0, 1, 2, &#x2026;) and
+<b>elements</b> stored at that position in the array.
+</p>
+
+<p>
+With a map, we can have any data type as a <b>unique identifier</b> for
+an <b>element</b>. This could be an integer, but it doesn't have to be 0,
+1, 2, and so on - it could be an employee ID, a phone number, etc.,
+but the data type of the identifier (called a <b>key</b>) can be any data
+type.\
+</p>
+</div>
+<div id="outline-container-org0a9d428" class="outline-3">
+<h3 id="org0a9d428"><span class="section-number-3">8.1.</span> <b>Declaration</b></h3>
+<div class="outline-text-3" id="text-8-1">
+<p>
+Specify the type of the <i>key</i> and the type of the <i>value</i>.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">map</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">area_codes</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org9f7385b" class="outline-3">
+<h3 id="org9f7385b"><span class="section-number-3">8.2.</span> <b>Adding data</b></h3>
+<div class="outline-text-3" id="text-8-2">
+<p>
+Use the subscript operator with a <i>key</i>, and assign it a <i>value</i>.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">area_codes<span style="color: #3a81c3;">[</span><span style="color: #4e3163;">913</span><span style="color: #3a81c3;">]</span> = <span style="color: #2d9574;">"Northeastern Kansas"</span>;
+area_codes<span style="color: #3a81c3;">[</span><span style="color: #4e3163;">816</span><span style="color: #3a81c3;">]</span> = <span style="color: #2d9574;">"Northwestern Missouri"</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org994a4ee">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org75384cb" class="outline-3">
+<h3 id="org75384cb"><span class="section-number-3">8.3.</span> <b>Accessing the size</b></h3>
+<div class="outline-text-3" id="text-8-3">
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Size: "</span> &lt;&lt; area_codes.size<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgcc890bc" class="outline-3">
+<h3 id="orgcc890bc"><span class="section-number-3">8.4.</span> <b>Accessing data</b></h3>
+<div class="outline-text-3" id="text-8-4">
+<p>
+You can access elements of the map via the <i>key</i>, if it exists in the map.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">key</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Enter an area code: "</span>;
+cin &gt;&gt; key;
+cout &lt;&lt; <span style="color: #2d9574;">"The region for that is: "</span> &lt;&lt; area_codes<span style="color: #3a81c3;">[</span> key <span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org54cd238" class="outline-3">
+<h3 id="org54cd238"><span class="section-number-3">8.5.</span> <b>Iterating over elements</b></h3>
+<div class="outline-text-3" id="text-8-5">
+<p>
+Use a range-based for loop to easily iterate over all of the elements. Use <code>item.first</code> to get the key and <code>item.second</code> to get the value.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">auto</span>&amp; <span style="color: #715ab1;">item</span> : area_codes <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; <span style="color: #2d9574;">"Key: "</span> &lt;&lt; item.first &lt;&lt; <span style="color: #2d9574;">", Value: "</span> &lt;&lt; item.second &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:33</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

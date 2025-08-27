@@ -1,8 +1,10 @@
 # -*- mode: org -*-
 
-[[file:images/reading_u11_Exceptions_exceptions.png]]
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
-* Writing robust software
+[[file:../../images/bytopic/exceptions/exceptions.png]]
+
+* *Writing robust software*
 As a software developer, you will often be writing software that other
 developers will be using. This could be other developers at the company
 working on the same software product, or perhaps you might write a library
@@ -50,7 +52,7 @@ and that exception can be *caught* elseware in the code.
 
 
 
-* The C++ Exception object
+* *The C++ Exception object*
 C++ has an =exception= family of objects that we can use
 when trying to classify what kind of exception has happened.
 If none of the existing exception objects is appropriate, you can
@@ -93,7 +95,7 @@ also create your own exception type.
 #+END_LATEX
 
 
-* Detecting errors and throwing exceptions
+* *Detecting errors and throwing exceptions*
 The first step of dealing with exceptions is identifying a place
 where an error may occur - such as a place where we might end
 up dividing by zero. We write an *if statement* to check
@@ -195,13 +197,14 @@ specify possible exceptions thrown.
 \vspace{2cm}
 #+END_LATEX
 
-* Common error in student implementations
+* *Common error in student implementations*
 
 #+ATTR_LATEX: :width \textwidth
 [[file:images/reading_u11_Exceptions_trycatch.png]]
 
-A common error I see students make is to put the *try*, *catch*, and *throw* statements
-/all in one function/. This defeats the point of even using exceptions.
+A common error I see students make is to put the *try*, *catch*, and
+*throw* statements /all in one function/. This defeats the point of
+even using exceptions.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -228,7 +231,9 @@ float Divide( float num, float denom )
 }
 #+END_SRC
 
-Remember that the *throw* belongs within a function that could cause an error, and the *try/catch* belongs with the location that *calls* the potentially exception-causing function.
+Remember that the *throw* belongs within a function that could cause
+an error, and the *try/catch* belongs with the location that *calls*
+the potentially exception-causing function.
 
 *Example Program*
 

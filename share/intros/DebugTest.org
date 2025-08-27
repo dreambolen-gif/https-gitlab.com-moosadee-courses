@@ -1,7 +1,9 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u04_DebugTest_tests.png]]
+[[file:../../images/bytopic/testing/tests.png]]
 
 * *Testing: Validating your work*
 
@@ -18,7 +20,7 @@ But are you sure your program runs, doesn't crash, and gives the correct
 output for /all reasonable cases/?
 
 #+ATTR_LATEX: :width 0.7\textwidth
-[[file:images/reading_u04_DebugTest_hopeitworks.png]]
+[[file:../../images/general/hopeitworks.png]]
 
 A skill that is good to develop as a software developer is how
 to test and validate your work. You can break down parts of your code
@@ -55,10 +57,6 @@ for each case, and then run your program and check each scenario.
 If something doesn't match, it could mean that there's an error in a
 calculation somewhere, or other logic in the program.
 (And yes, sometimes tests can be wrong, too.)
-
-
-
-
 
 
 #+BEGIN_LATEX
@@ -119,7 +117,7 @@ output to help you get an idea of perhaps where it went wrong - perhaps
 a formula is wrong somewhere.
 
 #+ATTR_LATEX: :width 0.7\textwidth
-[[file:images/reading_u04_DebugTest_validation.png]]
+[[file:../../images/bytopic/testing/validation.png]]
 
 
 *Example: Calculate price plus tax*
@@ -156,7 +154,7 @@ The correct formula would be: =total = price + (price * tax)=
 ** *Manual testing*
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u04_DebugTest_dontexplode.png]]
+[[file:../../images/bytopic/testing/dontexplode.png]]
 
 You can manually test your program effectively by documenting
 your test cases and running through each of them each time you
@@ -175,7 +173,7 @@ even as you keep adding onto it.
 ** *Automated unit tests*
 
 #+ATTR_LATEX: :width \textwidth
-[[file:images/reading_u04_DebugTest_inputoutput.png]]
+[[file:../../images/bytopic/testing/inputoutput.png]]
 
 Our test cases can be a handy roadmap to follow when running through your program's
 various features and validating it all works manually, but you can
@@ -245,7 +243,7 @@ We could use this to manually test by calling =Area= and checking the output it 
 but you could also *write a function to validate it for us*...
 
 #+ATTR_LATEX: :width \textwidth
-[[file:images/reading_u04_DebugTest_tedious.png]]
+[[file:../../images/bytopic/testing/tedious.png]]
 
 Here's some example code of a function that tests =Area()= for us.
 
@@ -318,7 +316,7 @@ put together, the resulting system may not work as intended.
 (Look up "integration test unit test" online for some good gif examples. :))
 
 #+ATTR_LATEX: :width 0.9\textwidth
-[[file:images/reading_u04_DebugTest_integrationtest.png]]
+[[file:../../images/bytopic/testing/integrationtest.png]]
 
 Tests can also be written to test *user interfaces* of a program,
 running a script to drive the cursor around the screen, or defining
@@ -337,7 +335,7 @@ data updates and is displayed when some action is performed from the UI.
 * *Using debugging tools*
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/errorinmain.png]]
+[[file:../../images/general/error-in-main.png]]
 
 Utilizing debugging tools are an important part of software development.
 Especially as you begin working in large codebases on the job,
@@ -360,7 +358,7 @@ but here is some general information for now.
 *Breakpoints*
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u04_DebugTest_setbreakpoint.png]]
+[[file:../../images/bytopic/debugging/setbreakpoint.png]]
 
 A breakpoint can be toggled in your code by clicking to the /left/ of the code screen.
 The exact placement differs between IDEs, but usually a red circle pops up once clicked
@@ -371,14 +369,14 @@ to see where the program goes, if it's "flowing" the way you expect it to, and t
 navigate into other function calls as they're hit.
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u04_DebugTest_stepover.png]]
+[[file:../../images/bytopic/debugging/stepover.png]]
 
 The "next line" or "step over" button will let you move to the next line of code execution.
 If your pause line is at a function call, it /will not enter the function/, and just continue on
 the next line after the function call is done.
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u04_DebugTest_stepinto.png]]
+[[file:../../images/bytopic/debugging/stepinto.png]]
 
 The "step into" button will take you to /inside a function/ if you're currently paused on a line
 that is a function call.
@@ -394,7 +392,7 @@ that is a function call.
 *Watch/Local/Auto window*
 
 #+ATTR_LATEX: :width 0.7\textwidth
-[[file:images/reading_u04_DebugTest_watchwindow.png]]
+[[file:../../images/bytopic/debugging/watchwindow.png]]
 
 Watch, Local, and Auto windows do similar things - they all display a variable's name
 and its current value (while paused in the program execution).
@@ -416,7 +414,7 @@ are currently in scope. (Information from https://learn.microsoft.com/en-us/visu
 *Call stack*
 
 #+ATTR_LATEX: :width 0.7\textwidth
-[[file:images/reading_u04_DebugTest_callstack.png]]
+[[file:../../images/bytopic/debugging/callstack.png]]
 
 The call stack will show you all the functions that have been called, leading up until the point
 where you are currently paused at. The current function is listed on the top,
@@ -442,38 +440,50 @@ proprietary code to these places is usually a fireable offense. Companies are ve
 
 When trying to come up with solutions to problems, common techniques for developers are...:
 
-- *Documentation:* When working with third party solutions often there is documentation, sometimes you just have
-  to sit down and read through it.
+- *Documentation:* When working with third party solutions often
+  there is documentation, sometimes you just have to sit down and
+  read through it.
 
 
 
-- *Test program:* Sometimes when working with a new solution it can be helpful to create a separate test project
-  to practice with the item in question "in a vacuum".
+- *Test program:* Sometimes when working with a new solution it can
+  be helpful to create a separate test project to practice with the
+  item in question "in a vacuum".
 
 
 
-- *Web search / Stack Overflow:* Doing web searches for error messages can be helpful to figure out /why/ an
-  error is occuring, though this is mostly useful for programming language syntax errors
-  or errors with APIs that other people might be using; it's not going to help for any internal company errors.
+- *Web search / Stack Overflow:* Doing web searches for error
+  messages can be helpful to figure out /why/ an
+  error is occuring, though this is mostly useful for programming
+  language syntax errors
+  or errors with APIs that other people might be using; it's not
+  going to help for any internal company errors.
 
 
 
-- *Pair programming:* Some IDEs have a mode where both people can be in the same code file and see what
-  each other is doing at the same time. In the office, developers might sit side-by-side and work together.
-  This can be useful for having a more experienced developer help guide a newer developer to help them learn.
-  Can be helpful when troubleshooting and debugging complex issues - multiple perspectives can help detect
-  different things.
+- *Pair programming:* Some IDEs have a mode where both people can be
+  in the same code file and see what
+  each other is doing at the same time. In the office, developers
+  might sit side-by-side and work together.
+  This can be useful for having a more experienced developer help
+  guide a newer developer to help them learn.
+  Can be helpful when troubleshooting and debugging complex issues -
+  multiple perspectives can help detect different things.
 
 
 
-- *Rubber duck debugging:* Explaining the issue or challenge you're having to a rubber duck
-  (or other inanimate object). Sometimes by explaining the issue it helps you figure out a solution.
+- *Rubber duck debugging:* Explaining the issue or challenge you're
+  having to a rubber duck (or other inanimate object). Sometimes by
+  explaining the issue it helps you figure out a solution.
 
 
 
-- *Whiteboarding:* Drawing out a design on a whiteboard visually, maybe collaborating or getting
-  input from other developers. Brainstorming together on a design, workflow, user interface style, etc.
+- *Whiteboarding:* Drawing out a design on a whiteboard visually,
+  maybe collaborating or getting input from other developers.
+  Brainstorming together on a design, workflow, user interface
+  style, etc.
 
 
 
-(Fun fact, I /"Pair Wrote"/ this with my cousin Rebekah, who is also a developer. We /brainstormed/ ideas. :)
+(Fun fact, I /"Pair Wrote"/ this with my cousin Rebekah, who is also
+a developer. We /brainstormed/ ideas. :)

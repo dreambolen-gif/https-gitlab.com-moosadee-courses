@@ -1,0 +1,1692 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:24 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9d5d3a2">1. <b>Reviewing classes and pointers</b></a>
+<ul>
+<li><a href="#orgb10377a">1.1. <b>Review: Class inheritance and function overriding</b></a></li>
+<li><a href="#org9be289d">1.2. <b>Review: Pointers to class objects</b></a></li>
+</ul>
+</li>
+<li><a href="#org5999e2a">2. <b>Design and polymorphism</b></a>
+<ul>
+<li><a href="#orgce1d981">2.1. <b>Example: Quizzer and multiple question types</b></a></li>
+</ul>
+</li>
+<li><a href="#orgaa05754">3. <b>Which version of the method is called?</b></a>
+<ul>
+<li><a href="#org47be3e1">3.1. <b>No virtual methods - Which <code>AskQuestion()</code> is called?</b></a></li>
+<li><a href="#org0f4d1cf">3.2. <b>Virtual methods - Which <code>AskQuestion()</code> is called?</b></a></li>
+</ul>
+</li>
+<li><a href="#org1d06fcd">4. <b>Virtual methods, late binding, and the Virtual Table</b></a>
+<ul>
+<li><a href="#org3e4cae7">4.1. <b>When should we use <code>virtual</code>?</b></a></li>
+<li><a href="#orgcda3316">4.2. <b>Designing interfaces with pure virtual functions and abstract classes</b></a></li>
+</ul>
+</li>
+<li><a href="#org2d6b873">5. <b>Example usage: Game objects</b></a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org9d5d3a2" class="outline-2">
+<h2 id="org9d5d3a2"><span class="section-number-2">1.</span> <b>Reviewing classes and pointers</b></h2>
+<div class="outline-text-2" id="text-1">
+</div>
+<div id="outline-container-orgb10377a" class="outline-3">
+<h3 id="orgb10377a"><span class="section-number-3">1.1.</span> <b>Review: Class inheritance and function overriding</b></h3>
+<div class="outline-text-3" id="text-1-1">
+
+<div id="org9de6b3d" class="figure">
+<p><img src="../../images/bytopic/polymorphism/questioninherit.png" alt="questioninherit.png" />
+</p>
+</div>
+
+<p>
+Some things to remember about inheritance with classes:
+</p>
+
+<ul class="org-ul">
+<li>Any public or protected members (functions and variables) are
+inherited by the child class.   (e.g., <code>m_question</code>,
+<code>DisplayQuestion()</code>, and <code>AskQuestion()</code>).</li>
+
+<li>A child class can override the a parent's function by declaring
+and defining a function with the same signature.  (e.g.,
+<code>AskQuestion()</code>).</li>
+
+<li>If the child class doesn't override a parent's function, then when
+that function is called via the child object   it will call the
+parent's version of that function. (e.g., <code>DisplayQuestion()</code>).</li>
+</ul>
+
+
+<div class="LATEX" id="org0fd65ea">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9be289d" class="outline-3">
+<h3 id="org9be289d"><span class="section-number-3">1.2.</span> <b>Review: Pointers to class objects</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+You can declare a pointer to point to the address of an existing
+object, or use the pointer to allocate memory for one or more new
+instances of that class&#x2026;
+</p>
+
+<ul class="org-ul">
+<li><p>
+Pointer to existing address:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">myPtr = &amp;existingQuestion;
+</pre>
+</div></li>
+<li><p>
+Pointer to allocate memory:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">myPtr = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>;
+</pre>
+</div></li>
+</ul>
+
+<p>
+Then, to access a member of that object via the pointer, we use the
+<code>-&gt;</code> operator, which is equivalent to dereferencing the pointer and
+then accessing a member:
+</p>
+
+<ul class="org-ul">
+<li><p>
+Arrow operator: 
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">myPtr-&gt;DisplayQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div></li>
+<li><p>
+Dereference and access:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3;">(</span>*myPtr<span style="color: #3a81c3;">)</span>.DisplayQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div></li>
+</ul>
+
+
+<div class="LATEX" id="orgd236045">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org5999e2a" class="outline-2">
+<h2 id="org5999e2a"><span class="section-number-2">2.</span> <b>Design and polymorphism</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+So much of the design tricks and features we utilize in C++ and
+other object-oriented programming languages all stem from the
+concept of "do not repeat yourself". If you're writing the same set
+of code in multiple places, there is a chance that we could design
+the program so that we only need to write that code once.
+</p>
+
+
+<div id="org0739c14" class="figure">
+<p><img src="../../images/bytopic/polymorphism/family.png" alt="family.png" />
+</p>
+</div>
+
+<p>
+Polymorphism is a way that we can utilize pointers and something
+called <b>vtables</b> to have a family of classes (related by
+inheritance) and be able to write one set of code to handle
+interfacing with <i>all of those family members</i>. We have a family
+tree of classes, and we can write our program to treat all the
+objects as the <b>parent class</b>, but the program will decide which set
+of functions to call at run time.
+</p>
+
+<p>
+<b>Example:</b> Using Polymorphism to treat ChildA and ChildB objects as
+their Parent object
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Parent</span>* <span style="color: #715ab1;">myPtr</span> = <span style="color: #4e3163;">nullptr</span>;
+<span style="color: #3a81c3; font-weight: bold;">if</span>      <span style="color: #3a81c3;">(</span> type == <span style="color: #4e3163;">1</span> <span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span> myPtr = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">ChildA</span>; <span style="color: #3a81c3;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #3a81c3;">(</span> type == <span style="color: #4e3163;">2</span> <span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span> myPtr = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">ChildB</span>; <span style="color: #3a81c3;">}</span>
+
+myPtr-&gt;Display<span style="color: #3a81c3;">()</span>;
+<span style="color: #3a81c3; font-weight: bold;">delete</span> myPtr;
+</pre>
+</div>
+
+<div class="LATEX" id="org3701ce1">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgce1d981" class="outline-3">
+<h3 id="orgce1d981"><span class="section-number-3">2.1.</span> <b>Example: Quizzer and multiple question types</b></h3>
+<div class="outline-text-3" id="text-2-1">
+<p>
+Let's say we are writing a quiz program and there are different
+types of questions: True/false questions, multiple choice, and
+fill-in-the-blank. They all have a common question string, but how
+they store their answers is different&#x2026;
+</p>
+
+<div class="LATEX" id="orgdfbb3e5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Class diagrams:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Question</b></th>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-left"><b>TrueFalseQuestion</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"># <code>m_question</code> : string</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"># <code>m_question</code> : string</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"># <code>m_answer</code> : bool</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ bool AskQuestion()</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">+ bool AskQuestion()</td>
+</tr>
+
+<tr>
+<td class="org-left">+ void DisplayQuestion()</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>MultipleChoiceQuestion</b></th>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-left"><b>FillInQuestion</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"># <code>m_question</code> : string</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"># <code>m_question</code> : string</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_options</code> : string[4]</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"># <code>m_answer</code> : string</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_correct</code> : int</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ bool AskQuestion()</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">+ bool AskQuestion()</td>
+</tr>
+
+<tr>
+<td class="org-left">+ void ListAllAnswers()</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+How would you store a series of inter-mixed quiz questions in a
+program? Without polymorphism, you might think to just have separate
+vectors or arrays for all the questions:
+</p>
+
+<p>
+<b>Example:</b> Not using Polymorphism - Having to create <i>separate</i>
+vectors for each Question type
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span>TrueFalseQuestion<span style="color: #3a81c3;">&gt;</span>       <span style="color: #715ab1;">tfQuestions</span>;
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span>MultipleChoiceQuestion<span style="color: #3a81c3;">&gt;</span>  <span style="color: #715ab1;">mcQuestions</span>;
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span>FillInQuestion<span style="color: #3a81c3;">&gt;</span>          <span style="color: #715ab1;">fiQuestions</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgfe7dcf3">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Utilizing polymorphism in C++, we could simply store an array of
+pointers of the parent type:
+</p>
+
+<p>
+<b>Example:</b> Creating a vector of parent class pointers
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">Question</span>*<span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">questions</span>;
+</pre>
+</div>
+
+<p>
+And then initialize the question as the type we want during creation:
+</p>
+
+<p>
+<b>Example:</b> Storing different Question types in one vector
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">questions.push_back<span style="color: #3a81c3;">(</span><span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">TrueFalseQuestion</span><span style="color: #3a81c3;">)</span>;
+questions.push_back<span style="color: #3a81c3;">(</span><span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span><span style="color: #3a81c3;">)</span>;
+questions.push_back<span style="color: #3a81c3;">(</span><span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">FillInQuestion</span><span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<p>
+Since we are using the <code>new</code> keyword here, we would also need to
+make sure to <code>delete</code> these items at the end of the program:
+</p>
+
+<p>
+<b>Example:</b> Iterating over all the Question objects in the vector
+</p>
+
+<div class="org-src-container">
+<pre class="src src-nil">for (auto&amp; question : questions)
+{
+    delete question;
+}
+</pre>
+</div>
+
+<div class="LATEX" id="orgecf85f8">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<dl class="org-dl">
+<dt>Other design considerations</dt><dd></dd>
+</dl>
+
+<p>
+When we're working with polymorphism in this way, we need to be able
+to treat each child as its parent, from a "calling functions"
+perspective. Each child can have its own unique member functions and
+variables, but when we're making calls to functions via a pointer to
+the parent type, the parent only knows about functions that it,
+itself, has.
+</p>
+
+<p>
+Let's say that the <code>Question</code> class has a <code>DisplayQuestion()</code>
+function. Since all its children use <code>m_question</code> in the same way
+and inherit this function, it will be fine to call it via the
+pointer.
+</p>
+
+<p>
+<b>Example:</b> Calling a common function (DisplayQuestion) that is part
+of the Question family tree
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">ptrQuestion-&gt;DisplayQuestion<span style="color: #3a81c3;">()</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">ok</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org766a4d5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+But with a function that belongs to a child - not the parent's
+interface - we wouldn't be able to call that function via the
+pointer without casting.
+</p>
+
+<p>
+<b>Example:</b> Calling a function that doesn't belong to the Question
+family - just one of the subclasses
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">ptrQuestion-&gt;ListAllAnswers<span style="color: #3a81c3;">()</span>;  <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">not ok</span>
+
+<span style="color: #3a81c3;">(</span><span style="color: #3a81c3; font-weight: bold;">static_cast</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>*<span style="color: #6c3163;">&gt;(</span>ptrQuestion<span style="color: #6c3163;">)</span><span style="color: #3a81c3;">)</span>
+   -&gt;ListAllAnswers<span style="color: #3a81c3;">()</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">ok</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org325f103">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+You could, however, still call that <code>ListAllAnswers</code> function from
+within <code>MultipleChoiceQuestion</code>'s <code>DisplayQuestion</code> function, and
+that would still work fine&#x2026;
+</p>
+
+<p>
+<b>Example:</b> Calling the specialized function from within the general
+function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #4e3163;">MultipleChoiceQuestion</span>::<span style="color: #6c3163; font-weight: bold;">AskQuestion</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+    DisplayQuestion<span style="color: #6c3163;">()</span>;
+    ListAllAnswers<span style="color: #6c3163;">()</span>;
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">etc.</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org6c57086">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Still fuzzy? That's OK, this is just an overview; we're going to
+step into how all this works more in-depth next.
+</p>
+
+<div class="LATEX" id="orgcc547c5">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgaa05754" class="outline-2">
+<h2 id="orgaa05754"><span class="section-number-2">3.</span> <b>Which version of the method is called?</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Let's say we have several objects already declared:
+</p>
+
+<p>
+<b>Example:</b> Declaring multiple Question family objects
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Question</span> <span style="color: #715ab1;">q1</span>, <span style="color: #715ab1;">q2</span>;
+<span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span> <span style="color: #715ab1;">mc1</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org61237c5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+We could create a <code>Question*</code> ptr that points to <code>q1</code> or <code>q2</code> or even <code>mc1</code>&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Question</span>* <span style="color: #715ab1;">ptr</span>;
+ptr = &amp;q1;  <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Question* pointing to a Question address</span>
+ptr = &amp;q2;  <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Question* pointing to a Question address</span>
+ptr = &amp;mc1; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Question* pointing to a MultipleChoiceQuestion address...?</span>
+</pre>
+</div>
+
+
+<div id="org8860c81" class="figure">
+<p><img src="../../images/bytopic/polymorphism/questioninherit.png" alt="questioninherit.png" />
+</p>
+</div>
+
+<p>
+And, any functions that the <code>Question</code> class and the
+<code>MultipleChoiceQuestion</code> class could be called from this pointer&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Every Question child just calls the Question::DisplayQuestion() function.</span>
+ptr-&gt;DisplayQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgf48bf44">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+This is fine for any member methods <b>not overridden</b> by the child
+class. But, which version of the function is called if we used an
+<b>overridden</b> method?
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Every Question family class has its own AskQuestion() function.</span>
+ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+So which is called - <code>Question::AskQuestion()</code>, or
+<code>MultipleChoiceQuestion::AskQuestion()</code>?
+</p>
+
+<div class="LATEX" id="org686a814">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+
+<div id="org2c522b5" class="figure">
+<p><img src="../../images/bytopic/polymorphism/whichone.png" alt="whichone.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="orgfe6ef52">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org47be3e1" class="outline-3">
+<h3 id="org47be3e1"><span class="section-number-3">3.1.</span> <b>No virtual methods - Which <code>AskQuestion()</code> is called?</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+Let's say our class declarations look like this:
+</p>
+
+<div class="LATEX" id="org07f0b6b">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Example:</b> Question parent class declaration
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">AskQuestion</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">etc.</span>
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org2e3370a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Example:</b> MultipleChoiceQuestion declaration
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">AskQuestion</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">etc.</span>
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgf4690bf">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Here are the outputs we could have from using pointers in different ways:
+</p>
+
+<div class="LATEX" id="orge1e3358">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>A. <code>Question*</code> pointer, <code>Question</code>'s <code>AskQuestion()</code> is called:**Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Question</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #715ab1;">result</span> = ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+
+<p>
+<b>B. <code>MultipleChoiceQuestion*</code> pointer, <code>MultipleChoiceQuestion</code>'s <code>AskQuestion()</code> is called:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #715ab1;">result</span> = ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+
+<p>
+<b>C. <code>Question*</code> pointer, <code>Question</code>'s <code>AskQuestion()</code> is called:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Question</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #715ab1;">result</span> = ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+"Well, how is that useful at all? The function called matches the
+pointer data type!" - true, but we're missing one piece that allows
+us to call <b>any child's version of the method</b> from a pointer of the
+parent type&#x2026;
+</p>
+
+<div class="LATEX" id="org1334acf">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org0f4d1cf" class="outline-3">
+<h3 id="org0f4d1cf"><span class="section-number-3">3.2.</span> <b>Virtual methods - Which <code>AskQuestion()</code> is called?</b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+Instead, let's mark our method with the <b>virtual</b> keyword:
+</p>
+
+<div class="LATEX" id="org0721a71">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Example:</b> Question class with <code>virtual</code> function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #3a81c3; font-weight: bold;">virtual</span> <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">AskQuestion</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">etc.</span>
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+<b>Example:</b> MultipleChoiceQuestion class with <code>virtual</code> function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #3a81c3; font-weight: bold;">virtual</span> <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">AskQuestion</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">etc.</span>
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+Here are the outputs we could have from using pointers in different ways:
+</p>
+
+<p>
+<b>A. <code>Question*</code> pointer, <code>Question</code>'s <code>AskQuestion()</code> is called:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Question</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #715ab1;">result</span> = ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+<b>B. <code>MultipleChoiceQuestion*</code> pointer, <code>MultipleChoiceQuestion</code>'s <code>AskQuestion()</code> is called:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #715ab1;">result</span> = ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+<b>C. <code>Question*</code> pointer, <code>MultipleChoiceQuestion</code>'s <code>AskQuestion()</code> is called:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Question</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #715ab1;">result</span> = ptr-&gt;AskQuestion<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+With this, we can now store a list of <code>Question*</code> objects, and each question can be a different child class, but we can write one set of code to interact with each one of them.
+</p>
+
+<div class="LATEX" id="orgd9f824d">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org1d06fcd" class="outline-2">
+<h2 id="org1d06fcd"><span class="section-number-2">4.</span> <b>Virtual methods, late binding, and the Virtual Table</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+By using the <b>virtual</b> keyword, something happens with our
+functions - it allows the pointer-to-the-parent class to figure out
+<i>which version</i> of the method to actually call, instead of just
+defaulting to the parent class' version.
+</p>
+
+<p>
+But how does this work?
+</p>
+
+<p>
+<b>The <code>virtual</code> keyword</b> tells the compiler that the function called
+will be figured out later. By marking a function as <b>virtual</b>, it
+then is added to something called a <b>virtual table</b> - or <b>vtable</b>.
+</p>
+
+<p>
+The <i>vtable</i> stores special <i>pointers to functions</i>. If a class
+contains <i>at least one virtual function</i>, then it will have its own vtable.
+</p>
+
+
+<div id="orgf64e3fb" class="figure">
+<p><img src="../../images/bytopic/polymorphism/vtables1.png" alt="vtables1.png" />
+</p>
+</div>
+
+<p>
+With the <b>Question</b> class, it isn't inheriting any methods from
+anywhere else so the vtable reflects the same methods it has. But,
+we also have the child class that inherits <b>DisplayQuestion()</b> and
+overrides <b>AskQuestion()</b>.
+</p>
+
+
+<div id="org2a18835" class="figure">
+<p><img src="../../images/bytopic/polymorphism/vtables2.png" alt="vtables2.png" />
+</p>
+</div>
+
+<p>
+Because of these <b>vtables</b>, we can then have our pointers reference
+this vtable when figuring out which version of a method to call.
+Doing this is called <b>late binding</b> or <b>dynamic binding</b>.
+</p>
+
+
+<div class="LATEX" id="org8270522">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org3e4cae7" class="outline-3">
+<h3 id="org3e4cae7"><span class="section-number-3">4.1.</span> <b>When should we use <code>virtual</code>?</b></h3>
+<div class="outline-text-3" id="text-4-1">
+<dl class="org-dl">
+<dt>Destructors should always be virtual.</dt><dd></dd>
+</dl>
+
+<p>
+If you're working with inheritance. By making your destructor
+<b>virtual</b> for each class in the family, you are ensuring that the
+<b>correct destructor</b> will be called when the object is destroyed or
+goes out of scope. If you don't make it virtual and utilize
+polymorphism, the correct destructor may not be called (i.e.,
+<code>Question</code>'s instead of <code>MultipleChoiceQuestion</code>'s).
+</p>
+
+<dl class="org-dl">
+<dt>Constructors cannot be marked <code>virtual</code></dt><dd></dd>
+</dl>
+
+<p>
+When the object is instantiated (e.g., <code>ptr = new
+MultipleChoiceQuestion;</code>) that class' constructor will be called
+already.
+</p>
+
+<dl class="org-dl">
+<dt>Not every function needs to be virtual.</dt><dd></dd>
+</dl>
+
+<p>
+It's all about design. Though generally, if you always want the
+parent's version of a method to be called, you wouldn't override
+that method in the child class anyway.
+</p>
+
+
+<div class="LATEX" id="org34bac45">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgcda3316" class="outline-3">
+<h3 id="orgcda3316"><span class="section-number-3">4.2.</span> <b>Designing interfaces with pure virtual functions and abstract classes</b></h3>
+<div class="outline-text-3" id="text-4-2">
+<p>
+Polymorphism works best if you're designing a family of classes
+around some sort of <b>interface</b> that they will all share. In the C#
+language, there is an interface type that is available to you, but
+that's not here in C++, so we implement it via classes.
+</p>
+
+<dl class="org-dl">
+<dt>What is an Interface?</dt><dd></dd>
+</dl>
+
+<p>
+When we're designing a class to be an interface, the idea is that
+the user (or other programmers) will just see a set of functions it
+will interface with - none of the behind-the-scenes, how-it-works
+stuff.
+</p>
+
+<p>
+Most of the devices we use have some sort of <b>interface</b>, hiding the
+more complicated specifics of how it actually works within a case.
+For example, a calculator has a simple interface of buttons, but if
+you opened it up you would be able to see its hardware and how
+everything is hooked up.
+</p>
+
+<p>
+We use the same idea with writing software, where we expose some
+interface (in the form of the class' <b>public methods</b>) as how the
+"user" interacts with our class.
+</p>
+
+
+<div id="org15fbda8" class="figure">
+<p><img src="../../images/bytopic/polymorphism/questionmanager.png" alt="questionmanager.png" />
+</p>
+</div>
+
+<p>
+A common design practice is to write the first <b>base (parent) class</b>
+to be a specification of this sort of <b>interface</b> that all its
+children will adhere to, and to ensure that each child class <b>must
+follow the interface</b> by using something that the compiler will
+enforce itself: pure virtual functions.
+</p>
+
+<p>
+When working with our Quiz program idea, our <b>base class</b> is
+<b>Question</b>, which would define the interface for all other types of
+Questions. Generally, our base interface class <b>would never be
+instantiated</b> - it is not complete in and of itself (i.e., a
+Question with no types of Answers) - but is merely used to outline a
+common interface for its family members.
+</p>
+
+<p>
+Here is a blank diagram with just the member variables defined, but
+not yet any functionality, so that we can begin to step through
+thinking about an interface:
+</p>
+
+
+<div id="orgf1fc578" class="figure">
+<p><img src="../../images/bytopic/polymorphism/questionfamily.png" alt="questionfamily.png" />
+</p>
+</div>
+
+<p>
+Thinking in terms of implementing a program that could <b>edit
+questions</b> (such as the teacher's view of the quiz), as well as that
+could <b>ask questions</b> (such as the student's view), we can try to
+think of what kind of functionality we would need from a question&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>Setup the question, answer(s)</li>
+<li>Display the question to the user</li>
+<li>Get the user's answer</li>
+<li>Check if the user's answer was correct</li>
+</ul>
+
+<p>
+But, the specifics of how each of these question types stores the
+correct answer (and what data type it is) and validates it differ
+between each of them&#x2026;
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>User answer</b></td>
+<td class="org-left"><b>Stored answer</b></td>
+<td class="org-left"><b>Validate</b></td>
+</tr>
+
+<tr>
+<td class="org-left"><b>True/false</b></td>
+<td class="org-left">bool</td>
+<td class="org-left">bool answer</td>
+<td class="org-left"><b>Userinput == answer?</b></td>
+</tr>
+
+<tr>
+<td class="org-left"><b>MultiChoice</b></td>
+<td class="org-left">int</td>
+<td class="org-left">string options[4]</td>
+<td class="org-left"><b>Userinput == answer?</b></td>
+</tr>
+
+<tr>
+<td class="org-left"><b>FillIn</b></td>
+<td class="org-left">int</td>
+<td class="org-left">string answer</td>
+<td class="org-left"><b>Userinput == answer?</b></td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+We could design our Questions so that they have functionality that
+interacts with the user directly (e.g., a bool function that asks
+the user to enter their response and returns true if they got it
+right and false if not) rather than writing functions around
+returning the actual answer (which would be more difficult because
+they have different data types).
+</p>
+
+<ul class="org-ul">
+<li>Set up question</li>
+<li>Run question</li>
+
+<li id="Declarations:">We can set up a simple interface for our Questions with these
+functions. They've been marked as <code>virtual</code>, which allows us to
+use polymorphism, and they've also been marked with <code>= 0</code> at the
+end, marking them as <b>pure virtual</b> - this tells the compiler that
+child classes <b>must</b> implement their own version of these methods.
+A function that contains pure virtual methods is called an
+<b>abstract class</b>.</li>
+</ul>
+
+<p>
+<b>Example:</b> Question interface with pure virtual functions
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #3a81c3; font-weight: bold;">virtual</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #6c3163;">()</span> = <span style="color: #4e3163;">0</span>;
+  <span style="color: #3a81c3; font-weight: bold;">virtual</span> <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">Run</span><span style="color: #6c3163;">()</span> = <span style="color: #4e3163;">0</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">m_question</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgfb234ff">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Now our child classes can inherit from <code>Question</code>. They will be
+required to override <code>Setup()</code> and <code>Run()</code>, and we can also have
+additional functions as needed for that implementation:
+</p>
+
+<p>
+<b>Example:</b> Inheriting from the Question interface class
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Question</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #3a81c3; font-weight: bold;">virtual</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #3a81c3; font-weight: bold;">virtual</span> <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">Run</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">ListAllAnswers</span><span style="color: #6c3163;">()</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">m_options</span><span style="color: #6c3163;">[</span><span style="color: #4e3163;">4</span><span style="color: #6c3163;">]</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">m_answer</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<dl class="org-dl">
+<dt>Definitions:</dt><dd>Each class will have its own implementation of these interface
+functions, but since they're part of an interface, when we build a
+program around these classes later we can call all of them the
+same way.</dd>
+</dl>
+
+<div class="LATEX" id="org2c55bc5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Example:</b> Question - Defining the Setup function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">Question</span>::<span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #3a81c3;">()</span> <span style="color: #3a81c3;">{</span>
+    cout &lt;&lt; <span style="color: #2d9574;">"Enter question: "</span>;
+    getline<span style="color: #6c3163;">(</span> cin, m_question <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Example:</b> TrueFalseQuestion - Overwriting the Setup function
+calling the parent class' Setup function
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">TrueFalseQuestion</span>::<span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #3a81c3;">()</span> <span style="color: #3a81c3;">{</span>
+    <span style="color: #4e3163;">Question</span>::Setup<span style="color: #6c3163;">()</span>;
+    cout &lt;&lt; <span style="color: #2d9574;">"Enter answer (0 = false, 1 = true): "</span>;
+    cin &gt;&gt; m_answer;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Example:</b> MultipleChoiceQuestion
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">MultipleChoiceQuestion</span>::<span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #3a81c3;">()</span> <span style="color: #3a81c3;">{</span>
+  <span style="color: #4e3163;">Question</span>::Setup<span style="color: #6c3163;">()</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; <span style="color: #4e3163;">4</span>; i++ <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+      cout &lt;&lt; <span style="color: #2d9574;">"Enter option "</span> &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">": "</span>;
+      getline<span style="color: #2d9574;">(</span> cin, m_options<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span> <span style="color: #2d9574;">)</span>;
+    <span style="color: #6c3163;">}</span>
+
+  cout &lt;&lt; <span style="color: #2d9574;">"Which index is correct? "</span>;
+  cin &gt;&gt; m_answer;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Example:</b> FillInQuestion
+</p>
+
+<div class="org-src-container">
+<pre class="src src-nil">void FillInQuestion::Setup() {
+    Question::Setup();
+    cout &lt;&lt; "Enter answer text: ";
+    getline( cin, m_answer );
+}
+</pre>
+</div>
+
+<dl class="org-dl">
+<dt>Function calls:</dt><dd>Now, no matter what <i>kind</i> of question subclass we're using, we
+can utilize the same interface - and the same code.</dd>
+</dl>
+
+<p>
+<b>Example:</b> Using Polymorphism to create the question and calling the
+common Setup and Run functions
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Create the pointer</span>
+<span style="color: #ba2f59; font-weight: bold;">Question</span>* <span style="color: #715ab1;">ptr</span> = <span style="color: #4e3163;">nullptr</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Allocate memory</span>
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #3a81c3;">(</span> choice == <span style="color: #2d9574;">"true-false"</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    ptr = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">TrueFalseQuestion</span><span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #3a81c3;">(</span> choice == <span style="color: #2d9574;">"multiple-choice"</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    ptr = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span><span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #3a81c3;">(</span> choice == <span style="color: #2d9574;">"fill-in"</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    ptr = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">FillInQuestion</span><span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Set up the question</span>
+ptr-&gt;Setup<span style="color: #3a81c3;">()</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Run the question</span>
+ptr-&gt;Run<span style="color: #3a81c3;">()</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Free the memory</span>
+<span style="color: #3a81c3; font-weight: bold;">delete</span> ptr;
+</pre>
+</div>
+
+<p>
+And, utilizing this interface, we could then store a
+<code>vector&lt;Question*&gt;</code> and set up each question as any question
+subclass without any duplicate code.
+</p>
+
+<div class="LATEX" id="orgeaf250d">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org2d6b873" class="outline-2">
+<h2 id="org2d6b873"><span class="section-number-2">5.</span> <b>Example usage: Game objects</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+Let's say we have created a family tree of game objects, starting at
+the most basic object that has an \((x, y)\) coordinate and
+dimensions:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>GameObject</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">+ <code>GameObject()</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Setup( ... )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>SetTexture( ... )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetName()</code> : string</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Update()</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Draw()</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">(etc)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left"># <code>position</code> : Vector2f</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>name</code> : string</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>sprite</code> : Sprite</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>tx_coord</code> : IntRect</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org7d350f5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Then we might have something like an unanimated item in the world,
+but maybe it has physics so it needs the ability to update, and
+maybe it has some properties you wouldn't see on a character, like
+the ability to pick it up, or heal a character.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Item</b> (inherits from GameObject)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">+ <code>Setup( ... )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">(etc)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left"># <code>can_pick_up</code> : bool</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>heal_amount</code> : int</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org03f316d">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+But then our player and NPC characters also have animated sprites
+and the ability to move with keyboard input or rudimentary AI:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Character</b> (inherits from GameObject)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">+ <code>Setup( ... )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>SetSpeed( float speed )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>SetDirection( int dir )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Move( int dir )</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Animate()</code> : void</td>
+</tr>
+
+<tr>
+<td class="org-left">(etc)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left"># <code>speed</code> : float</td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>direction</code> : int</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgc054da3">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+If we didn't use polymorphism, we would have to store all objects in
+their own vector:h
+</p>
+
+<p>
+<b>Example:</b> Example of storing objects separately
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span>Character<span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">m_npcList</span>;
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span>Item<span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">m_pickups</span>;
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span>GameObject<span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">m_decor</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org11a83fd">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+But utilizing polymorphism, we can store one vector of <code>GameObject*</code>
+objects initialized on the heap, and any common functionality they
+have (Update, Draw, etc.) could be accessed via that pointer.
+</p>
+
+<p>
+<b>Example:</b> Using Polymorphism for the game entities
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Our storage</span>
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">GameObject</span>*<span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">m_entities</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Creating a new item (elseware in program)</span>
+<span style="color: #ba2f59; font-weight: bold;">GameObject</span>* <span style="color: #715ab1;">newItem</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Item</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Adding it to the list</span>
+m_entities.push_back<span style="color: #3a81c3;">(</span> newItem <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Accessing it later</span>
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">auto</span>&amp; <span style="color: #715ab1;">entity</span> : entities <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  entity-&gt;Update<span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:24</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

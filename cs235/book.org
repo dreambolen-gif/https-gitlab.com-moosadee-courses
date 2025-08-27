@@ -1,4 +1,4 @@
-# -*- mode: org -*-
+2# -*- mode: org -*-
 
 #+TITLE: CS 235: Object Oriented Programming using C++ (Fall 2025)
 #+AUTHOR: Rachel Wil Sha "Moose" Singh
@@ -406,7 +406,7 @@ I'll still be in class, but no new topics and nothing due this week.
 #+INCLUDE: "../share/intros/OverloadOperators.org"
 
 *** U15 Intro - Recursion
-#+INCLUDE: "../share/intros/Recursion.org"
+#+INCLUDE: "../share/intros/RecursionBasics.org"
 
 *** U16 Intro - Anonymous functions
 #+INCLUDE: "intros/AnonymousFunctions.org"

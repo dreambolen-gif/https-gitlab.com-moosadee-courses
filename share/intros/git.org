@@ -1,3 +1,6 @@
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 * What is Source Control?
 #+ATTR_LATEX: :width 0.5\textwidth
 [[file:../../../images/cuties/team.png]]

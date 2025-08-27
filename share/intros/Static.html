@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:31 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org4208fd6">1. <b>Member variables belong to separate instances</b></a></li>
+<li><a href="#orgb5e5107">2. <b>Static methods (functions)</b></a></li>
+<li><a href="#org234d734">3. <b>Static Variables and Functions</b></a>
+<ul>
+<li><a href="#org5e5c38c">3.1. <b>Example usage: Manager class</b></a></li>
+<li><a href="#orgbe95da4">3.2. <b>Example usage: Singleton pattern</b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org4208fd6" class="outline-2">
+<h2 id="org4208fd6"><span class="section-number-2">1.</span> <b>Member variables belong to separate instances</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+In the context of classes and their variables, the variables we've
+been working with so far are member variables. When a new object is
+instantiated, each object has its own version of these variables:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Cat</span> <span style="color: #715ab1;">cat1</span>;
+<span style="color: #ba2f59; font-weight: bold;">Cat</span> <span style="color: #715ab1;">cat2</span>;
+
+cat1.name = <span style="color: #2d9574;">"Kabe"</span>;
+cat2.name = <span style="color: #2d9574;">"Luna"</span>;
+</pre>
+</div>
+
+<p>
+cat1 and cat2 both have variables called name, but cat1's name is
+different from cat2's name - in memory address, and in value.
+</p>
+
+<p>
+We can also declare <b>static</b> functions and variables within a class.
+These static items don't belong to an <b>instance of an object</b> - they
+belong to the class, and all instances share a single one of these
+static variables.
+</p>
+</div>
+</div>
+<div id="outline-container-orgb5e5107" class="outline-2">
+<h2 id="orgb5e5107"><span class="section-number-2">2.</span> <b>Static methods (functions)</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+When a class has a function declared as static, then that function
+can be  called directly via the class itself, though it can also be
+called via an  object. This can be useful for when we need to design
+a class that we really only need <i>one of</i> in the entire program. If
+we have one class that manages all of the audio in a video game, we
+shouldn't have to reinstantiate that "manager" over and over and
+over&#x2026; we just need it once!
+</p>
+
+<p>
+<b>Declaration:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Example</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Display</span><span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+<b>Definition:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">Example</span>::<span style="color: #6c3163; font-weight: bold;">Display</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  cout &lt;&lt; <span style="color: #2d9574;">"HI"</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Calls:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Calling via the class</span>
+<span style="color: #4e3163;">Example</span>::Display<span style="color: #3a81c3;">()</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Calling via an object</span>
+<span style="color: #ba2f59; font-weight: bold;">Example</span> <span style="color: #715ab1;">e</span>;
+e.Display<span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org234d734" class="outline-2">
+<h2 id="org234d734"><span class="section-number-2">3.</span> <b>Static Variables and Functions</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Static variables are a special type of variable in a class where
+<b>all instances of the class</b> share the same member. Another term you
+might hear is a <b>Class Variable</b>, whereas a normal member variable
+of a class would be an <b>Instance Variable</b>.
+</p>
+
+<p>
+Let's say we are going to declare a <b><b>Cat</b></b> class, and each cat has
+its own name, but we also want a counter to keep track of how many
+Cats there are. The Cat counter could be a static variable and we
+could write a static method to return that variable's value.
+</p>
+
+<p>
+<b>Example:</b> Declaration of a Cat class with a static counter to count
+the amount of Cat instantiations
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Cat</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #6c3163; font-weight: bold;">Cat</span><span style="color: #6c3163;">()</span>                       <span style="color: #6c3163;">{</span> catCount++; <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">GetCount</span><span style="color: #6c3163;">()</span>       <span style="color: #6c3163;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> catCount; <span style="color: #6c3163;">}</span>
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">SetName</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">name</span> <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span> m_name = name; <span style="color: #6c3163;">}</span>
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #6c3163; font-weight: bold;">GetName</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>      <span style="color: #6c3163;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> m_name; <span style="color: #6c3163;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">m_name</span>;
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">catCount</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+Within a source file, we will need to initialize this static member.
+This may go in the class' .cpp file outside of any of the function
+definitions.
+</p>
+
+<p>
+<b>Example:</b> Initializing the Cat's static member variable at the top
+of Cat.cpp
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Initialize static variable</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #4e3163;">Cat</span>::<span style="color: #715ab1;">catCount</span> = <span style="color: #4e3163;">0</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgd7f8830">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+And then any time we create a new Cat object, that variable will
+automatically add up, and every instance of the Cat will share that
+variable and its value.
+</p>
+
+<p>
+<b>Example:</b> Calling the GetCount function via the objects (catA,
+catB, catC) or the class (Cat)
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">main</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">Cat</span> <span style="color: #715ab1;">catA</span>, <span style="color: #715ab1;">catB</span>, <span style="color: #715ab1;">catC</span>;
+
+  <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">These all display 3</span>
+  cout &lt;&lt; catA.GetCount<span style="color: #6c3163;">()</span> &lt;&lt; endl;
+  cout &lt;&lt; catB.GetCount<span style="color: #6c3163;">()</span> &lt;&lt; endl;
+  cout &lt;&lt; catC.GetCount<span style="color: #6c3163;">()</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #4e3163;">Cat</span>::GetCount<span style="color: #6c3163;">()</span> &lt;&lt; endl;
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">0</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org52fffe2">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Beyond accessing a static method or member directly through an
+<b><b>instantiated object</b></b>, we can also access it through
+the class name itself, like this: <code>cout &lt;&lt; Cat::GetCount() &lt;&lt; endl;</code>
+</p>
+
+<div class="LATEX" id="org158b4bc">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org5e5c38c" class="outline-3">
+<h3 id="org5e5c38c"><span class="section-number-3">3.1.</span> <b>Example usage: Manager class</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+In my game engine I use static member variables and functions for my
+<b>Manager</b> classes. These Managers are meant to manage parts of the
+game, such as the Texture library, Audio library, Inputs, Menus, and
+so on. Throughout the entire game, I don't create multiple
+<b>instances</b> of the <code>TextureManager</code>. Because the functions and data
+are <code>static</code>, I can use this class across the entire project
+directly.
+</p>
+
+<div class="LATEX" id="orgf37d458">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Example:</b> Declaring the TextureManager
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">TextureManager</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">CLASSNAME</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Add</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">key</span>, <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">path</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">sf</span>::<span style="color: #ba2f59; font-weight: bold;">Texture</span>&amp; <span style="color: #6c3163; font-weight: bold;">AddAndGet</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">key</span>, <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">path</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Clear</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">sf</span>::<span style="color: #ba2f59; font-weight: bold;">Texture</span>&amp; <span style="color: #6c3163; font-weight: bold;">Get</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #6c3163;">)</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #3a81c3; font-weight: bold;">static</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">map</span><span style="color: #6c3163;">&lt;</span><span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>, <span style="color: #4e3163;">sf</span>::<span style="color: #ba2f59; font-weight: bold;">Texture</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">m_assets</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+<b>Example:</b> Defining the member variables (top of TextureManager.cpp):
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #4e3163;">TextureManager</span>::<span style="color: #715ab1;">CLASSNAME</span> = <span style="color: #2d9574;">"TextureManager"</span>;
+<span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">map</span><span style="color: #3a81c3;">&lt;</span><span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>, <span style="color: #4e3163;">sf</span>::Texture<span style="color: #3a81c3;">&gt;</span> <span style="color: #4e3163;">TextureManager</span>::<span style="color: #715ab1;">m_assets</span>;
+</pre>
+</div>
+
+<p>
+<b>Example:</b> Function definitions look the same:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">TextureManager</span>::<span style="color: #6c3163; font-weight: bold;">Add</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">key</span>, <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">path</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #4e3163;">sf</span>::<span style="color: #ba2f59; font-weight: bold;">Texture</span> <span style="color: #715ab1;">texture</span>;
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> <span style="color: #4e3163;">!</span>texture.loadFromFile<span style="color: #2d9574;">(</span> path <span style="color: #2d9574;">)</span> <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+      <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Error</span>
+      cerr &lt;&lt; <span style="color: #2d9574;">"Unable to load texture at path \""</span> &lt;&lt; path &lt;&lt; <span style="color: #2d9574;">"\""</span>, &lt;&lt; endl;
+      <span style="color: #3a81c3; font-weight: bold;">return</span>;
+    <span style="color: #6c3163;">}</span>
+
+  m_assets<span style="color: #6c3163;">[</span> <span style="color: #4e3163;">Helper</span>::ToLower<span style="color: #2d9574;">(</span> key <span style="color: #2d9574;">)</span> <span style="color: #6c3163;">]</span> = texture;
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">sf</span>::<span style="color: #ba2f59; font-weight: bold;">Texture</span>&amp; <span style="color: #4e3163;">TextureManager</span>::<span style="color: #6c3163; font-weight: bold;">Get</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #4e3163;">std</span>::<span style="color: #ba2f59; font-weight: bold;">string</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> m_assets.find<span style="color: #2d9574;">(</span> <span style="color: #4e3163;">Helper</span>::ToLower<span style="color: #67b11d;">(</span> key <span style="color: #67b11d;">)</span> <span style="color: #2d9574;">)</span> == m_assets.end<span style="color: #2d9574;">()</span> <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+      <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Not found</span>
+      cerr &lt;&lt; <span style="color: #2d9574;">"Could not find texture with key "</span> &lt;&lt; key &lt;&lt; endl;
+      <span style="color: #3a81c3; font-weight: bold;">throw</span> <span style="color: #4e3163;">std</span>::runtime_error<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Could not find texture with key "</span> + key + <span style="color: #2d9574;">" - TextureManager::Get"</span> <span style="color: #2d9574;">)</span>;
+    <span style="color: #6c3163;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> m_assets<span style="color: #6c3163;">[</span> <span style="color: #4e3163;">Helper</span>::ToLower<span style="color: #2d9574;">(</span> key <span style="color: #2d9574;">)</span> <span style="color: #6c3163;">]</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Example:</b> Calling the TextureManager functions:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #4e3163;">TextureManager</span>::Add<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">"moose"</span>,   <span style="color: #2d9574;">"Content/Graphics/Demos/moose.png"</span> <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">...etc...</span>
+<span style="color: #4e3163;">sf</span>::<span style="color: #ba2f59; font-weight: bold;">Sprite</span> <span style="color: #715ab1;">m_player</span>;
+m_player.setTexture<span style="color: #3a81c3;">(</span> <span style="color: #4e3163;">chalo</span>::<span style="color: #4e3163;">TextureManager</span>::Get<span style="color: #6c3163;">(</span> <span style="color: #2d9574;">"moose"</span> <span style="color: #6c3163;">)</span> <span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org1051940">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgbe95da4" class="outline-3">
+<h3 id="orgbe95da4"><span class="section-number-3">3.2.</span> <b>Example usage: Singleton pattern</b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+Further, we can use the <b>Singleton pattern</b> to create a class that
+can <i>only</i> have one instance. You can learn more about the Singleton
+pattern here: <a href="https://en.wikipedia.org/wiki/Singleton_pattern">https://en.wikipedia.org/wiki/Singleton_pattern</a> .
+</p>
+
+<p>
+A "Design Pattern" is kind of like a blueprint for a way to
+implement a structure. These are structures that people have figured
+out how to build that end up being useful in a lot of scenarios. You
+can learn more about Design Patterns here:
+<a href="https://en.wikipedia.org/wiki/Design_pattern">https://en.wikipedia.org/wiki/Design_pattern</a> .
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:31</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

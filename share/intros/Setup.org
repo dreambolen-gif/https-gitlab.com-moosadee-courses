@@ -1,3 +1,7 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 * *Setup for Linux*
 
 If you're on Linux you can probably figure out how to install these

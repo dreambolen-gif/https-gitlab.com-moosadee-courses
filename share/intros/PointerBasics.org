@@ -1,4 +1,8 @@
- # -*- mode: org -*-
+# -*- mode: org -*-
+
+# TODO: Compare vs. PointersB.org, MemoryAndPointers1.org
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
 - *Terms to know:* Address, pointer, dereference, address-of-operator,
   dereference-operator, nullptr.

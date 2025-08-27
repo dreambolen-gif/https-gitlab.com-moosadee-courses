@@ -1,8 +1,10 @@
 # -*- mode: org -*-
 
-* Introduction to searching and sorting
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
-[[file:images/reading_u09_SearchSort_algorithms.png]]
+* *Introduction to searching and sorting*
+
+[[file:../../images/bytopic/searchsort/algorithms.png]]
 
 Searching and sorting algorithms are things that we'll study in college,
 and perhaps see during job interviews, but for the most part in the daily
@@ -25,10 +27,10 @@ you do such a thing? :/
 \vspace{0.5cm}
 #+END_LATEX
 
-* Searching
+* *Searching*
 
 
-[[file:images/reading_u09_SearchSort_goose.png]]
+[[file:../../images/bytopic/searchsort/goose.png]]
 
 We're going to keep this section short for now because we're mostly
 going to be focusing on sorting algorithms.
@@ -37,7 +39,7 @@ going to be focusing on sorting algorithms.
 \vspace{0.5cm}
 #+END_LATEX
 
-*** Linear search
+*** *Linear search*
 
 When we're searching for items in an */unsorted/ linear structure*
 there's not much we can do to speed up the process. We can basically
@@ -88,7 +90,7 @@ warnings, you could instead return the max value of =size_t= by using
 \vspace{1cm}
 #+END_LATEX
 
-*** Linear search - Returning multiple matches
+*** *Linear search - Returning multiple matches*
 
 We could also adjust this linear search so that it returns an array
 of matches - either matching indices or matching values. This might
@@ -123,7 +125,7 @@ where a match was found.)
 \vspace{1cm}
 #+END_LATEX
 
-*** Binary search
+*** *Binary search*
 
 *OK, but what if the structure /is/ sorted?*
 
@@ -262,7 +264,7 @@ efficiency of $O(log(n))$ - the inverse of an exponential increase.
 \newpage
 #+END_LATEX
 
-* Sorting
+* *Sorting*
 
 I'll update the text here later for next semester but I never liked
 sorting algorithms. I always found the approach to studying them really
@@ -299,7 +301,7 @@ illustrate it better than we could in a typewritten format.
 \vspace{2cm}
 #+END_LATEX
 
-*** Bubble Sort
+*** *Bubble Sort*
 
 *Note that the code you are implementing in class may use different
 variable names.*
@@ -328,7 +330,7 @@ void BubbleSort( vector<T>& arr )
 \vspace{2cm}
 #+END_LATEX
 
-*** Insertion Sort
+*** *Insertion Sort*
 
 - Visualization of Insertion Sort by Timo Bingmann:
    [[https://www.youtube.com/watch?v=8oJS1BMKE64]]
@@ -358,7 +360,7 @@ void InsertionSort( vector<T>& arr )
 \vspace{2cm}
 #+END_LATEX
 
-*** Selection Sort
+*** *Selection Sort*
 
 - Visualization of Selection Sort by Timo Bingmann:
    [[https://www.youtube.com/watch?v=92BfuxHn2XE]]
@@ -393,7 +395,7 @@ void SelectionSort( vector<T>& arr )
 \vspace{2cm}
 #+END_LATEX
 
-*** Merge Sort
+*** *Merge Sort*
 
 - Visualization of Merge Sort by Timo Bingmann:
    [[https://www.youtube.com/watch?v=ZRPoEKHXTJg]]
@@ -487,7 +489,7 @@ void Merge( vector<T>& arr, int left, int mid, int right )
 \vspace{2cm}
 #+END_LATEX
 
-*** Quick Sort
+*** *Quick Sort*
 
 - Visualization of Quick Sort by Timo Bingmann:
    [[https://www.youtube.com/watch?v=8hEyhs3OV1w]]
@@ -545,7 +547,7 @@ int Partition( vector<T>& arr, int low, int high )
 \vspace{2cm}
 #+END_LATEX
 
-*** Radix Sort
+*** *Radix Sort*
 
 - Visualization of Radix Sort by Timo Bingmann:
    [[https://www.youtube.com/watch?v=LyRWppObda4]]
@@ -610,7 +612,7 @@ void RadixSort( vector<int>& arr )
 \vspace{2cm}
 #+END_LATEX
 
-*** Heap Sort
+*** *Heap Sort*
 
 - Visualization of Heap Sort by Timo Bingmann:
    [[https://www.youtube.com/watch?v=_bkow6IykGM]]

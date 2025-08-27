@@ -1,9 +1,11 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 Make sure to also view the "*C++ Quick Reference*" part of this textbook
 for a reference guide on basic C++ syntax.
 
-* Includes
+* *Includes*
 
 #+ATTR_LATEX: :mode table :align |p{0.3\textwidth}|p{0.8\textwidth}|
 |-----------------------+-----------------------------------------------------------------------------------------------|
@@ -38,7 +40,11 @@ for a reference guide on basic C++ syntax.
   - If your program uses MULTIPLE LIBRARIES, avoid =using namespace std;= and prefix each type/function with the library it belongs to (e.g., =std::string= from the STD library, =sf::vector2f= from the SFML library)
 
 -----------------------------------
-* Bare minimum C++ programs
+* *Bare minimum C++ programs*
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
 
 - *Without arguments:*
   #+BEGIN_SRC cpp :class cpp
@@ -75,7 +81,7 @@ for a reference guide on basic C++ syntax.
   #+END_SRC
 
 -----------------------------------
-* Building and running from the command line
+* *Building and running from the command line*
 
 - *Building a single source file:*
   #+ATTR_HTML: :class console
@@ -102,7 +108,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
   #+END_SRC
 
 -----------------------------------
-* Variable declaration
+* *Variable declaration*
 
 - Declaring a variable:
 
@@ -146,7 +152,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
 - A hard-coded value, like ="Hello"=, is known as a *literal*.
 
 -----------------------------------
-* Console input and output
+* *Console input and output*
 
 - Output a variable's value:
 
@@ -183,7 +189,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
   - If your program is getting input but *not storing the first letter* then you have too many =cin.ignore();= statements / they're in the wrong place.
 
 -----------------------------------
-* Boolean expressions
+* *Boolean expressions*
 
 - AND (=&&=)
   - Expression is TRUE if all sub-expressions are TRUE
@@ -228,7 +234,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
 | F   | T       |
 
 -----------------------------------
-* If statements
+* *If statements*
 
 #+BEGIN_SRC cpp :class cpp
   IF STATEMENT:                  IF/ELSE STATEMENT:
@@ -287,7 +293,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
 - Whichever *condition* evaluates to =true=, all future else if and else statements are skipped.
 
 -----------------------------------
-* Switch statements
+* *Switch statements*
 
 #+BEGIN_SRC cpp :class cpp
   switch( myNumber )
@@ -340,7 +346,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
 
 
 -----------------------------------
-* While loops
+* *While loops*
 
 =while ( CONDITION ) { }=
 
@@ -357,7 +363,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
   #+END_SRC
 
 -----------------------------------
-* For loops
+* *For loops*
 
 *Normal for loop:* =for ( INIT; CONDITION; UPDATE ) { }=
 
@@ -386,7 +392,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
   #+END_SRC
 
 -----------------------------------
-* Arrays and vectors
+* *Arrays and vectors*
 
 - Declare a C-style array:
 
@@ -438,7 +444,7 @@ g++ *.cpp *.h -o PROGRAMNAME.out
   (=size_t= is another name for an =unsigned int=, which allows values of 0 and above - no negatives.)
 
 -----------------------------------
-* File I/O
+* *File I/O*
 
 - =#include <fstream>= is required to use =ifstream= (input file stream) and =ofstream= (output file stream) types.
 - An =ifstream= open will fail if the file requested does not exist or cannot be found.

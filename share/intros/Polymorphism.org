@@ -1,27 +1,40 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 # https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/Polymorphism.org?ref_type=heads
 
-* Reviewing classes and pointers
+* *Reviewing classes and pointers*
 
-** Review: Class inheritance and function overriding
+** *Review: Class inheritance and function overriding*
 
 #+ATTR_LATEX: :width 0.4\textwidth
-[[file:images/reading_u17_Polymorphism_questioninherit.png]]
+[[file:../../images/bytopic/polymorphism/questioninherit.png]]
 
 Some things to remember about inheritance with classes:
 
-- Any public or protected members (functions and variables) are inherited by the child class.   (e.g., =m_question=, =DisplayQuestion()=, and =AskQuestion()=).
-- A child class can override the a parent's function by declaring and defining a function with the same signature.  (e.g., =AskQuestion()=).
-- If the child class doesn't override a parent's function, then when that function is called via the child object   it will call the parent's version of that function. (e.g., =DisplayQuestion()=).
+- Any public or protected members (functions and variables) are
+  inherited by the child class.   (e.g., =m_question=,
+  =DisplayQuestion()=, and =AskQuestion()=).
+ 
+- A child class can override the a parent's function by declaring
+  and defining a function with the same signature.  (e.g.,
+  =AskQuestion()=).
+  
+- If the child class doesn't override a parent's function, then when
+  that function is called via the child object   it will call the
+  parent's version of that function. (e.g., =DisplayQuestion()=).
+  
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-** Review: Pointers to class objects
+** *Review: Pointers to class objects*
 
-You can declare a pointer to point to the address of an existing object, or use the pointer to allocate memory for one or more new instances of that class...
+You can declare a pointer to point to the address of an existing
+object, or use the pointer to allocate memory for one or more new
+instances of that class...
 
 - Pointer to existing address:
   #+BEGIN_SRC cpp
@@ -32,7 +45,9 @@ You can declare a pointer to point to the address of an existing object, or use 
   myPtr = new Question;
   #+END_SRC
 
-Then, to access a member of that object via the pointer, we use the =->= operator, which is equivalent to dereferencing the pointer and then accessing a member:
+Then, to access a member of that object via the pointer, we use the
+=->= operator, which is equivalent to dereferencing the pointer and
+then accessing a member:
 
 - Arrow operator: 
   #+BEGIN_SRC cpp
@@ -49,16 +64,27 @@ Then, to access a member of that object via the pointer, we use the =->= operato
 #+END_LATEX
 
 
-* Design and polymorphism
+* *Design and polymorphism*
 
-So much of the design tricks and features we utilize in C++ and other object-oriented programming languages all stem from the concept of "do not repeat yourself". If you're writing the same set of code in multiple places, there is a chance that we could design the program so that we only need to write that code once.
+So much of the design tricks and features we utilize in C++ and
+other object-oriented programming languages all stem from the
+concept of "do not repeat yourself". If you're writing the same set
+of code in multiple places, there is a chance that we could design
+the program so that we only need to write that code once.
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u17_Polymorphism_family.png]]
+[[file:../../images/bytopic/polymorphism/family.png]]
 
-Polymorphism is a way that we can utilize pointers and something called *vtables* to have a family of classes (related by inheritance) and be able to write one set of code to handle interfacing with /all of those family members/. We have a family tree of classes, and we can write our program to treat all the objects as the *parent class*, but the program will decide which set of functions to call at run time.
+Polymorphism is a way that we can utilize pointers and something
+called *vtables* to have a family of classes (related by
+inheritance) and be able to write one set of code to handle
+interfacing with /all of those family members/. We have a family
+tree of classes, and we can write our program to treat all the
+objects as the *parent class*, but the program will decide which set
+of functions to call at run time.
 
-*Example:* Using Polymorphism to treat ChildA and ChildB objects as their Parent object
+*Example:* Using Polymorphism to treat ChildA and ChildB objects as
+their Parent object
 
 #+BEGIN_SRC cpp :class cpp
 Parent* myPtr = nullptr;
@@ -73,9 +99,12 @@ delete myPtr;
 \vspace{1cm}
 #+END_LATEX
 
-** Example: Quizzer and multiple question types
+** *Example: Quizzer and multiple question types*
 
-Let's say we are writing a quiz program and there are different types of questions: True/false questions, multiple choice, and fill-in-the-blank. They all have a common question string, but how they store their answers is different...
+Let's say we are writing a quiz program and there are different
+types of questions: True/false questions, multiple choice, and
+fill-in-the-blank. They all have a common question string, but how
+they store their answers is different...
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -108,9 +137,12 @@ Let's say we are writing a quiz program and there are different types of questio
 | + void ListAllAnswers()   |   |                         |
 |---------------------------+---+-------------------------|
 
-How would you store a series of inter-mixed quiz questions in a program? Without polymorphism, you might think to just have separate vectors or arrays for all the questions:
+How would you store a series of inter-mixed quiz questions in a
+program? Without polymorphism, you might think to just have separate
+vectors or arrays for all the questions:
 
-*Example:* Not using Polymorphism - Having to create /separate/ vectors for each Question type
+*Example:* Not using Polymorphism - Having to create /separate/
+vectors for each Question type
 
 #+BEGIN_SRC cpp :class cpp
 vector<TrueFalseQuestion>       tfQuestions;
@@ -122,7 +154,8 @@ vector<FillInQuestion>          fiQuestions;
 \vspace{0.5cm}
 #+END_LATEX
 
-Utilizing polymorphism in C++, we could simply store an array of pointers of the parent type:
+Utilizing polymorphism in C++, we could simply store an array of
+pointers of the parent type:
 
 *Example:* Creating a vector of parent class pointers
 
@@ -140,7 +173,8 @@ questions.push_back(new MultipleChoiceQuestion);
 questions.push_back(new FillInQuestion);
 #+END_SRC
 
-Since we are using the =new= keyword here, we would also need to make sure to =delete= these items at the end of the program:
+Since we are using the =new= keyword here, we would also need to
+make sure to =delete= these items at the end of the program:
 
 *Example:* Iterating over all the Question objects in the vector
 
@@ -157,11 +191,20 @@ for (auto& question : questions)
 
 - Other design considerations ::
 
-When we're working with polymorphism in this way, we need to be able to treat each child as its parent, from a "calling functions" perspective. Each child can have its own unique member functions and variables, but when we're making calls to functions via a pointer to the parent type, the parent only knows about functions that it, itself, has.
+When we're working with polymorphism in this way, we need to be able
+to treat each child as its parent, from a "calling functions"
+perspective. Each child can have its own unique member functions and
+variables, but when we're making calls to functions via a pointer to
+the parent type, the parent only knows about functions that it,
+itself, has.
 
-Let's say that the =Question= class has a =DisplayQuestion()= function. Since all its children use =m_question= in the same way and inherit this function, it will be fine to call it via the pointer.
+Let's say that the =Question= class has a =DisplayQuestion()=
+function. Since all its children use =m_question= in the same way
+and inherit this function, it will be fine to call it via the
+pointer.
 
-*Example:* Calling a common function (DisplayQuestion) that is part of the Question family tree
+*Example:* Calling a common function (DisplayQuestion) that is part
+of the Question family tree
 
 #+BEGIN_SRC cpp :class cpp
 ptrQuestion->DisplayQuestion(); // ok
@@ -171,9 +214,12 @@ ptrQuestion->DisplayQuestion(); // ok
 \vspace{0.5cm}
 #+END_LATEX
 
-But with a function that belongs to a child - not the parent's interface - we wouldn't be able to call that function via the pointer without casting.
+But with a function that belongs to a child - not the parent's
+interface - we wouldn't be able to call that function via the
+pointer without casting.
 
-*Example:* Calling a function that doesn't belong to the Question family - just one of the subclasses
+*Example:* Calling a function that doesn't belong to the Question
+family - just one of the subclasses
 
 #+BEGIN_SRC cpp :class cpp
 ptrQuestion->ListAllAnswers();  // not ok
@@ -186,9 +232,12 @@ ptrQuestion->ListAllAnswers();  // not ok
 \vspace{0.5cm}
 #+END_LATEX
 
-You could, however, still call that =ListAllAnswers= function from within =MultipleChoiceQuestion='s =DisplayQuestion= function, and that would still work fine...
+You could, however, still call that =ListAllAnswers= function from
+within =MultipleChoiceQuestion='s =DisplayQuestion= function, and
+that would still work fine...
 
-*Example:* Calling the specialized function from within the general function
+*Example:* Calling the specialized function from within the general
+function
 
 #+BEGIN_SRC cpp :class cpp
 bool MultipleChoiceQuestion::AskQuestion()
@@ -203,13 +252,14 @@ bool MultipleChoiceQuestion::AskQuestion()
 \vspace{0.5cm}
 #+END_LATEX
 
-Still fuzzy? That's OK, this is just an overview; we're going to step into how all this works more in-depth next.
+Still fuzzy? That's OK, this is just an overview; we're going to
+step into how all this works more in-depth next.
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-* Which version of the method is called?
+* *Which version of the method is called?*
 
 Let's say we have several objects already declared:
 
@@ -234,9 +284,10 @@ ptr = &mc1; // Question* pointing to a MultipleChoiceQuestion address...?
 #+END_SRC
 
 #+ATTR_LATEX: :width 0.4\textwidth
-[[file:images/reading_u17_Polymorphism_questioninherit.png]]
+[[file:../../images/bytopic/polymorphism/questioninherit.png]]
 
-And, any functions that the =Question= class and the =MultipleChoiceQuestion= class could be called from this pointer...
+And, any functions that the =Question= class and the
+=MultipleChoiceQuestion= class could be called from this pointer...
 
 #+BEGIN_SRC cpp :class cpp 
 // Every Question child just calls the Question::DisplayQuestion() function.
@@ -247,28 +298,31 @@ ptr->DisplayQuestion();
 \vspace{0.5cm}
 #+END_LATEX
 
-This is fine for any member methods *not overridden* by the child class. But, which version of the function is called if we used an *overridden* method?
+This is fine for any member methods *not overridden* by the child
+class. But, which version of the function is called if we used an
+*overridden* method?
 
 #+BEGIN_SRC cpp :class cpp
 // Every Question family class has its own AskQuestion() function.
 ptr->AskQuestion();
 #+END_SRC
 
-So which is called - =Question::AskQuestion()=, or =MultipleChoiceQuestion::AskQuestion()=?
+So which is called - =Question::AskQuestion()=, or
+=MultipleChoiceQuestion::AskQuestion()=?
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
 #+END_LATEX
 
 #+ATTR_LATEX: :width \textwidth
-[[file:images/reading_u17_Polymorphism_whichone.png]]
+[[file:../../images/bytopic/polymorphism/whichone.png]]
 
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-** No virtual methods - Which =AskQuestion()= is called?
+** *No virtual methods - Which =AskQuestion()= is called?*
 
 Let's say our class declarations look like this:
 
@@ -335,13 +389,16 @@ Question* ptr = new MultipleChoiceQuestion;
 bool result = ptr->AskQuestion();
 #+END_SRC
 
-"Well, how is that useful at all? The function called matches the pointer data type!" - true, but we're missing one piece that allows us to call *any child's version of the method* from a pointer of the parent type...
+"Well, how is that useful at all? The function called matches the
+pointer data type!" - true, but we're missing one piece that allows
+us to call *any child's version of the method* from a pointer of the
+parent type...
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-** Virtual methods - Which =AskQuestion()= is called?
+** *Virtual methods - Which =AskQuestion()= is called?*
 
 Instead, let's mark our method with the *virtual* keyword:
 
@@ -400,80 +457,128 @@ With this, we can now store a list of =Question*= objects, and each question can
 \vspace{1cm}
 #+END_LATEX
 
-* Virtual methods, late binding, and the Virtual Table
+* *Virtual methods, late binding, and the Virtual Table*
 
-By using the *virtual* keyword, something happens with our functions - it allows the pointer-to-the-parent class to figure out /which version/ of the method to actually call, instead of just defaulting to the parent class' version.
+By using the *virtual* keyword, something happens with our
+functions - it allows the pointer-to-the-parent class to figure out
+/which version/ of the method to actually call, instead of just
+defaulting to the parent class' version.
+
 But how does this work?
 
-*The =virtual= keyword* tells the compiler that the function called will be figured out later. By marking a function as *virtual*, it then is added to something called a *virtual table* - or *vtable*.
+*The =virtual= keyword* tells the compiler that the function called
+will be figured out later. By marking a function as *virtual*, it
+then is added to something called a *virtual table* - or *vtable*.
 
 The /vtable/ stores special /pointers to functions/. If a class
 contains /at least one virtual function/, then it will have its own vtable.
 
-[[file:images/reading_u17_Polymorphism_vtables1.png]]
+[[file:../../images/bytopic/polymorphism/vtables1.png]]
 
-With the *Question* class, it isn't inheriting any methods from anywhere else so the vtable reflects the same methods it has. But, we also have the child class that inherits *DisplayQuestion()* and overrides *AskQuestion()*.
+With the *Question* class, it isn't inheriting any methods from
+anywhere else so the vtable reflects the same methods it has. But,
+we also have the child class that inherits *DisplayQuestion()* and
+overrides *AskQuestion()*.
 
-[[file:images/reading_u17_Polymorphism_vtables2.png]]
+[[file:../../images/bytopic/polymorphism/vtables2.png]]
 
-Because of these *vtables*, we can then have our pointers reference this vtable when figuring out which version of a method to call. Doing this is called *late binding* or *dynamic binding*.
+Because of these *vtables*, we can then have our pointers reference
+this vtable when figuring out which version of a method to call.
+Doing this is called *late binding* or *dynamic binding*.
 
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-** When should we use =virtual=?
+** *When should we use =virtual=?*
 
 - Destructors should always be virtual. ::
 
-If you're working with inheritance. By making your destructor *virtual* for each class in the family, you are ensuring that the *correct destructor* will be called when the object is destroyed or goes out of scope. If you don't make it virtual and utilize polymorphism, the correct destructor may not be called (i.e., =Question='s instead of =MultipleChoiceQuestion='s).
+If you're working with inheritance. By making your destructor
+*virtual* for each class in the family, you are ensuring that the
+*correct destructor* will be called when the object is destroyed or
+goes out of scope. If you don't make it virtual and utilize
+polymorphism, the correct destructor may not be called (i.e.,
+=Question='s instead of =MultipleChoiceQuestion='s).
 
 - Constructors cannot be marked =virtual= ::
 
-When the object is instantiated (e.g., =ptr = new MultipleChoiceQuestion;=) that class' constructor will be called already.
+When the object is instantiated (e.g., =ptr = new
+MultipleChoiceQuestion;=) that class' constructor will be called
+already.
 
 - Not every function needs to be virtual. ::
 
-It's all about design. Though generally, if you always want the parent's version of a method to be called, you wouldn't override that method in the child class anyway.
+It's all about design. Though generally, if you always want the
+parent's version of a method to be called, you wouldn't override
+that method in the child class anyway.
 
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-** Designing interfaces with pure virtual functions and abstract classes
+** *Designing interfaces with pure virtual functions and abstract classes*
 
-Polymorphism works best if you're designing a family of classes around some sort of *interface* that they will all share. In the C# language, there is an interface type that is available to you, but that's not here in C++, so we implement it via classes.
+Polymorphism works best if you're designing a family of classes
+around some sort of *interface* that they will all share. In the C#
+language, there is an interface type that is available to you, but
+that's not here in C++, so we implement it via classes.
 
 - What is an Interface? ::
 
-When we're designing a class to be an interface, the idea is that the user (or other programmers) will just see a set of functions it will interface with - none of the behind-the-scenes, how-it-works stuff.
+When we're designing a class to be an interface, the idea is that
+the user (or other programmers) will just see a set of functions it
+will interface with - none of the behind-the-scenes, how-it-works
+stuff.
 
-Most of the devices we use have some sort of *interface*, hiding the more complicated specifics of how it actually works within a case. For example, a calculator has a simple interface of buttons, but if you opened it up you would be able to see its hardware and how everything is hooked up.
+Most of the devices we use have some sort of *interface*, hiding the
+more complicated specifics of how it actually works within a case.
+For example, a calculator has a simple interface of buttons, but if
+you opened it up you would be able to see its hardware and how
+everything is hooked up.
 
-We use the same idea with writing software, where we expose some interface (in the form of the class' *public methods*) as how the "user" interacts with our class.
+We use the same idea with writing software, where we expose some
+interface (in the form of the class' *public methods*) as how the
+"user" interacts with our class.
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u17_Polymorphism_questionmanager.png]]
+[[file:../../images/bytopic/polymorphism/questionmanager.png]]
 
-A common design practice is to write the first *base (parent) class* to be a specification of this sort of *interface* that all its children will adhere to, and to ensure that each child class *must follow the interface* by using something that the compiler will enforce itself: pure virtual functions.
+A common design practice is to write the first *base (parent) class*
+to be a specification of this sort of *interface* that all its
+children will adhere to, and to ensure that each child class *must
+follow the interface* by using something that the compiler will
+enforce itself: pure virtual functions.
 
-When working with our Quiz program idea, our *base class* is *Question*, which would define the interface for all other types of Questions. Generally, our base interface class *would never be instantiated* - it is not complete in and of itself (i.e., a Question with no types of Answers) - but is merely used to outline a common interface for its family members.
+When working with our Quiz program idea, our *base class* is
+*Question*, which would define the interface for all other types of
+Questions. Generally, our base interface class *would never be
+instantiated* - it is not complete in and of itself (i.e., a
+Question with no types of Answers) - but is merely used to outline a
+common interface for its family members.
 
-Here is a blank diagram with just the member variables defined, but not yet any functionality, so that we can begin to step through thinking about an interface:
+Here is a blank diagram with just the member variables defined, but
+not yet any functionality, so that we can begin to step through
+thinking about an interface:
 
 #+ATTR_LATEX: :width \textwidth
-[[file:images/reading_u17_Polymorphism_questionfamily.png]]
+[[file:../../images/bytopic/polymorphism/questionfamily.png]]
 
-Thinking in terms of implementing a program that could *edit questions* (such as the teacher's view of the quiz), as well as that could *ask questions* (such as the student's view), we can try to think of what kind of functionality we would need from a question...
+Thinking in terms of implementing a program that could *edit
+questions* (such as the teacher's view of the quiz), as well as that
+could *ask questions* (such as the student's view), we can try to
+think of what kind of functionality we would need from a question...
 
 -    Setup the question, answer(s)
 -    Display the question to the user
 -    Get the user's answer
 -    Check if the user's answer was correct
 
-But, the specifics of how each of these question types stores the correct answer (and what data type it is) and validates it differ between each of them...
+But, the specifics of how each of these question types stores the
+correct answer (and what data type it is) and validates it differ
+between each of them...
 
 |               | *User answer* | *Stored answer*   | *Validate*             |
 | *True/false*  | bool          | bool answer       | *Userinput == answer?* |
@@ -481,13 +586,24 @@ But, the specifics of how each of these question types stores the correct answer
 | *FillIn*      | int           | string answer     | *Userinput == answer?* |
 
 
-We could design our Questions so that they have functionality that interacts with the user directly (e.g., a bool function that asks the user to enter their response and returns true if they got it right and false if not) rather than writing functions around returning the actual answer (which would be more difficult because they have different data types).
+We could design our Questions so that they have functionality that
+interacts with the user directly (e.g., a bool function that asks
+the user to enter their response and returns true if they got it
+right and false if not) rather than writing functions around
+returning the actual answer (which would be more difficult because
+they have different data types).
 
 -    Set up question
 -    Run question
 
 - Declarations: ::
-  We can set up a simple interface for our Questions with these functions. They've been marked as =virtual=, which allows us to use polymorphism, and they've also been marked with == 0= at the end, marking them as *pure virtual* - this tells the compiler that child classes *must* implement their own version of these methods. A function that contains pure virtual methods is called an *abstract class*.
+  We can set up a simple interface for our Questions with these
+  functions. They've been marked as =virtual=, which allows us to
+  use polymorphism, and they've also been marked with == 0= at the
+  end, marking them as *pure virtual* - this tells the compiler that
+  child classes *must* implement their own version of these methods.
+  A function that contains pure virtual methods is called an
+  *abstract class*.
 
 *Example:* Question interface with pure virtual functions
 
@@ -507,7 +623,9 @@ class Question
 \vspace{0.5cm}
 #+END_LATEX
 
-Now our child classes can inherit from =Question=. They will be required to override =Setup()= and =Run()=, and we can also have additional functions as needed for that implementation:
+Now our child classes can inherit from =Question=. They will be
+required to override =Setup()= and =Run()=, and we can also have
+additional functions as needed for that implementation:
 
 *Example:* Inheriting from the Question interface class
 
@@ -526,7 +644,10 @@ class MultipleChoiceQuestion : public Question
 #+END_SRC
 
 - Definitions: ::
-  Each class will have its own implementation of these interface functions, but since they're part of an interface, when we build a program around these classes later we can call all of them the same way.
+  Each class will have its own implementation of these interface
+  functions, but since they're part of an interface, when we build a
+  program around these classes later we can call all of them the
+  same way.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -541,7 +662,8 @@ void Question::Setup() {
 }
 #+END_SRC
 
-*Example:* TrueFalseQuestion - Overwriting the Setup function calling the parent class' Setup function
+*Example:* TrueFalseQuestion - Overwriting the Setup function
+calling the parent class' Setup function
 
 #+BEGIN_SRC cpp :class cpp
 void TrueFalseQuestion::Setup() {
@@ -579,9 +701,11 @@ void FillInQuestion::Setup() {
 #+END_SRC
 
 - Function calls: ::
-  Now, no matter what /kind/ of question subclass we're using, we can utilize the same interface - and the same code.
+  Now, no matter what /kind/ of question subclass we're using, we
+  can utilize the same interface - and the same code.
 
-*Example:* Using Polymorphism to create the question and calling the common Setup and Run functions
+*Example:* Using Polymorphism to create the question and calling the
+common Setup and Run functions
 
 #+BEGIN_SRC cpp :class cpp
 // Create the pointer
@@ -611,15 +735,19 @@ ptr->Run();
 delete ptr;
 #+END_SRC
 
-And, utilizing this interface, we could then store a =vector<Question*>= and set up each question as any question subclass without any duplicate code.
+And, utilizing this interface, we could then store a
+=vector<Question*>= and set up each question as any question
+subclass without any duplicate code.
 
 #+BEGIN_LATEX
 \vspace{1cm}
 #+END_LATEX
 
-* Example usage: Game objects
+* *Example usage: Game objects*
 
-Let's say we have created a family tree of game objects, starting at the most basic object that has an $(x, y)$ coordinate and dimensions:
+Let's say we have created a family tree of game objects, starting at
+the most basic object that has an $(x, y)$ coordinate and
+dimensions:
 
 #+ATTR_LATEX: :mode table :align | l |
 |------------------------------|
@@ -643,7 +771,10 @@ Let's say we have created a family tree of game objects, starting at the most ba
 \vspace{0.5cm}
 #+END_LATEX
 
-Then we might have something like an unanimated item in the world, but maybe it has physics so it needs the ability to update, and maybe it has some properties you wouldn't see on a character, like the ability to pick it up, or heal a character.
+Then we might have something like an unanimated item in the world,
+but maybe it has physics so it needs the ability to update, and
+maybe it has some properties you wouldn't see on a character, like
+the ability to pick it up, or heal a character.
 
 #+ATTR_LATEX: :mode table :align | l |
 |-----------------------------------|
@@ -660,7 +791,8 @@ Then we might have something like an unanimated item in the world, but maybe it 
 \vspace{0.5cm}
 #+END_LATEX
 
-But then our player and NPC characters also have animated sprites and the ability to move with keyboard input or rudimentary AI:
+But then our player and NPC characters also have animated sprites
+and the ability to move with keyboard input or rudimentary AI:
 
 #+ATTR_LATEX: :mode table :align | l |
 |----------------------------------------|
@@ -681,7 +813,8 @@ But then our player and NPC characters also have animated sprites and the abilit
 \vspace{0.5cm}
 #+END_LATEX
 
-If we didn't use polymorphism, we would have to store all objects in their own vector:
+If we didn't use polymorphism, we would have to store all objects in
+their own vector:h
 
 *Example:* Example of storing objects separately
 
@@ -695,7 +828,9 @@ vector<GameObject> m_decor;
 \vspace{0.5cm}
 #+END_LATEX
 
-But utilizing polymorphism, we can store one vector of =GameObject*= objects initialized on the heap, and any common functionality they have (Update, Draw, etc.) could be accessed via that pointer.
+But utilizing polymorphism, we can store one vector of =GameObject*=
+objects initialized on the heap, and any common functionality they
+have (Update, Draw, etc.) could be accessed via that pointer.
 
 *Example:* Using Polymorphism for the game entities
 

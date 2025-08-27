@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 15:34 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org7682602">1. <b>Before Templates</b></a></li>
+<li><a href="#org7c99c7b">2. <b>What are Templates?</b></a></li>
+<li><a href="#orge9da75f">3. <b>Templated functions</b></a></li>
+<li><a href="#org196ab93">4. <b>Templated classes</b></a>
+<ul>
+<li><a href="#org77ecec2">4.1. <b>Example templated class</b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+
+<div id="orgd788c14" class="figure">
+<p><img src="../../images/bytopic/templates/template.png" alt="template.png" />
+</p>
+</div>
+<div id="outline-container-org7682602" class="outline-2">
+<h2 id="org7682602"><span class="section-number-2">1.</span> <b>Before Templates</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Templates don't exist in C++'s precursor, C. Because of this, if you
+had a function like - for example - <code>SumTwoNumbers</code> - that you
+wanted to work with different data types, you would have to define
+different functions for each version. C also doesn't have <b>function
+overloading</b>, so they would have to have different names as well.
+</p>
+
+<p>
+As a real-world example, OpenGL is a cross-platform graphics library
+that can be used to create 3D graphics. OpenGL was written in C, and
+you could tell it a set of vertices to draw in order to create one
+polygon or quad or other shape. There were different functions you
+could use to define points (vertices) in a shape, like:
+</p>
+
+<ul class="org-ul">
+<li><code>glVertex2f( 0, 0 );</code></li>
+<li><code>glVertex3f( 0, 0, 0 );</code></li>
+</ul>
+
+<p>
+And, in particular, there are a bunch of "glVertex" functions:
+glVertex2d, glVertex2dv, glVertex2f, glVertex2fv, glVertex2i, and so
+on&#x2026; (Don't you wish you were programming in C?)
+</p>
+
+
+
+<div id="org8e4ed4b" class="figure">
+<p><img src="../../images/bytopic/templates/ogl.png" alt="ogl.png" />
+</p>
+<p><span class="figure-number">Figure 1: </span>A rendering of a simple 3D scene built from triangles and quads, rendered with OpenGL.</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org7c99c7b" class="outline-2">
+<h2 id="org7c99c7b"><span class="section-number-2">2.</span> <b>What are Templates?</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+With C++ and other languages like C# and Java, we can now use
+<b>Templates</b> with our functions and classes. A Template allows us to
+specify a <b>placeholder</b> for a data type which will be filled in
+later.
+</p>
+
+<p>
+In the C++ Standard Template Library, there are objects like the
+<b>vector</b> that is essentially a dynamic array, but it can store any
+data type - we just have to tell it what it's storing when we
+declare a vector object:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">listOfQuantities</span>;
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">float</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">listOfPrices</span>;
+<span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">listOfNames</span>;
+</pre>
+</div>
+
+<p>
+We can also define our own functions and even classes with templated
+functions and member variables ourselves, leading to much more
+reusable code.
+</p>
+</div>
+</div>
+<div id="outline-container-orge9da75f" class="outline-2">
+<h2 id="orge9da75f"><span class="section-number-2">3.</span> <b>Templated functions</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+We can write a standalone function with templated parameters or a
+templated return type or both. For example, here's a simple function
+to add two items together:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #6c3163; font-weight: bold;">Sum</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">numA</span>, <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">numB</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> numA + numB;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org4b72236">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+This function can be called with <b>any data type</b>, so long as the
+data type has the <code>+</code> operator defined for it - so, if it were a
+custom class you wrote, you would have to overload the <code>operator+</code>
+function.
+</p>
+
+<p>
+What this means is that we can call <code>Sum</code> with integers and floats,
+but also with someting like a string, since strings use the +
+operator to combine two strings together.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">main</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">intA</span> = <span style="color: #4e3163;">4</span>, <span style="color: #715ab1;">intB</span> = <span style="color: #4e3163;">6</span>;
+  <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #715ab1;">floatA</span> = <span style="color: #4e3163;">3.9</span>, <span style="color: #715ab1;">floatB</span> = <span style="color: #4e3163;">2.5</span>;
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">strA</span> = <span style="color: #2d9574;">"alpha"</span>, <span style="color: #715ab1;">strB</span> = <span style="color: #2d9574;">"bet"</span>;
+
+  cout &lt;&lt; intA &lt;&lt; <span style="color: #2d9574;">" + "</span> &lt;&lt; intB
+      &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; Sum<span style="color: #6c3163;">(</span> intA, intB <span style="color: #6c3163;">)</span> &lt;&lt; endl;
+
+  cout &lt;&lt; floatA &lt;&lt; <span style="color: #2d9574;">" + "</span> &lt;&lt; floatB
+      &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; Sum<span style="color: #6c3163;">(</span> floatA, floatB <span style="color: #6c3163;">)</span> &lt;&lt; endl;
+
+  cout &lt;&lt; strA &lt;&lt; <span style="color: #2d9574;">" + "</span> &lt;&lt; strB
+      &lt;&lt; <span style="color: #2d9574;">" = "</span> &lt;&lt; Sum<span style="color: #6c3163;">(</span> strA, strB <span style="color: #6c3163;">)</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">4 + 6 = 10
+3.9 + 2.5 = 6.4
+alpha + bet = alphabet
+</pre>
+</div>
+
+<div class="LATEX" id="orge91440f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org196ab93" class="outline-2">
+<h2 id="org196ab93"><span class="section-number-2">4.</span> <b>Templated classes</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+More frequently, you will be using templates to create classes for
+data structures that can store <b>any kind of data</b>. The C++ Standard
+Template Library has data structures like <b>vector</b>, <b>list</b>, and
+<b>map</b>, but we can also write our own.
+</p>
+
+<p>
+When creating our templated class, there are a few things to keep in mind:
+</p>
+
+<ol class="org-ol">
+<li>We need to use <code>template &lt;typename T&gt;</code> at the beginning  of the
+class declaration.</li>
+
+<li>Method definitions <b>must be in the header file</b> -    in this
+case, we won't be putting the method definitions in a separate
+.cpp file.    You can either define the functions <i>inside</i> the
+class declaration, or immediately after it.</li>
+
+<li>Method definitions also need to be prefixed with  <code>template &lt;typename T&gt;</code>.</li>
+</ol>
+
+<p>
+If you try to create a "TemplatedArray.h" file and a
+"TemplatedArray.cpp" file and put your method definitions in the
+.cpp file, then you're going to get compile errors:
+</p>
+
+
+<div id="org23195ee" class="figure">
+<p><img src="../../images/bytopic/templates/undefined-reference.png" alt="undefined-reference.png" />
+</p>
+</div>
+
+<p>
+You might think, "Well, that's weird." - and yes, it is. C++ is a
+strange language with weird behaviors. In this case in particular,
+you can read about why this is for templates here:
+<a href="https://isocpp.org/wiki/faq/templates%5C#templates-defn-vs-decl">https://isocpp.org/wiki/faq/templates%5C#templates-defn-vs-decl</a>
+</p>
+
+<p>
+In short, the template command is used to generate classes, and
+while our class declaration looks normal, this is actually special
+code that is just telling the compiler how it's going to generate a
+family of classes. Because of this, the compiler needs to see the
+function definitions as well.
+</p>
+</div>
+<div id="outline-container-org77ecec2" class="outline-3">
+<h3 id="org77ecec2"><span class="section-number-3">4.1.</span> <b>Example templated class</b></h3>
+<div class="outline-text-3" id="text-4-1">
+<p>
+Here's a small example of a templated class declaration.
+</p>
+
+<div class="LATEX" id="org7f3f031">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Class declaration (.h file):</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">CLASSNAME</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">PARAM1</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">PARAM2</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">VARNAME1</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">VARNAME2</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+If the class uses a templated type somewhere within it, it needs to
+have the <code>template &lt;typename T&gt;</code> specified above the class name.
+Some templated classes may have member variables with <code>T</code> as their
+data types, but this isn't a requirement.
+</p>
+
+<div class="LATEX" id="orga3590a9">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Function definitions (also in .h file)</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">CLASSNAME</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">Setup</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">PARAM1</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">PARAM2</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;VARNAME1 = PARAM1;
+  <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;VARNAME2 = PARAM2;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The templated functions' definitions must also go in the header (.h)
+file. This is how the definition would look if you're defining it
+<i>beneath</i> the class declaration.
+</p>
+
+<div class="LATEX" id="org5079242">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Instantiating the templated class (main.cpp example)</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">main</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">CLASSNAME</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">obj1</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">PARAM1 will be a string</span>
+  <span style="color: #ba2f59; font-weight: bold;">CLASSNAME</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">float</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">obj2</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">PARAM1 will be a float</span>
+
+  <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Calling the templated function:</span>
+  obj1.Setup<span style="color: #6c3163;">(</span> <span style="color: #2d9574;">"Test"</span>, <span style="color: #4e3163;">100</span> <span style="color: #6c3163;">)</span>;
+  obj2.Setup<span style="color: #6c3163;">(</span> <span style="color: #4e3163;">2.99</span>, <span style="color: #4e3163;">50</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">0</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+When declaring an object variable whose data type is a templated
+class you need to specify the <b>data type</b> to fill into the <code>T</code>
+placeholder. This part goes within angle brackets <code>&lt; &gt;</code>.
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:34</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

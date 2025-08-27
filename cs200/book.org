@@ -101,7 +101,7 @@
 \dirsection{Before class}
 
 #+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
-| [[*Syllabus][Textbook jump]] | Syllabus                                                |
+| [[*Syllabus][Textbook jump]  | Syllabus                                                |
 | [[*U01 Intro 1: Welcome to CS 200!][Textbook jump]] | U01 Intro 1 \icoNEW Welcome to CS 200! (HyFlex section) |
 | On Canvas     | U01 Discussion 1 \icoHYA Introductions!                 |
 | On Canvas     | U01 Setup \icoSET Gitlab username                       |

@@ -1,3 +1,6 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
 - Course design: ::
   For this course, learning resources include concept introduction "quizzes" (it's reading with review questions), the textbook reading, pre-made video lectures, and the class time itself. Weekly, there are the concept introduction assignments and programming labs, as well as occasional discussion boards and 4 projects for the semester. There is 1 exam that you can re-take once a week as you'd like. Make sure to keep up with course content: It's harder to catch up on the harder material later on if you haven't done the earlier things. In this course, the content builds on each other. I'm always available during class, drop-in "office hours" (in person or via Zoom), or we can schedule a one-on-one Zoom time to meet as well. Let me know what you're stuck on and we'll work through it. Class time is mostly meant for you to work on the programming assignments. That way, I'm immediately available if you have questions or get stuck. It's in your schedule, might as well make use of the time!

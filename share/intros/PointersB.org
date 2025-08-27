@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 [[file:images/reading_u06_Pointers_pointer.png]]
 
 * Memory addresses

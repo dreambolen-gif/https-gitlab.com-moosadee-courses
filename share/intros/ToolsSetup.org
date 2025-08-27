@@ -1,3 +1,7 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 * *Part 0: Tools overview*
 
 For this course we will be using a couple of common and important tools

@@ -1,3 +1,6 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
 Welcome to my course! I've designed everything in my courses from the ground up, tweaking it over the years.
 I get a lot of my ideas from my own struggles as a student (late-diagnosed ADHD, yay!!) and from

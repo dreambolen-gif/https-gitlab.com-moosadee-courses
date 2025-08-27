@@ -1,6 +1,8 @@
 # -*- mode: org -*-
 
-* Introduction: Algorithm Efficiency (and why we care)
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Introduction: Algorithm Efficiency (and why we care)*
 
 *Processing power* continues increasing as time moves forward. Many
 things process so quickly that we barely notice it, if at all. That
@@ -23,7 +25,7 @@ That means, as we increase the amount of items to process ($n$), the
 time to process that data goes up quadratically.
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_quadratic.png]]
+[[file:../../images/bytopic/algorithm-efficiency/quadratic.png]]
 
 For processing 1 piece of data, it takes 1 unit of time (we aren't
 focused so much on the actual unit of time, since each machine runs
@@ -59,7 +61,7 @@ make design decisions on what is the best option for our software.
 #+END_LATEX
 
 
-* Example: Fibonacci sequence, iterative and recursive
+* *Example: Fibonacci sequence, iterative and recursive*
 
 As an example, you shouldn't use a recursive algorithm to generate
 a Fibonacci sequence (Each number $F_n$ in the sequence is equal to
@@ -148,7 +150,7 @@ The growth rate of the recursive function is *exponential*: As $n$
 rises linearly, the amount of iterations goes up *exponentially*.
 
 #+ATTR_LATEX: :width 0.7\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_fib.png]]
+[[file:../../images/bytopic/algorithm-efficiency/fib.png]]
 
 - Red/solid: Recursive growth rate
 - Blue/dashed: Iterative growth rate
@@ -158,7 +160,7 @@ rises linearly, the amount of iterations goes up *exponentially*.
 For small amounts this might not be too bad. However, if we were generating a Fibonacci number further in the list, it would continue getting even slower...
 
 #+ATTR_LATEX: :width 0.7\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_fib2.png]]
+[[file:../../images/bytopic/algorithm-efficiency/fib2.png]]
 
 - Red/solid: Recursive growth rate
 - Blue/dashed: Iterative growth rate
@@ -173,9 +175,9 @@ and $Fib(n-2)$ recursively.
 \vspace{1cm}
 #+END_LATEX
 
-* Big-O Notation and Growth Rates
+* *Big-O Notation and Growth Rates*
 
-[[file:images/complexity.png]]
+[[file:../../images/bytopic/algorithm-efficiency/complexity.png]]
 
 For the most part, we don't care much about the exact amount of times
 a loop runs. After all, while the program is running, /n/ could be
@@ -201,10 +203,10 @@ of an algorithm. Some of the rates we care about are:
 \vspace{1cm}
 #+END_LATEX
 
-** Constant time, $O(1)$
+** *Constant time, $O(1)$*
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_constant.png]]
+[[file:../../images/bytopic/algorithm-efficiency/constant.png]]
 
 We think of any single command as being constant time. The operation
 /a = b + c/ will take the same amount of computing time no matter
@@ -221,10 +223,10 @@ int F(int x)
 \vspace{0.5cm}
 #+END_LATEX
 
-** Logarithmic time, $O(log(n))$
+** *Logarithmic time, $O(log(n))$*
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_log.png]]
+[[file:../../images/bytopic/algorithm-efficiency/log.png]]
 
 Having an algorithm that halves its range each iteration of the loop
 will result in a logarithmic growth rate.
@@ -252,12 +254,13 @@ int Search(int l, int r,
 \vspace{1cm}
 #+END_LATEX
 
-** Linear time, $O(n)$
+** *Linear time, $O(n)$*
 
 #+ATTR_LATEX: :width 0.3\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_linear.png]]
+[[file:../../images/bytopic/algorithm-efficiency/linear.png]]
 
 Having a single loop that iterates over a range will be a linear time increase.
+
 
 #+BEGIN_SRC cpp :class cpp
 int Sum( int n ) {
@@ -276,10 +279,10 @@ time, then its growth rate would be /less than linear/: as /(log(n))/.
 \vspace{0.5cm}
 #+END_LATEX
 
-** Quadratic time, $O(n^2)$
+** *Quadratic time, $O(n^2)$*
 
 #+ATTR_LATEX: :width 0.3\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_quadraticB.png]]
+[[file:../../images/bytopic/algorithm-efficiency/_quadraticB.png]]
 
 Quadratic time comes into play when you have one loop iterating /n/
 times nested within an other loop that also iterates /n/ times. For
@@ -302,10 +305,10 @@ void TimesTables(int n) {
 \vspace{0.5cm}
 #+END_LATEX
 
-** Cubic time, $O(n^3)$
+** *Cubic time, $O(n^3)$*
 
 #+ATTR_LATEX: :width 0.3\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_cubic.png]]
+[[file:../../images/bytopic/algorithm-efficiency/cubic.png]]
 
 Just like nesting two loops iterating /n/ times each gives us a /n^2/
 result, having three nested loops iterating $n$ times each gives us a
@@ -331,10 +334,10 @@ void CubicThing(int n) {
 \vspace{0.5cm}
 #+END_LATEX
 
-** Exponential time, $O(2^n)$
+** *Exponential time, $O(2^n)$*
 
 #+ATTR_LATEX: :width 0.3\textwidth
-[[file:images/reading_u05_AlgorithmEfficiency_exponential.png]]
+[[file:../../images/bytopic/algorithm-efficiency/exponential.png]]
 
 With an exponential function, each step /increases/ the complexity
 of the operation. The Fibonacci example is a good illustration:
@@ -360,7 +363,7 @@ int Fib(int n)
 \vspace{2cm}
 #+END_LATEX
 
-* Counting commands
+* *Counting commands*
 
 We are more interested in generalizations about efficiency, but for
 now let's count concrete commands executed that occur with an algorithm.
@@ -375,7 +378,7 @@ value n, and (2) the amount of commands in the algorithm.
 And note, we don't count the function header and opening/closing
 curly braces as a command. Only the contents of the function.
 
-** Example 1
+** *Example 1*
 
 #+BEGIN_SRC cpp
 int Func( int n )
@@ -394,7 +397,7 @@ This is a *constant* time, so no matter what /n/ is, we will always
 just be executing /one arithmetic command/.
 
 
-** Example 2
+** *Example 2*
 
 #+BEGIN_SRC cpp
 int Func( int n )
@@ -422,7 +425,7 @@ How many commands are executed when...
 This is another example of a *constant* time algorithm. Evaluating
 the "if" statements are essentially negligible, time-complexity-wise.
 
-** Example 3
+** *Example 3*
 
 #+BEGIN_SRC cpp
 void Func( int n )
@@ -445,7 +448,7 @@ of commands executed */are/* affected by the /n/ value. In this
 case, with just the one loop, this is a *linear* time increase.
 
 
-** Example 4
+** *Example 4*
 
 #+BEGIN_SRC cpp
 void Func( int n )
@@ -480,7 +483,7 @@ be processed /n^2/ amount of times. This increase is *quadratic*.
 \vspace{2cm}
 #+END_LATEX
 
-* Identifying growth rates
+* *Identifying growth rates*
 
 We were just counting amount of commands or iterations for a function,
 but we aren't concerned with these concrete numbers when we are

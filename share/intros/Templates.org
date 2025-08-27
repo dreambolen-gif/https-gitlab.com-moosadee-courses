@@ -1,18 +1,30 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 #+ATTR_LATEX: :width 0.5\textwidth
 [[file:../../images/bytopic/templates/template.png]]
 
 * *Before Templates*
 
-Templates don't exist in C++'s precursor, C. Because of this, if you had a function like - for example - =SumTwoNumbers= - that you wanted to work with different data types, you would have to define different functions for each version. C also doesn't have *function overloading*, so they would have to have different names as well.
+Templates don't exist in C++'s precursor, C. Because of this, if you
+had a function like - for example - =SumTwoNumbers= - that you
+wanted to work with different data types, you would have to define
+different functions for each version. C also doesn't have *function
+overloading*, so they would have to have different names as well.
 
-As a real-world example, OpenGL is a cross-platform graphics library that can be used to create 3D graphics. OpenGL was written in C, and you could tell it a set of vertices to draw in order to create one polygon or quad or other shape. There were different functions you could use to define points (vertices) in a shape, like:
+As a real-world example, OpenGL is a cross-platform graphics library
+that can be used to create 3D graphics. OpenGL was written in C, and
+you could tell it a set of vertices to draw in order to create one
+polygon or quad or other shape. There were different functions you
+could use to define points (vertices) in a shape, like:
 
 - =glVertex2f( 0, 0 );=
 - =glVertex3f( 0, 0, 0 );=
 
-And, in particular, there are a bunch of "glVertex" functions: glVertex2d, glVertex2dv, glVertex2f, glVertex2fv, glVertex2i, and so on... (Don't you wish you were programming in C?)
+And, in particular, there are a bunch of "glVertex" functions:
+glVertex2d, glVertex2dv, glVertex2f, glVertex2fv, glVertex2i, and so
+on... (Don't you wish you were programming in C?)
 
 
 #+CAPTION: A rendering of a simple 3D scene built from triangles and quads, rendered with OpenGL.
@@ -22,9 +34,15 @@ And, in particular, there are a bunch of "glVertex" functions: glVertex2d, glVer
 
 * *What are Templates?*
 
-With C++ and other languages like C# and Java, we can now use *Templates* with our functions and classes. A Template allows us to specify a *placeholder* for a data type which will be filled in later.
+With C++ and other languages like C# and Java, we can now use
+*Templates* with our functions and classes. A Template allows us to
+specify a *placeholder* for a data type which will be filled in
+later.
 
-In the C++ Standard Template Library, there are objects like the *vector* that is essentially a dynamic array, but it can store any data type - we just have to tell it what it's storing when we declare a vector object:
+In the C++ Standard Template Library, there are objects like the
+*vector* that is essentially a dynamic array, but it can store any
+data type - we just have to tell it what it's storing when we
+declare a vector object:
 
 #+BEGIN_SRC cpp :class cpp
 vector<int> listOfQuantities;
@@ -32,11 +50,15 @@ vector<float> listOfPrices;
 vector<string> listOfNames;
 #+END_SRC
 
-We can also define our own functions and even classes with templated functions and member variables ourselves, leading to much more reusable code.
+We can also define our own functions and even classes with templated
+functions and member variables ourselves, leading to much more
+reusable code.
 
 * *Templated functions*
 
-We can write a standalone function with templated parameters or a templated return type or both. For example, here's a simple function to add two items together:
+We can write a standalone function with templated parameters or a
+templated return type or both. For example, here's a simple function
+to add two items together:
 
 #+BEGIN_SRC cpp :class cpp
 template <typename T>
@@ -50,9 +72,14 @@ T Sum( T numA, T numB )
 \vspace{0.5cm}
 #+END_LATEX
 
-This function can be called with *any data type*, so long as the data type has the =+= operator defined for it - so, if it were a custom class you wrote, you would have to overload the =operator+= function.
+This function can be called with *any data type*, so long as the
+data type has the =+= operator defined for it - so, if it were a
+custom class you wrote, you would have to overload the =operator+=
+function.
 
-What this means is that we can call =Sum= with integers and floats, but also with someting like a string, since strings use the + operator to combine two strings together.
+What this means is that we can call =Sum= with integers and floats,
+but also with someting like a string, since strings use the +
+operator to combine two strings together.
 
 #+BEGIN_SRC cpp :class cpp
 int main()
@@ -86,22 +113,40 @@ alpha + bet = alphabet
 
 * *Templated classes*
 
-More frequently, you will be using templates to create classes for data structures that can store *any kind of data*. The C++ Standard Template Library has data structures like *vector*, *list*, and *map*, but we can also write our own.
+More frequently, you will be using templates to create classes for
+data structures that can store *any kind of data*. The C++ Standard
+Template Library has data structures like *vector*, *list*, and
+*map*, but we can also write our own.
 
 When creating our templated class, there are a few things to keep in mind:
 
-1. We need to use =template <typename T>= at the beginning  of the class declaration.
-2. Method definitions *must be in the header file* -    in this case, we won't be putting the method definitions in a separate .cpp file.    You can either define the functions /inside/ the class declaration, or immediately after it.
+1. We need to use =template <typename T>= at the beginning  of the
+   class declaration.
+  
+2. Method definitions *must be in the header file* -    in this
+   case, we won't be putting the method definitions in a separate
+   .cpp file.    You can either define the functions /inside/ the
+   class declaration, or immediately after it.
+   
 3. Method definitions also need to be prefixed with  =template <typename T>=.
 
-If you try to create a "TemplatedArray.h" file and a "TemplatedArray.cpp" file and put your method definitions in the .cpp file, then you're going to get compile errors:
+If you try to create a "TemplatedArray.h" file and a
+"TemplatedArray.cpp" file and put your method definitions in the
+.cpp file, then you're going to get compile errors:
 
 #+ATTR_LATEX: :width \textwidth
 [[file:../../images/bytopic/templates/undefined-reference.png]]
 
-You might think, "Well, that's weird." - and yes, it is. C++ is a strange language with weird behaviors. In this case in particular, you can read about why this is for templates here:  https://isocpp.org/wiki/faq/templates\#templates-defn-vs-decl
+You might think, "Well, that's weird." - and yes, it is. C++ is a
+strange language with weird behaviors. In this case in particular,
+you can read about why this is for templates here:
+https://isocpp.org/wiki/faq/templates\#templates-defn-vs-decl
 
-In short, the template command is used to generate classes, and while our class declaration looks normal, this is actually special code that is just telling the compiler how it's going to generate a family of classes. Because of this, the compiler needs to see the function definitions as well.
+In short, the template command is used to generate classes, and
+while our class declaration looks normal, this is actually special
+code that is just telling the compiler how it's going to generate a
+family of classes. Because of this, the compiler needs to see the
+function definitions as well.
 
 ** *Example templated class*
 
@@ -126,7 +171,10 @@ class CLASSNAME
 };
 #+END_SRC
 
-If the class uses a templated type somewhere within it, it needs to have the =template <typename T>= specified above the class name. Some templated classes may have member variables with =T= as their data types, but this isn't a requirement.
+If the class uses a templated type somewhere within it, it needs to
+have the =template <typename T>= specified above the class name.
+Some templated classes may have member variables with =T= as their
+data types, but this isn't a requirement.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -143,7 +191,9 @@ void CLASSNAME<T>::Setup( T PARAM1, int PARAM2 )
 }
 #+END_SRC
 
-The templated functions' definitions must also go in the header (.h) file. This is how the definition would look if you're defining it /beneath/ the class declaration.
+The templated functions' definitions must also go in the header (.h)
+file. This is how the definition would look if you're defining it
+/beneath/ the class declaration.
 
 #+BEGIN_LATEX
 \vspace{0.5cm}
@@ -165,6 +215,8 @@ int main()
 }
 #+END_SRC
 
-When declaring an object variable whose data type is a templated class you need to specify the *data type* to fill into the =T= placeholder. This part goes within angle brackets =< >=.
+When declaring an object variable whose data type is a templated
+class you need to specify the *data type* to fill into the =T=
+placeholder. This part goes within angle brackets =< >=.
 
 

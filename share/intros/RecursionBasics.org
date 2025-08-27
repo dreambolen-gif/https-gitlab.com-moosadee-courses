@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:* Recursive case, terminating case
@@ -99,7 +101,7 @@ at it recursively.
 In programming, we usually approach problems *iteratively*, using a
 for-loop or a while-loop:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int Sum( int n )
 {
     int result = 0;
@@ -109,7 +111,7 @@ int Sum( int n )
     }
     return result;
 }
-\end{lstlisting}
+#+END_SRC
 
 Which solves this summation:
 
@@ -142,7 +144,7 @@ We can solve these basic math operations both iteratively and recursively:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Factorial - Iterative solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int FactorialI( int n )
 {
     int result = 1;
@@ -152,18 +154,18 @@ int FactorialI( int n )
     }
     return result;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Factorial - Recursive solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int FactorialR( int n )
 {
     if ( n == 1 || n == 0 ) { return 1; }
     return n * FactorialR( n-1 );
 }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -190,7 +192,7 @@ and the *recursive case*. Use the Factorial function for reference.
 
 *Summation - Iterative solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int SumI( int n )
 {
     int result = 0;
@@ -200,29 +202,29 @@ int SumI( int n )
     }
     return result;
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Summation - Recursive starter*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int SumR( int n )
 {
     // Terminating case?
     // Recursive case?
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *Summation - Recursive solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int SumR( int n )
 {
     if ( n == 1 ) { return 1; }  // Terminating case
     return n + SumR( n-1 );      // Recursive case
 }
-\end{lstlisting}
+#+END_SRC
 
 
 #+INCLUDE: "../../latex/new-paragraph.org"
@@ -236,7 +238,7 @@ Iteratively, it could look like this:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *DrawLine - Iterative solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 void DrawLineI( int amount )
 {
     for ( int i = 0; i < amount; i++ )
@@ -244,7 +246,7 @@ void DrawLineI( int amount )
         cout << "-";
     }
 }
-\end{lstlisting}
+#+END_SRC
 
 How would we repeat this behavior recursively? How do we have a
 "count up" sort of functionality? What would be the terminating case?
@@ -256,14 +258,14 @@ Each time it recurses, it draws one more dash...
 #+INCLUDE: "../../latex/new-paragraph.org"
 *DrawLine - Recursive work in progress*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 void DrawLine_Recursive( int amount )
 {
     cout << "-";
     // Recursive case
     DrawLineR( amount );
 }
-\end{lstlisting}
+#+END_SRC
 
 However, we don't have a *terminating case*... it will continue
 looping, but it won't go /forever/ like a bad while loop. We
@@ -279,7 +281,7 @@ pass in =amount-1= to the next call...
 #+INCLUDE: "../../latex/new-paragraph.org"
 *DrawLine - Recursive solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 void DrawLine_Recursive( int amount )
 {
     cout << "-";
@@ -290,7 +292,7 @@ void DrawLine_Recursive( int amount )
     // Recursive case
     DrawLineR( amount - 1 );
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *** *Example: Counting up*
@@ -303,7 +305,7 @@ Iteratively, it could look like this:
 #+INCLUDE: "../../latex/new-paragraph.org"
 *CountUp - Iterative solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 void CountUpI( int start, int end )
 {
     for ( int i = start; i <= end; i++ )
@@ -311,23 +313,23 @@ void CountUpI( int start, int end )
         cout << i << "\t";
     }
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *CountUp - Recursive starter*
 
 Try to fill in this function to build a recursive solution:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 void CountUpR( int start, int end )
 {
 }
-\end{lstlisting}
+#+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 *CountUp - Recursive solution*
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 void CountUpR( int start, int end )
 {
     cout << start << "\t";
@@ -338,7 +340,7 @@ void CountUpR( int start, int end )
     // recursive case
     CountUp_Recursive( start+1, end );
 }
-\end{lstlisting}
+#+END_SRC
 
 --------------------------------------------------------------------
 * *A case for recursion*
@@ -347,7 +349,10 @@ Although there are a lot of problems we could convert from
 an iterative solution to a recursive solution, there are some
 types of problems that really are better suited to recursion.
 
-#+INCLUDE: "../../latex/new-paragraph.org"
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
 ** *Example: Searching a File System*
 
 #+ATTR_LATEX: :width 0.7\textwidth
@@ -367,28 +372,29 @@ say we're searching for a folder where you store your Recursion homework.
 We will begin searching at the top-most folder of the computer.
 The algorithm would then run like...
 
-
-# | 1. folder = "C:",                           | 2. folder = "work",                         | 3. folder = "C:"                           |
-# | [[file:images/reading_u14_Recursion_traverse1.png]]  | [[file:images/reading_u14_Recursion_traverse2.png]]  | [[file:images/reading_u14_Recursion_traverse1.png]] |
-# | Is this "Recursion"? No.                    | Is this "Recursion"? No.                    | Are there subfolders? Yes.                 |
-# | Are there subfolders? Yes.                  | Are there subfolders? No.                   | Then, search next subfolder.               |
-# | Then, search first subfolder.               | Return.                                     |                                            |
-# |---------------------------------------------+---------------------------------------------+--------------------------------------------|
-# | 4. folder = "school"                        | 5. folder = "cs210"                         | 6. folder = "school"                       |
-# | [[file:images/reading_u14_Recursion_traverse3.png]]  | [[file:images/reading_u14_Recursion_traverse4.png]]  | [[file:images/reading_u14_Recursion_traverse5.png]] |
-# | Is this "Recursion"? No.                    | Is this "Recursion"? No.                    | Are there subfolders? Yes.                 |
-# | Are there subfolders? Yes.                  | Are there subfolders? No.                   | Then, search next subfolder.               |
-# | Then, search next subfolder.                | Return.                                     |                                            |
-# |---------------------------------------------+---------------------------------------------+--------------------------------------------|
-# | 7. folder = "cs235"                         | 8.                                          | 9.                                         |
-# | [[file:images/reading_u14_Recursion_traverse6.png]]  | [[file:images/reading_u14_Recursion_traverse8.png]]  | [[file:images/reading_u14_Recursion_traverse9.png]] |
-# | Is this "Recursion"? No.                    | folder = "Recursion"                        | folder = "cs235"                           |
-# | Are there subfolders? Yes.                  | Is this "Recursion"? Yes.                   | Return *Recursion*.                        |
-# | Then, search the first subfolder.           | Return *Recursion*.                         |                                            |
-# |---------------------------------------------+---------------------------------------------+--------------------------------------------|
-# | 10.  folder = "school"                      | 11. folder = "C:"                                        |                                            |
-# | [[file:images/reading_u14_Recursion_traverse10.png]] | [[file:images/reading_u14_Recursion_traverse11.png]] |                                            |
-# | Return *Recursion*.                         | Return *Recursion*.                                            |                                            |
+| ...                                              | ...                                              | ...                                             |
+|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
+| 1. folder = "C:",                                | 2. folder = "work",                              | 3. folder = "C:"                                |
+| [[file:images/reading_u14_Recursion_traverse1.png]]  | [[file:images/reading_u14_Recursion_traverse2.png]]  | [[file:images/reading_u14_Recursion_traverse1.png]] |
+| Is this "Recursion"? No.                         | Is this "Recursion"? No.                         | Are there subfolders? Yes.                      |
+| Are there subfolders? Yes.                       | Are there subfolders? No.                        | Then, search next subfolder.                    |
+| Then, search first subfolder.                    | Return.                                          |                                                 |
+|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
+| 4. folder = "school"                             | 5. folder = "cs210"                              | 6. folder = "school"                            |
+| [[file:images/reading_u14_Recursion_traverse3.png]]  | [[file:images/reading_u14_Recursion_traverse4.png]]  | [[file:images/reading_u14_Recursion_traverse5.png]] |
+| Is this "Recursion"? No.                         | Is this "Recursion"? No.                         | Are there subfolders? Yes.                      |
+| Are there subfolders? Yes.                       | Are there subfolders? No.                        | Then, search next subfolder.                    |
+| Then, search next subfolder.                     | Return.                                          |                                                 |
+|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
+| 7. folder = "cs235"                              | 8.                                               | 9.                                              |
+| [[file:images/reading_u14_Recursion_traverse6.png]]  | [[file:images/reading_u14_Recursion_traverse8.png]]  | [[file:images/reading_u14_Recursion_traverse9.png]] |
+| Is this "Recursion"? No.                         | folder = "Recursion"                             | folder = "cs235"                                |
+| Are there subfolders? Yes.                       | Is this "Recursion"? Yes.                        | Return *Recursion*.                             |
+| Then, search the first subfolder.                | Return *Recursion*.                              |                                                 |
+|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
+| 10.  folder = "school"                           | 11. folder = "C:"                                |                                                 |
+| [[file:images/reading_u14_Recursion_traverse10.png]] | [[file:images/reading_u14_Recursion_traverse11.png]] |                                                 |
+| Return *Recursion*.                              | Return *Recursion*.                              |                                                 |
 
 
 Let's say we have a recursive function, =Find( FOLDERNAME, currentFolder )=.
