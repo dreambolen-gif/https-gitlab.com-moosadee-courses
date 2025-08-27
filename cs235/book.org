@@ -63,16 +63,11 @@
 #+INCLUDE: "../share/course-nav.org"
 \newpage
 
-** Tentative schedule
-#+INCLUDE: "schedule.org"
-\newpage
-
 ** Syllabus
-# #+INCLUDE: "syllabus.org"
+[[https://canvas.jccc.edu/courses/81108/assignments/syllabus]]
 
-\newpage
 ** JCCC resources for students
-# #+INCLUDE: "../share/resources.org"
+#+INCLUDE: "../share/resources.org"
 
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
@@ -360,13 +355,13 @@ I'll still be in class, but no new topics and nothing due this week.
 # ------------------------------------------------------------------ Intros
 ** *Concept introductions*
 
-*** U01 Intro - Welcome to CS 235!
-*** U01 Setup - GitLab username
-
-*** U02 Setup 1 - Windows
-*** U02 Setup 1 - Mac
-*** U02 Setup 1 - Linux
-*** U02 Setup 2 - Git and GitLab
+# ... # *** U01 Intro - Welcome to CS 235!
+# ... # *** U01 Setup - GitLab username
+# ... #
+# ... # *** U02 Setup 1 - Windows
+# ... # *** U02 Setup 1 - Mac
+# ... # *** U02 Setup 1 - Linux
+# ... # *** U02 Setup 2 - Git and GitLab
 
 *** U03 Intro - Templates
 #+INCLUDE: "../share/intros/Templates.org"
@@ -462,37 +457,94 @@ Run your program in the terminal with:
 
 \newpage
 
-*** uB Lab: Programs and Variables
-# - Link: \href{\uBLABprogvar}{\uBLABprogvar}
-# #+INCLUDE: "labs/uB_ProgramsAndVariables/instructions.org"
-\newpage
+*** U02 Lab: CS 200 Review
+
+*** U03 Lab: Templates
+
+*** U04 Lab: Friends
+
+*** U05 Lab: Standard Template Library
+
+*** U06 Lab: Exceptions
+
+*** U07 Lab: Testing
+
+*** U08 Lab: Debugging
+
+*** U09 Lab: Pointers and dynamic arrays
+
+*** U10 Lab: Polymorphism
+
+*** U11 Lab: Static
+
+*** U12 Lab: Smart pointers
+
+*** U13 Lab: Algorithm efficiency
+
+*** U14 Lab: Overloading
+
+*** U15 Lab: Recursion
+
+*** U16 Lab: Anonymous functions
+
+*** U17 Lab: Linking libraries
+
 
 \newpage
 # ---------------------------------------------------------------- Tech literacy
 ** *Tech literacy*
 
-*** uA Discussion: Study skills and course success overview
-# Link: \href{\uADISCUSSstudy}{\uADISCUSSstudy}
-# - [ ] TODO: Discussion: Study skills and course success overview
+*** U01 Discussion: Study skills and course success overview
+
+*** U05 Discussion: WIP
+
+*** U09 Discussion: WIP
+
+*** U11 Discussion: WIP
+
+*** U13 Discussion: WIP
+
+*** U15 Discussion: WIP
+
+*** U17 Discussion: WIP
+
 \workinprogress
-# \newpage
 
 \newpage
 # ------------------------------------------------------------------ Project
 ** *Semester project*
 
-# - Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
+Project homepages:
+- Section 300 (Online): [[https://gitlab.com/rachels-courses/semester-projects/shopazonA-2025-08]]
+- Section 400 (HyFlex): [[https://gitlab.com/rachels-courses/semester-projects/shopazonB-2025-08]]
 
-*** uA Project: Design models
-# Link: \href{\uAPROJECT}{\uAPROJECT}
-# #+INCLUDE: "projects/milestone01.org"
-# - [ ] TODO: uA Project: Design models
+*** U01 Project: GitLab setup
+
+*** U03 Project: Templates
+
+*** U06 Project: STL and Exceptions
+
+*** U07 Project: Testing
+
+*** U11 Project: Polymorphism and Static
+
+*** U14 Project: Overloading
+
 \workinprogress
-\newpage
 
-
-# # ------------------------------------------------------------------ Additional
 \newpage
+# ------------------------------------------------------------------ Project
+** *About the exams*
+*** Core Concepts
+
+*** Coding and Analysis
+
+*** Mock Interview
+
+\workinprogress
+
+\newpage
+# ------------------------------------------------------------------ Additional
 * Appendix A: Additional resources
 
 # ------------------------------------------------------------------ Reference
@@ -500,47 +552,47 @@ Run your program in the terminal with:
 
 #+INCLUDE: "../reference/cpp/quick_reference.org"
 
-# ... # ** VS Code
-# ... # *** How to open your project
-# ... # #+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
-# ... # 
-# ... # *** How to build and run your program
-# ... # #+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
-# ... # 
-# ... # *** How to *clone* your GitLab repository in VS Code
-# ... # #+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
-# ... # 
-# ... # *** How to *add, commit, and sync* changes to GitLab in VS Code
-# ... # #+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
-# ... # 
-# ... # *** Checking out a different GitLab *branch* to work on
-# ... # #+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
-# ... # 
-# ... # *** Common errors in VS Code
-# ... # #+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
-# ... # 
-# ... # 
-# ... # ** GitLab
-# ... # 
-# ... # *** TODO How to view and claim tickets (issues)
-# ... # \workinprogress
-# ... # 
-# ... # *** Common errors with Git
-# ... # #+INCLUDE: "../reference/git_gitlab/git-errors.org"
-# ... # 
-# ... # ** g++ and make
-# ... # 
-# ... # *** Build in the terminal with g++
-# ... # #+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
-# ... # 
-# ... # *** Build in the terminal with make
-# ... # #+INCLUDE: "../reference/compiler_gcc/make-build.org"
-# ... # 
-# ... # *** Common errors with g++
-# ... # #+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
-# ... # 
-# ... # ** TODO Debuggers gdb and lldb
-# ... # \workinprogress
+** VS Code
+*** How to open your project
+#+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
+
+*** How to build and run your program
+#+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
+
+*** How to *clone* your GitLab repository in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
+
+*** How to *add, commit, and sync* changes to GitLab in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
+
+*** Checking out a different GitLab *branch* to work on
+#+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
+
+*** Common errors in VS Code
+#+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
+
+
+** GitLab
+
+*** TODO How to view and claim tickets (issues)
+\workinprogress
+
+*** Common errors with Git
+#+INCLUDE: "../reference/git_gitlab/git-errors.org"
+
+** g++ and make
+
+*** Build in the terminal with g++
+#+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
+
+*** Build in the terminal with make
+#+INCLUDE: "../reference/compiler_gcc/make-build.org"
+
+*** Common errors with g++
+#+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
+
+** TODO Debuggers gdb and lldb
+\workinprogress
 
 # # ------------------------------------------------------------------ Errors
 # \newpage
@@ -552,258 +604,4 @@ Run your program in the terminal with:
 # ------------------------------------------------------------------ Appendix
 \newpage
 * Appendix B: Lab starter code
-# #+INCLUDE: "startercode.org"
-
-
-
-
-
-
-
-
-
-
-\newpage
-
-# * Week 1: Welcome, setup, CS 200 review
-# ** Introductions!
-# #+INCLUDE: "share/read/introductions.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Ethics and Academic Honesty
-# #+INCLUDE: "share/read/ethics_academic_honesty.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# ** Study skills and course success overview
-# #+INCLUDE: "share/read/study_skills.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Source Control and git
-# #+INCLUDE: "share/read/git.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Reference: Using Git and VS Code
-# #+INCLUDE: "../reference/vscode-git.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Program arguments
-# #+INCLUDE: "../reference/cpp_program_arguments.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: CS 200 review
-# #+INCLUDE: "share/read/CS200review.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Lab: CS 200 review
-# #+INCLUDE: "share/student-repo/wk01_CS200Review/instructions.org"
-# 
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ------------------------------------------------------------------------------
-# 
-# * Week 2: Testing, debugging, friends, and templates
-# 
-# ** Intro: Testing
-# #+INCLUDE: "share/read/testing.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: General debugging
-# #+INCLUDE: "share/read/debugging.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Debugging with gdb
-# #+INCLUDE: "../reference/gdb.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Templates
-# #+INCLUDE: "share/read/Templates.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Friends
-# #+INCLUDE: "share/read/friends.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Lab: Testing, Debugging, Friends, and Templates
-# #+INCLUDE: "share/student-repo/wk02_TestDebugFriendTemplate/instructions.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ------------------------------------------------------------------------------
-# 
-# * Week 4: Exceptions and The Standard Template Library
-# 
-# ** Intro: The Standard Template Library
-# #+INCLUDE: "share/read/STL.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Exceptions
-# #+INCLUDE: "share/read/Exceptions.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Lab: Exceptions and The Standard Template Library
-# #+INCLUDE: "share/student-repo/wk04_STLandExceptions/instructions.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ------------------------------------------------------------------------------
-# 
-# * Week 5: Pointers and memory allocation
-# 
-# ** Intro: Pointers
-# #+INCLUDE: "share/read/MemoryAndPointers1.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Dynamic arrays
-# #+INCLUDE: "share/read/DynamicArrays.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Lab: Pointers and memory
-# #+INCLUDE: "cs235/student-repo/wk05_Pointers/instructions.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ------------------------------------------------------------------------------
-# * Week 6: Polymorphism and static members
-# 
-# ** Intro: Polymorphism
-# #+INCLUDE: "share/read/Polymorphism.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Intro: Static
-# #+INCLUDE: "share/read/Static.org"
-# 
-# #+BEGIN_LATEX
-# \newpage
-# #+END_LATEX
-# 
-# ** Lab: Polymorphism and static
-# #+INCLUDE: "share/student-repo/wk06_PolymorphismStatic/instructions.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# 
-# ------------------------------------------------------------------------------
-# * Week 7: Smart pointers
-# 
-# ** Intro: Smart pointers
-# #+INCLUDE: "cs235/read/SmartPointers.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# 
-# ** Lab: Smart pointers (Optional/extra credit)
-# #+INCLUDE: "cs235/student-repo/wk07_SmartPointers/instructions.org"
-# 
-# ------------------------------------------------------------------------------
-# * Week 8: Algorithm efficiency
-# 
-# ** Intro: Algorithm efficiency
-# #+INCLUDE: "share/read/AlgorithmEfficiency.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# ------------------------------------------------------------------------------
-# * Week 9: Recursion
-# 
-# ** Intro: Recursion
-# #+INCLUDE: "share/read/Recursion.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# 
-# ** Lab: Recursion
-# #+INCLUDE: "share/student-repo/wk09_Recursion/instructions.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# ------------------------------------------------------------------------------
-# * Week 11: Anonymous functions
-# 
-# ** Intro: Anonymous functions
-# #+INCLUDE: "cs235/read/AnonymousFunctions.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# 
-# ** Lab: Anonymous functions (Optional/extra credit)
-# #+INCLUDE: "cs235/student-repo/wk11_AnonymousFunctions/instructions.org"
-# 
-#  #+BEGIN_LATEX
-#  \newpage
-#  #+END_LATEX
-# ------------------------------------------------------------------------------
-# * Common general issues
-# #+INCLUDE: "../reference/common_errors.org"
-# 
-# * Common mac-related issues
-# #+INCLUDE: "../reference/mac.org"
-# 
-# ------------------------------------------------------------------------------
-# * Syllabus
-# #+INCLUDE: "syllabus_cs235.org"
-# 
+#+INCLUDE: "startercode.org"

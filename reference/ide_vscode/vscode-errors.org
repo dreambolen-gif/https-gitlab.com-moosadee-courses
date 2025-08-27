@@ -1,14 +1,9 @@
 # -*- mode: org -*-
-#+TITLE: RW's courses - Quick reference
-#+AUTHOR: Rachel Wil Sha "Moose" Singh
-
-#+OPTIONS: toc:nil
-#+OPTIONS: num:nil
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
-* VSCode: Please clean your repository working tree before checkout.
+* *VSCode: Please clean your repository working tree before checkout.*
 This means you have pending changes that you have not yet committed and thus
 backed up. Either revert files you don't need the changes of or add them to
 a changeset and create a commit, then you should be able to sync your code.
@@ -17,7 +12,7 @@ a changeset and create a commit, then you should be able to sync your code.
 \vspace{1cm}
 #+END_LATEX
 
-* VSCode: Can't push refs to remote. Try running "Pull" first to integrate your changes.
+* *VSCode: Can't push refs to remote. Try running "Pull" first to integrate your changes.*
 
 Make sure to sync your changes to get latest from the server.
 

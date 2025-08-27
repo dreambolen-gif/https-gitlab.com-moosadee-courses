@@ -1,14 +1,9 @@
 # -*- mode: org -*-
-#+TITLE: RW's courses - Quick reference
-#+AUTHOR: Rachel Wil Sha "Moose" Singh
-
-#+OPTIONS: toc:nil
-#+OPTIONS: num:nil
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
-* Error: "Attempting to check in one or more blobs which exceed the limit"
+* *Error: "Attempting to check in one or more blobs which exceed the limit"*
 
 Particularly with CS 250, this might occur for your CSV data file.
 You will want to make sure you /don't/ commit the CSV file to your

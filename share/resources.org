@@ -1,10 +1,5 @@
 
-* Student resources
-   :PROPERTIES:
-   :UNNUMBERED: notoc
-   :END:
-
-** How do I get accommodations? - Access Services
+* *How do I get accommodations? - Access Services*
 
 https://www.jccc.edu/student-resources/access-services/
 
@@ -14,7 +9,7 @@ accommodations, note-taking assistance, sign language interpreting
 services, audiobooks/alternative text and assistive technology.
 
 
-** What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center
+* *What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center*
 
 https://www.jccc.edu/student-resources/basic-needs-center/
 
@@ -26,7 +21,7 @@ experiencing food or housing insecurity, or other hardships,
 stop by COM 319 and visit with our helpful staff.
 
 
-** Is there someone I can talk to for my degree plan? - Academic Advising
+* *Is there someone I can talk to for my degree plan? - Academic Advising*
 
 https://www.jccc.edu/student-resources/academic-counseling/
 
@@ -41,7 +36,7 @@ JCCC has advisors to help you with:
 - If there’s a hold on your account due to test scores, academic
   probation or suspension, you are required to meet with a counselor.
 
-** Is there someone I can talk to for emotional support? - Personal Counseling
+* *Is there someone I can talk to for emotional support? - Personal Counseling*
 
 https://www.jccc.edu/student-resources/personal-counseling/
 
@@ -51,7 +46,7 @@ assist with personal issues and make referrals to appropriate
 agencies when needed.
 
 
-** How do I get a tutor? - The Academic Achievement Center
+* *How do I get a tutor? - The Academic Achievement Center*
 
 https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/
 
@@ -63,14 +58,14 @@ with specific courses and college study skills. You can sign
 up for workshops to get off to a Smart Start in your semester
 or analyze your exam scores!
 
-** What job resources are there? - The Career Development Center
+* *What job resources are there? - The Career Development Center*
 
 [[https://www.jccc.edu/student-resources/career-development/]]
 
 The CDC can help with reviewing resumes, doing mock interviews, checking out
 job and internship postings, connecting to companies and more.
 
-** How can I report ethical concerns? - Ethics Report Line
+* *How can I report ethical concerns? - Ethics Report Line*
 
 https://www.jccc.edu/about/leadership-governance/administration/audit-advisory/ethics-line/
 
@@ -78,6 +73,6 @@ You can report instances of discrimination and other ethical issues
 to JCCC via the EthicsPoint line.
 
 
-** What other student resources are there? - Student Resources Directory
+* *What other student resources are there? - Student Resources Directory*
 
 https://www.jccc.edu/student-resources/
