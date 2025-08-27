@@ -127,6 +127,49 @@
 #+END_mdframed
 
 
+* U04 Lab: Templates and Friends
+
+** U04P1
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*main.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "labs/TemplatesFriends/practice1_friends/main.cpp" src cpp
+#+END_mdframed
+
+** U04P2
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*Products.h:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "labs/TemplatesFriends/practice2_templates/Products.h" src cpp
+#+END_mdframed
+
+*Products.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "labs/TemplatesFriends/practice2_templates/Products.cpp" src cpp
+#+END_mdframed
+
+*Functions.h:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "labs/TemplatesFriends/practice2_templates/Functions.h" src cpp
+#+END_mdframed
+
+*main.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "labs/TemplatesFriends/practice2_templates/main.cpp" src cpp
+#+END_mdframed
+
+
 
 
 

@@ -423,18 +423,28 @@ I'll still be in class, but no new topics and nothing due this week.
   The solutions for each practice program are included in the
   "SOLUTIONS" subfolder that comes with the starter code.
 
-- Turning in on Canvas: :: Submit the source code files - DO NOT ZIP THEM!
+- Turning in on Canvas: :: Submit the source code files - you can zip 'em if you want.
 
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
 
+*Opening a lab practice program:*
 
-\dirsection{Opening a lab practice program:}
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../images/reference/vscode/vscode_open1b.png]]
 
-| \includegraphics[width=0.3\textwidth]{../images/reference/vscode/vscode_open1b.png} | \includegraphics[width=0.6\textwidth]{../images/reference/vscode/vscode_openfolder.png} |
+#+ATTR_LATEX: :width 0.6\textwidth
+[[file:../images/reference/vscode/vscode_openfolder.png]]
 
 Use *File -> Open Folder* and go INSIDE the lab folder and OPEN a *practice*
 program folder.
 
-\dirsection{Building your source code into a program:}
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Building your source code into a program:*
 
 In VS Codium/Code, open the *Terminal* by going to *View -> Terminal*.
 Use the =g++= program to compile the source code:
@@ -448,22 +458,38 @@ If no =-o= flag is set, the default program name will be =a.exe= (Windows) or
 If there are syntax errors they will be reported after this command. If nothing
 is displayed then that means the build was successful.
 
-\dirsection{Running your program:}
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Running your program:*
 
 Run your program in the terminal with:
 
 | *No arguments* | =./PROGRAM.exe=                |
 | *Arguments*    | =./PROGRAM.exe arg1 arg2 arg3= |
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 
 *** U02 Lab: CS 200 Review
 
-#+INCLUDE: "labs/CS200Review/instructions.org"
+Starter code:
+[[*U02 Lab: CS 200 Review][Textbook]]
+/ [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/CS200Review/?ref_type=heads][Web]]
 
-*** U03 Lab: Templates
+Instructions are in the code.
 
-*** U04 Lab: Friends
+# .. # #+INCLUDE: "labs/CS200Review/instructions.org"
+
+*** U04 Lab: Templates and Friends
+
+Starter code:
+[[* U04 Lab: Templates and Friends][Textbook]]
+/ [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/TemplatesFriends/?ref_type=heads][Web]]
+
+
 
 *** U05 Lab: Standard Template Library
 

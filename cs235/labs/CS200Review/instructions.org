@@ -4,10 +4,3 @@
 #+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
 #+LATEX_HEADER: \usepackage{mdframed}
 
-Starter code:
-[[*U02 Lab: CS 200 Review][Textbook]]
-/ [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/CS200Review/?ref_type=heads][Web]]
-
-* *Practice 1: C++ basics*
-
-blahblahblah
