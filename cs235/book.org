@@ -1,4 +1,4 @@
-2# -*- mode: org -*-
+# -*- mode: org -*-
 
 #+TITLE: CS 235: Object Oriented Programming using C++ (Fall 2025)
 #+AUTHOR: Rachel Wil Sha "Moose" Singh
@@ -458,6 +458,8 @@ Run your program in the terminal with:
 \newpage
 
 *** U02 Lab: CS 200 Review
+
+#+INCLUDE: "labs/CS200Review/instructions.org"
 
 *** U03 Lab: Templates
 

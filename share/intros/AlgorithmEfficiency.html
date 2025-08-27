@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 14:45 -->
+<!-- 2025-08-27 Wed 16:12 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,32 +233,32 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org2b53e2c">1. <b>Introduction: Algorithm Efficiency (and why we care)</b></a></li>
-<li><a href="#orged4fc69">2. <b>Example: Fibonacci sequence, iterative and recursive</b></a></li>
-<li><a href="#orga7312ac">3. <b>Big-O Notation and Growth Rates</b></a>
+<li><a href="#org1282f9a">1. <b>Introduction: Algorithm Efficiency (and why we care)</b></a></li>
+<li><a href="#org67da4b3">2. <b>Example: Fibonacci sequence, iterative and recursive</b></a></li>
+<li><a href="#org26eaad5">3. <b>Big-O Notation and Growth Rates</b></a>
 <ul>
-<li><a href="#orgf44a3a2">3.1. <b>Constant time, \(O(1)\)</b></a></li>
-<li><a href="#orgefbd77a">3.2. <b>Logarithmic time, \(O(log(n))\)</b></a></li>
-<li><a href="#org28c728e">3.3. <b>Linear time, \(O(n)\)</b></a></li>
-<li><a href="#org79f16d9">3.4. <b>Quadratic time, \(O(n^2)\)</b></a></li>
-<li><a href="#orgec9380a">3.5. <b>Cubic time, \(O(n^3)\)</b></a></li>
-<li><a href="#orgf1fc591">3.6. <b>Exponential time, \(O(2^n)\)</b></a></li>
+<li><a href="#org7f04efd">3.1. <b>Constant time, \(O(1)\)</b></a></li>
+<li><a href="#org14be71e">3.2. <b>Logarithmic time, \(O(log(n))\)</b></a></li>
+<li><a href="#org60a64cc">3.3. <b>Linear time, \(O(n)\)</b></a></li>
+<li><a href="#org1891f1c">3.4. <b>Quadratic time, \(O(n^2)\)</b></a></li>
+<li><a href="#orgbca0254">3.5. <b>Cubic time, \(O(n^3)\)</b></a></li>
+<li><a href="#orgaa15933">3.6. <b>Exponential time, \(O(2^n)\)</b></a></li>
 </ul>
 </li>
-<li><a href="#org55998db">4. <b>Counting commands</b></a>
+<li><a href="#org71e83a7">4. <b>Counting commands</b></a>
 <ul>
-<li><a href="#org804c0ae">4.1. <b>Example 1</b></a></li>
-<li><a href="#org462bb37">4.2. <b>Example 2</b></a></li>
-<li><a href="#org881c1bb">4.3. <b>Example 3</b></a></li>
-<li><a href="#org40817d1">4.4. <b>Example 4</b></a></li>
+<li><a href="#org048eed7">4.1. <b>Example 1</b></a></li>
+<li><a href="#orgfa6f7c6">4.2. <b>Example 2</b></a></li>
+<li><a href="#org9215ef5">4.3. <b>Example 3</b></a></li>
+<li><a href="#org101a489">4.4. <b>Example 4</b></a></li>
 </ul>
 </li>
-<li><a href="#org9f57b33">5. <b>Identifying growth rates</b></a></li>
+<li><a href="#org5dcfd19">5. <b>Identifying growth rates</b></a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org2b53e2c" class="outline-2">
-<h2 id="org2b53e2c"><span class="section-number-2">1.</span> <b>Introduction: Algorithm Efficiency (and why we care)</b></h2>
+<div id="outline-container-org1282f9a" class="outline-2">
+<h2 id="org1282f9a"><span class="section-number-2">1.</span> <b>Introduction: Algorithm Efficiency (and why we care)</b></h2>
 <div class="outline-text-2" id="text-1">
 <p>
 <b>Processing power</b> continues increasing as time moves forward. Many
@@ -287,7 +287,7 @@ time to process that data goes up quadratically.
 </p>
 
 
-<div id="org85c5af7" class="figure">
+<div id="org2d12699" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/quadratic.png" alt="quadratic.png" />
 </p>
 </div>
@@ -381,7 +381,7 @@ make design decisions on what is the best option for our software.
 </p>
 
 
-<div class="LATEX" id="orgb672dbf">
+<div class="LATEX" id="org9c41d6f">
 <p>
 \vspace{1cm}
 </p>
@@ -389,8 +389,8 @@ make design decisions on what is the best option for our software.
 </div>
 </div>
 </div>
-<div id="outline-container-orged4fc69" class="outline-2">
-<h2 id="orged4fc69"><span class="section-number-2">2.</span> <b>Example: Fibonacci sequence, iterative and recursive</b></h2>
+<div id="outline-container-org67da4b3" class="outline-2">
+<h2 id="org67da4b3"><span class="section-number-2">2.</span> <b>Example: Fibonacci sequence, iterative and recursive</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 As an example, you shouldn't use a recursive algorithm to generate
@@ -399,7 +399,7 @@ the sum of the two previous items: \(F_n = F_{n-1} + F_{n-2}\)). It's
 just not as efficient! Let's look at generating the string of numbers:
 </p>
 
-<div class="LATEX" id="org2c0a779">
+<div class="LATEX" id="orgd5c19f4">
 <p>
 \vspace{0.5cm}
 </p>
@@ -410,7 +410,7 @@ just not as efficient! Let's look at generating the string of numbers:
 1, 1, 2, 3, 5, 8, 13, 21, 34, 55
 </p>
 
-<div class="LATEX" id="org95b36e6">
+<div class="LATEX" id="org1a3d36a">
 <p>
 \vspace{0.5cm}
 </p>
@@ -423,7 +423,7 @@ using a loop. However, we could also figure it out with a recursive
 approach, though the recursive approach is much less efficient.
 </p>
 
-<div class="LATEX" id="orgebc4be4">
+<div class="LATEX" id="org12614df">
 <p>
 \vspace{0.5cm}
 </p>
@@ -518,7 +518,7 @@ given number of the Fibonacci sequence. The amount of time the loop
 </tbody>
 </table>
 
-<div class="LATEX" id="org1b82a5c">
+<div class="LATEX" id="org0febece">
 <p>
 \vspace{0.5cm}
 </p>
@@ -605,7 +605,7 @@ recompute \(Fib(n-1)\) and \(Fib(n-2)\) each time&#x2026;
 </tbody>
 </table>
 
-<div class="LATEX" id="org41811d3">
+<div class="LATEX" id="org317c4f8">
 <p>
 \vspace{0.5cm}
 </p>
@@ -620,7 +620,7 @@ rises linearly, the amount of iterations goes up <b>exponentially</b>.
 </p>
 
 
-<div id="orgb894fc7" class="figure">
+<div id="orgc78270d" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/fib.png" alt="fib.png" />
 </p>
 </div>
@@ -637,7 +637,7 @@ For small amounts this might not be too bad. However, if we were generating a Fi
 </p>
 
 
-<div id="org7b8f3df" class="figure">
+<div id="org43cd608" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/fib2.png" alt="fib2.png" />
 </p>
 </div>
@@ -655,7 +655,7 @@ increase is still <i>much faster</i> than each \(Fib(n)\) calling \(Fib(n-1)\)
 and \(Fib(n-2)\) recursively.
 </p>
 
-<div class="LATEX" id="org19bcc33">
+<div class="LATEX" id="orgb94ee03">
 <p>
 \vspace{1cm}
 </p>
@@ -663,11 +663,11 @@ and \(Fib(n-2)\) recursively.
 </div>
 </div>
 </div>
-<div id="outline-container-orga7312ac" class="outline-2">
-<h2 id="orga7312ac"><span class="section-number-2">3.</span> <b>Big-O Notation and Growth Rates</b></h2>
+<div id="outline-container-org26eaad5" class="outline-2">
+<h2 id="org26eaad5"><span class="section-number-2">3.</span> <b>Big-O Notation and Growth Rates</b></h2>
 <div class="outline-text-2" id="text-3">
 
-<div id="org8bbcfbb" class="figure">
+<div id="org6edeab3" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/complexity.png" alt="complexity.png" />
 </p>
 </div>
@@ -730,18 +730,18 @@ of an algorithm. Some of the rates we care about are:
 
 
 
-<div class="LATEX" id="org4892b31">
+<div class="LATEX" id="org84755d0">
 <p>
 \vspace{1cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-orgf44a3a2" class="outline-3">
-<h3 id="orgf44a3a2"><span class="section-number-3">3.1.</span> <b>Constant time, \(O(1)\)</b></h3>
+<div id="outline-container-org7f04efd" class="outline-3">
+<h3 id="org7f04efd"><span class="section-number-3">3.1.</span> <b>Constant time, \(O(1)\)</b></h3>
 <div class="outline-text-3" id="text-3-1">
 
-<div id="org62cd2e9" class="figure">
+<div id="orgb18cba9" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/constant.png" alt="constant.png" />
 </p>
 </div>
@@ -760,7 +760,7 @@ what the values of <b><i>a</i></b>, <b><i>b</i></b>, and <b><i>c</i></b> are.
 </pre>
 </div>
 
-<div class="LATEX" id="orgb452e13">
+<div class="LATEX" id="org07b98c6">
 <p>
 \vspace{0.5cm}
 </p>
@@ -768,11 +768,11 @@ what the values of <b><i>a</i></b>, <b><i>b</i></b>, and <b><i>c</i></b> are.
 </div>
 </div>
 </div>
-<div id="outline-container-orgefbd77a" class="outline-3">
-<h3 id="orgefbd77a"><span class="section-number-3">3.2.</span> <b>Logarithmic time, \(O(log(n))\)</b></h3>
+<div id="outline-container-org14be71e" class="outline-3">
+<h3 id="org14be71e"><span class="section-number-3">3.2.</span> <b>Logarithmic time, \(O(log(n))\)</b></h3>
 <div class="outline-text-3" id="text-3-2">
 
-<div id="orgcfcf46e" class="figure">
+<div id="orga571ae2" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/log.png" alt="log.png" />
 </p>
 </div>
@@ -802,7 +802,7 @@ will result in a logarithmic growth rate.
 </div>
 
 
-<div class="LATEX" id="org741271b">
+<div class="LATEX" id="org1742ba9">
 <p>
 \vspace{1cm}
 </p>
@@ -810,11 +810,11 @@ will result in a logarithmic growth rate.
 </div>
 </div>
 </div>
-<div id="outline-container-org28c728e" class="outline-3">
-<h3 id="org28c728e"><span class="section-number-3">3.3.</span> <b>Linear time, \(O(n)\)</b></h3>
+<div id="outline-container-org60a64cc" class="outline-3">
+<h3 id="org60a64cc"><span class="section-number-3">3.3.</span> <b>Linear time, \(O(n)\)</b></h3>
 <div class="outline-text-3" id="text-3-3">
 
-<div id="org572ddf9" class="figure">
+<div id="org7511ae9" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/linear.png" alt="linear.png" />
 </p>
 </div>
@@ -840,7 +840,7 @@ If there is some scenario that causes the loop to halve its range each
 time, then its growth rate would be <i>less than linear</i>: as <i>(log(n))</i>.
 </p>
 
-<div class="LATEX" id="org66c5a4c">
+<div class="LATEX" id="orgacc6ce6">
 <p>
 \vspace{0.5cm}
 </p>
@@ -848,11 +848,11 @@ time, then its growth rate would be <i>less than linear</i>: as <i>(log(n))</i>.
 </div>
 </div>
 </div>
-<div id="outline-container-org79f16d9" class="outline-3">
-<h3 id="org79f16d9"><span class="section-number-3">3.4.</span> <b>Quadratic time, \(O(n^2)\)</b></h3>
+<div id="outline-container-org1891f1c" class="outline-3">
+<h3 id="org1891f1c"><span class="section-number-3">3.4.</span> <b>Quadratic time, \(O(n^2)\)</b></h3>
 <div class="outline-text-3" id="text-3-4">
 
-<div id="orgea07082" class="figure">
+<div id="orgcec67ed" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/_quadraticB.png" alt="_quadraticB.png" />
 </p>
 </div>
@@ -877,7 +877,7 @@ then we would need 10 rows and 10 columns, giving us <i>10<sup>2</sup> = 100</i>
 </pre>
 </div>
 
-<div class="LATEX" id="org75074af">
+<div class="LATEX" id="org8e59c1a">
 <p>
 \vspace{0.5cm}
 </p>
@@ -885,11 +885,11 @@ then we would need 10 rows and 10 columns, giving us <i>10<sup>2</sup> = 100</i>
 </div>
 </div>
 </div>
-<div id="outline-container-orgec9380a" class="outline-3">
-<h3 id="orgec9380a"><span class="section-number-3">3.5.</span> <b>Cubic time, \(O(n^3)\)</b></h3>
+<div id="outline-container-orgbca0254" class="outline-3">
+<h3 id="orgbca0254"><span class="section-number-3">3.5.</span> <b>Cubic time, \(O(n^3)\)</b></h3>
 <div class="outline-text-3" id="text-3-5">
 
-<div id="orga80c316" class="figure">
+<div id="orgcde1896" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/cubic.png" alt="cubic.png" />
 </p>
 </div>
@@ -917,7 +917,7 @@ result, having three nested loops iterating \(n\) times each gives us a
 
 
 
-<div class="LATEX" id="org6596662">
+<div class="LATEX" id="orga06649f">
 <p>
 \vspace{0.5cm}
 </p>
@@ -925,11 +925,11 @@ result, having three nested loops iterating \(n\) times each gives us a
 </div>
 </div>
 </div>
-<div id="outline-container-orgf1fc591" class="outline-3">
-<h3 id="orgf1fc591"><span class="section-number-3">3.6.</span> <b>Exponential time, \(O(2^n)\)</b></h3>
+<div id="outline-container-orgaa15933" class="outline-3">
+<h3 id="orgaa15933"><span class="section-number-3">3.6.</span> <b>Exponential time, \(O(2^n)\)</b></h3>
 <div class="outline-text-3" id="text-3-6">
 
-<div id="org60af300" class="figure">
+<div id="org424e3af" class="figure">
 <p><img src="../../images/bytopic/algorithm-efficiency/exponential.png" alt="exponential.png" />
 </p>
 </div>
@@ -957,7 +957,7 @@ that many more operations.
 
 
 
-<div class="LATEX" id="org6d21326">
+<div class="LATEX" id="orgc38391a">
 <p>
 \vspace{2cm}
 </p>
@@ -966,8 +966,8 @@ that many more operations.
 </div>
 </div>
 </div>
-<div id="outline-container-org55998db" class="outline-2">
-<h2 id="org55998db"><span class="section-number-2">4.</span> <b>Counting commands</b></h2>
+<div id="outline-container-org71e83a7" class="outline-2">
+<h2 id="org71e83a7"><span class="section-number-2">4.</span> <b>Counting commands</b></h2>
 <div class="outline-text-2" id="text-4">
 <p>
 We are more interested in generalizations about efficiency, but for
@@ -990,8 +990,8 @@ And note, we don't count the function header and opening/closing
 curly braces as a command. Only the contents of the function.
 </p>
 </div>
-<div id="outline-container-org804c0ae" class="outline-3">
-<h3 id="org804c0ae"><span class="section-number-3">4.1.</span> <b>Example 1</b></h3>
+<div id="outline-container-org048eed7" class="outline-3">
+<h3 id="org048eed7"><span class="section-number-3">4.1.</span> <b>Example 1</b></h3>
 <div class="outline-text-3" id="text-4-1">
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
@@ -1017,8 +1017,8 @@ just be executing <i>one arithmetic command</i>.
 </p>
 </div>
 </div>
-<div id="outline-container-org462bb37" class="outline-3">
-<h3 id="org462bb37"><span class="section-number-3">4.2.</span> <b>Example 2</b></h3>
+<div id="outline-container-orgfa6f7c6" class="outline-3">
+<h3 id="orgfa6f7c6"><span class="section-number-3">4.2.</span> <b>Example 2</b></h3>
 <div class="outline-text-3" id="text-4-2">
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
@@ -1056,8 +1056,8 @@ the "if" statements are essentially negligible, time-complexity-wise.
 </p>
 </div>
 </div>
-<div id="outline-container-org881c1bb" class="outline-3">
-<h3 id="org881c1bb"><span class="section-number-3">4.3.</span> <b>Example 3</b></h3>
+<div id="outline-container-org9215ef5" class="outline-3">
+<h3 id="org9215ef5"><span class="section-number-3">4.3.</span> <b>Example 3</b></h3>
 <div class="outline-text-3" id="text-4-3">
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
@@ -1087,8 +1087,8 @@ case, with just the one loop, this is a <b>linear</b> time increase.
 </p>
 </div>
 </div>
-<div id="outline-container-org40817d1" class="outline-3">
-<h3 id="org40817d1"><span class="section-number-3">4.4.</span> <b>Example 4</b></h3>
+<div id="outline-container-org101a489" class="outline-3">
+<h3 id="org101a489"><span class="section-number-3">4.4.</span> <b>Example 4</b></h3>
 <div class="outline-text-3" id="text-4-4">
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Func</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">n</span> <span style="color: #3a81c3;">)</span>
@@ -1128,7 +1128,7 @@ be processed <i>n<sup>2</sup></i> amount of times. This increase is <b>quadratic
 </p>
 
 
-<div class="LATEX" id="orgb2f9727">
+<div class="LATEX" id="orgdffb120">
 <p>
 \vspace{2cm}
 </p>
@@ -1137,8 +1137,8 @@ be processed <i>n<sup>2</sup></i> amount of times. This increase is <b>quadratic
 </div>
 </div>
 </div>
-<div id="outline-container-org9f57b33" class="outline-2">
-<h2 id="org9f57b33"><span class="section-number-2">5.</span> <b>Identifying growth rates</b></h2>
+<div id="outline-container-org5dcfd19" class="outline-2">
+<h2 id="org5dcfd19"><span class="section-number-2">5.</span> <b>Identifying growth rates</b></h2>
 <div class="outline-text-2" id="text-5">
 <p>
 We were just counting amount of commands or iterations for a function,
@@ -1207,7 +1207,7 @@ more to figure out its actual growth rate.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 14:45</p>
+<p class="date">Created: 2025-08-27 Wed 16:12</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

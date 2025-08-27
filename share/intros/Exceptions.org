@@ -200,7 +200,7 @@ specify possible exceptions thrown.
 * *Common error in student implementations*
 
 #+ATTR_LATEX: :width \textwidth
-[[file:images/reading_u11_Exceptions_trycatch.png]]
+[[file:../../images/bytopic/exceptions/trycatch.png]]
 
 A common error I see students make is to put the *try*, *catch*, and
 *throw* statements /all in one function/. This defeats the point of

@@ -1,7 +1,7 @@
 * *How do we test?*
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../../images/errorinmain.png]]
+[[file:../../images/general/error-in-main.png]]
 
 How do you know that your program actually works? Especially as it gets more complex?
 
@@ -14,7 +14,7 @@ For the most basic tests, we investigate a portion of code and ask, "Given some 
 * Writing tests first?
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../../images/tests.png]]
+[[file:../../images/bytopic/testing/tests.png]]
 
 Notice that you don't actually need to know /what/ is in the /function/ before you write tests for it. Knowing what the program is /supposed to do/, you can figure out a set of inputs and outputs that it ought to have.
 
@@ -25,7 +25,7 @@ Often, it is very useful to write your *test cases* prior to actually writing an
 * Multiple test cases
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../../images/itworks.png]]
+[[file:../../images/general/hopeitworks.png]]
 
 It isn't good enough to write one single test case. Often, you will want to have enough test cases to check for as many possibilities as possible - though we can't write an infinite amount. So sometimes, it's best to just write tests for reasonable outcomes, including potential errors.
 
@@ -36,7 +36,7 @@ When we eventually write code to do our testing for us, we can have the program 
 * Example 1
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../../images/coworker-maryam.png]]
+[[file:../../images/general/coworker-maryam.png]]
 
 Let's say your coworker Maryam is writing code for a new feature and you're writing the tests. You both have the requirements, so you can both work at the same time.
 
@@ -47,7 +47,7 @@ For the program, it takes in a list of grades (4.0 being 'A', 3.0 being 'B', 2.0
 * Example 2
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../../images/coworker-andre.png]]
+[[file:../../images/general/coworker-andre.png]]
 
 Now your coworker André is working on another part of the program, and you're writing the tests.
 
@@ -58,7 +58,7 @@ The program takes in the price of a given textbook title, and an amount of that 
 * Reminder
 
 #+ATTR_LATEX: :width 0.5\textwidth
-[[file:../../../images/reminder.png]]
+[[file:../../images/general/reminder.png]]
 
 Takeaways:
 

@@ -177,6 +177,7 @@ and $Fib(n-2)$ recursively.
 
 * *Big-O Notation and Growth Rates*
 
+#+ATTR_LATEX: :width 0.5\textwidth
 [[file:../../images/bytopic/algorithm-efficiency/complexity.png]]
 
 For the most part, we don't care much about the exact amount of times

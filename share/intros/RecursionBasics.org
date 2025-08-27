@@ -372,31 +372,6 @@ say we're searching for a folder where you store your Recursion homework.
 We will begin searching at the top-most folder of the computer.
 The algorithm would then run like...
 
-| ...                                              | ...                                              | ...                                             |
-|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
-| 1. folder = "C:",                                | 2. folder = "work",                              | 3. folder = "C:"                                |
-| [[file:images/reading_u14_Recursion_traverse1.png]]  | [[file:images/reading_u14_Recursion_traverse2.png]]  | [[file:images/reading_u14_Recursion_traverse1.png]] |
-| Is this "Recursion"? No.                         | Is this "Recursion"? No.                         | Are there subfolders? Yes.                      |
-| Are there subfolders? Yes.                       | Are there subfolders? No.                        | Then, search next subfolder.                    |
-| Then, search first subfolder.                    | Return.                                          |                                                 |
-|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
-| 4. folder = "school"                             | 5. folder = "cs210"                              | 6. folder = "school"                            |
-| [[file:images/reading_u14_Recursion_traverse3.png]]  | [[file:images/reading_u14_Recursion_traverse4.png]]  | [[file:images/reading_u14_Recursion_traverse5.png]] |
-| Is this "Recursion"? No.                         | Is this "Recursion"? No.                         | Are there subfolders? Yes.                      |
-| Are there subfolders? Yes.                       | Are there subfolders? No.                        | Then, search next subfolder.                    |
-| Then, search next subfolder.                     | Return.                                          |                                                 |
-|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
-| 7. folder = "cs235"                              | 8.                                               | 9.                                              |
-| [[file:images/reading_u14_Recursion_traverse6.png]]  | [[file:images/reading_u14_Recursion_traverse8.png]]  | [[file:images/reading_u14_Recursion_traverse9.png]] |
-| Is this "Recursion"? No.                         | folder = "Recursion"                             | folder = "cs235"                                |
-| Are there subfolders? Yes.                       | Is this "Recursion"? Yes.                        | Return *Recursion*.                             |
-| Then, search the first subfolder.                | Return *Recursion*.                              |                                                 |
-|--------------------------------------------------+--------------------------------------------------+-------------------------------------------------|
-| 10.  folder = "school"                           | 11. folder = "C:"                                |                                                 |
-| [[file:images/reading_u14_Recursion_traverse10.png]] | [[file:images/reading_u14_Recursion_traverse11.png]] |                                                 |
-| Return *Recursion*.                              | Return *Recursion*.                              |                                                 |
-
-
 Let's say we have a recursive function, =Find( FOLDERNAME, currentFolder )=.
 
 #+INCLUDE: "../../latex/new-paragraph.org"

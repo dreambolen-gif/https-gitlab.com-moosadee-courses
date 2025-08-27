@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 15:27 -->
+<!-- 2025-08-27 Wed 16:18 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,28 +233,28 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgf23a2dd">1. <b>Examples of recursion in math</b></a>
+<li><a href="#org9b6a24c">1. <b>Examples of recursion in math</b></a>
 <ul>
-<li><a href="#org6a0f4bc">1.1. <b>Example: Summation:</b></a></li>
-<li><a href="#org32ae1a4">1.2. <b>Example: Factorials:</b></a></li>
+<li><a href="#orgd175d74">1.1. <b>Example: Summation:</b></a></li>
+<li><a href="#org3683977">1.2. <b>Example: Factorials:</b></a></li>
 </ul>
 </li>
-<li><a href="#org0dd8504">2. <b>Recursion in programming</b></a>
+<li><a href="#orgd64eb2a">2. <b>Recursion in programming</b></a>
 <ul>
-<li><a href="#orgfa51f1b">2.1. <b>Recursion basics</b></a></li>
-<li><a href="#orgbff7b5a">2.2. <b>Breaking down problems into recursive solutions</b></a>
+<li><a href="#orgb48984a">2.1. <b>Recursion basics</b></a></li>
+<li><a href="#org1997f2d">2.2. <b>Breaking down problems into recursive solutions</b></a>
 <ul>
-<li><a href="#orgb53d8d7">2.2.1. <b>Example: Summation</b></a></li>
-<li><a href="#org8a18596">2.2.2. <b>Example: Draw a line</b></a></li>
-<li><a href="#orgcd6f60b">2.2.3. <b>Example: Counting up</b></a></li>
+<li><a href="#org3689357">2.2.1. <b>Example: Summation</b></a></li>
+<li><a href="#orge073949">2.2.2. <b>Example: Draw a line</b></a></li>
+<li><a href="#org3c41f19">2.2.3. <b>Example: Counting up</b></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#orgaaaef82">3. <b>A case for recursion</b></a>
+<li><a href="#orgd12e379">3. <b>A case for recursion</b></a>
 <ul>
-<li><a href="#org80cb514">3.1. <b>Example: Searching a File System</b></a></li>
-<li><a href="#org700eee0">3.2. <b>Example: Solving a maze</b></a></li>
+<li><a href="#orgcdb1775">3.1. <b>Example: Searching a File System</b></a></li>
+<li><a href="#org7a373ff">3.2. <b>Example: Solving a maze</b></a></li>
 </ul>
 </li>
 </ul>
@@ -270,8 +270,8 @@
 </ul>
 
 <hr />
-<div id="outline-container-orgf23a2dd" class="outline-2">
-<h2 id="orgf23a2dd"><span class="section-number-2">1.</span> <b>Examples of recursion in math</b></h2>
+<div id="outline-container-org9b6a24c" class="outline-2">
+<h2 id="org9b6a24c"><span class="section-number-2">1.</span> <b>Examples of recursion in math</b></h2>
 <div class="outline-text-2" id="text-1">
 <p>
 Recursion is a manner of solving a problem by breaking it down into
@@ -279,18 +279,18 @@ smaller pieces - and those smaller pieces are solved in the same way
 as the big-picture version.
 </p>
 
-<div class="LATEX" id="orge138312">
+<div class="LATEX" id="orgaee9719">
 <p>
 \textcolor{white}{~\\}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org6a0f4bc" class="outline-3">
-<h3 id="org6a0f4bc"><span class="section-number-3">1.1.</span> <b>Example: Summation:</b></h3>
+<div id="outline-container-orgd175d74" class="outline-3">
+<h3 id="orgd175d74"><span class="section-number-3">1.1.</span> <b>Example: Summation:</b></h3>
 <div class="outline-text-3" id="text-1-1">
 
-<div id="org23d6364" class="figure">
+<div id="org4faaeda" class="figure">
 <p><img src="../../images/bytopic/recursion/recursionB.png" alt="recursionB.png" />
 </p>
 </div>
@@ -319,7 +319,7 @@ at \(i=6\), plus the sum from \(i = 1\) to \(5\).
 </p>
 
 
-<div class="LATEX" id="orgde00f8a">
+<div class="LATEX" id="orga29aba3">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -461,7 +461,7 @@ Now we start substituting this value back for each step&#x2026;
 </tbody>
 </table>
 
-<div class="LATEX" id="orgc42e481">
+<div class="LATEX" id="org3c12977">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -469,11 +469,11 @@ Now we start substituting this value back for each step&#x2026;
 </div>
 </div>
 </div>
-<div id="outline-container-org32ae1a4" class="outline-3">
-<h3 id="org32ae1a4"><span class="section-number-3">1.2.</span> <b>Example: Factorials:</b></h3>
+<div id="outline-container-org3683977" class="outline-3">
+<h3 id="org3683977"><span class="section-number-3">1.2.</span> <b>Example: Factorials:</b></h3>
 <div class="outline-text-3" id="text-1-2">
 
-<div id="orgd83a58d" class="figure">
+<div id="orgfdcea9d" class="figure">
 <p><img src="../../images/bytopic/recursion/factorial.png" alt="factorial.png" />
 </p>
 </div>
@@ -515,8 +515,8 @@ at it recursively.
 </div>
 </div>
 </div>
-<div id="outline-container-org0dd8504" class="outline-2">
-<h2 id="org0dd8504"><span class="section-number-2">2.</span> <b>Recursion in programming</b></h2>
+<div id="outline-container-orgd64eb2a" class="outline-2">
+<h2 id="orgd64eb2a"><span class="section-number-2">2.</span> <b>Recursion in programming</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 In programming, we usually approach problems <b>iteratively</b>, using a
@@ -550,15 +550,15 @@ solution. To be fair, though, many problems are <i>better solved</i> <i>iterativ
 So how do we know which method is better?
 </p>
 
-<div class="LATEX" id="org55de224">
+<div class="LATEX" id="org7d6a648">
 <p>
 \textcolor{white}{~\\}
 </p>
 
 </div>
 </div>
-<div id="outline-container-orgfa51f1b" class="outline-3">
-<h3 id="orgfa51f1b"><span class="section-number-3">2.1.</span> <b>Recursion basics</b></h3>
+<div id="outline-container-orgb48984a" class="outline-3">
+<h3 id="orgb48984a"><span class="section-number-3">2.1.</span> <b>Recursion basics</b></h3>
 <div class="outline-text-3" id="text-2-1">
 <p>
 When defining a problem recursively in programming, we need two things:
@@ -585,7 +585,7 @@ we call the same function again, but with updated arguments. For example:
 We can solve these basic math operations both iteratively and recursively:
 </p>
 
-<div class="LATEX" id="org9cfdb27">
+<div class="LATEX" id="org035395e">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -608,7 +608,7 @@ We can solve these basic math operations both iteratively and recursively:
 </pre>
 </div>
 
-<div class="LATEX" id="org114990e">
+<div class="LATEX" id="org513a9ae">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -628,7 +628,7 @@ We can solve these basic math operations both iteratively and recursively:
 </div>
 
 
-<div class="LATEX" id="org0229b37">
+<div class="LATEX" id="org22780c6">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -636,11 +636,11 @@ We can solve these basic math operations both iteratively and recursively:
 </div>
 </div>
 </div>
-<div id="outline-container-orgbff7b5a" class="outline-3">
-<h3 id="orgbff7b5a"><span class="section-number-3">2.2.</span> <b>Breaking down problems into recursive solutions</b></h3>
+<div id="outline-container-org1997f2d" class="outline-3">
+<h3 id="org1997f2d"><span class="section-number-3">2.2.</span> <b>Breaking down problems into recursive solutions</b></h3>
 <div class="outline-text-3" id="text-2-2">
 
-<div id="orgaaf84cf" class="figure">
+<div id="orgbc85251" class="figure">
 <p><img src="../../images/bytopic/recursion/stress.png" alt="stress.png" />
 </p>
 </div>
@@ -657,15 +657,15 @@ so don't worry if it's confusing at first.
 Let's tackle some basic design problems to practice.
 </p>
 
-<div class="LATEX" id="org0aa747b">
+<div class="LATEX" id="org3d348f6">
 <p>
 \textcolor{white}{~\\}
 </p>
 
 </div>
 </div>
-<div id="outline-container-orgb53d8d7" class="outline-4">
-<h4 id="orgb53d8d7"><span class="section-number-4">2.2.1.</span> <b>Example: Summation</b></h4>
+<div id="outline-container-org3689357" class="outline-4">
+<h4 id="org3689357"><span class="section-number-4">2.2.1.</span> <b>Example: Summation</b></h4>
 <div class="outline-text-4" id="text-2-2-1">
 <p>
 Try to convert the Summation function to be recursive. Think about what
@@ -690,7 +690,7 @@ and the <b>recursive case</b>. Use the Factorial function for reference.
 </pre>
 </div>
 
-<div class="LATEX" id="orgaa15375">
+<div class="LATEX" id="org59d3241">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -709,7 +709,7 @@ and the <b>recursive case</b>. Use the Factorial function for reference.
 </pre>
 </div>
 
-<div class="LATEX" id="org84fe709">
+<div class="LATEX" id="orgfa6cf4b">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -729,7 +729,7 @@ and the <b>recursive case</b>. Use the Factorial function for reference.
 </div>
 
 
-<div class="LATEX" id="orge8aba9a">
+<div class="LATEX" id="org830b3d2">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -737,8 +737,8 @@ and the <b>recursive case</b>. Use the Factorial function for reference.
 </div>
 </div>
 </div>
-<div id="outline-container-org8a18596" class="outline-4">
-<h4 id="org8a18596"><span class="section-number-4">2.2.2.</span> <b>Example: Draw a line</b></h4>
+<div id="outline-container-orge073949" class="outline-4">
+<h4 id="orge073949"><span class="section-number-4">2.2.2.</span> <b>Example: Draw a line</b></h4>
 <div class="outline-text-4" id="text-2-2-2">
 <p>
 Now let's make a function that
@@ -746,7 +746,7 @@ will draw a line of symbols, with a parameter being the length.
 Iteratively, it could look like this:
 </p>
 
-<div class="LATEX" id="orge0db305">
+<div class="LATEX" id="orgba2f665">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -778,7 +778,7 @@ The recursive function will only output one "-" before it recurses.
 Each time it recurses, it draws one more dash&#x2026;
 </p>
 
-<div class="LATEX" id="org34ef3ba">
+<div class="LATEX" id="org59ffa17">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -813,7 +813,7 @@ pass in <code>amount-1</code> to the next call&#x2026;
 </p>
 
 
-<div class="LATEX" id="org59471d6">
+<div class="LATEX" id="orge05500d">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -837,7 +837,7 @@ pass in <code>amount-1</code> to the next call&#x2026;
 </pre>
 </div>
 
-<div class="LATEX" id="org255e20b">
+<div class="LATEX" id="org5ad6de0">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -845,8 +845,8 @@ pass in <code>amount-1</code> to the next call&#x2026;
 </div>
 </div>
 </div>
-<div id="outline-container-orgcd6f60b" class="outline-4">
-<h4 id="orgcd6f60b"><span class="section-number-4">2.2.3.</span> <b>Example: Counting up</b></h4>
+<div id="outline-container-org3c41f19" class="outline-4">
+<h4 id="org3c41f19"><span class="section-number-4">2.2.3.</span> <b>Example: Counting up</b></h4>
 <div class="outline-text-4" id="text-2-2-3">
 <p>
 How can we write a function that takes a <code>start</code> and <code>end</code> integer,
@@ -857,7 +857,7 @@ and outputs each number between them (including the start and end)?
 Iteratively, it could look like this:
 </p>
 
-<div class="LATEX" id="org2949bf6">
+<div class="LATEX" id="org7c797f9">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -878,7 +878,7 @@ Iteratively, it could look like this:
 </pre>
 </div>
 
-<div class="LATEX" id="org40bc109">
+<div class="LATEX" id="orga8a44c5">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -899,7 +899,7 @@ Try to fill in this function to build a recursive solution:
 </pre>
 </div>
 
-<div class="LATEX" id="org35e9140">
+<div class="LATEX" id="org9a0ce06">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -928,8 +928,8 @@ Try to fill in this function to build a recursive solution:
 </div>
 </div>
 </div>
-<div id="outline-container-orgaaaef82" class="outline-2">
-<h2 id="orgaaaef82"><span class="section-number-2">3.</span> <b>A case for recursion</b></h2>
+<div id="outline-container-orgd12e379" class="outline-2">
+<h2 id="orgd12e379"><span class="section-number-2">3.</span> <b>A case for recursion</b></h2>
 <div class="outline-text-2" id="text-3">
 <p>
 Although there are a lot of problems we could convert from
@@ -937,18 +937,18 @@ an iterative solution to a recursive solution, there are some
 types of problems that really are better suited to recursion.
 </p>
 
-<div class="LATEX" id="org779dc71">
+<div class="LATEX" id="org2f189b3">
 <p>
 \vspace{0.5cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org80cb514" class="outline-3">
-<h3 id="org80cb514"><span class="section-number-3">3.1.</span> <b>Example: Searching a File System</b></h3>
+<div id="outline-container-orgcdb1775" class="outline-3">
+<h3 id="orgcdb1775"><span class="section-number-3">3.1.</span> <b>Example: Searching a File System</b></h3>
 <div class="outline-text-3" id="text-3-1">
 
-<div id="org355c023" class="figure">
+<div id="orge7fcb6a" class="figure">
 <p><img src="../../images/bytopic/recursion/filesystem.png" alt="filesystem.png" />
 </p>
 </div>
@@ -973,143 +973,11 @@ We will begin searching at the top-most folder of the computer.
 The algorithm would then run like&#x2026;
 </p>
 
-<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
-
-
-<colgroup>
-<col  class="org-left" />
-
-<col  class="org-left" />
-
-<col  class="org-left" />
-</colgroup>
-<thead>
-<tr>
-<th scope="col" class="org-left">&#x2026;</th>
-<th scope="col" class="org-left">&#x2026;</th>
-<th scope="col" class="org-left">&#x2026;</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="org-left">1. folder = "C:",</td>
-<td class="org-left">2. folder = "work",</td>
-<td class="org-left">3. folder = "C:"</td>
-</tr>
-
-<tr>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse1.png" alt="reading_u14_Recursion_traverse1.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse2.png" alt="reading_u14_Recursion_traverse2.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse1.png" alt="reading_u14_Recursion_traverse1.png" /></td>
-</tr>
-
-<tr>
-<td class="org-left">Is this "Recursion"? No.</td>
-<td class="org-left">Is this "Recursion"? No.</td>
-<td class="org-left">Are there subfolders? Yes.</td>
-</tr>
-
-<tr>
-<td class="org-left">Are there subfolders? Yes.</td>
-<td class="org-left">Are there subfolders? No.</td>
-<td class="org-left">Then, search next subfolder.</td>
-</tr>
-
-<tr>
-<td class="org-left">Then, search first subfolder.</td>
-<td class="org-left">Return.</td>
-<td class="org-left">&#xa0;</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td class="org-left">4. folder = "school"</td>
-<td class="org-left">5. folder = "cs210"</td>
-<td class="org-left">6. folder = "school"</td>
-</tr>
-
-<tr>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse3.png" alt="reading_u14_Recursion_traverse3.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse4.png" alt="reading_u14_Recursion_traverse4.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse5.png" alt="reading_u14_Recursion_traverse5.png" /></td>
-</tr>
-
-<tr>
-<td class="org-left">Is this "Recursion"? No.</td>
-<td class="org-left">Is this "Recursion"? No.</td>
-<td class="org-left">Are there subfolders? Yes.</td>
-</tr>
-
-<tr>
-<td class="org-left">Are there subfolders? Yes.</td>
-<td class="org-left">Are there subfolders? No.</td>
-<td class="org-left">Then, search next subfolder.</td>
-</tr>
-
-<tr>
-<td class="org-left">Then, search next subfolder.</td>
-<td class="org-left">Return.</td>
-<td class="org-left">&#xa0;</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td class="org-left">7. folder = "cs235"</td>
-<td class="org-left">8.</td>
-<td class="org-left">9.</td>
-</tr>
-
-<tr>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse6.png" alt="reading_u14_Recursion_traverse6.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse8.png" alt="reading_u14_Recursion_traverse8.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse9.png" alt="reading_u14_Recursion_traverse9.png" /></td>
-</tr>
-
-<tr>
-<td class="org-left">Is this "Recursion"? No.</td>
-<td class="org-left">folder = "Recursion"</td>
-<td class="org-left">folder = "cs235"</td>
-</tr>
-
-<tr>
-<td class="org-left">Are there subfolders? Yes.</td>
-<td class="org-left">Is this "Recursion"? Yes.</td>
-<td class="org-left">Return <b>Recursion</b>.</td>
-</tr>
-
-<tr>
-<td class="org-left">Then, search the first subfolder.</td>
-<td class="org-left">Return <b>Recursion</b>.</td>
-<td class="org-left">&#xa0;</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td class="org-left">10.  folder = "school"</td>
-<td class="org-left">11. folder = "C:"</td>
-<td class="org-left">&#xa0;</td>
-</tr>
-
-<tr>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse10.png" alt="reading_u14_Recursion_traverse10.png" /></td>
-<td class="org-left"><img src="images/reading_u14_Recursion_traverse11.png" alt="reading_u14_Recursion_traverse11.png" /></td>
-<td class="org-left">&#xa0;</td>
-</tr>
-
-<tr>
-<td class="org-left">Return <b>Recursion</b>.</td>
-<td class="org-left">Return <b>Recursion</b>.</td>
-<td class="org-left">&#xa0;</td>
-</tr>
-</tbody>
-</table>
-
-
 <p>
 Let's say we have a recursive function, <code>Find( FOLDERNAME, currentFolder )</code>.
 </p>
 
-<div class="LATEX" id="org8de07c0">
+<div class="LATEX" id="org2ccbb73">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1124,7 +992,7 @@ For this functionality, terminating cases would be:
 <li>Are we out of places to search? Return nothing.</li>
 </ul>
 
-<div class="LATEX" id="orgc903709">
+<div class="LATEX" id="org9336bcf">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1138,7 +1006,7 @@ And the recursive case would be:
 <li>Has a subfolder? Call Find() on that folder.</li>
 </ul>
 
-<div class="LATEX" id="orgeae6377">
+<div class="LATEX" id="org7f2ed48">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1161,7 +1029,7 @@ So looking at an example set of folders and files like this:
 </pre>
 </div>
 
-<div class="LATEX" id="org9aaa6dd">
+<div class="LATEX" id="org11821d7">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1212,7 +1080,7 @@ Does "C:" have any more subfolders? YES... OK, Recurse.
 And the result for finding the <b>recursion</b> folder is <code>"C:\school\cs235"</code>.
 </p>
 
-<div class="LATEX" id="orgb989ddc">
+<div class="LATEX" id="org8434b6a">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1220,15 +1088,15 @@ And the result for finding the <b>recursion</b> folder is <code>"C:\school\cs235
 </div>
 </div>
 </div>
-<div id="outline-container-org700eee0" class="outline-3">
-<h3 id="org700eee0"><span class="section-number-3">3.2.</span> <b>Example: Solving a maze</b></h3>
+<div id="outline-container-org7a373ff" class="outline-3">
+<h3 id="org7a373ff"><span class="section-number-3">3.2.</span> <b>Example: Solving a maze</b></h3>
 <div class="outline-text-3" id="text-3-2">
 <p>
 Solving a maze can be approached from a recursive standpoint
 much easier than an iterative one.
 </p>
 
-<div class="LATEX" id="org5ad7c99">
+<div class="LATEX" id="orgba4b7f7">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1242,7 +1110,7 @@ much easier than an iterative one.
 <li>If we hit a dead-end, GO BACK (return).</li>
 </ol>
 
-<div class="LATEX" id="orgb174fd3">
+<div class="LATEX" id="org3053005">
 <p>
 \textcolor{white}{~\\}
 </p>
@@ -1355,7 +1223,7 @@ A     ## @Z  Return "EEESEEENE" as the solution!
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 15:27</p>
+<p class="date">Created: 2025-08-27 Wed 16:18</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

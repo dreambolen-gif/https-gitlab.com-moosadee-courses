@@ -432,7 +432,7 @@ MyClass copied( original );
 
 
 
-#+ATTR_LATEX: :width 0.6\textwidth
+#+ATTR_LATEX: :width 0.4\textwidth
 #+ATTR_ORG: :width 0.1\textwidth
 [[file:../../images/bytopic/pointers/shallow-copy.png]]
 
@@ -443,7 +443,7 @@ version will be pointing to the same address as in the original. If
 the class contains a dynamic array, both the copy and the original
 will end up pointing to the same address of the array in memory.
 
-#+ATTR_LATEX: :width 0.6\textwidth
+#+ATTR_LATEX: :width 0.4\textwidth
 #+ATTR_ORG: :width 0.1\textwidth
 [[file:../../images/bytopic/pointers/deep-copy.png]]
 

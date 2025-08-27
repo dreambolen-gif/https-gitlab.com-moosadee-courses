@@ -13,8 +13,6 @@
 #include <string>     // Library that contains `string` types
 using namespace std;  // Using the C++ STanDard libraries
 
-void Test_Program();
-
 int main( int argCount, char* args[] )
 {
     // Variable declarations
