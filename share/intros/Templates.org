@@ -13,6 +13,7 @@ wanted to work with different data types, you would have to define
 different functions for each version. C also doesn't have *function
 overloading*, so they would have to have different names as well.
 
+
 As a real-world example, OpenGL is a cross-platform graphics library
 that can be used to create 3D graphics. OpenGL was written in C, and
 you could tell it a set of vertices to draw in order to create one
@@ -25,6 +26,7 @@ could use to define points (vertices) in a shape, like:
 And, in particular, there are a bunch of "glVertex" functions:
 glVertex2d, glVertex2dv, glVertex2f, glVertex2fv, glVertex2i, and so
 on... (Don't you wish you were programming in C?)
+
 
 
 #+CAPTION: A rendering of a simple 3D scene built from triangles and quads, rendered with OpenGL.
@@ -44,6 +46,7 @@ In the C++ Standard Template Library, there are objects like the
 data type - we just have to tell it what it's storing when we
 declare a vector object:
 
+
 #+BEGIN_SRC cpp :class cpp
 vector<int> listOfQuantities;
 vector<float> listOfPrices;
@@ -55,6 +58,7 @@ functions and member variables ourselves, leading to much more
 reusable code.
 
 * *Templated functions*
+
 
 We can write a standalone function with templated parameters or a
 templated return type or both. For example, here's a simple function
@@ -77,9 +81,11 @@ data type has the =+= operator defined for it - so, if it were a
 custom class you wrote, you would have to overload the =operator+=
 function.
 
+
 What this means is that we can call =Sum= with integers and floats,
 but also with someting like a string, since strings use the +
 operator to combine two strings together.
+
 
 #+BEGIN_SRC cpp :class cpp
 int main()
@@ -122,12 +128,13 @@ When creating our templated class, there are a few things to keep in mind:
 
 1. We need to use =template <typename T>= at the beginning  of the
    class declaration.
-  
+
+
 2. Method definitions *must be in the header file* -    in this
    case, we won't be putting the method definitions in a separate
    .cpp file.    You can either define the functions /inside/ the
    class declaration, or immediately after it.
-   
+
 3. Method definitions also need to be prefixed with  =template <typename T>=.
 
 If you try to create a "TemplatedArray.h" file and a
@@ -141,6 +148,7 @@ You might think, "Well, that's weird." - and yes, it is. C++ is a
 strange language with weird behaviors. In this case in particular,
 you can read about why this is for templates here:
 https://isocpp.org/wiki/faq/templates\#templates-defn-vs-decl
+
 
 In short, the template command is used to generate classes, and
 while our class declaration looks normal, this is actually special
@@ -158,6 +166,7 @@ Here's a small example of a templated class declaration.
 
 *Class declaration (.h file):*
 
+
 #+BEGIN_SRC cpp :class cpp
 template <typename T>
 class CLASSNAME
@@ -172,6 +181,7 @@ class CLASSNAME
 #+END_SRC
 
 If the class uses a templated type somewhere within it, it needs to
+
 have the =template <typename T>= specified above the class name.
 Some templated classes may have member variables with =T= as their
 data types, but this isn't a requirement.
@@ -181,6 +191,7 @@ data types, but this isn't a requirement.
 #+END_LATEX
 
 *Function definitions (also in .h file)*
+
 
 #+BEGIN_SRC cpp :class cpp
 template <typename T>
@@ -218,5 +229,4 @@ int main()
 When declaring an object variable whose data type is a templated
 class you need to specify the *data type* to fill into the =T=
 placeholder. This part goes within angle brackets =< >=.
-
 

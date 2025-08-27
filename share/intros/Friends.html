@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 15:06 -->
+<!-- 2025-08-27 Wed 15:37 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,9 +233,10 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgbf47c82">1. <b>Friend function</b></a></li>
-<li><a href="#orgca7ba37">2. <b>Friend class</b></a></li>
-<li><a href="#org83f6122">3. <b>Application of friends</b></a></li>
+<li><a href="#orge47e628">1. <b>Friend function</b></a></li>
+<li><a href="#org4443b87">2. Friend function</a></li>
+<li><a href="#org167ff89">3. <b>Friend class</b></a></li>
+<li><a href="#org5e336d7">4. <b>Application of friends</b></a></li>
 </ul>
 </div>
 </div>
@@ -250,9 +251,29 @@ We can make an exception to this rule by declaring some external function or
 other class as a <b>friend</b> of the class we're creating. A friend function or
 class has access to any private or protected members of the class.
 </p>
-<div id="outline-container-orgbf47c82" class="outline-2">
-<h2 id="orgbf47c82"><span class="section-number-2">1.</span> <b>Friend function</b></h2>
+<div id="outline-container-orge47e628" class="outline-2">
+<h2 id="orge47e628"><span class="section-number-2">1.</span> <b>Friend function</b></h2>
 <div class="outline-text-2" id="text-1">
+<p>
+Remember that when member variables and functions of a class are set
+to <b>public</b> they can be accessed by anything and when they are set to
+<b>private</b> these members can <i>only</i> be accessed from within the class
+itself.
+</p>
+
+<p>
+We can make an exception to this rule by declaring some external
+function or other class as a <b>friend</b> of the class we're creating.
+A friend function or class has access to any private or protected
+members of the class.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org4443b87" class="outline-2">
+<h2 id="org4443b87"><span class="section-number-2">2.</span> Friend function</h2>
+<div class="outline-text-2" id="text-2">
 <p>
 The friend function will be declared within the class' declaration:
 </p>
@@ -271,7 +292,7 @@ The friend function will be declared within the class' declaration:
 </pre>
 </div>
 
-<div class="LATEX" id="org4d4012a">
+<div class="LATEX" id="org102bfc9">
 <p>
 \vspace{0.5cm}
 </p>
@@ -292,9 +313,9 @@ And then it can be defined in a source (.cpp) file elseware:
 </div>
 </div>
 </div>
-<div id="outline-container-orgca7ba37" class="outline-2">
-<h2 id="orgca7ba37"><span class="section-number-2">2.</span> <b>Friend class</b></h2>
-<div class="outline-text-2" id="text-2">
+<div id="outline-container-org167ff89" class="outline-2">
+<h2 id="org167ff89"><span class="section-number-2">3.</span> <b>Friend class</b></h2>
+<div class="outline-text-2" id="text-3">
 <p>
 A friend class is the same sort of thing except that any member function of our
 friend class has access to any private members of the other class.
@@ -311,7 +332,7 @@ friend class has access to any private members of the other class.
 </pre>
 </div>
 
-<div class="LATEX" id="org702eb21">
+<div class="LATEX" id="orgf90cf37">
 <p>
 \vspace{0.5cm}
 </p>
@@ -335,7 +356,7 @@ our <code>ClassWithAFriend</code>'s members.
 </pre>
 </div>
 
-<div class="LATEX" id="org95dc902">
+<div class="LATEX" id="orgf2d33e6">
 <p>
 \vspace{0.5cm}
 </p>
@@ -354,9 +375,9 @@ state "classA is a friend" within the classB class.
 </p>
 </div>
 </div>
-<div id="outline-container-org83f6122" class="outline-2">
-<h2 id="org83f6122"><span class="section-number-2">3.</span> <b>Application of friends</b></h2>
-<div class="outline-text-2" id="text-3">
+<div id="outline-container-org5e336d7" class="outline-2">
+<h2 id="org5e336d7"><span class="section-number-2">4.</span> <b>Application of friends</b></h2>
+<div class="outline-text-2" id="text-4">
 <p>
 Usually the best design is to keep member variables private - no exceptions.
 By exposing member data externally, that means the data can be accessed or
@@ -381,7 +402,7 @@ Set functions.</li>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 15:06</p>
+<p class="date">Created: 2025-08-27 Wed 15:37</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

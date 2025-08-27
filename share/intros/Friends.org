@@ -11,6 +11,18 @@ other class as a *friend* of the class we're creating. A friend function or
 class has access to any private or protected members of the class.
 
 * *Friend function*
+Remember that when member variables and functions of a class are set
+to *public* they can be accessed by anything and when they are set to
+*private* these members can /only/ be accessed from within the class
+itself.
+
+We can make an exception to this rule by declaring some external
+function or other class as a *friend* of the class we're creating.
+A friend function or class has access to any private or protected
+members of the class.
+
+----------------------------------------------------------------------
+* Friend function
 
 The friend function will be declared within the class' declaration:
 

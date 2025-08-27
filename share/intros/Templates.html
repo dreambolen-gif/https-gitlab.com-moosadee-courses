@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 15:34 -->
+<!-- 2025-08-27 Wed 15:40 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,24 +233,24 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org7682602">1. <b>Before Templates</b></a></li>
-<li><a href="#org7c99c7b">2. <b>What are Templates?</b></a></li>
-<li><a href="#orge9da75f">3. <b>Templated functions</b></a></li>
-<li><a href="#org196ab93">4. <b>Templated classes</b></a>
+<li><a href="#orgcc2ca12">1. <b>Before Templates</b></a></li>
+<li><a href="#org34b2ea3">2. <b>What are Templates?</b></a></li>
+<li><a href="#orgb4ad6a1">3. <b>Templated functions</b></a></li>
+<li><a href="#org354c7bf">4. <b>Templated classes</b></a>
 <ul>
-<li><a href="#org77ecec2">4.1. <b>Example templated class</b></a></li>
+<li><a href="#org0c1fb23">4.1. <b>Example templated class</b></a></li>
 </ul>
 </li>
 </ul>
 </div>
 </div>
 
-<div id="orgd788c14" class="figure">
+<div id="org9a94119" class="figure">
 <p><img src="../../images/bytopic/templates/template.png" alt="template.png" />
 </p>
 </div>
-<div id="outline-container-org7682602" class="outline-2">
-<h2 id="org7682602"><span class="section-number-2">1.</span> <b>Before Templates</b></h2>
+<div id="outline-container-orgcc2ca12" class="outline-2">
+<h2 id="orgcc2ca12"><span class="section-number-2">1.</span> <b>Before Templates</b></h2>
 <div class="outline-text-2" id="text-1">
 <p>
 Templates don't exist in C++'s precursor, C. Because of this, if you
@@ -259,6 +259,7 @@ wanted to work with different data types, you would have to define
 different functions for each version. C also doesn't have <b>function
 overloading</b>, so they would have to have different names as well.
 </p>
+
 
 <p>
 As a real-world example, OpenGL is a cross-platform graphics library
@@ -281,15 +282,16 @@ on&#x2026; (Don't you wish you were programming in C?)
 
 
 
-<div id="org8e4ed4b" class="figure">
+
+<div id="orgc4f50a5" class="figure">
 <p><img src="../../images/bytopic/templates/ogl.png" alt="ogl.png" />
 </p>
 <p><span class="figure-number">Figure 1: </span>A rendering of a simple 3D scene built from triangles and quads, rendered with OpenGL.</p>
 </div>
 </div>
 </div>
-<div id="outline-container-org7c99c7b" class="outline-2">
-<h2 id="org7c99c7b"><span class="section-number-2">2.</span> <b>What are Templates?</b></h2>
+<div id="outline-container-org34b2ea3" class="outline-2">
+<h2 id="org34b2ea3"><span class="section-number-2">2.</span> <b>What are Templates?</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 With C++ and other languages like C# and Java, we can now use
@@ -305,6 +307,7 @@ data type - we just have to tell it what it's storing when we
 declare a vector object:
 </p>
 
+
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">listOfQuantities</span>;
 <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">float</span><span style="color: #3a81c3;">&gt;</span> <span style="color: #715ab1;">listOfPrices</span>;
@@ -319,8 +322,8 @@ reusable code.
 </p>
 </div>
 </div>
-<div id="outline-container-orge9da75f" class="outline-2">
-<h2 id="orge9da75f"><span class="section-number-2">3.</span> <b>Templated functions</b></h2>
+<div id="outline-container-orgb4ad6a1" class="outline-2">
+<h2 id="orgb4ad6a1"><span class="section-number-2">3.</span> <b>Templated functions</b></h2>
 <div class="outline-text-2" id="text-3">
 <p>
 We can write a standalone function with templated parameters or a
@@ -337,7 +340,7 @@ to add two items together:
 </pre>
 </div>
 
-<div class="LATEX" id="org4b72236">
+<div class="LATEX" id="orgd6de486">
 <p>
 \vspace{0.5cm}
 </p>
@@ -351,11 +354,13 @@ custom class you wrote, you would have to overload the <code>operator+</code>
 function.
 </p>
 
+
 <p>
 What this means is that we can call <code>Sum</code> with integers and floats,
 but also with someting like a string, since strings use the +
 operator to combine two strings together.
 </p>
+
 
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">main</span><span style="color: #3a81c3;">()</span>
@@ -387,7 +392,7 @@ alpha + bet = alphabet
 </pre>
 </div>
 
-<div class="LATEX" id="orge91440f">
+<div class="LATEX" id="org421c740">
 <p>
 \vspace{0.5cm}
 </p>
@@ -395,8 +400,8 @@ alpha + bet = alphabet
 </div>
 </div>
 </div>
-<div id="outline-container-org196ab93" class="outline-2">
-<h2 id="org196ab93"><span class="section-number-2">4.</span> <b>Templated classes</b></h2>
+<div id="outline-container-org354c7bf" class="outline-2">
+<h2 id="org354c7bf"><span class="section-number-2">4.</span> <b>Templated classes</b></h2>
 <div class="outline-text-2" id="text-4">
 <p>
 More frequently, you will be using templates to create classes for
@@ -412,7 +417,10 @@ When creating our templated class, there are a few things to keep in mind:
 <ol class="org-ol">
 <li>We need to use <code>template &lt;typename T&gt;</code> at the beginning  of the
 class declaration.</li>
+</ol>
 
+
+<ol class="org-ol">
 <li>Method definitions <b>must be in the header file</b> -    in this
 case, we won't be putting the method definitions in a separate
 .cpp file.    You can either define the functions <i>inside</i> the
@@ -428,7 +436,7 @@ If you try to create a "TemplatedArray.h" file and a
 </p>
 
 
-<div id="org23195ee" class="figure">
+<div id="org83f3ba9" class="figure">
 <p><img src="../../images/bytopic/templates/undefined-reference.png" alt="undefined-reference.png" />
 </p>
 </div>
@@ -440,6 +448,7 @@ you can read about why this is for templates here:
 <a href="https://isocpp.org/wiki/faq/templates%5C#templates-defn-vs-decl">https://isocpp.org/wiki/faq/templates%5C#templates-defn-vs-decl</a>
 </p>
 
+
 <p>
 In short, the template command is used to generate classes, and
 while our class declaration looks normal, this is actually special
@@ -448,14 +457,14 @@ family of classes. Because of this, the compiler needs to see the
 function definitions as well.
 </p>
 </div>
-<div id="outline-container-org77ecec2" class="outline-3">
-<h3 id="org77ecec2"><span class="section-number-3">4.1.</span> <b>Example templated class</b></h3>
+<div id="outline-container-org0c1fb23" class="outline-3">
+<h3 id="org0c1fb23"><span class="section-number-3">4.1.</span> <b>Example templated class</b></h3>
 <div class="outline-text-3" id="text-4-1">
 <p>
 Here's a small example of a templated class declaration.
 </p>
 
-<div class="LATEX" id="org7f3f031">
+<div class="LATEX" id="orgdfde09b">
 <p>
 \vspace{0.5cm}
 </p>
@@ -465,6 +474,7 @@ Here's a small example of a templated class declaration.
 <p>
 <b>Class declaration (.h file):</b>
 </p>
+
 
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
@@ -482,12 +492,15 @@ Here's a small example of a templated class declaration.
 
 <p>
 If the class uses a templated type somewhere within it, it needs to
+</p>
+
+<p>
 have the <code>template &lt;typename T&gt;</code> specified above the class name.
 Some templated classes may have member variables with <code>T</code> as their
 data types, but this isn't a requirement.
 </p>
 
-<div class="LATEX" id="orga3590a9">
+<div class="LATEX" id="orge414933">
 <p>
 \vspace{0.5cm}
 </p>
@@ -497,6 +510,7 @@ data types, but this isn't a requirement.
 <p>
 <b>Function definitions (also in .h file)</b>
 </p>
+
 
 <div class="org-src-container">
 <pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
@@ -514,7 +528,7 @@ file. This is how the definition would look if you're defining it
 <i>beneath</i> the class declaration.
 </p>
 
-<div class="LATEX" id="org5079242">
+<div class="LATEX" id="org997ae20">
 <p>
 \vspace{0.5cm}
 </p>
@@ -551,7 +565,7 @@ placeholder. This part goes within angle brackets <code>&lt; &gt;</code>.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 15:34</p>
+<p class="date">Created: 2025-08-27 Wed 15:40</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
