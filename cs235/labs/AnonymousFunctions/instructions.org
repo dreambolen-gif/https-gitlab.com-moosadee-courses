@@ -1,0 +1,354 @@
+#+HTML_HEAD: <style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+#+HTML_HEAD: <style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+#+HTML_HEAD: <style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+#+HTML_HEAD: <style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Assignment and policy info
+
+- Assignment info:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads][Practice and Graded programs]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads][Resubmission and regrading policy and procedure]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads][Due dates and available until dates]]
+- How To:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads][Build and Run your program in VS Code]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads][Turn in your lab]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads][Use Git and VS Code]]
+- Quick reference:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads][CS 200 code reference]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads][C++ program arguments]]
+  - Debugging with [[https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads][gdb]] / [[https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads][lldb]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads][Common issues on Mac]]
+- Links:
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/cs235/labs/wk11_AnonymousFunctions/instructions.org?ref_type=heads][Assignment direct link]]
+
+--------------------------------------------------------------------------------
+
+* Reference
+Anonymous function form:
+#+BEGIN_SRC cpp :class cpp
+[CAPTURE](PARAMETERS) -> RETURNTYPE {
+    // FUNCTION BODY
+}( ARGUMENTS );
+#+END_SRC
+
+Capture types:
+- =[]= - No capture; don't pull any variables from surrounding scope.
+- =[=]= - Capture in-scope variables by-value.
+- =[VAR]= - Capture VAR by-value.
+- =[&]= - Capture in-scope variables by-reference.
+- =[&VAR]= - Capture VAR by-reference.
+
+--------------------------------------------------------------------------------
+
+* Practice 1 - No capture
+
+** Starter code
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+int main()
+{
+		vector<string> data = { "cheese", "lettuce", "tomato", "mayo", "bread" };
+
+		string findme;
+		cout << "Search for which term? ";
+		cin >> findme;
+
+		int match =
+				[] // Capture clause - capture nothing
+				( vector<string> input, string findme ) // Input parameters
+				-> int // Output return type
+						{
+								// This function has to be given specific things via arguments in order to work with that data.
+								// - STUDENT CODE ----------------------------------------------------------
+								// TODO: Implement linear search
+
+								// -------------------------------------------------------------------------
+								return -1;
+						}
+				( data, findme ); // Function call with arguments
+
+		cout << "Result: " << match << endl;
+
+		return 0;
+}
+#+END_SRC
+
+** Instructions
+
+For this program I've already set up the anonymous function, which takes this form:
+
+#+BEGIN_SRC cpp :class cpp
+[CAPTURE](PARAMETERS) -> RETURNTYPE {
+    // FUNCTION BODY
+}( ARGUMENTS );
+#+END_SRC
+
+Each part has been split into its own line and you will implement a basic *linear search* within the
+anonymous function's body. Iterate over all of the elements of the =input= vector checking if
+each one matches the =findme= parameter. If it matches, return the current index =i=.
+Otherwise, if the for loop completes and nothing has been returned, keep the =return -1;=
+to represent nothing found.
+
+** Example output
+
+#+BEGIN_SRC
+Search for which term? mayo
+Result: 3
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 2 - By-value capture
+
+** Starter code
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+void Display( const vector<string>& vec )
+{
+		cout << "[";
+		for ( size_t i = 0; i < vec.size(); i++ )
+    {
+				if ( i != 0 ) { cout << ", "; }
+				cout << i << "=" << vec[i];
+    }
+		cout << "]";
+		cout << endl;
+}
+
+int main()
+{
+		vector<string> data = { "bread", "cheese", "lettuce", "tomato", "mayo", "bread" };
+
+		cout << endl << "Vector:" << endl;
+		Display( data );
+
+		string findme, replacewith;
+		cout << endl << "Search for which term? ";
+		cin >> findme;
+
+    [=] // Capture clause - Everything in scope by-value
+				() // No input parameters
+				-> void // No return type
+				{
+						// This function has access to variables in scope but can't overwrite them.
+						// - STUDENT CODE ----------------------------------------------------------
+						// TODO: Implement linear search
+						// -------------------------------------------------------------------------
+				}
+				(); // Function call with arguments
+
+		return 0;
+}
+#+END_SRC
+
+** Instructions
+
+For this program I've already set up the anonymous function, which takes this form:
+
+#+BEGIN_SRC cpp :class cpp
+[CAPTURE](PARAMETERS) -> RETURNTYPE {
+    // FUNCTION BODY
+}( ARGUMENTS );
+#+END_SRC
+
+In this example we're using =[=]= to capture all in-scope variables as a pass-by-value.
+This means that the data *cannot change within the anonymous function*, but we can access
+any variables that exist at this scope.
+
+Within the function body write out a linear search over =data= and if =findme= is found
+then just display a message that the search term was found at position =i=.
+
+** Example output
+
+#+BEGIN_SRC
+Vector:
+[0=bread, 1=cheese, 2=lettuce, 3=tomato, 4=mayo, 5=bread]
+
+Search for which term? bread
+Item "bread" found at position 0
+Item "bread" found at position 5
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 3 - By-reference capture
+
+** Starter code
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>
+#include <vector>
+#include <string>
+using namespace std;
+
+void Display( const vector<string>& vec )
+{
+		cout << "[";
+		for ( size_t i = 0; i < vec.size(); i++ )
+    {
+				if ( i != 0 ) { cout << ", "; }
+				cout << i << "=" << vec[i];
+    }
+		cout << "]";
+		cout << endl;
+}
+
+int main()
+{
+		vector<string> data = { "bread", "cheese", "lettuce", "tomato", "mayo", "bread" };
+
+		cout << endl << "Vector before anonymous function:" << endl;
+		Display( data );
+
+		string findme, replacewith;
+		cout << endl << "Search for which term? ";
+		cin >> findme;
+		cout << "Replace with what? ";
+		cin >> replacewith;
+
+    [&] // Capture clause - Capture everything in scope by-reference
+				() // No parameters
+				-> void // No return type
+				{
+						// Changes made to data[i] within here will be reflected in main().
+						// - STUDENT CODE ----------------------------------------------------------
+						// TODO: Implement linear search
+						// -------------------------------------------------------------------------
+				}
+				(); // Function call with arguments
+
+    cout << endl <<  "Vector after anonymous function:" << endl;
+    Display( data );
+
+		return 0;
+}
+#+END_SRC
+
+** Instructions
+
+For this program I've already set up the anonymous function, which takes this form:
+
+#+BEGIN_SRC cpp :class cpp
+[CAPTURE](PARAMETERS) -> RETURNTYPE {
+    // FUNCTION BODY
+}( ARGUMENTS );
+#+END_SRC
+
+Here we have =[&]= for the capture clause which captures all in-scope variables by-reference
+so we can modify the variables within the anonymous function's body.
+
+Implement another linear search but whenever the =findme= search term is found
+replace the item (=data[i]=) with the =replacewith= value.
+
+After the anonymous function is ran the =data= vector will show the changes.
+
+** Example output
+
+#+BEGIN_SRC
+Vector before anonymous function:
+[0=bread, 1=cheese, 2=lettuce, 3=tomato, 4=mayo, 5=bread]
+
+Search for which term? bread
+Replace with what? toast
+Item #0 replace bread with toast
+Item #5 replace bread with toast
+
+Vector after anonymous function:
+[0=toast, 1=cheese, 2=lettuce, 3=tomato, 4=mayo, 5=toast]
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Graded program
+
+** Instructions
+
+For this program you will be working within the RestaurantManager.cpp file,
+implementing the three search functions using anonymous functions within.
+
+The Restaurant object has the following functions you will be using:
+- =GetCity()=
+- =GetState()=
+- =GetZipcode()=
+
+And the RestaurantManager has a vector =m_restaurants= which stores all of the
+Restaurant objects.
+
+
+I've already implemented the =FindByName= function without an anonymous
+function. Your versions will be similar but you'll implement an
+*anonymous function* within each one.
+
+
+*** =std::vector<Restaurant> RestaurantManager::FindByCity(std::string city)=
+For this one use the *no capture* clause and write in two parameters -
+the vector of Restaurant objects and the string search term (city).
+It will have a vector of Restaurants as its return type.
+
+Within the function body, create a vector of Restaurants to store your
+=matches=. Iterate through all of the items in the restaurants vector and if a
+match is found (if the city matches) then push the match into your =matches=
+vector. Return your matches vector at the end.
+
+*Note: This will look like =return [blah](blah) -> blah { blah }(blah);= --
+you need a return /outside/ the anonymous function to actually return the
+value from the external function.
+
+Don't forget that at the end of the anonymous function you'll need to
+pass in arguments - in this case, =m_restaurants= and =city=.
+
+***  =std::vector<Restaurant> RestaurantManager::FindByState(std::string state)=
+
+For this one use the *capture by-value* clause. You won't need parameters or
+arguments for this version. Same sort of function body here except you're
+comparing the State instead of the City.
+
+*** =std::vector<Restaurant> RestaurantManager::FindByZipcode(int zipcode)=
+
+For this one use the *capture by-reference* clause. You once again won't need
+any parameters or arguments for this version. Look for matching Zipcode.
+
+** Example output
+
+#+BEGIN_SRC
+MAIN MENU
+--------------------------------------------------------------------------------
+0. SAVE AND QUIT
+1. Add new restaurant
+2. View all restaurants
+3. Search restaurants by name
+4. Search restaurants by city
+5. Search restaurants by state
+6. Search restaurants by zipcode
+
+>> 4
+
+
+
+Enter search term: Lenexa
+#  NAME                          STREET                   CITY           STATE   ZIP
+--------------------------------------------------------------------------------
+0  Hawaiian Bros                 16179 W 87th St          Lenexa         KS      66219
+1  Black Dog Coffeehouse         12815 W 87th St Pkwy     Lenexa         KS      66215
+#+END_SRC
+

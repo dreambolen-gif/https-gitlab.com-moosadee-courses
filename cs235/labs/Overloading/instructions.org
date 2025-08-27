@@ -1,0 +1,540 @@
+#+HTML_HEAD: <style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+#+HTML_HEAD: <style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+#+HTML_HEAD: <style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+#+HTML_HEAD: <style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Assignment and policy info
+
+- Assignment info:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads][Practice and Graded programs]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads][Resubmission and regrading policy and procedure]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads][Due dates and available until dates]]
+- How To:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads][Build and Run your program in VS Code]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads][Turn in your lab]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads][Use Git and VS Code]]
+- Quick reference:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads][CS 200 code reference]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads][C++ program arguments]]
+  - Debugging with [[https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads][gdb]] / [[https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads][lldb]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads][Common issues on Mac]]
+- Links:
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/cs235/student-repo/wk13_Overloading/instructions.org][Assignment direct link]]
+
+# ------------------------------------------------------------------------------
+
+* Included files:
+
+#+BEGIN_SRC
+wk13_Overloading
+├── graded_program1
+│   ├── Program.cpp
+│   ├── Program.h
+│   ├── School.h
+│   └── main.cpp
+├── graded_program2
+│   ├── Fraction.cpp
+│   ├── Fraction.h
+│   ├── Program.cpp
+│   ├── Program.h
+│   ├── Tests.cpp
+│   ├── Tests.h
+│   └── main.cpp
+├── instructions.org
+├── practice1_overload_functions
+│   └── overloadfx.cpp
+├── practice2_default_params
+│   └── defaultparams.cpp
+├── practice3_in_classes
+│   ├── File.cpp
+│   ├── File.h
+│   ├── fileout
+│   └── main.cpp
+├── practice4_operator_assignment
+│   └── assignment.cpp
+└── practice5_operator_stream
+    └── stream.cpp
+#+END_SRC
+
+# ------------------------------------------------------------------------------
+
+* Practice programs
+
+** Practice 1 - Overload functions
+
+*** Reference
+
+- Multiple functions can share the same *name* as long as their *parameter list*
+  is unique between them.
+
+*** Example output
+
+#+BEGIN_SRC terminal
+NAME                                    PRICE               IN STOCK
+--------------------------------------------------------------------------------
+Playstation 1 game
+Playstation 2 game                      39.99
+Playstation 3 game                      49.99
+Playstation 4 game                      59.99               10
+Playstation 5 game                      79.99               30
+#+END_SRC
+
+*** Instructions
+
+Define three different =DisplayProduct= functions (above main()), each with
+a different parameter list, but all with a =void= return type:
+
+1. =string name=
+2. =string name, float price=
+3. =string name, float price, int quantity=
+
+Within these functions display available fields provided (as parameters).
+Take note of the table header within =main()= so you can use =setw= to set
+column widths.
+
+Once you've implemented the functions, you can un-comment-out the DisplayProduct
+function calls that are within =main()=.
+
+------------------------------------------------------------------------------
+
+** Practice 2 - Default parameters
+
+*** Reference
+
+Default parameters for a function must be specified within the *function*
+*declaration*, and cannot go in the definition parameter list. However it
+is common to add a =/* */= comment in the definition to clarify that the
+parameter has a default value.
+
+*Declaration:*
+
+#+BEGIN_SRC form
+  void SomeFunction( int parm = 100 );
+#+END_SRC
+
+*Definition:*
+
+#+BEGIN_SRC form
+  void SomeFunction( int parm /* = 100 */ )
+  {
+    // Do stuff.
+  }
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+NAME                                    PRICE               IN STOCK
+--------------------------------------------------------------------------------
+Playstation 1 game                      0.00                0
+Playstation 2 game                      39.99               0
+Playstation 3 game                      49.99               0
+Playstation 4 game                      59.99               10
+Playstation 5 game                      79.99               30
+#+END_SRC
+
+*** Instructions
+
+For this program you will define *just one function*, but assign default
+values to the parameters =price= and =quantity=. Then, when the function is
+called with one or both parameters missing, it is given that default value.
+
+- =price= default should be 0.
+- =quantity= default should be 0.
+
+------------------------------------------------------------------------------
+
+** Practice 3 - Within classes
+
+*** Reference
+
+*Declare an output file stream:*
+
+#+BEGIN_SRC cpp
+  ofstream output;
+#+END_SRC
+
+*Open a path:*
+
+#+BEGIN_SRC cpp
+  output.open( path );
+#+END_SRC
+
+*Write text out to an output file:*
+
+#+BEGIN_SRC cpp
+  output << TEXTINFO;
+#+END_SRC
+
+*Close an output file:*
+
+#+BEGIN_SRC cpp
+  output.close();
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+fileout/Default.txt written out
+fileout/fileb.txt written out
+fileout/filec.html written out
+fileout/filec.html written out
+#+END_SRC
+
+#+BEGIN_SRC file
+#+END_SRC
+
+*** Instructions
+For this program you will implement overloaded constructors for the =File=
+class, and work with the =CreateFile= function, which has default parameters.
+
+- =File::File( string name )= - call the =CreateFile= function passing in
+   the one argument.
+- =File::File( string name, string ext )= - call the =CreateFile= function
+   passing in the two arguments and "2 parameters".
+- =File::File( const File& other )= - call the =CreateFile= function passing
+   in =other.name=, =other.ext=, and "Copied file."
+
+Within the =CreateFile= function, create an =ofstream= variable
+named =output=. Open the =path= and write =text= out to
+the file, then close the output.
+
+After running the program there will be a "fileout" folder generated and you
+can view the generated files there.
+
+------------------------------------------------------------------------------
+
+** Practice 4 - Assignment operator
+
+*** Reference
+
+*Overloading the assignment operator:*
+
+This will be a member function of the class.
+
+#+BEGIN_SRC form
+class THING
+{
+public:
+    THING& operator=( const THING& other )
+    {
+        // Copy things as you prefer
+        return *this;
+    }
+};
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+rai_grades:
+[0 = 4, 1 = 3.5, 2 = 3.8]
+
+anuj_grades:
+[0 = 4, 1 = 3.5, 2 = 3.8]
+#+END_SRC
+
+*** Instructions
+Within the Grade class implement the =operator== function. We will have to tell
+the program what it means to assign one =Grade= object to another - in this
+case, we are just going to copy the =other.grades= over to the =this->grades=.
+
+Make sure that you return the dereferenced =this= pointer at the end.
+
+Under main(), uncomment out the line of code:
+=anuj_grades = rai_grades;=
+which is now valid code now that we've overloaded the = operator for the
+Grade object.
+
+------------------------------------------------------------------------------
+
+** Practice 5 - Stream operator
+
+*** Reference
+Stream operator overloading - 
+This function is not a member function, it is a friend function.
+
+*Declarations:*
+
+#+BEGIN_SRC cpp
+friend ostream& operator<<( ostream& out, const TYPE& VAR );
+friend istream& operator>>( istream& in, TYPE& VAR );
+#+END_SRC
+
+*Definitions:*
+
+#+BEGIN_SRC cpp
+ostream& operator<<( ostream& out, const TYPE& VAR )
+{
+  // Use out << to output whatever data you want
+  return out;
+}
+
+istream& operator>>( istream& in, TYPE& VAR )
+{
+  // Use in >> to read into whatever you need
+  return in;
+}
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+Enter three grades (0.0 to 4.0), separated by spaces: 3.0 3.5 2.0
+
+rai_grades: [0 = 3, 1 = 3.5, 2 = 2]
+#+END_SRC
+
+*** Instructions
+We can implement the stream operator functions that way we can tell our program
+how to work with =cin >>= and =cout <<= statements, as well as with any other
+std library streams like =ifstream= and =ofstream= for file input/output.
+
+Implement the function definitions for =operator<<= and =operator>>= between the
+=class Grade= declaration and the =int main= parts.
+
+**** =ostream& operator<<( ostream& out, const Grade& grade )=
+Here we can tell our program what it means to "output" our Grade object. In
+this case, iterate over all of the =grade.grade_list= items and write out each
+index =i= and value =grade.grade_list[i]=, but instead of using =cout=, work
+with the =out= parameter. At the end of the function return the =out= object.
+
+**** =istream& operator>>( istream& in, Grade& grade )=
+For the input stream function create a float variable. Read into that variable
+with the =in >>= parameter. Afterwards, you can push this new item into the
+=grade.grade_list= vector. At the end, return the =in= object.
+
+------------------------------------------------------------------------------
+
+* Graded programs
+
+** Graded program 1 - Function overloading
+
+*** Example output
+
+*Tests:*
+
+#+BEGIN_SRC terminal
+./prog.exe test
+Display functions will need to be tested manually.
+[PASS] Call Register on Course and Student, check results 1
+[PASS] Call Register on Course and Student, check results 2
+[PASS] Call Register on Course and Teacher, check results 1
+[PASS] Call Register on Course and Teacher, check results 2
+#+END_SRC
+
+*Program:*
+
+#+BEGIN_SRC terminal
+Creating students...
+Creating teachers...
+Creating courses...
+Register teachers...
+Register students...
+
+Display...
+Teacher: Lina Inverse ($60000.0)
+Teacher: Gourry Gabriev ($70000.0)
+Student: Ami (4.0)
+Student: Rei (3.5)
+Student: Usagi (2.0)
+Student: Makoto (2.5)
+Student: Minako (2.2)
+
+Course: CS134
+- Teacher:  Lina Inverse
+- Students: Ami, Rei
+
+Course: CS200
+- Teacher:  Gourry Gabriev
+- Students: Usagi, Makoto, Minako
+#+END_SRC
+
+*** Instructions
+
+For this program we have three structs: Student, Teacher, and Course declared
+within School.h.
+
+In Program.cpp there are several functions to implement, and you will
+modify Program().
+
+The =Course= struct has a =Teacher * ptrTeacher= member to store
+an address to the teacher for the course, and a =vector<Student*> ptrStudents=
+to store addresses of all the students of the course.
+
+**** =void Register( Course& course, Student* student )=
+In this function the =course= has a =ptrStudents= vector. Use the =push_back=
+function on it to add the =student= to the course.
+
+**** =void Register( Course& course, Teacher* teacher )=
+In this function set =course='s =ptrTeacher= to the =teacher= pointer passed in.
+
+**** =void Display( const Student& student )=
+In this function display the =student='s member variables: name and gpa.
+
+**** =void Display( const Teacher& teacher )=
+In this function display the =teacher='s member variables: name and salary.
+
+**** =void Display( const Course& course )=
+In this function display the =course='s member variables:
+
+- code
+- teacher's name via the =ptrTeacher= pointer
+- all of the students' names via those pointers
+
+To access the teacher pointer use =course.ptrTeacher=. Remember that this is
+a pointer to a teacher object so to grab a member variable from it you need
+to use the =->= in place of the dot operator.
+
+For the student list, iterate through all of the students. You can iterate
+over all of the student pointers with a for loop:
+
+=for ( size_t i = 0; i < course.ptrStudents.size(); i++ )=
+
+then you can access =course.ptrStudents[i]=, then the =->= in place of the
+dot operator to access a student's member variable.
+
+-----------------------------------------------------------------------------
+
+** Graded program 2 - Operator overloading
+
+*** Example output
+
+Tests:
+
+#+BEGIN_SRC terminal
+[PASS] Test 1, Fraction frac... frac.m_num=1, frac.m_denom=1
+[PASS] Test 2, Fraction frac( otherFrac ) frac.m_num=2, frac.m_denom=3
+[PASS] Test 3, Fraction frac( otherFrac ) frac.m_num=4, frac.m_denom=5
+[PASS] Test 4, Fraction 1/2, GetDecimal() = 0.5
+[PASS] Test 5, Fraction 3/4, GetDecimal() = 0.75
+[PASS] Test 6, Fraction 1/2, CommonDenominatorize(1/3) = 3/6
+[PASS] Test 7, Fraction 2/3, CommonDenominatorize(1/5) = 10/15
+[PASS] Test 8, Fraction 2/4, CommonDenominatorize(1/4) = 2/4
+[PASS] Test 9, Fraction frac = other ...  frac.m_num=2, frac.m_denom=3
+[PASS] Test 10, Fraction frac = other ...  frac.m_num=3, frac.m_denom=4
+[PASS] Test 11, 1/2 * 2/3 = 2/6
+[PASS] Test 12, 5/7 * 3/11 = 15/77
+[PASS] Test 13, 1/2 / 2/3 = 3/4
+[PASS] Test 14, 5/7 / 3/11 = 55/21
+[PASS] Test 15, 1/2 + 1/2 = 2/2
+[PASS] Test 16, 1/5 + 2/5 = 3/5
+[PASS] Test 17, 1/2 + 1/3 = 5/6
+[PASS] Test 18, 2/3 + 5/7 = 29/21
+[PASS] Test 19, 1/2 - 1/2 = 0/2
+[PASS] Test 20, 3/5 - 2/5 = 1/5
+[PASS] Test 21, 1/2 - 1/3 = 1/6
+[PASS] Test 22, 2/3 - 5/7 = -1/21
+[PASS] Test 23, 1/2 == 1/2? true
+[PASS] Test 24, 1/2 == 2/3? false
+[PASS] Test 25, 1/2 == 2/4? true
+[PASS] Test 26, 1/2 == 3/4? false
+[PASS] Test 27, 1/2 != 1/2? false
+[PASS] Test 28, 1/2 != 2/3? true
+[PASS] Test 29, 1/2 != 2/4? false
+[PASS] Test 30, 1/2 != 3/4? true
+[PASS] Test 31, 2/6 < 1/3? false
+[PASS] Test 32, 2/6 < 2/3? true
+[PASS] Test 33, 6/6 < 2/3? false
+[PASS] Test 34, 2/6 <= 1/2? true
+[PASS] Test 35, 2/6 <= 2/3? true
+[PASS] Test 36, 6/6 <= 2/3? false
+[PASS] Test 37, 2/6 > 1/3? false
+[PASS] Test 38, 2/6 > 2/3? false
+[PASS] Test 39, 6/6 > 2/3? true
+[PASS] Test 40, 2/6 >= 1/3? true
+[PASS] Test 41, 2/6 >= 2/3? false
+[PASS] Test 42, 6/6 >= 2/3? true
+[PASS] Test 43, frac.m_num=1, frac.m_denom=2 out << ... "1/2"
+[PASS] Test 44, frac.m_num=3, frac.m_denom=4 out << ... "3/4"
+[PASS] Test 45, 1 and 2, in >> frac ... now m_num=1, frac.m_denom=2
+[PASS] Test 46, 3 and 4, in >> frac ... now m_num=3, frac.m_denom=4
+#+END_SRC
+
+*** Instructions
+Here you will implement the functionality for the =Fraction= class in
+Fraction.cpp where we have to tell our program how comparing two fractions work,
+how to perform arithmetic on fractions, what the assignment operator does,
+and what the stream operators do.
+
+**** =ostream& operator<<( ostream& out, const Fraction& fraction )=
+Output =fraction.num= then "/" then =fraction.denom= out to the =out= parameter.
+
+**** =istream& operator>>( istream& in, Fraction& fraction )=
+Stream the input into =fraction.num= and =fraction.denom=.
+
+**** =Fraction& Fraction::operator=( const Fraction& other )=
+Copy the value of =other.num= into the member variable =this->num=, and same
+for the =denom=.
+
+**** =Fraction operator*( const Fraction& left, const Fraction& right )=
+The result of multiplying two fractions is to multiply the numerators across
+and the denominators across:
+
+#+BEGIN_SRC
+  n1   n2     n1*n2
+  -- * --  =  -----
+  d1   d2     d1*d2
+#+END_SRC
+
+Create a new Fraction object and set its =num= and =denom= based on this
+operator and return the fraction.
+
+
+**** =Fraction operator/( const Fraction& left, const Fraction& right )=
+The result of multiplying two fractions is to "cross multiply":
+
+#+BEGIN_SRC
+  n1   n2     n1*d2
+  -- / --  =  -----
+  d1   d2     d1*n2
+#+END_SRC
+
+Create a new Fraction object and set its =num= and =denom= based on this
+operator and return the fraction.
+
+**** =Fraction operator+( const Fraction& left, const Fraction& right )=
+If the denominators of the =left= and =right= fractions match, then the math is:
+
+#+BEGIN_SRC
+  n1   n2     n1+n2
+  -- + --  =  -----
+  d1   d2       d1
+#+END_SRC
+
+However, if the denominators are different you need a common denominator first.
+Use the =CommonDenominatorize= function to create two new fractions...
+
+#+BEGIN_SRC cpp
+Fraction cright = right.CommonDenominatorize( left );
+#+END_SRC cpp
+
+Then do the math operation as above.
+
+**** =Fraction operator-( const Fraction& left, const Fraction& right )=
+Similar math as with addition, the denominators need to be the same before you
+do the subtraction.
+
+#+BEGIN_SRC
+  n1   n2     n1-n2
+  -- - --  =  -----
+  d1   d2       d1
+#+END_SRC
+
+
+**** =bool operator==( const Fraction& left, const Fraction& right )= and other relational operators
+For the relational operators you need to get common denominators and then
+compare numerators. Once you have the common denominators, you can check if
+they are equal with =cleft.num == cright.num=.
+
+You'll do the same for the other relational operators.

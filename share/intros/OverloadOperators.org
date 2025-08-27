@@ -1,0 +1,244 @@
+# -*- mode: org -*-
+
+* Overloading operators
+
+When creating our own classes, we may want to make certain operators mean certain things when used with our class. By default, we can't use math operators (=+=, =-=, =/=, =*=), stream operators (=<<=, =>>=), relational operators (=<=, =<==, =>=, =>==, ====, =!==), the subscript operator =[]=, and the assignment operator (===) with the classes we create. In order to do so, we would have to use *operator overloading* to define our own functions and how these operators work on our class.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+For example, we could define our own *Fraction* class, without overloaded arithmetic operators we would have to do math like this:
+
+*Example:* Hard-to-read code way to add two fractions, using classes:
+
+#+BEGIN_SRC cpp :class cpp
+Frac frac1( 1, 2 );				      // 1/2
+Frac frac2( 2, 3 );             // 2/3
+Frac sum = frac1.Add( frac2 );	// Add 1/2 + 2/3
+#+END_SRC
+
+When we set up the arithmetic operators so you could simply do:
+
+*Example:* Adding two fractions when the =operator+= has been overloaded:
+
+#+BEGIN_SRC cpp :class cpp
+Frac frac1( 1, 2 );			   // 1/2
+Frac frac2( 2, 3 );        // 2/3
+Frac sum = frac1 + frac2;	 // Add 1/2 + 2/3
+#+END_SRC
+
+...Which is much more intuitive.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** Arithmetic operators
+Arithmetic operators will be *friend functions* of our class. This is because it will take two objects and return a third, so it doesn't "neatly" fit inside one class as a member function.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Example:* Arithmetic operators - Friend arithmetic function declarations:
+
+#+BEGIN_SRC cpp :class cpp
+class MyClass
+{
+public:
+  friend MyClass operator+( const MyClass& item1,
+                            const MyClass& item2 );
+  friend MyClass operator-( const MyClass& item1,
+                            const MyClass& item2 );
+  friend MyClass operator/( const MyClass& item1,
+                            const MyClass& item2 );
+  friend MyClass operator*( const MyClass& item1,
+                            const MyClass& item2 );
+};
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Then the function definition would go in a source file (it could go in /MyClass.cpp/ as well, but it's not a member function so don't prefix =MyClass::= on these functions).
+
+*Example:* Defining an arithmetic operator function
+
+#+BEGIN_SRC cpp :class cpp
+MyClass operator+( const MyClass& item1,
+                   const MyClass& item2 )
+{
+  MyClass sum;
+  sum.memberA = item1.memberA + item2.memberA;
+  return sum;
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** Relational operators
+Relational operators also operate on two objects so these are also friend functions.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Example:* Relational operators - Friend relational function declarations:
+
+#+BEGIN_SRC cpp :class cpp
+class MyClass
+{
+public:
+  friend bool operator==( const MyClass& item1,
+                          const MyClass& item2 );
+  friend bool operator!=( const MyClass& item1,
+                          const MyClass& item2 );
+  friend bool operator<(  const MyClass& item1,
+                          const MyClass& item2 );
+  friend bool operator<=( const MyClass& item1,
+                          const MyClass& item2 );
+  friend bool operator>(  const MyClass& item1,
+                          const MyClass& item2 );
+  friend bool operator>=( const MyClass& item1,
+                          const MyClass& item2 );
+};
+#+END_SRC
+
+*Example:* Defining a relational operator function
+
+#+BEGIN_SRC cpp :class cpp
+bool operator==( const MyClass& item1,
+                 const MyClass& item2 )
+{
+  return ( item1.memberA == item2.memberA );
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** Stream operators
+Stream operators will take in a stream reference and the object to input or output and return the stream reference of the modified stream. These are also friend functions. We use the =ostream= and =istream= classes as the return type and parameter since this is the parent class of =cout/cin= and =ofstream/ifstream=, as well as other stream types.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Terminal:*
+
+*File output:*
+
+*Program output:*
+
+*Example:* Stream operators - Friend stream function declarations:
+
+#+BEGIN_SRC cpp :class cpp
+class MyClass
+{
+public:
+  friend ostream& operator<<( ostream& out,
+                              MyClass& item );
+
+  friend istream& operator>>( istream& in,
+                              MyClass& item );
+};
+#+END_SRC
+
+*Example:* Defining the stream operator functions
+
+#+BEGIN_SRC cpp :class cpp
+ostream& operator<<( ostream& out, MyClass& item );
+{
+  out << item.memberA;
+  return out;
+}
+
+istream& operator>>( istream& in, MyClass& item );
+{
+  in >> item.memberA;
+  return in;
+}
+#+END_SRC
+
+You can output or input multiple items in these functions so that you can get input for all class members, or output all class members, in one statement.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** Subscript operator
+The subscript operator is usually used when creating a type of list structure so that we can access an element at some position. This function is a member function of the class.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Example:* Subscript operator - Member function declaration:
+
+#+BEGIN_SRC cpp :class cpp
+class MyClass
+{
+public:
+  string& operator[] ( const int index );
+
+private:
+  string m_data[100];
+};
+#+END_SRC
+
+*Example:* Defining subscript operator function
+
+#+BEGIN_SRC cpp :class cpp
+string& MyClass::operator[]( const int index )
+{
+  return m_data[ index ];
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** Assignment operator
+The assignment operator is similar to the copy constructor in that we are telling our class /how/ it will copy the data from another object of the same class. It's up to us to decide which members to copy over as part of this process.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Example:* Assignment operator - Member function declaration:
+
+#+BEGIN_SRC cpp :class cpp
+class MyClass
+{
+public:
+  MyClass& operator=( const MyClass& other );
+
+private:
+  int a;
+  float b;
+};
+#+END_SRC
+
+*Example:* Defining assignment operator function
+
+#+BEGIN_SRC cpp :class cpp
+MyClass& MyClass::operator=( const MyClass& other )
+{
+  if ( this == &other )	{ return *this; }
+
+  a = other.a;
+  b = other.b;
+
+  return *this;
+}
+#+END_SRC
+
+Note the if statement in our assignment operator. This is checking to see if the memory address of "this" class is the same as the "other" class being passed in. We don't want to make a copy if these are actually the same object, so in that case we return "this" (but it must be de-referenced).
+
+Otherwise, we can copy whichever member variables we would like, and make sure to return "this" at the end (also de-referenced).

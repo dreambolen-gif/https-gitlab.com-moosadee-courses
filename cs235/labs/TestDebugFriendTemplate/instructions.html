@@ -1,0 +1,2075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-02-26 Wed 18:53 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+<style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+<style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+<style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+<style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+<style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+<style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+<style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+<style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgb4fc615">1. Assignment and policy info</a></li>
+<li><a href="#orgaa04835">2. Included files:</a></li>
+<li><a href="#org9200fca">3. Practice programs</a>
+<ul>
+<li><a href="#org4d6cbd0">3.1. Practice 1 - Testing</a>
+<ul>
+<li><a href="#org3a85270">3.1.1. IsOverdrawn:</a></li>
+<li><a href="#orgaf8807c">3.1.2. AdjustIngredient</a></li>
+<li><a href="#org51b65cf">3.1.3. IsValidInput</a></li>
+<li><a href="#orgd7a4542">3.1.4. Average</a></li>
+<li><a href="#orgbf92b3f">3.1.5. Factorial</a></li>
+<li><a href="#orgc524792">3.1.6. Example output: No arguments given:</a></li>
+<li><a href="#orgef513fb">3.1.7. Example output: Running the automated tests (starter code):</a></li>
+<li><a href="#org2f84205">3.1.8. Example output: Running the automated tests (functions fixed, tests implemented):</a></li>
+</ul>
+</li>
+<li><a href="#org1d22cad">3.2. Practice 2 - Debugging</a>
+<ul>
+<li><a href="#org3388269">3.2.1. Using the backtrace with crash.cpp</a></li>
+<li><a href="#orgbb61247">3.2.2. Using breakpoints in logicerror.cpp</a></li>
+</ul>
+</li>
+<li><a href="#org82223f8">3.3. Practice 3 - Friends</a>
+<ul>
+<li><a href="#orgecc40af">3.3.1. Example output</a></li>
+</ul>
+</li>
+<li><a href="#orgab0492f">3.4. Practice 4 - Templates</a>
+<ul>
+<li><a href="#org09f2068">3.4.1. float TotalValue( vector&lt;T&gt;&amp; arr )</a></li>
+<li><a href="#orgba62df0">3.4.2. void Display( const vector&lt;T&gt;&amp; arr )</a></li>
+<li><a href="#orge3b9b56">3.4.3. Updates to <code>main()</code></a></li>
+<li><a href="#org10c3bf5">3.4.4. Example output</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org1cf36c8">4. Graded programs</a>
+<ul>
+<li><a href="#org81065c2">4.1. Graded program - Fixed Array structure</a>
+<ul>
+<li><a href="#orga87f1af">4.1.1. Getting started</a></li>
+<li><a href="#orgb72d7b3">4.1.2. FixedArray functionality</a></li>
+<li><a href="#org68be291">4.1.3. Implementing the tests</a></li>
+<li><a href="#org48cf13a">4.1.4. Implementing the FixedArray functionality</a></li>
+<li><a href="#org947e6ca">4.1.5. Discovering the errors</a></li>
+<li><a href="#org60581fe">4.1.6. Output</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb4fc615" class="outline-2">
+<h2 id="orgb4fc615"><span class="section-number-2">1.</span> Assignment and policy info</h2>
+<div class="outline-text-2" id="text-1">
+<ul class="org-ul">
+<li>Assignment info:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads">Practice and Graded programs</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads">Resubmission and regrading policy and procedure</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads">Due dates and available until dates</a></li>
+</ul></li>
+<li>How To:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads">Build and Run your program in VS Code</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads">Turn in your lab</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads">Use Git and VS Code</a></li>
+</ul></li>
+<li>Quick reference:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads">CS 200 code reference</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads">C++ program arguments</a></li>
+<li>Debugging with <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads">gdb</a> / <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads">lldb</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads">Common issues on Mac</a></li>
+</ul></li>
+<li>Links:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/student-repo/wk02_TestDebugFriendTemplate/instructions.org">Assignment direct link</a></li>
+<li><a href="https://moosadee.gitlab.io/courses/">R.W.'s courses homepage</a></li>
+</ul></li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgaa04835" class="outline-2">
+<h2 id="orgaa04835"><span class="section-number-2">2.</span> Included files:</h2>
+<div class="outline-text-2" id="text-2">
+<div class="org-src-container">
+<pre class="src src-nil">wk02_TestDebugFriendTemplate
+├── graded_program
+│   ├── FixedArray.h
+│   ├── FixedArrayTester.cpp
+│   ├── FixedArrayTester.h
+│   └── main.cpp
+├── instructions.org
+├── practice1_testing
+│   ├── Functions.cpp
+│   ├── Functions.h
+│   └── main.cpp
+├── practice2_debugging
+│   ├── crash.cpp
+│   ├── debug-questions.txt
+│   └── logicerror.cpp
+├── practice3_friends
+│   └── main.cpp
+└── practice4_templates
+    ├── Functions.h
+    ├── Products.cpp
+    ├── Products.h
+    └── main.cpp
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org9200fca" class="outline-2">
+<h2 id="org9200fca"><span class="section-number-2">3.</span> Practice programs</h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Within your repository folder in this week's folder you'll see a set of practice programs to work on.
+Follow along with the instructions in this document.
+</p>
+</div>
+<div id="outline-container-org4d6cbd0" class="outline-3">
+<h3 id="org4d6cbd0"><span class="section-number-3">3.1.</span> Practice 1 - Testing</h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+Within the <b>Functions.h</b> file you'll see the following functions declared, as well as a "Test" function for each:
+</p>
+<ul class="org-ul">
+<li><code>bool IsOverdrawn( float balance );</code></li>
+<li><code>float AdjustIngredient( float original, float batches );</code></li>
+<li><code>bool IsValidInput( int choice, int min, int max );</code></li>
+<li><code>float Average( vector&lt;float&gt; arr );</code></li>
+<li><code>int Factorial( int n );</code></li>
+</ul>
+
+<p>
+The functions themselves aren't implemented, and each of the test functions are incomplete. Only having <i>one test</i> generally isn't enough to check all reasonable outcomes for each of these functions.
+For example, if you had a "add X and Y" tester, only checking "2 + 3 = 5?" isn't enough, because someone might have programmed the function to just have <code>return 5;</code>.
+</p>
+
+<p>
+<b>Before fixing the functions themselves, implement the tests.</b> This is part of <b>Test Driven Development:</b> tests come first, to help you verify that the to-be-implemented functionality works,
+and once those tests are up and running (and probably failing), then you build out the function and use the tests to verify your work.
+</p>
+
+<p>
+~
+</p>
+</div>
+<div id="outline-container-org3a85270" class="outline-4">
+<h4 id="org3a85270"><span class="section-number-4">3.1.1.</span> IsOverdrawn:</h4>
+<div class="outline-text-4" id="text-3-1-1">
+<p>
+<code>bool IsOverdrawn( float balance )</code>
+</p>
+
+<ul class="org-ul">
+<li>Parameter: <code>float balance</code>, a bank account balance.</li>
+<li>Return: <code>bool</code>, true if overdrawn, false otherwise.</li>
+</ul>
+
+<p>
+Here we need three test cases to get complete coverage: One for overdrawn, but also checking a positive value and zero (zero isn't overdrawn, just empty).
+One test is given:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">input_balance</span> = <span style="color: #6a5acd;">10</span>;
+    <span style="color: #ba2f59; font-weight: bold;">bool</span>  <span style="color: #FF0779; font-weight: bold;">exp_out</span> = <span style="color: #6a5acd;">false</span>;
+    <span style="color: #ba2f59; font-weight: bold;">bool</span>  <span style="color: #FF0779; font-weight: bold;">act_out</span> = IsOverdrawn<span style="color: #93a8c6;">(</span> input_balance <span style="color: #93a8c6;">)</span>;
+    cout &lt;&lt; <span style="color: #9400d3;">"Test: IsOverdrawn("</span> &lt;&lt; input_balance &lt;&lt; <span style="color: #9400d3;">") = "</span> &lt;&lt; exp_out &lt;&lt; <span style="color: #9400d3;">"? "</span>;
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> act_out == exp_out <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span> cout &lt;&lt; GREEN &lt;&lt; <span style="color: #9400d3;">" PASS"</span> &lt;&lt; endl; <span style="color: #93a8c6;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span>                      <span style="color: #93a8c6;">{</span> cout &lt;&lt; RED &lt;&lt; <span style="color: #9400d3;">" FAIL; got "</span> &lt;&lt; act_out &lt;&lt; <span style="color: #9400d3;">" instead!"</span> &lt;&lt; endl; <span style="color: #93a8c6;">}</span>
+    cout &lt;&lt; CLEAR;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Use this as reference and implement two additional tests&#x2026;
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Input</th>
+<th scope="col" class="org-left">Expected output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-left">false (not overdrawn)</td>
+</tr>
+
+<tr>
+<td class="org-left">NEGATIVE NUMBER</td>
+<td class="org-left">true (overdrawn)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b>Build and run your program and run the tests. Some will fail:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ g++ *.h *.cpp
+$ ./a.out test
+
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span>-5<span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  FAIL; got <span style="color: #6a5acd;">0</span> instead!
+</pre>
+</div>
+
+<p>
+<b>Finally, fix up the <code>IsOverdrawn</code> function to have the correct functionality, then build and run tests again:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ g++ *.h *.cpp
+$ ./a.out test
+
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span>-5<span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+</pre>
+</div>
+
+<p>
+<b>You can also run the command directly in the command line:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out IsOverdrawn <span style="color: #6a5acd;">10</span>
+<span style="color: #ff00ff; font-weight: bold;">IsOverdrawn</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">)</span> = false
+
+$ ./a.out IsOverdrawn <span style="color: #6a5acd;">0</span>
+<span style="color: #ff00ff; font-weight: bold;">IsOverdrawn</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">)</span> = false
+
+$ ./a.out IsOverdrawn -5
+<span style="color: #ff00ff; font-weight: bold;">IsOverdrawn</span><span style="color: #8c8c8c;">(</span>-5<span style="color: #8c8c8c;">)</span> = true
+</pre>
+</div>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgaf8807c" class="outline-4">
+<h4 id="orgaf8807c"><span class="section-number-4">3.1.2.</span> AdjustIngredient</h4>
+<div class="outline-text-4" id="text-3-1-2">
+<p>
+<code>float AdjustIngredient( float original, float batches )</code>
+</p>
+
+<ul class="org-ul">
+<li>Parameter: <code>float original</code>, the original amount for the ingredient, and <code>float batches</code>, the adjusted amount of batches to bake.</li>
+<li>Return: <code>float</code>, the adjusted amount.</li>
+</ul>
+
+<p>
+Again the first test is given, you just need to implement at least one more.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Input - original</th>
+<th scope="col" class="org-left">Input - batches</th>
+<th scope="col" class="org-left">Expected output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">5</td>
+<td class="org-left">1.5</td>
+<td class="org-left">7.5</td>
+</tr>
+
+<tr>
+<td class="org-left">?</td>
+<td class="org-left">?</td>
+<td class="org-left">?</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Make your test to use different input values and check the output value. The calculation is <i>original * batches</i>, punch your numbers into a calculator and the number value is your result. Put this hard-coded number as your test expected output.
+</p>
+
+<p>
+<b>Implement the test, then the function, and run the automated tests and also test manually using the AdjustIngredient command.</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out test
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+Test: AdjustIngredient<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">2</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">10</span>?  PASS
+Test: AdjustIngredient<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">7,</span> <span style="color: #6a5acd;">0.5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">3.5</span>?  PASS
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+
+$ ./a.out AdjustIngredient <span style="color: #6a5acd;">5</span> <span style="color: #6a5acd;">1.5</span>
+<span style="color: #ff00ff; font-weight: bold;">AdjustIngredient</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">1.5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">7.5</span>
+
+$ ./a.out AdjustIngredient <span style="color: #6a5acd;">7</span> <span style="color: #6a5acd;">0.5</span>
+<span style="color: #ff00ff; font-weight: bold;">AdjustIngredient</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">7,</span> <span style="color: #6a5acd;">0.5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">3.5</span>
+</pre>
+</div>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-org51b65cf" class="outline-4">
+<h4 id="org51b65cf"><span class="section-number-4">3.1.3.</span> IsValidInput</h4>
+<div class="outline-text-4" id="text-3-1-3">
+<p>
+<code>bool IsValidInput( int choice, int min, int max )</code>
+</p>
+
+<ul class="org-ul">
+<li>Parameter: <code>int choice</code> the user's choice. <code>int min</code> the minimum valid value (inclusive). <code>int max</code> the maximum valid value (inclusive).</li>
+<li>Return: <code>true</code> if choice is within min and max, or <code>false</code> otherwise.</li>
+</ul>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Input - choice</th>
+<th scope="col" class="org-right">Input - min</th>
+<th scope="col" class="org-right">Input - max</th>
+<th scope="col" class="org-left">Expected output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">5</td>
+<td class="org-right">1</td>
+<td class="org-right">5</td>
+<td class="org-left">true</td>
+</tr>
+
+<tr>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">6</td>
+<td class="org-left">false</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+With tests like these, you should make sure to have enough test cases to make sure that the "is equal to" case is also met&#x2026; so if the minimum is 1 and the choice is 1, make sure that returns true.
+</p>
+
+<p>
+(There's a difference between <i>1 &lt;= x &lt;= 5</i> and <i>1 &lt; x &lt; 5</i> !)
+</p>
+
+<ul class="org-ul">
+<li>NOTE: To test two separate boolean expressions together, use AND <code>&amp;&amp;</code> or OR <code>||</code>. Each sub-expression should be complete.
+<ul class="org-ul">
+<li>DOESN'T WORK: if ( 1 &lt;= x &lt;= 5 )</li>
+<li>DOESN'T WORK: if ( x &lt; 1 || &gt; 5 )</li>
+<li>OK: if ( x &lt; 1 || x &gt; 5 )         &#x2026;(Not the solution)</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out test
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">2,</span> <span style="color: #6a5acd;">6</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">7,</span> <span style="color: #6a5acd;">2,</span> <span style="color: #6a5acd;">6</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+
+$ ./a.out IsValidInput <span style="color: #6a5acd;">5</span> <span style="color: #6a5acd;">1</span> <span style="color: #6a5acd;">10</span>
+<span style="color: #ff00ff; font-weight: bold;">IsValidInput</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">)</span> = true
+
+$ ./a.out IsValidInput <span style="color: #6a5acd;">10</span> <span style="color: #6a5acd;">1</span> <span style="color: #6a5acd;">5</span>
+<span style="color: #ff00ff; font-weight: bold;">IsValidInput</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">10,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = false
+</pre>
+</div>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgd7a4542" class="outline-4">
+<h4 id="orgd7a4542"><span class="section-number-4">3.1.4.</span> Average</h4>
+<div class="outline-text-4" id="text-3-1-4">
+<p>
+<code>float Average( vector&lt;float&gt; arr )</code>
+</p>
+
+<ul class="org-ul">
+<li>Parameter: <code>vector&lt;float&gt; arr</code>, a dynamic array of floats.</li>
+<li>Return: the average - all elements of the <code>arr</code> summed together, then divided by <code>arr.size()</code>.</li>
+</ul>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Input - arr</th>
+<th scope="col" class="org-right">Expected output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">1.5, 2.5, 3.5</td>
+<td class="org-right">2.5</td>
+</tr>
+
+<tr>
+<td class="org-left">5, 3, 6, 7</td>
+<td class="org-right">5.25</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+For a good test, not only use different values for the array elements, but also use different <i>amounts</i> of elements. This way we can ensure that the programmer (pretending it's someone else :) didn't hard-code the array size into their implementation!
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out test
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+Test: Average<span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">1.5,</span> <span style="color: #6a5acd;">2.5,</span> <span style="color: #6a5acd;">3.5</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">2.5</span>?  PASS
+Test: Average<span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">3,</span> <span style="color: #6a5acd;">6,</span> <span style="color: #6a5acd;">7</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">5.25</span>?  PASS
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+
+$ ./a.out Average <span style="color: #6a5acd;">1</span> <span style="color: #6a5acd;">3</span> <span style="color: #6a5acd;">5</span> <span style="color: #6a5acd;">7</span>
+<span style="color: #ff00ff; font-weight: bold;">Average</span><span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">3,</span> <span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">7</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">4</span>
+
+$ ./a.out Average <span style="color: #6a5acd;">3.0</span> <span style="color: #6a5acd;">4.0</span> <span style="color: #6a5acd;">3.5</span> <span style="color: #6a5acd;">2.5</span>
+<span style="color: #ff00ff; font-weight: bold;">Average</span><span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">3,</span> <span style="color: #6a5acd;">4,</span> <span style="color: #6a5acd;">3.5,</span> <span style="color: #6a5acd;">2.5</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">3.25</span>
+</pre>
+</div>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgbf92b3f" class="outline-4">
+<h4 id="orgbf92b3f"><span class="section-number-4">3.1.5.</span> Factorial</h4>
+<div class="outline-text-4" id="text-3-1-5">
+<p>
+<code>int Factorial( int n )</code>
+</p>
+
+<ul class="org-ul">
+<li>Parameter: <code>int n</code>, the n value.</li>
+<li>Return: The result of <i>n!</i></li>
+</ul>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Input - n</th>
+<th scope="col" class="org-right">Expected output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+</tr>
+
+<tr>
+<td class="org-right">1</td>
+<td class="org-right">1</td>
+</tr>
+
+<tr>
+<td class="org-right">2</td>
+<td class="org-right">2</td>
+</tr>
+
+<tr>
+<td class="org-right">3</td>
+<td class="org-right">6</td>
+</tr>
+
+<tr>
+<td class="org-right">4</td>
+<td class="org-right">24</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Besides having two tests for something like <i>3!</i> and <i>4!</i>, make sure to also check for special cases, like <i>0!</i> being 1!
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out test
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">3</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">6</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">120</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>
+
+$ ./a.out Factorial <span style="color: #6a5acd;">5</span>
+<span style="color: #ff00ff; font-weight: bold;">Factorial</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">120</span>
+
+$ ./a.out Factorial <span style="color: #6a5acd;">7</span>
+<span style="color: #ff00ff; font-weight: bold;">Factorial</span><span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">7</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">5040</span>
+</pre>
+</div>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgc524792" class="outline-4">
+<h4 id="orgc524792"><span class="section-number-4">3.1.6.</span> Example output: No arguments given:</h4>
+<div class="outline-text-4" id="text-3-1-6">
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out
+
+Expected form:
+./a.out test - run all tests
+./a.out IsOverdrawn amount - check if amount given is overdrawn
+./a.out AdjustIngredient original batches - calculate adjusted ingredient amount
+./a.out IsValidInput choice min max - check if choice is within the valid range
+./a.out Factorial n - calculate n!
+./a.out Average num1 num2 num3 num4... - Calculate the average of all numbers given
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgef513fb" class="outline-4">
+<h4 id="orgef513fb"><span class="section-number-4">3.1.7.</span> Example output: Running the automated tests (starter code):</h4>
+<div class="outline-text-4" id="text-3-1-7">
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out test
+
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: AdjustIngredient<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">2</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">10</span>?  FAIL; got <span style="color: #6a5acd;">0</span> instead!
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  FAIL; got <span style="color: #6a5acd;">0</span> instead!
+Test: Average<span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">1.5,</span> <span style="color: #6a5acd;">2.5,</span> <span style="color: #6a5acd;">3.5</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">2.5</span>?  FAIL; got <span style="color: #6a5acd;">0</span> instead!
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">3</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">6</span>?  FAIL; got <span style="color: #6a5acd;">0</span> instead!
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org2f84205" class="outline-4">
+<h4 id="org2f84205"><span class="section-number-4">3.1.8.</span> Example output: Running the automated tests (functions fixed, tests implemented):</h4>
+<div class="outline-text-4" id="text-3-1-8">
+<p>
+Your tests might have different test values!
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ ./a.out test
+
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsOverdrawn<span style="color: #8c8c8c;">(</span>-5<span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: AdjustIngredient<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">2</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">10</span>?  PASS
+Test: AdjustIngredient<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">7,</span> <span style="color: #6a5acd;">0.5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">3.5</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1,</span> <span style="color: #6a5acd;">2,</span> <span style="color: #6a5acd;">6</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: IsValidInput<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">7,</span> <span style="color: #6a5acd;">2,</span> <span style="color: #6a5acd;">6</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">0</span>?  PASS
+Test: Average<span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">1.5,</span> <span style="color: #6a5acd;">2.5,</span> <span style="color: #6a5acd;">3.5</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">2.5</span>?  PASS
+Test: Average<span style="color: #8c8c8c;">(</span><span style="color: #93a8c6;">{</span> <span style="color: #6a5acd;">5,</span> <span style="color: #6a5acd;">3,</span> <span style="color: #6a5acd;">6,</span> <span style="color: #6a5acd;">7</span> <span style="color: #93a8c6;">}</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">5.25</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">3</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">6</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">120</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+Test: Factorial<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1</span><span style="color: #8c8c8c;">)</span> = <span style="color: #6a5acd;">1</span>?  PASS
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org1d22cad" class="outline-3">
+<h3 id="org1d22cad"><span class="section-number-3">3.2.</span> Practice 2 - Debugging</h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+Within the <code>practice2_debugging</code> folder there are two separate programs. We will see how to use the <code>gdb</code> (GNU Debugger) in order to locate errors.
+(You can also view the reference page here: <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads">https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads</a>.)
+</p>
+
+<p>
+Fill out the <code>debug-questions.txt</code> file as you go. You do not need to update the source code files!
+</p>
+
+<p>
+~
+</p>
+</div>
+<div id="outline-container-org3388269" class="outline-4">
+<h4 id="org3388269"><span class="section-number-4">3.2.1.</span> Using the backtrace with crash.cpp</h4>
+<div class="outline-text-4" id="text-3-2-1">
+<ul class="org-ul">
+<li><p>
+Build the crash.cpp file using <code>-g</code> to enable debug symbols:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">g++ -g crash.cpp -o crash.exe
+</pre>
+</div></li>
+
+<li><p>
+Windows/Linux: Then load it into gdb:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">gdb crash.exe
+</pre>
+</div></li>
+<li><p>
+Mac/Linux: Or load it into lldb:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">lldb crash.exe
+</pre>
+</div></li>
+
+<li>Use the <code>run</code> command to begin the program execution. It will go until it crashes.
+<ul class="org-ul">
+<li><p>
+GDB view:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">Dereference pointers! What could POSSIBLY go wrong...?
+<span style="color: #6a5acd;">0.</span> A
+<span style="color: #6a5acd;">1.</span> B
+<span style="color: #6a5acd;">2.</span> C
+
+Program received signal SIGSEGV, Segmentation fault.
+</pre>
+</div></li>
+<li><p>
+LLDB view:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">      Process <span style="color: #6a5acd;">76841</span> stopped
+    * thread <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">1, name = 'crash.exe', stop reason = signal SIGSEGV: invalid address (fault address: 0x8)</span>
+    frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">0: 0x00007ffff7ebd4c4 libstdc++.so.6`std::basic_ostream&lt;char, std::char_traits&lt;char&gt; &gt;&amp; std::operator&lt;&lt;&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::basic_ostream&lt;char, std::char_traits&lt;char&gt; &gt;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) + 4</span>
+libstdc++.so.6<span style="color: #fa8072;">`std::operator&lt;&lt;&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;:</span>
+<span style="color: #fa8072;">-&gt;  0x7ffff7ebd4c4 &lt;+4&gt;:  movq   0x8(%rsi), %rdx</span>
+<span style="color: #fa8072;">    0x7ffff7ebd4c8 &lt;+8&gt;:  movq   (%rsi), %rsi</span>
+<span style="color: #fa8072;">    0x7ffff7ebd4cb &lt;+11&gt;: jmp    0x7ffff7e0e9f0            ; ___lldb_unnamed_symbol7215 + 9984</span>
+
+<span style="color: #fa8072;">libstdc++.so.6`</span>std::getline&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;:
+    <span style="color: #6a5acd;">0x7ffff7ebd4d0</span> &lt;+0&gt;:  endbr64 
+</pre>
+</div></li>
+</ul></li>
+
+<li>Use the <code>bt</code> command to view the backtrace. Paste the backtrace into the <code>debug-questions.txt</code> document. Identify which function was being executed when the crash happened, as well as which file and line number.
+<ul class="org-ul">
+<li><p>
+GDB Backtrace:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash"><span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">0  0x00007ffff7ebd4c4 in std::basic_ostream&lt;char, std::char_traits&lt;char&gt; &gt;&amp; std::operator&lt;&lt; &lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::basic_ostream&lt;char, std::char_traits&lt;char&gt; &gt;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) ()</span>
+from /lib/x86_64-linux-gnu/libstdc++.so.6
+<span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">1  0x000055555555654f in DisplayValue (ptr=0x0) at crash.cpp:8</span>
+<span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">2  0x00005555555565c7 in DisplayAll (ptrs=std::vector of length 4, capacity 4 = {...}) at crash.cpp:16</span>
+<span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">3  0x0000555555556790 in main () at crash.cpp:25</span>
+</pre>
+</div></li>
+<li><p>
+LLDB Backtrace:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">1: 0x000055555555654f crash.exe`DisplayValue(ptr=&lt;parent failed to evaluate: parent is NULL&gt;) at crash.cpp:8:14</span>
+frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">2: 0x00005555555565c7 crash.exe`DisplayAll(ptrs=size=1) at crash.cpp:16:21</span>
+frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">3: 0x0000555555556790 crash.exe`main at crash.cpp:25:15</span>
+frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">4: 0x00007ffff7b4ed90 libc.so.6`__libc_start_call_main(main=(crash.exe`main at crash.cpp:21:1), argc=1, argv=0x00007fffffffdee8) at libc_start_call_main.h:58:16</span>
+frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">5: 0x00007ffff7b4ee40 libc.so.6`__libc_start_main_impl(main=(crash.exe`main at crash.cpp:21:1), argc=1, argv=0x00007fffffffdee8, init=0x00007ffff7ffd040, fini=&lt;unavailable&gt;, rtld_fini=&lt;unavailable&gt;, stack_end=0x00007fffffffded8) at libc-start.c:392:3</span>
+frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">6: 0x0000555555556465 crash.exe`_start + 37</span>
+</pre>
+</div></li>
+</ul></li>
+</ul>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgbb61247" class="outline-4">
+<h4 id="orgbb61247"><span class="section-number-4">3.2.2.</span> Using breakpoints in logicerror.cpp</h4>
+<div class="outline-text-4" id="text-3-2-2">
+<p>
+Build the logicerror.cpp program with debug symbols:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">g++ -g logicerror.cpp -o logic.exe
+</pre>
+</div>
+
+<ul class="org-ul">
+<li><p>
+Windows/Linux: Then load it into gdb:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">gdb logic.exe
+</pre>
+</div></li>
+<li><p>
+Mac/Linux: Or load it into lldb:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">lldb logic.exe
+</pre>
+</div></li>
+
+<li>Set up a breakpoint to start at the <code>main()</code> function.
+<ul class="org-ul">
+<li>GDB: <code>break main</code></li>
+<li>LLDB: <code>breakpoint set --name main</code></li>
+</ul></li>
+<li>Begin running the program. For this program you have to require an argument, like a zip code: 66047.
+<ul class="org-ul">
+<li>GDB: <code>run 66047</code></li>
+<li>LLDB: <code>run 66047</code></li>
+</ul></li>
+
+<li>Use <code>n</code> to step to the next line of code, and <code>s</code> to step INTO a function call (do this at <code>string city = GetCity( zipcode );</code>)</li>
+
+<li>You can also use <code>print VARNAME</code> to view the current value of a variable.</li>
+
+<li><p>
+GDB stepthrough:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">  <span style="color: #8c8c8c;">(</span>gdb<span style="color: #8c8c8c;">)</span> start <span style="color: #6a5acd;">66044</span>
+  Temporary breakpoint <span style="color: #6a5acd;">1</span> at <span style="color: #6a5acd;">0x26d7:</span> file logicerror.cpp, line <span style="color: #6a5acd;">27.</span>
+  Starting program: /<span style="color: #8c8c8c;">(</span>...<span style="color: #8c8c8c;">)</span>/practice2_debugging/logic.exe <span style="color: #6a5acd;">66044</span>
+  <span style="color: #8c8c8c;">[</span>Thread debugging using libthread_db enabled<span style="color: #8c8c8c;">]</span>
+  Using host libthread_db library <span style="color: #9400d3;">"/lib/x86_64-linux-gnu/libthread_db.so.1"</span>.
+
+  Temporary breakpoint <span style="color: #6a5acd;">1,</span> main <span style="color: #8c8c8c;">(</span><span style="color: #FF0779; font-weight: bold;">argCount</span>=<span style="color: #6a5acd;">2,</span> <span style="color: #FF0779; font-weight: bold;">args</span>=<span style="color: #6a5acd;">0x7fffffffdb48</span><span style="color: #8c8c8c;">)</span> at logicerror.cpp:27
+  <span style="color: #6a5acd;">27</span>      <span style="color: #8c8c8c;">{</span>
+(gdb) n
+<span style="color: #6a5acd;">28</span>          if <span style="color: #93a8c6;">(</span> argCount != <span style="color: #6a5acd;">2</span> <span style="color: #93a8c6;">)</span>
+<span style="color: #93a8c6;">(</span>gdb<span style="color: #93a8c6;">)</span> n
+<span style="color: #6a5acd;">34</span>          int zipcode = stoi<span style="color: #93a8c6;">(</span> args<span style="color: #b0b1a3;">[</span><span style="color: #6a5acd;">1</span><span style="color: #b0b1a3;">]</span> <span style="color: #93a8c6;">)</span>;
+<span style="color: #93a8c6;">(</span>gdb<span style="color: #93a8c6;">)</span> n
+<span style="color: #6a5acd;">35</span>          string city = GetCity<span style="color: #93a8c6;">(</span> zipcode <span style="color: #93a8c6;">)</span>;
+<span style="color: #93a8c6;">(</span>gdb<span style="color: #93a8c6;">)</span> s
+GetCity<span style="color: #93a8c6;">[</span>abi:cxx11<span style="color: #93a8c6;">](</span>int<span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">(</span><span style="color: #FF0779; font-weight: bold;">zipcode</span>=<span style="color: #6a5acd;">66044</span><span style="color: #93a8c6;">)</span> at logicerror.cpp:7
+<span style="color: #6a5acd;">7</span>       <span style="color: #93a8c6;">{</span>
+    (gdb) n
+    <span style="color: #6a5acd;">8</span>           if <span style="color: #b0b1a3;">(</span> zipcode == <span style="color: #6a5acd;">66002</span> <span style="color: #b0b1a3;">)</span>
+    <span style="color: #b0b1a3;">(</span>gdb<span style="color: #b0b1a3;">)</span> n
+    <span style="color: #6a5acd;">12</span>          else if <span style="color: #b0b1a3;">(</span> zipcode == <span style="color: #6a5acd;">66044</span> || zipcode == <span style="color: #6a5acd;">66045</span> || zipcode == <span style="color: #6a5acd;">66046</span> || zipcode == <span style="color: #6a5acd;">66077</span> <span style="color: #b0b1a3;">)</span>
+    <span style="color: #b0b1a3;">(</span>gdb<span style="color: #b0b1a3;">)</span> n
+    <span style="color: #6a5acd;">14</span>              return <span style="color: #9400d3;">"Lawrence"</span>;
+    <span style="color: #b0b1a3;">(</span>gdb<span style="color: #b0b1a3;">)</span> n
+    <span style="color: #6a5acd;">24</span>      <span style="color: #93a8c6;">}</span>
+<span style="color: #93a8c6;">(</span>gdb<span style="color: #93a8c6;">)</span> n
+<span style="color: #ff00ff; font-weight: bold;">main</span> <span style="color: #93a8c6;">(</span><span style="color: #FF0779; font-weight: bold;">argCount</span>=<span style="color: #6a5acd;">2,</span> <span style="color: #FF0779; font-weight: bold;">args</span>=<span style="color: #6a5acd;">0x7fffffffdb48</span><span style="color: #93a8c6;">)</span> at logicerror.cpp:36
+<span style="color: #6a5acd;">36</span>          cout &lt;&lt; endl
+<span style="color: #ffff00; font-weight: bold;">  (gdb) n</span>
+
+<span style="color: #ffff00; font-weight: bold;">  37               &lt;&lt; "Zipcode: " &lt;&lt; zipcode</span>
+<span style="color: #ffff00; font-weight: bold;">  (gdb) n</span>
+<span style="color: #ffff00; font-weight: bold;">  38               &lt;&lt; ", city: " &lt;&lt; city &lt;&lt; endl &lt;&lt; endl;</span>
+<span style="color: #ffff00; font-weight: bold;">  (gdb) print zipcode</span>
+<span style="color: #ffff00; font-weight: bold;">  $1 = 66044</span>
+<span style="color: #ffff00; font-weight: bold;">  (gdb) print city</span>
+<span style="color: #ffff00; font-weight: bold;">  $2 = "Lawrence"</span>
+<span style="color: #ffff00; font-weight: bold;">  (gdb) n</span>
+<span style="color: #ffff00; font-weight: bold;">  Zipcode: 66044, city: Lawrence</span>
+
+<span style="color: #ffff00; font-weight: bold;">  40          return 0;</span>
+<span style="color: #ffff00; font-weight: bold;">  (gdb) n</span>
+<span style="color: #ffff00; font-weight: bold;">  41      }</span>
+</pre>
+</div></li>
+
+<li><p>
+LLDB Stepthrough:
+</p>
+<div class="org-src-container">
+<pre class="src src-bash">Process <span style="color: #6a5acd;">77292</span> stopped
+* thread <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">1, name = 'logic.exe', stop reason = step over</span>
+frame <span style="color: #b25de4; font-style: italic;">#</span><span style="color: #b25de4; font-style: italic;">0: 0x00005555555567cc logic.exe`main(argCount=2, args=0x00007fffffffdee8) at logicerror.cpp:36:13</span>
+<span style="color: #6a5acd;">33</span>    
+<span style="color: #6a5acd;">34</span>        int zipcode = stoi<span style="color: #8c8c8c;">(</span> args<span style="color: #93a8c6;">[</span><span style="color: #6a5acd;">1</span><span style="color: #93a8c6;">]</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #6a5acd;">35</span>        string city = GetCity<span style="color: #8c8c8c;">(</span> zipcode <span style="color: #8c8c8c;">)</span>;
+-&gt; <span style="color: #6a5acd;">36</span>       cout &lt;&lt; endl
+<span style="color: #ffff00; font-weight: bold;">      37               &lt;&lt; "Zipcode: " &lt;&lt; zipcode</span>
+<span style="color: #ffff00; font-weight: bold;">      38                 &lt;&lt; ", city: " &lt;&lt; city &lt;&lt; endl &lt;&lt; endl;</span>
+</pre>
+</div></li>
+</ul>
+
+<p>
+After stepping through the program once, start it again with the zipcode 66047. This should return "Lawrence", but it doesn't.
+Step through the program to locate what instead gets returned, and identify which line of code has the logic error.
+Type your answers in the <code>debug-questions.txt</code> file.
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org82223f8" class="outline-3">
+<h3 id="org82223f8"><span class="section-number-3">3.3.</span> Practice 3 - Friends</h3>
+<div class="outline-text-3" id="text-3-3">
+<p>
+This one is small - at the top of main.cpp there is a <code>Pet</code> class declared with a constructor function to set values of the object's <i>private member variables</i>. Besides that, there are no <b>accessor</b> functions to retrieve the private member data.
+</p>
+
+<p>
+Within the class declaration, declare that a new function (which we will define in a moment) is a <code>friend</code>:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">friend</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">Pet</span>&amp; <span style="color: #FF0779; font-weight: bold;">pet</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Below the function declaration, use this same function header to define the function. This function is a <b>friend</b> of the Pet class, so it will have access to the <b>Pet</b> class member variables.
+</p>
+
+<p>
+Within the Display function, write a <code>cout</code> statement that displays the pet's name, animal, personality, and age.
+</p>
+</div>
+<div id="outline-container-orgecc40af" class="outline-4">
+<h4 id="orgecc40af"><span class="section-number-4">3.3.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-3-1">
+<div class="org-src-container">
+<pre class="src src-bash">$ a.exe
+Kabe the Cat <span style="color: #8c8c8c;">(</span>Sleepy<span style="color: #8c8c8c;">)</span>, <span style="color: #6a5acd;">11</span> years old.
+Luna the Cat <span style="color: #8c8c8c;">(</span>Troublemaker<span style="color: #8c8c8c;">)</span>, <span style="color: #6a5acd;">8</span> years old.
+Daisy the Dog <span style="color: #8c8c8c;">(</span>Grumpy<span style="color: #8c8c8c;">)</span>, <span style="color: #6a5acd;">14</span> years old.
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgab0492f" class="outline-3">
+<h3 id="orgab0492f"><span class="section-number-3">3.4.</span> Practice 4 - Templates</h3>
+<div class="outline-text-3" id="text-3-4">
+<p>
+Within the Products.h file there are three structs declared: <code>FoodProduct</code>, <code>SongProduct</code>, and <code>BookProduct</code>. They have some variables in common, but other variables that are not shared:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-left">name</th>
+<th scope="col" class="org-left">price</th>
+<th scope="col" class="org-left">quantity</th>
+<th scope="col" class="org-left">calories</th>
+<th scope="col" class="org-left">minutes</th>
+<th scope="col" class="org-left">author</th>
+<th scope="col" class="org-left">year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">FoodProduct</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">SongProduct</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">y</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">BookProduct</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">y</td>
+<td class="org-left">y</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Each struct also contains <b>Constructors</b>, a <code>Setup</code> function, and a <code>Display</code> function.
+</p>
+
+<p>
+Within <b>Functions.h</b> you'll implement two templated functions:
+</p>
+
+<p>
+~
+</p>
+</div>
+<div id="outline-container-org09f2068" class="outline-4">
+<h4 id="org09f2068"><span class="section-number-4">3.4.1.</span> float TotalValue( vector&lt;T&gt;&amp; arr )</h4>
+<div class="outline-text-4" id="text-3-4-1">
+<p>
+This function will iterate through all of the elements of <code>arr</code> and add the worth of each item (<code>price</code>) multiplied by the amount of that item in stock (<code>quantity</code>). At the end of the function return the sum.
+</p>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgba62df0" class="outline-4">
+<h4 id="orgba62df0"><span class="section-number-4">3.4.2.</span> void Display( const vector&lt;T&gt;&amp; arr )</h4>
+<div class="outline-text-4" id="text-3-4-2">
+<p>
+Within this function, use a loop to iterate over all of the elements of <code>arr</code> and call each item's <code>Display()</code> function.
+</p>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orge3b9b56" class="outline-4">
+<h4 id="orge3b9b56"><span class="section-number-4">3.4.3.</span> Updates to <code>main()</code></h4>
+<div class="outline-text-4" id="text-3-4-3">
+<p>
+Within main, do the following:
+</p>
+
+<ol class="org-ol">
+<li>Create vectors and initialize data:
+<ul class="org-ul">
+<li>Create a vector of FoodProduct, a vector of SongProduct, and a vector of BookProduct.</li>
+<li>Initialize each one with at least 2 products each.</li>
+</ul></li>
+<li>Call the <code>TotalValue</code> function on each of your 3 vectors, displaying the result for each one.</li>
+<li>After the table header given later in <code>main()</code>, call the <code>Display</code> function on each of the three vectors.</li>
+</ol>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-org10c3bf5" class="outline-4">
+<h4 id="org10c3bf5"><span class="section-number-4">3.4.4.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-4-4">
+<p>
+Once done your output should look something like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ a.exe
+Total food value: $<span style="color: #6a5acd;">61.75</span>
+Total song value: $<span style="color: #6a5acd;">16.43</span>
+Total book value: $<span style="color: #6a5acd;">175.68</span>
+
+NAME                PRICE     QUANTITY  *CALORIES *MINUTES  *AUTHOR   *YEAR
+--------------------------------------------------------------------------------
+burrito             <span style="color: #6a5acd;">2.49</span>      <span style="color: #6a5acd;">10</span>        <span style="color: #6a5acd;">200</span>       -         -         -
+burger              <span style="color: #6a5acd;">4.99</span>      <span style="color: #6a5acd;">5</span>         <span style="color: #6a5acd;">400</span>       -         -         -
+banana              <span style="color: #6a5acd;">1.19</span>      <span style="color: #6a5acd;">10</span>        <span style="color: #6a5acd;">10</span>        -         -         -
+wonderwall          <span style="color: #6a5acd;">1.99</span>      <span style="color: #6a5acd;">2</span>         -         <span style="color: #6a5acd;">3</span>         -         -
+freebird            <span style="color: #6a5acd;">2.49</span>      <span style="color: #6a5acd;">5</span>         -         <span style="color: #6a5acd;">9</span>         -         -
+xenogenesis         <span style="color: #6a5acd;">15.99</span>     <span style="color: #6a5acd;">5</span>         -         -         butler    <span style="color: #6a5acd;">1987</span>
+sabriel             <span style="color: #6a5acd;">7.99</span>      <span style="color: #6a5acd;">7</span>         -         -         nix       <span style="color: #6a5acd;">1995</span>
+frankenstein        <span style="color: #6a5acd;">1.99</span>      <span style="color: #6a5acd;">20</span>        -         -         shelley   <span style="color: #6a5acd;">1818</span>
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org1cf36c8" class="outline-2">
+<h2 id="org1cf36c8"><span class="section-number-2">4.</span> Graded programs</h2>
+<div class="outline-text-2" id="text-4">
+</div>
+<div id="outline-container-org81065c2" class="outline-3">
+<h3 id="org81065c2"><span class="section-number-3">4.1.</span> Graded program - Fixed Array structure</h3>
+<div class="outline-text-3" id="text-4-1">
+</div>
+<div id="outline-container-orga87f1af" class="outline-4">
+<h4 id="orga87f1af"><span class="section-number-4">4.1.1.</span> Getting started</h4>
+<div class="outline-text-4" id="text-4-1-1">
+<p>
+The graded program contains the following:
+</p>
+
+<ul class="org-ul">
+<li><b>FixedArray.h</b> - Where the templated fixed array structure is created.</li>
+<li><b>FixedArrayTester.h</b> - A tester class and its functions are declared here.</li>
+<li><b>FixedArrayTester.cpp</b> - The tester functions are defined here.</li>
+<li><b>main.cpp</b> - Program starting point.</li>
+</ul>
+
+<p>
+You can build the program with debug symbols like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">g++ -g *.h *.cpp -o arr.exe
+</pre>
+</div>
+
+<p>
+When you run the program, you can either run with the tester:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">./arr.exe test
+FixedArrayTester - RunAll
+<span style="color: #8c8c8c;">(</span>etc<span style="color: #8c8c8c;">)</span>
+</pre>
+</div>
+
+<p>
+Or don't include any arguments to get the basic program to run:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">./arr.exe
+Display array:
+<span style="color: #6a5acd;">0.</span>
+<span style="color: #6a5acd;">1.</span>
+<span style="color: #6a5acd;">2.</span>
+<span style="color: #6a5acd;">3.</span>
+<span style="color: #6a5acd;">4.</span>
+<span style="color: #6a5acd;">5.</span>
+<span style="color: #6a5acd;">6.</span>
+<span style="color: #6a5acd;">7.</span>
+<span style="color: #6a5acd;">8.</span>
+<span style="color: #6a5acd;">9.</span>
+<span style="color: #6a5acd;">10.</span> Segmentation fault
+</pre>
+</div>
+
+<p>
+At the moment it crashes. Once you implement the core functionality, <i>well written code</i> will avoid crashes&#x2026; however, I've hidden two errors within <code>main()</code>. When you find the erroneous code, comment out that line.
+</p>
+
+<p>
+The best way to approach this assignment is to:
+</p>
+<ol class="org-ol">
+<li>Read through the function behaviors (in this document).</li>
+<li>Implement the <b>tests</b> in <b>FixedArrayTester.cpp</b>. Build and run the tests to check that most of them fail.</li>
+<li>Implement the <b>functions</b> in <b>FixedArray.h</b>. Build and run the tests to check that their implementation is correct.</li>
+<li>Use gdb to run the main program, step through to find what lines of code are causing the program to crash. Comment out the bad lines.</li>
+</ol>
+
+
+<ul class="org-ul">
+<li><a href="https://jccc.yuja.com/v/cs235-week2lab-fixedarray">🎥 Introduction to Graded Program (video)</a></li>
+</ul>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgb72d7b3" class="outline-4">
+<h4 id="orgb72d7b3"><span class="section-number-4">4.1.2.</span> FixedArray functionality</h4>
+<div class="outline-text-4" id="text-4-1-2">
+<dl class="org-dl">
+<dt><b>FixedArray() - constructor</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b>
+<ul class="org-ul">
+<li><code>ARRAY_SIZE</code> should be initialized to 10.</li>
+<li><code>m_itemCount</code> should be initialized to 0.</li>
+</ul></li>
+
+<li><p>
+<b>Test case:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Action</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">FixedArray&lt;int&gt; test</td>
+<td class="org-left">test <code>m_itemCount</code> is 0</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">test <code>ARRAY_SIZE</code> is 10</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+Only one test is required for this function since there is no input and every call to the constructor will result in the same thing.
+</p>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b><code>size_t</code> Size() const;</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> The member variable <code>m_itemCount</code> may have different values during the lifetime of FixedArray.</li>
+<li><b>Expected result:</b>
+<ul class="org-ul">
+<li>The Size function should return whatever the current amount of items in the array is - this is represented with <code>m_itemCount</code>.</li>
+</ul></li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">itemCount is 5</td>
+<td class="org-left">Size() returns 5</td>
+</tr>
+
+<tr>
+<td class="org-left">itemCount is 2</td>
+<td class="org-left">Size() returns 2</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>void Clear();</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b>
+<ul class="org-ul">
+<li>After call, the array is considered "empty"; we use lazy deletion by setting <code>m_itemCount</code> to 0, which ensures that elements will be erased next time we insert new items.</li>
+</ul></li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">itemCount is 5</td>
+<td class="org-left">Clear()</td>
+<td class="org-left">itemCount is 0</td>
+</tr>
+
+<tr>
+<td class="org-left">itemCount is 2</td>
+<td class="org-left">Clear()</td>
+<td class="org-left">itemCount is 0</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>bool IsEmpty() const;</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b> Returns <code>true</code> if the array is empty, or <code>false</code> otherwise.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">itemCount is 5</td>
+<td class="org-left">IsEmpty() returns false</td>
+</tr>
+
+<tr>
+<td class="org-left">itemCount is 0</td>
+<td class="org-left">IsEmpty() returns true</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>bool IsFull() const;</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b> Returns <code>true</code> if the array is full, or <code>false</code> otherwise.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">itemCount is 0</td>
+<td class="org-left">IsFull() returns false</td>
+</tr>
+
+<tr>
+<td class="org-left">itemCount is 5</td>
+<td class="org-left">IsFull() returns false</td>
+</tr>
+
+<tr>
+<td class="org-left">itemCount is ARRAYSIZE</td>
+<td class="org-left">IsFull() returns true</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>void PushBack( T newItem )</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> A new item to store in the array.</li>
+<li><b>Expected result:</b> If there is space in the array, the new item will be added at the next available space.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">array is empty</td>
+<td class="org-left">PushBack( "A" )</td>
+<td class="org-left">array[0] is "A", itemCount is 1</td>
+</tr>
+
+<tr>
+<td class="org-left">array has 1 item</td>
+<td class="org-left">PushBack( "B" )</td>
+<td class="org-left">array[1] is "B", itemCount is 2</td>
+</tr>
+
+<tr>
+<td class="org-left">array is full</td>
+<td class="org-left">PushBack( "X" )</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error and return early; (later: exceptions!)</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>void PopBack()</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b> The item at the "end" of the list is lazy deleted.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">array has 2 items</td>
+<td class="org-left">PopBack()</td>
+<td class="org-left">itemCount is 1</td>
+</tr>
+
+<tr>
+<td class="org-left">array has 1 item</td>
+<td class="org-left">PopBack()</td>
+<td class="org-left">itemCount is 0</td>
+</tr>
+
+<tr>
+<td class="org-left">array is empty</td>
+<td class="org-left">PopBack()</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error and return early; (later: exceptions!)</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>T&amp; GetBack()</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b> The item at the "end" of the list is returned.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">array has 3 items</td>
+<td class="org-left">GetBack()</td>
+<td class="org-left">arr[2] is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array has 2 items</td>
+<td class="org-left">GetBack()</td>
+<td class="org-left">arr[1] is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array is empty</td>
+<td class="org-left">GetBack()</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error, return <code>m_array[0]</code> for now. (later: exceptions!)</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>T&amp; GetFront()</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> None</li>
+<li><b>Expected result:</b> Returns the item at the "front" of the list.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">array has 3 items</td>
+<td class="org-left">GetFront()</td>
+<td class="org-left">arr[0] is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array has 2 items</td>
+<td class="org-left">GetFront()</td>
+<td class="org-left">arr[0] is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array is empty</td>
+<td class="org-left">GetBack()</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error, return <code>m_array[0]</code> for now. (later: exceptions!)</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b>T&amp; GetAt( <code>size_t</code> index )</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> The index of an item in the array.</li>
+<li><b>Expected result:</b> The item at that index.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">array has 3 items</td>
+<td class="org-left">GetAt( 1 )</td>
+<td class="org-left">arr[1] is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array has 4 items</td>
+<td class="org-left">GetAt( 5 )</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error, return <code>m_array[0]</code> for now. (later: exceptions!)</td>
+</tr>
+
+<tr>
+<td class="org-left">array is empty</td>
+<td class="org-left">GetBack()</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error, return <code>m_array[0]</code> for now. (later: exceptions!)</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+<p>
+~
+</p>
+
+<dl class="org-dl">
+<dt><b><code>size_t</code> Search( T item ) const</b></dt><dd><ul class="org-ul">
+<li><b>Inputs:</b> An item to look for in the array.</li>
+<li><b>Expected result:</b> Returns the index where the item was found.</li>
+
+<li><p>
+<b>Example tests cases:</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">State</th>
+<th scope="col" class="org-left">Function call</th>
+<th scope="col" class="org-left">Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">array has "A", "B", "C"</td>
+<td class="org-left">Search( "B" )</td>
+<td class="org-left">1 is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array has "W", "X", "Y", "Z"</td>
+<td class="org-left">Search( "Z" )</td>
+<td class="org-left">3 is returned</td>
+</tr>
+
+<tr>
+<td class="org-left">array has "C", "A", "T"</td>
+<td class="org-left">Search( "S" )</td>
+<td class="org-left"><b>TEMPORARY:</b> cout error, return 0 for now. (later: exceptions!)</td>
+</tr>
+</tbody>
+</table></li>
+</ul></dd>
+</dl>
+
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-org68be291" class="outline-4">
+<h4 id="org68be291"><span class="section-number-4">4.1.3.</span> Implementing the tests</h4>
+<div class="outline-text-4" id="text-4-1-3">
+<p>
+You should begin by implementing the tests within <b>FixedArrayTester.cpp</b>. This will help you understand the functionality of the FixedArray, and give you a way to verify your work.
+</p>
+
+<p>
+Keep an eye on the FixedArray class declaration so you know what functions and variables are part of it. Its private member variables are:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #FF0779; font-weight: bold;">m_array</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">]</span>;
+<span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">ARRAY_SIZE</span>;
+<span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">m_itemCount</span>;
+</pre>
+</div>
+
+<p>
+And I'll step through the functionality and suggested test cases below.
+</p>
+
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-org48cf13a" class="outline-4">
+<h4 id="org48cf13a"><span class="section-number-4">4.1.4.</span> Implementing the FixedArray functionality</h4>
+<div class="outline-text-4" id="text-4-1-4">
+<p>
+Now implement the functions in <b>FixedArray.h</b>. Remember that this is a templated class, so all of its declarations <i>and</i> definitions must go in the .h file.
+</p>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-org947e6ca" class="outline-4">
+<h4 id="org947e6ca"><span class="section-number-4">4.1.5.</span> Discovering the errors</h4>
+<div class="outline-text-4" id="text-4-1-5">
+<p>
+You can use the <code>gdb</code> program to look at the <b>backtrace</b> of functions called and line number where a crash occurs, and use <b>breakpoints</b> to pause the program execution and investigate program flow and variable values.
+</p>
+
+<p>
+(You can also view the reference page here: <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads">https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads</a>.)
+</p>
+
+<p>
+Once you find the lines of code in <code>main()</code> causing the errors, comment those lines out.
+</p>
+</div>
+<ol class="org-ol">
+<li><a id="org071d1cf"></a>gdb quick reference:<br />
+<div class="outline-text-5" id="text-4-1-5-1">
+<ul class="org-ul">
+<li>From the terminal:
+<ul class="org-ul">
+<li><code>g++ -g FILE.cpp -o PROGRAMNAME</code> - Build a program with debug symbols.</li>
+<li><code>gdb PROGRAMNAME ARG1 ARG2 ARG3</code> - Run the program through gdb, including any arguments.</li>
+</ul></li>
+<li>Within gdb:
+<ul class="org-ul">
+<li><code>run</code> - Run a program normally</li>
+<li><code>start</code> - Start the program, pausing at the first executed line.</li>
+<li><code>print VARNAME</code> - Prints out the value of a variable in scope at the breakpoint.</li>
+<li><code>next</code> or <code>n</code> - Move to the next line of code.</li>
+<li><code>step</code> or <code>s</code> - Step INTO a function call.</li>
+<li><code>bt</code> - View the backtrace of functions called.</li>
+<li><code>list</code> will show you the program code from within gdb.</li>
+<li><code>file ./NEWPROGRAM</code> - Load in a new program's symbols (while in gdb).</li>
+</ul></li>
+</ul>
+
+<p>
+~
+</p>
+</div>
+</li>
+</ol>
+</div>
+<div id="outline-container-org60581fe" class="outline-4">
+<h4 id="org60581fe"><span class="section-number-4">4.1.6.</span> Output</h4>
+<div class="outline-text-4" id="text-4-1-6">
+<p>
+Once you've implemented the tests and the FixedArray functionality, all tests should pass.
+At minimum, I've provided a few tests, so here's a look at them passing:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ .\a.exe test
+
+FixedArrayTester - RunAll
+Set m_itemCount to <span style="color: #6a5acd;">5,</span> Size<span style="color: #8c8c8c;">()</span> should return <span style="color: #6a5acd;">5...</span> PASS
+Set m_itemCount to <span style="color: #6a5acd;">5,</span> IsEmpty<span style="color: #8c8c8c;">()</span> should return false... PASS
+Set m_itemCount to <span style="color: #6a5acd;">2,</span> call PopBack<span style="color: #8c8c8c;">()</span><span style="color: #3a81c3;">.</span> m_itemCount should now be <span style="color: #6a5acd;">1...</span> PASS
+Put <span style="color: #6a5acd;">10,</span> <span style="color: #6a5acd;">20,</span> <span style="color: #6a5acd;">30</span><span style="color: #3a81c3; font-weight: bold;"> in</span> array. Call GetBack<span style="color: #8c8c8c;">()</span><span style="color: #3a81c3;">.</span> Should return <span style="color: #6a5acd;">30...</span> PASS
+Put <span style="color: #6a5acd;">10,</span> <span style="color: #6a5acd;">20,</span> <span style="color: #6a5acd;">30</span><span style="color: #3a81c3; font-weight: bold;"> in</span> array. Call GetFront<span style="color: #8c8c8c;">()</span><span style="color: #3a81c3;">.</span> Should return <span style="color: #6a5acd;">10...</span> PASS
+Put <span style="color: #6a5acd;">10,</span> <span style="color: #6a5acd;">20,</span> <span style="color: #6a5acd;">30</span><span style="color: #3a81c3; font-weight: bold;"> in</span> array. Call GetAt<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">1</span><span style="color: #8c8c8c;">)</span><span style="color: #3a81c3;">.</span> Should return <span style="color: #6a5acd;">20...</span> PASS
+Create empty array. Call PushBack<span style="color: #8c8c8c;">(</span>A<span style="color: #8c8c8c;">)</span><span style="color: #3a81c3;">.</span> itemCount should be <span style="color: #6a5acd;">1,</span> m_array<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span> should be A. PASS
+Add A B C to array. Search for B. Should return <span style="color: #6a5acd;">1.</span> PASS
+</pre>
+</div>
+
+<p>
+But you should also implement additional tests to check more cases. And assuming your input/output logic is right, the tests <i>should</i> pass. :)
+</p>
+
+<p>
+~
+</p>
+
+<p>
+After the tests pass, run the main program itself.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ g++ -g *.h *.cpp -o arr.exe
+$ gdb arr.exe
+</pre>
+</div>
+
+<p>
+Utilize the debugger to find the lines of code in <code>main()</code> that are causing the program to crash.
+</p>
+
+<p>
+I'm not going to show you the full working program because that would spoil the bugs ;)
+</p>
+
+<div class="org-src-container">
+<pre class="src src-bash">$ .\a.exe
+Display array:
+<span style="color: #6a5acd;">0.</span> CS <span style="color: #6a5acd;">134</span>
+<span style="color: #6a5acd;">1.</span> CS <span style="color: #6a5acd;">200</span>
+<span style="color: #6a5acd;">2.</span> CS <span style="color: #6a5acd;">235</span>
+<span style="color: #6a5acd;">3.</span> CS <span style="color: #6a5acd;">250</span>
+
+Back:  CS <span style="color: #6a5acd;">250</span>
+<span style="color: #8c8c8c;">(</span>and more...<span style="color: #8c8c8c;">)</span>
+</pre>
+</div>
+
+<p>
+Once you've commented out the bugs, you should be good to backup your changes to the GitLab server and turn in your work!
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-02-26 Wed 18:53</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

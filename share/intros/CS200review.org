@@ -1,0 +1,856 @@
+# -*- mode: org -*-
+
+* Includes
+
+#+ATTR_LATEX: :mode table :align |p{0.3\textwidth}|p{0.8\textwidth}|
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| *Include*             | *Features*                                                                                    |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <iostream>= | Use of =cout= (console output), =cin= (console input), =getline=                              |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <string>=   | Use of the =string= data type and its functions                                               |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <fstream>=  | Use of =ofstream= (output file stream), =ifstream= (input file stream), and related functions |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <array>=    | Use of =array= from the Standard Template Library                                             |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <vector>=   | Use of =vector= from the Standard Template Library                                            |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <cstdlib>=  | C standard libraries, usually used for =rand()=.                                              |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <ctime>=    | C time libraries, usually used for =srand( time( NULL ) );= to seed random # generator        |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include <cmath>=    | C math libraries, such as =sqrt=, trig functions, etc.                                        |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+| =#include "file.h"=   | Use "" to include .h files within your own project. DON'T USE INCLUDE ON .cpp FILES!!         |
+|-----------------------+-----------------------------------------------------------------------------------------------|
+
+- About the =using= command ::
+  The =using namespace std;= command states that we're using the =std= namespace.
+  If this is left off, then we need to prefix any C++ types and functions with =std::=,
+  such as
+#+BEGIN_SRC cpp :class cpp
+std::cout << "Hello!" << std::endl;
+#+END_SRC
+
+  *Best practices:*
+  - If your program ONLY uses C++ standard library includes, use =using namespace std;= for brevity.
+  - If your program uses MULTIPLE LIBRARIES, avoid =using namespace std;= and prefix each type/function with the library it belongs to (e.g., =std::string= from the STD library, =sf::vector2f= from the SFML library)
+
+-----------------------------------
+* Bare minimum C++ programs
+
+- *Without arguments:*
+  #+BEGIN_SRC cpp :class cpp
+  #include <iostream>
+  using namespace std;
+
+  int main()
+  {
+    cout << "Hello, world!" << endl;
+    return 0;
+  }
+  #+END_SRC
+
+- *With arguments:*
+  #+BEGIN_SRC cpp :class cpp
+    #include <string>
+    #include <iostream>
+    using namespace std;
+
+    int main( int argCount, char* args[] )
+    {
+      if ( argCount < 4 )
+      {
+        cout << "Not enough arguments!"
+             << endl; return 1;
+       }
+
+      int my_int = stoi( args[1] );
+      float my_float = stof( args[2] );
+      string my_string = string( args[3] );
+
+      return 0;
+    }
+  #+END_SRC
+
+-----------------------------------
+* Building and running from the command line
+
+- *Building a single source file:*
+  #+ATTR_HTML: :class console
+  #+BEGIN_SRC terminal :class terminal
+g++ SOURCEFILE.cpp -o PROGRAMNAME.exe
+  #+END_SRC
+
+- *Building multiple source files:*
+  #+ATTR_HTML: :class console
+  #+BEGIN_SRC terminal :class terminal
+g++ *.cpp *.h -o PROGRAMNAME.exe
+  #+END_SRC
+
+- *Running a program without arguments:*
+  #+ATTR_HTML: :class console
+  #+BEGIN_SRC terminal :class terminal
+./PROGRAMNAME.exe
+  #+END_SRC
+
+- *Running a program with arguments:*
+  #+ATTR_HTML: :class console
+  #+BEGIN_SRC terminal :class terminal
+./PROGRAMNAME.exe arg1 arg2 arg3
+  #+END_SRC
+
+Note that Linux and Mac usually use ".out" instead of ".exe".
+
+-----------------------------------
+* Variable declaration
+
+- Declaring a variable:
+
+   =DATATYPE VARIABLENAME;=
+
+- Declaring a variable and assigning a value:
+
+   =DATATYPE VARIABLENAME = VALUE;=
+
+- Declaring and assigning a named constant:
+
+   =const DATATYPE NAME = VALUE;=
+
+- Assigning a new value to an existing variable:
+
+   =VARIABLENAME = VALUE;=
+
+- Copying a value from one variable to another:
+
+   =UPDATEDVAR = COPYME;=
+
+- Data types and values:
+
+| Data type | Value examples         |
+|-----------+------------------------|
+| int       | =-5=, =0=, =100=       |
+| float     | =0.99=, =-3.25=, =1.0= |
+| string    | ="Hello world!"=       |
+| char      | ='a'=, ='$'=           |
+| bool      | =true=, =false=        |
+
+- Increment/Decrement statements:
+  - =a++=, =a--=
+  - =++a=, =--a=
+  - =a+=5;=, =a-=5;=
+  - =a = a + 5;=, =a = a - 5;=
+
+*Notes:*
+
+- =LHS = RHS;= copies FROM =RHS= TO =LHS=; make sure you have the right order!
+- A hard-coded value, like ="Hello"=, is known as a *literal*.
+
+-----------------------------------
+* Console input and output
+
+- Output a variable's value:
+#+BEGIN_SRC cpp :class cpp
+cout << VARIABLENAME;
+#+END_SRC
+
+- Output a string literal:
+#+BEGIN_SRC cpp :class cpp
+cout << "Hello";
+#+END_SRC
+
+- Chain together multiple items:
+#+BEGIN_SRC cpp :class cpp
+cout << "Label: " << VARIABLENAME << endl;
+#+END_SRC
+
+- Input to a variable:
+#+BEGIN_SRC cpp :class cpp
+cin >> VARIABLENAME;
+#+END_SRC
+
+- Input a whole line to a string variable:
+#+BEGIN_SRC cpp :class cpp
+getline( cin, STRINGVARIABLE );
+#+END_SRC
+
+*Notes:*
+- The =<<= operator is called the *output stream operator* and is used on =cout= statements.
+- The =>>= operator is called the *input stream operator* and is used on =cin= statements.
+- =endl= is only to be used with =cout= statements, not =cin=!
+- =getline= can only be used with *strings*!! Use =cin >>= for other data types.
+- You need a =cin.ignore()= ONLY in between
+
+#+BEGIN_SRC cpp :class cpp
+cin >> ...
+#+END_SRC
+
+and
+
+#+BEGIN_SRC cpp :class cpp
+getline( cin, ... )
+#+END_SRC
+
+  - If your program is *skipping an input* then you're missing a =cin.ignore();=.
+  - If your program is getting input but *not storing the first letter* then you have too many =cin.ignore();= statements / they're in the wrong place.
+
+-----------------------------------
+* Boolean expressions
+
+- AND (=&&=)
+  - Expression is TRUE if all sub-expressions are TRUE
+  - Expression is FALSE if at least one sub-expression is FALSE
+
+#+ATTR_LATEX: :mode table :align |c | c || c |
+| =a= | =b= | =a AND b= |
+|-----+-----+-----------|
+| T   | T   | T         |
+|-----+-----+-----------|
+| T   | F   | F         |
+|-----+-----+-----------|
+| F   | T   | F         |
+|-----+-----+-----------|
+| F   | F   | F         |
+
+- OR (=||=)
+  - Expression is TRUE if at least one sub-expression is TRUE
+  - Expression is FALSE if all sub-expressions are FALSE
+
+#+ATTR_LATEX: :mode table :align |c | c || c |
+| =a= | =b= | =a OR b= |
+|-----+-----+----------|
+| T   | T   | T        |
+|-----+-----+----------|
+| T   | F   | T        |
+|-----+-----+----------|
+| F   | T   | T        |
+|-----+-----+----------|
+| F   | F   | F        |
+|     |     |          |
+
+- NOT (=!=)
+  - Expression is TRUE if sub-expression is FALSE
+  - Expression is FALSE if sub-expression is TRUE
+
+#+ATTR_LATEX: :mode table :align |c || c |
+| =a= | =NOT a= |
+|-----+---------|
+| T   | F       |
+|-----+---------|
+| F   | T       |
+
+-----------------------------------
+* If statements
+
+#+BEGIN_SRC cpp :class cpp
+  IF STATEMENT:                  IF/ELSE STATEMENT:
+
+  if ( CONDITION_A )             if ( CONDITION_A )
+  {                              {
+    // Action A                    // Action A
+  }                              }
+                                 else
+                                 {
+                                   // Action Z
+                                 }
+
+
+  IF/ELSE IF STATEMENT:          IF/ELSE IF/ELSE STATEMENT:
+
+  if ( CONDITION_A )             if ( CONDITION_A )
+  {                              {
+    // Action A                    // Action A
+  }                              }
+  else if ( CONDITION_B )        else if ( CONDITION_B )
+  {                              {
+    // Action B                    // Action B
+  }                              }
+  else if ( CONDITION_C )        else if ( CONDITION_C )
+  {                              {
+    // Action C                    // Action C
+  }                              }
+                                 else
+                                 {
+                                   // Action Z
+                                 }
+#+END_SRC
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- Condition types can be a boolean variable or a boolean expression:
+  #+BEGIN_SRC cpp :class cpp
+  bool done = true;
+  int a = 10, b = 5;
+  if ( done ) // variable
+  {
+    cout << "Goodbye!" << endl;
+  }
+  if ( a > b ) // expression
+  {
+    cout << "a is bigger!" << endl;
+  }
+  #+END_SRC
+
+- =else= statements NEVER TAKE A CONDITION
+- Whichever *condition* evaluates to =true=, all future else if and else statements are skipped.
+
+-----------------------------------
+* Switch statements
+
+#+BEGIN_SRC cpp :class cpp
+  switch( myNumber )
+  {
+    case 1:
+      cout << "It's one!" << endl;
+      break;
+
+    case 2:
+      cout << "It's two!" << endl;
+      break;
+
+    default:
+      cout << "I don't know what it is!" << endl;
+  }
+#+END_SRC
+
+- You can leave off =break;= from a case statement.
+  In this case, *fallthrough* occurs, where the following case's code will be executed,
+  up until it hits a =break;= statement.
+- Switch statements like the one above can be replaced
+  with "if myNumber equals 1" and "else if myNumber equals 2".
+- In C++, =switch= doesn't work with =string=,
+  only primitive data types like =int=, =float=, =char=.
+
+
+
+- Fallthrough example:
+  #+BEGIN_SRC cpp :class cpp
+  char choice;
+  cout << "Enter a choice: (y/n): ";
+  cin >> choice;
+
+  switch( choice )
+  {
+    case 'y':
+    case 'Y':
+      cout << "YES" << endl;
+      break;
+
+    case 'n':
+    case 'N':
+      cout << "NO" << endl;
+      break;
+
+    default:
+      cout << "INVALID INPUT!" << endl;
+  }
+  #+END_SRC
+
+
+-----------------------------------
+* While loops
+
+=while ( CONDITION ) { }=
+
+- While loops use CONDITIONS like if statements do.
+- While loops are susceptible to *infinite loop* errors if nothing within
+  the loop causes the CONDITION to evaluate to false eventually. Be careful!
+- Example:
+  #+BEGIN_SRC cpp :class cpp
+  while ( a < b )
+  {
+    cout << a << endl;
+    a++;
+  }
+  #+END_SRC
+
+-----------------------------------
+* For loops
+
+*Normal for loop:* =for ( INIT; CONDITION; UPDATE ) { }=
+
+- Example:
+  #+BEGIN_SRC cpp :class cpp
+  for ( int i = 0; i < 10; i++ )
+  {
+    cout << i << endl;
+  }
+  #+END_SRC
+
+- When using STL arrays or vectors, =size_t= or =unsigned int= should be used instead of =int= for =i=.
+  This will remove the warning relating to testing =.size()= (which returns =size_t=) against a signed integer.
+
+*Range-based for loop:* =for ( INIT : RANGE ) { }=
+
+- In versions of C++ past C++98 (from 1998) you can use range-based for loops to iterate over a range of items:
+
+- Example:
+  #+BEGIN_SRC cpp :class cpp
+  vector<int> myVec = { 1, 2, 3, 4 };
+  for ( int element : myVec )
+  {
+    cout << element << endl;
+  }
+  #+END_SRC
+
+-----------------------------------
+* Arrays and vectors
+
+- Declare a C-style array:
+
+   =DATATYPE ARRAYNAME[ SIZE ];=
+
+- Declare a C++ STL array:
+
+   =array<DATATYPE, SIZE> ARRAYNAME;=
+
+- Declare a C++ STL vector:
+
+   =vector<DATATYPE> VECTORNAME;=
+
+- Declare a dynamic array via pointer:
+
+   =DATATYPE * PTR = NEW DATATYPE[ SIZE ];=
+
+- Destroy a dynamic array:
+
+   =delete [] PTR;=
+
+- Initialize an array with an initializer list:
+
+   =DATATYPE ARRAY[] = { VAL1, VAL2, VAL3 }=
+
+   (also works for =array= and =vector=).
+
+- The *position* of an item within an array is called its *index*.
+- The variable within the array at some position is called its *element*.
+- A =vector= is a dynamic array, but you don't have to worry about the memory management. :)
+  This means that it can be resized.
+- A =array= is a fixed size, just like the C-style array.
+
+- Example: Iterate over an array/vector
+  #+BEGIN_SRC cpp :class cpp
+  // C-style array:
+  for ( int i = 0; i < TOTAL_STUDENTS; i++ )
+  {
+    cout << "index: " << i << ", value: " << students[i] << endl;
+  }
+
+  // STL Array and STL Vector:
+  for ( size_t i = 0; i < bankBalances.size(); i++ )
+  {
+    cout << "index: " << i << ", value: " << students[i] << endl;
+  }
+  #+END_SRC
+
+  (=size_t= is another name for an =unsigned int=, which allows values of 0 and above - no negatives.)
+
+-----------------------------------
+* File I/O
+
+- =#include <fstream>= is required to use =ifstream= (input file stream) and =ofstream= (output file stream) types.
+- An =ifstream= open will fail if the file requested does not exist or cannot be found.
+  Use =if ( input.fail() )= to check for a failure scenario.
+- An =ofstream= open will create a file if it doesn't already exist.
+- The default path where files are written to or read from is *wherever your project file is* (.vcxproj for Visual Studio, .cbp for Code::Blocks).
+  You can also set a *default working directory* in your project settings.
+
+- Example: Create an output file and write
+  #+BEGIN_SRC cpp :class cpp
+  ofstream output;
+  output.open( "file.txt" );
+
+  // Write to text file
+  output << "Hello, world!" << endl;
+  #+END_SRC
+
+- Example: Create an input file and read
+  #+BEGIN_SRC cpp :class cpp
+  ifstream input;
+  input.open( "file.txt" );
+  if ( input.fail() )
+  {
+    cout << "ERROR: could not load file.txt!" << endl;
+  }
+  string buffer;
+
+  // read a word
+  input >> buffer;
+
+  // read a line
+  getline( input, buffer );
+  #+END_SRC
+
+-------------------------------------------
+
+# -*- mode: org -*-
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+* Functions
+** *Function headers*
+
+A function *header* contains the following information:
+
+=RETURNTYPE FUNCTIONNAME( PARAMETERLIST )=
+
+- The *return type* is the type of data returned (like an =int=), or =void= for functions that don't need to return any data.
+- The *function name* follows the same naming rules as a variable - letters, numbers, and underscores
+  allowed, no spaces or other special characters.
+- The *parameter list* is a series of variable declarations to be used within the function.
+  These parameters are assigned values during the /function call/, when *arguments* are provided.
+
+
+** *Function declarations*
+Function *declarations* should go in .h files.
+A function declaration is the function header, with a semicolon at the end:
+
+#+BEGIN_SRC cpp :class cpp
+  int Sum( int a, int b );
+  void DisplayMenu();
+#+END_SRC
+
+
+** *Function definitions*
+Function *definitions* should go in .cpp files.
+A function definition is the function header, plus a code block, starting and ending
+with curly braces ={}=:
+
+#+BEGIN_SRC cpp :class cpp
+  int Sum( int a, int b )
+  {
+    int result = a + b;
+    return result;
+  }
+#+END_SRC
+
+** *Function calls*
+Function *calls* will happen within other functions. A function call includes the
+function's name, input arguments to be passed in, and the return data will need to be
+stored in a variable, if applicable.
+
+#+BEGIN_SRC cpp :class cpp
+  int num1, num2, result;
+  cout << "Enter two numbers, separated by a space: ";
+  cin >> num1 >> num2;
+  result = Sum( num1, num2 ); // Function call
+  cout << "Result: " << result << endl;
+#+END_SRC
+
+** *Header files*
+
+- Function declarations should go in *header files* (.h files).
+- *Header files must have file guards*, this prevents the .h file from being
+  "copied" into multiple files, which will cause a "duplicate code" build error.
+- For the file guard, a label like =_FILENAME_H= is used.
+  *This must be unique for each file!*
+- Visual Studio supports using =#pragma once= for .h files,
+  but this is *not cross platform*, so you should use these
+  preprocessor file guards!
+- Example file guard for a .h file:
+  #+BEGIN_SRC cpp :class cpp
+#ifndef _FILENAME_H
+#define _FILENAME_H
+
+// Code goes here
+
+#endif
+  #+END_SRC
+
+
+
+
+
+
+
+** *Source files*
+
+- Function definitions should go in *source files* (.cpp files).
+  *File guards are not put in .cpp files.*
+
+
+
+** *Using your functions in other files*
+
+- Any file that utilizes your function *must include the .h file*:
+  #+BEGIN_SRC cpp :class cpp
+  #include "MyFunctions.h"
+  #+END_SRC
+
+- Note that something like =#include <iostream>= is used for including libraries
+  that are not /inside the project/. Using =""= is for including files that are
+  in your project.
+- *NEVER INCLUDE .cpp FILES, THIS WILL GENERATE ERRORS!*
+
+
+** *Function overloading*
+
+- Multiple functions can have the same *name* as long as their function signatures are different.
+  This means that two functions with the same name either need a /different number of parameters/,
+  or /different parameter data types/, so that they can be unambiguously identified.
+
+- *AMBIGUOUS:*
+  #+BEGIN_SRC cpp :class cpp
+void MyFunction( int a, int b );
+void MyFunction( int num1, int num2 );
+  #+END_SRC
+
+- *UNAMBIGUOUS:*
+  #+BEGIN_SRC cpp :class cpp
+void MyFunction( int num1, int num2 );
+void MyFunction( string name1, string name2 );
+void MyFunction( int oneNum );
+  #+END_SRC
+
+-----------------------------------
+* Structs and classes
+
+** *Accessibility levels*
+
+- We can specify accessibility levels for struct and class members.
+  This information dictates where a struct/class' internal contents can be accessed from:
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c |
+| Accessibility level | Class' functions? | Child's functions? | External functions? |
+|---------------------+-------------------+--------------------+---------------------|
+| =private=           | Yes               | NO                 | NO                  |
+| =protected=         | Yes               | Yes                | NO                  |
+| =public=            | Yes               | Yes                | Yes                 |
+
+- =private= members can only be accessed from the class' own functions.
+- =protected= members can only be accessed from the class' own functions, and also the functions of any other classes that INHERIT from this class.
+- =public= members can be accessed from anywhere in the program, including functions that are not a part of the class.
+
+** *Structs*
+
+- Structs are usually used to store very basic structures, often with just variable data and no functions.
+  #+BEGIN_SRC cpp :class cpp
+  struct Coordinate
+  {
+    float x, y;
+  };
+  #+END_SRC
+
+- Struct declarations should go in their own .h file, usually the filename will match
+  the name of the class, such as "Coordinate.h".
+- *All .h files need file guards!*
+- Also note that at the closing curly brace =}= of the struct declaration there is a semicolon -
+  this is required!
+- Members of a struct are =public= level accessibility by default.
+
+
+
+** *Classes*
+
+- Classes are meant for more complex structures.
+  #+BEGIN_SRC cpp :class cpp
+class CLASSNAME
+{
+    public:
+    // Public members
+
+    protected:
+    // Protected members
+
+    private:
+    // Private members
+};
+  #+END_SRC
+
+- *Class declarations should go in their own .h file, and class function definitions should go in a corresponding .cpp file!*
+
+- It is best practice to make *member variables* of a class =private=, and only provide indirect
+  access to this data via functions.
+
+- *Example: Product.h*
+  #+BEGIN_SRC cpp :class cpp
+  #ifndef _PRODUCT_H  // File guards
+  #define _PRODUCT_H  // File guards
+
+  #include <string>
+  using namespace std;
+
+  class Product
+  {
+      public:
+      // Constructors:
+      Product();
+      Product( string newName, float newPrice );
+
+      // Destructor:
+      ~Product();
+
+      // Setters:
+      void SetName( string newName );
+      void SetPrice( float newPrice );
+
+      // Getters:
+      string GetName() const;
+      float GetPrice() const;
+
+      private:
+      string m_name;
+      float m_price;
+  }
+
+  #endif
+  #+END_SRC
+
+- *Example: Product.cpp*
+  #+BEGIN_SRC cpp :class cpp
+  #include "Product.h"
+
+  // Constructors:
+  Product::Product()
+  {
+    m_name = "unset";
+    m_price = 0;
+  }
+
+  Product::Product( string newName, float newPrice )
+  {
+    SetName( newName );
+    SetPrice( newPrice );
+  }
+
+  // Destructor:
+  Product::~Product()
+  {
+    cout << "Bye." << endl;
+  }
+
+  // Setters:
+  void Product::SetName( string newName )
+  {
+    m_name = newName;
+  }
+
+  void Product::SetPrice( float newPrice )
+  {
+    if ( newPrice >= 0 )
+    {
+      m_price = newPrice;
+    }
+  }
+
+  // Getters:
+  string Product::GetName() const
+  {
+    return m_name;
+  }
+
+  float Product::GetPrice() const
+  {
+    return m_price;
+  }
+  #+END_SRC
+
+- *Accessor/Getter functions:*
+  - Don't take in any input data (no parameters).
+  - Return the value of a private member variable (has a return).
+  - Should be marked =const= to prevent data from changing within the function. (This is "read only")
+
+- *Mutator/Setter functions:*
+  - Take in an input value of the new data to be stored (has a parameter).
+  - Generally doesn't return any data (no return, =void= return type).
+
+- *Constructor functions:*
+  - Called automatically when a new object of that class type is created.
+  - Can overload.
+
+- *Destructor functions:*
+  - Called automatically when an object of that class type is destroyed/loses scope.
+  - Cannot overload.
+
+
+
+
+** *Class objects / instantiating a class object*
+
+- Once we've declared a class we can then declare variables whose data types /are that class/:
+  #+BEGIN_SRC cpp :class cpp
+  PlayerCharacter bario;
+  NonPlayerCharacter boomba;
+  #+END_SRC
+
+- In this example, =bario= is a *PlayerCharacter object*, aka an "instantiation of the PlayerCharacter object".
+
+
+
+
+** *Class inheritance*
+
+- A class (called a *subclass* or a *child class*) can inherit from another class
+  (called a *superclass* or a *parent class*). Doing this means that any
+  =protected= and =public= members are /inherited/ by the child class. This can be
+  useful for creating more "specialized" versions of something, storing the
+  shared attributes of a set of items in a common "parent" class.
+
+- *Example:*
+  #+BEGIN_SRC cpp :class cpp
+class Character
+{
+  void SetPosition( float x, float y );
+  void Move( float xAmount, float yAmount );
+
+  protected:
+  float x, y;
+};
+
+class PlayerCharacter : Public Character
+{
+  public:
+  void GetKeyboardInput();
+
+  private:
+  int totalLives;
+};
+
+class NonPlayerCharacter : public Character
+{
+  public:
+  void ComputerDecideMove();
+
+  private:
+  bool attackPlayer;
+};
+  #+END_SRC
+
+
+
+
+
+** *Class composition*
+
+- Class composition is where a class contains /class objects/ as member variables.
+  This is another form of object oriented design where a class might "contain"
+  traits that could be inherited, but instead encapsulates them into a sub-object.
+
+- *Example:*
+  #+BEGIN_SRC cpp :class cpp
+class MovableObject
+{
+  void SetPosition( float x, float y );
+  void Move( float xAmount, float yAmount );
+
+  private:
+  float x, y;
+};
+
+class PlayerCharacter
+{
+  public:
+  void GetKeyboardInput();
+
+  private:
+  int totalLives;
+  MovableObject mover;
+};
+  #+END_SRC

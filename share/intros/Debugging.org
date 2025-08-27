@@ -1,0 +1,180 @@
+Being able to read and interpret error messages is really important in programming. Especially when just starting off, you will be making a lot of *syntax errors* until you learn the language better.
+
+Make sure you're reading the error messages that the compiler gives you. Usually it will give you a *line number* you can check, as well as a message to try to explain why the compiler doesn't understand. The messages can be a bit cryptic sometimes, but you can usually do a search and find forum posts explaining how to fix the error.
+
+Make sure to take your own notes while going through the concept introduction! That way you can refer back to this information more easily!
+
+~
+
+* Debugging strategies
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../../images/coding-strategy.png]]
+
+I have been programming for over two decades. Beyond learning programming syntax, part of software development is also learning how to approach challenges and how to analyze problems.
+
+Early on, it's important to minimize bugs in your code so you don't have too many things to fix at once. Here are some important strategies I highly recommend you use to minimize ~coding headaches~.
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+* Error message #1 (name = Rachel;)
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../../images/nocomp.png]]
+
+While trying to build some code, the following error is generated:
+
+#+BEGIN_SRC
+error: use of undeclared identifier 'Rachel'
+  name = Rachel;
+#+END_SRC
+
+- What does this error describe?
+  1. The compiler dislikes Rachel personally and will not allow them to write any C++ code.
+  2. The compiler is expecting there to be a variable named Rachel that it can copy the value of into the name variable.
+  3. The compiler thinks the name variable should be in double quotes because it is a string.
+
+- Can you tell what the programmer's original intention was with this line of code?
+  1. To copy the value from the Rachel variable into the variable name.
+  2. To assign the name Rachel to the variable name.
+
+- The programmer probably wanted Rachel to be a string literal, a value to store into name. They probably didn't intend to create a variable named Rachel. So how could this be fixed?
+  1. Change the code to...
+     #+BEGIN_SRC
+     string Rachel;
+     name = Rachel;
+     #+END_SRC
+  2. Change the code to
+     #+BEGIN_SRC
+     name = "Rachel";
+     #+END_SRC
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+* Error message #2 (float price = $9.99;)
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../../images/no-computer.png]]
+
+While trying to build some code, the following error is generated:
+
+#+BEGIN_SRC
+main.cpp:7:13: error: expected ';' after expression
+  float price = $9.99;
+            ^
+            ;
+main.cpp:7:11: error: use of undeclared identifier '$9'
+  float price = $9.99;
+#+END_SRC
+
+These errors don't point to the actual issue with the code, but the compiler doesn't know how to read what has been written. Let's look at the errors and try to track down the issue...
+
+- What does the first error mean, from the compiler's point of view?
+  1. The compiler doesn't see the ; at the end of the line.
+  2. The compiler expects there to be a ; after the "price" variable name, such as after the = or $9.
+
+- What does the second error mean, from the compiler's point of view?
+  1. The $9 should be in double quotes.
+  2. No variable named $9 has been declared at the time of usage.
+  3. The $ should be in single quotes.
+
+- The error messages pop up at the line that is causing a problem, but the compiler literally cannot read what we wrote, so it's giving us errors that it  sees, but aren't useful to us. Can you tell which part of the code is causing an error?
+  1. Float values can't have .
+  2. Floats must be set with cin
+  3. Float values can't have $
+
+- What is the proper way to assign a value of 9.99 to the price variable?
+  1. price = "$9.99";
+  2. price = '$' + 9.99;
+  3. price = 9.99;
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+* Error message #3 (adding a and b)
+
+While trying to build some code, the following error is generated:
+
+#+BEGIN_SRC
+main.cpp:14:3: error: use of undeclared identifier 'c'
+  c = a + b;
+  ^
+main.cpp:15:25: error: use of undeclared identifier 'c'
+  cout << "Result: " << c << endl;
+#+END_SRC
+
+And the program code looks like this:
+
+#+BEGIN_SRC cpp :class cpp
+#include <iostream>
+#include <string>
+using namespace std;
+int main()
+{
+  int a, b;
+
+  cout << "Enter a: ";
+  cin >> a;
+
+  cout << "Enter b: ";
+  cin >> b;
+
+  c = a + b;
+  cout << "Result: " << c << endl;
+
+  return 0;
+}
+#+END_SRC
+
+- What do the error messages mean?
+  1. The compiler is expecting "c" to store the sum of "a" and "b", but the data types don't match.
+  2. The compiler is expecting there to be a variable named "c" but the variable has not been declared.
+  3. The compiler doesn't allow variables named "c" because "C" is a programming language.
+
+- Can you tell what is wrong with the program?
+  1. a and b are being input with cin, but c is not. We should add
+     #+BEGIN_SRC cpp :class cpp
+     cin >> c;
+     #+END_SRC
+  2. c is being outputted with the result but it should be "c" instead. We should write:
+     #+BEGIN_SRC cpp :class cpp
+     cout << "Result: c" << endl;
+     #+END_SRC
+  3. a and b are declared as integers, but c is not declared anywhere. We should add
+     #+BEGIN_SRC cpp :class cpp
+     int c;
+     #+END_SRC
+
+- Can you tell what is wrong with this line of code?
+  1. endl cannot be used with cin statements.
+  2. The cin should be a cout instead.
+  3. The stream operators should be << instead of >>
+
+
+~
+
+* Logic errors and basic techniques
+
+Here are some "oldie" ways to track down errors without an actual debugger:
+
+- =cout= at each step: If you're trying to figure out where a program is crashing, it can be handy to add a cout statement every few lines of code to track which step it crashed afterwards.
+- =cout= variable values: It can also be handy to display the value of variables as the program is running to make sure the variables are storing the data you're expecting.
+- adding error checks to your programs: You can add if statements to check for errors, such as making sure you don't divide by 0 before the division occurs.
+
+
+* Additional tips
+
+- When you encounter a compile error you should... (Multiple answers)
+  1. Look at the line number referenced in the error
+  2. Scream
+  3. Read the error message
+  4. Search for the error message online if you can't tell why the error is occurring
+
+
+- You should always tackle programming assignments by programming the /entire thing/ before doing any building or testing - true or false?

@@ -1,0 +1,25 @@
+1. Build and run crash.cpp with gdb. Using the backtrace (bt), paste in what the backtrace shows after the segfault.
+
+
+
+
+
+In which function did the program crash? What file? What line number?
+
+
+
+
+
+
+
+
+2. Build and open logicerror.cpp with gdb. Use the "start" command to start with breakpoints, "n" to go to the next line, and "s" to step into function calls.
+
+The zipcodes for Lawrence, KS are 66044, 66045, 66046, and 66047. Use the breakpoint to watch the program flow and what gets returned for the value 66047. Paste in your gdb log here.
+
+
+
+
+
+
+Where is the error in the program?

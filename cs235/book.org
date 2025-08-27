@@ -34,49 +34,10 @@
 #+LATEX_HEADER: \newcommand{\icoPRJ}{\includegraphics[width=16px]{../images/icons/project.png}\ }
 #+LATEX_HEADER: \newcommand{\icoLAB}{\includegraphics[width=16px]{../images/icons/lab.png}\ }
 #+LATEX_HEADER: \newcommand{\icoHYA}{\includegraphics[width=16px]{../images/icons/wave.png}\ }
+#+LATEX_HEADER: \newcommand{\icoCAM}{\includegraphics[width=16px]{../images/icons/camera.png}\ }
+#+LATEX_HEADER: \newcommand{\icoFON}{\includegraphics[width=16px]{../images/icons/phone.png}\ }
+#+LATEX_HEADER: \newcommand{\icoHUH}{\includegraphics[width=16px]{../images/icons/question.png}\ }
 
-# --------------------------------------------------------------------
-# VARIABLES - CS 235 on Tuesdays
-
-#+LATEX_HEADER: \def\weekI{\texttt{AUG 26}}
-#+LATEX_HEADER: \def\weekII{\texttt{SEP 02}}
-#+LATEX_HEADER: \def\weekIII{\texttt{SEP 09}}
-#+LATEX_HEADER: \def\weekIV{\texttt{SEP 16}}
-#+LATEX_HEADER: \def\weekV{\texttt{SEP 23}}
-#+LATEX_HEADER: \def\weekVI{\texttt{SEP 30}}
-#+LATEX_HEADER: \def\weekVII{\texttt{OCT 07}}
-#+LATEX_HEADER: \def\weekVIII{\texttt{OCT 14}}
-#+LATEX_HEADER: \def\weekIX{\texttt{OCT 21}}
-#+LATEX_HEADER: \def\weekX{\texttt{OCT 28}}
-#+LATEX_HEADER: \def\weekXI{\texttt{NOV 04}}
-#+LATEX_HEADER: \def\weekXII{\texttt{NOV 11}}
-#+LATEX_HEADER: \def\weekXIII{\texttt{NOV 18}}
-#+LATEX_HEADER: \def\weekXIV{\texttt{NOV 25}}
-#+LATEX_HEADER: \def\weekXV{\texttt{DEC 02}}
-#+LATEX_HEADER: \def\weekXVI{\texttt{DEC 09}}
-
-#+LATEX_HEADER: \def\unitA{Unit A: Welcome}
-#+LATEX_HEADER: \def\unitB{Unit B: Setup, CS 200 review}
-#+LATEX_HEADER: \def\unitC{Unit C: Templates}
-#+LATEX_HEADER: \def\unitD{Unit D: Friends}
-#+LATEX_HEADER: \def\unitE{Unit E: Standard Template Library}
-#+LATEX_HEADER: \def\unitF{Unit F: Exception handling}
-#+LATEX_HEADER: \def\unitG{Unit G: Testing}
-#+LATEX_HEADER: \def\unitH{Unit H: Debugging}
-#+LATEX_HEADER: \def\unitI{Unit I: Pointers and dynamic arrays}
-#+LATEX_HEADER: \def\unitJ{Unit J: Polymorphism}
-#+LATEX_HEADER: \def\unitK{Unit K: Static}
-#+LATEX_HEADER: \def\unitL{Unit L: Smart pointers}
-#+LATEX_HEADER: \def\unitM{Unit M: Overloading}
-#+LATEX_HEADER: \def\unitN{Unit N: Algorithm efficiency}
-#+LATEX_HEADER: \def\unitO{Unit O: Recursion}
-#+LATEX_HEADER: \def\unitP{Unit P: Anonymous functions}
-#+LATEX_HEADER: \def\unitQ{Unit Q: Linking libraries}
-
-# -----------------------------------------------------------------------------
-# ASSIGNMENT LINKS
-
-#+LATEX_HEADER: \def\CANVAS{asdf}
 
 ------------------------------------------------------------------------------
 - Rachel Wil Sha Singh's Object Oriented Programming Course
@@ -120,286 +81,274 @@
 \newpage
 * Weekly directory
 
-** Week 01 (\weekI) \unitA ,  \unitB
+** Week 01 (AUG 26) Unit 01: Welcome, Unit 02: Tools setup, CS 200 review
 
-#+ATTR_LATEX: :mode table :align l p{0.7\textwidth}
-| \includegraphics[width=50px]{../images/rw/greet.png}  | Welcome to CS 200! This "Weekly directory" section is meant to be where we come to each week to find the contents and assignments. |
-
+Welcome to CS 200! This "Weekly directory" section is meant to be where we come
+to each week to find the contents and assignments.
 The red "Canvas" text links to the website,
 the blue "Textbook" text links to locations within the book.
 You can also view the Table of Contents to quickly find items.
 
 \dirsection{Before class}
 
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+|-----------------+-----------------------------------------|
+| [[*Syllabus][Textbook jump]]   | Syllabus                                |
+|-----------------+-----------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094620][Canvas - HyFlex]] | \icoNEW U01 Intro 1 Welcome to CS 235!  |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094618][Canvas - Online]] |                                         |
+|-----------------+-----------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094597][Canvas]]          | \icoHYA U01 Discussion 1 Introductions! |
+|-----------------+-----------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094603][Canvas]]          | \icoSET U01 Setup Gitlab username       |
+|-----------------+-----------------------------------------|
+
 
 \dirsection{Tuesday class}
 
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+I will upload the class video after class ( Tuesday nights) for the Online section to also watch.
 
-\workinprogress
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+|-------------------+-------------------------------------------------------------------|
+|                   | *COURSE OVERVIEW*                                                 |
+| [[https://jccc.yuja.com/V/Video?v=13766675&amp;node=60036324&amp;a=75097895][Yuja]]              | \icoCAM Week 1 lecture - Welcome, course policies (26 minutes)    |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094600][Canvas]]            | \icoTLD U01 Discussion 2 Study skills and course success overview |
+|-------------------+-------------------------------------------------------------------|
+|                   | *TOOLS SETUP*                                                     |
+| [[https://jccc.yuja.com/V/Video?v=13766669&amp;node=60036256&amp;a=10992380][Yuja]]              | \icoCAM Week 1 lecture - Tools setup (15 minutes)                 |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094731][Canvas - Windows]]  | \icoSET U02 Setup 1 IDE, Source Control, and Dev Tools            |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094732][Canvas - Mac]]      |                                                                   |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094733][Canvas - Linux]]    |                                                                   |
+|-------------------+-------------------------------------------------------------------|
+|                   | *CS 200 REVIEW*                                                   |
+| [[https://jccc.yuja.com/V/Video?v=13766660&amp;node=60036125&amp;a=198395809][Yuja]]              | \icoCAM Week 1 lecture - CS 200 review (20 minutes)               |
+| [[https://www.youtube.com/playlist?list=PL9Kj-MdBMaPA76u1XbQCWOV3iuAU7VryX][YouTube playlist]]  | \icoFON C++ Core Concepts - Short-form videos                     |
+| [[*C++ quick reference][Textbook]]          | \icoHUH C++ quick reference document                              |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2105796][Canvas]] / Textbook | \icoLAB U02 Lab CS 200 review                                     |
+|-------------------+-------------------------------------------------------------------|
+|                   | *PROJECT SETUP*                                                   |
+| [[https://jccc.yuja.com/V/Video?v=13766650&amp;node=60035915&amp;a=206441590][Yuja]]              | \icoCAM Week 1 lecture - GitLab project tasks (14 minutes)        |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094735][Canvas]]            | \icoSET U02 Setup 2 Git and GitLab                                |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2106106][Canvas]] / Textbook | \icoPRJ U02 Project Getting set up (CS235)                        |
+|-------------------+-------------------------------------------------------------------|
+
+\dirsection{End of the week}
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+|--------+-----------------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2106441][Canvas]] | \icoSUP Status Update: Setup / starting class |
+|--------+-----------------------------------------------|
+
 
 \newpage
-** Week 02 (\weekII) \unitC , \unitD
+** Week 02 (SEP 02) Unit 03: Templates, Unit 04: Friends
 
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\workinprogress
-
-** Week 03 (\weekIII) \unitE , \unitF
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
-** Week 04 (\weekIV) \unitG , \unitH
+** Week 03 (SEP 09) Unit 05: Standard Template Library, Unit 06: Exceptions
 
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\workinprogress
-
-** Week 05 (\weekV) \unitI
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
-** Week 06 (\weekVI) Break week :)
-
-** Week 07 (\weekVII) \unitJ , \unitK
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+** Week 04 (SEP 16) Unit 07: Testing, Unit 08: Debugging
 
 \workinprogress
 
-** Week 08 (\weekVIII) \unitL
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
-\dirsection{Before class}
+** Week 05 (SEP 23) Unit 09: Pointers and dynamic arrays review
 
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\workinprogress
-
-** Week 09 (\weekIX) \unitM , \unitN
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
-** Week 10 (\weekX) \unitO
+** Week 06 (SEP 30) Break week :)
+I'll still be in class, but no new topics and nothing due this week.
 
-\dirsection{Before class}
+** Week 07 (OCT 07) Unit 10: Polymorphism, Unit 11: Static
 
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\workinprogress
-
-** Week 11 (\weekXI) \unitJ
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
-** Week 12 (\weekXII) \unitP , \unitQ
+** Week 08 (OCT 14) Unit 12: Smart pointers
 
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\workinprogress
-
-** Week 13 (\weekXIII) ?
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
-** Week 14 (\weekXIV) Thanksgiving week
+** Week 09 (OCT 21) Unit 13: Algorithm efficiency
 
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\workinprogress
-
-** Week 15 (\weekXV) Exam week
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
-** Week 16 (\weekXVI) FINALS WEEK
+** Week 10 (OCT 28) Unit 14: Overloading
 
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Tuesday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
 
 \workinprogress
 
+** Week 11 (NOV 04) Unit 15: Recursion
+
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+
+\workinprogress
+
+** Week 12 (NOV 11) Unit 16: Anonymous functions
+
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+
+\workinprogress
+
+** Week 13 (NOV 18) Unit 17: Linking libraries
+
+# ... # \dirsection{Before class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+# ... # 
+# ... # \dirsection{Tuesday class}
+# ... # 
+# ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+# ... # |---+---|
+# ... # | a | b |
+# ... # |---+---|
+
+\workinprogress
+
+** Week 14 (NOV 25) Thanksgiving week
+I'll still be in class, but no new topics and nothing due this week.
+
+
+** Week 15, 16 (DEC 01 - DEC 12) Exams
+
+\workinprogress
 
 \newpage
 # --------------------------------------------------------------------
@@ -411,8 +360,61 @@ You can also view the Table of Contents to quickly find items.
 # ------------------------------------------------------------------ Intros
 ** *Concept introductions*
 
-*** uA Intro 1: Welcome to CS 200!
-# Link: \href{\uAINTROAwelcome}{\uAINTROAwelcome}
+*** U01 Intro - Welcome to CS 235!
+*** U01 Setup - GitLab username
+
+*** U02 Setup 1 - Windows
+*** U02 Setup 1 - Mac
+*** U02 Setup 1 - Linux
+*** U02 Setup 2 - Git and GitLab
+
+*** U03 Intro - Templates
+#+INCLUDE: "../share/intros/Templates.org"
+
+*** U04 Intro - Friends
+#+INCLUDE: "../share/intros/Friends.org"
+
+*** U05 Intro - Standard Template Library
+#+INCLUDE: "../share/intros/STL.org"
+
+*** U06 Intro - Exceptions
+#+INCLUDE: "../share/intros/Exceptions.org"
+
+*** U07 Intro - Testing
+#+INCLUDE: "../share/intros/Testing.org"
+
+*** U08 Intro - Debugging
+#+INCLUDE: "../share/intros/Debugging.org"
+
+*** U09 Intro - Pointers review
+#+INCLUDE: "../share/intros/PointerBasics.org"
+
+*** U10 Intro - Polymorphism
+#+INCLUDE: "../share/intros/Polymorphism.org"
+
+*** U11 Intro - Static
+#+INCLUDE: "../share/intros/Static.org"
+
+*** U12 Intro - Smart pointers
+#+INCLUDE: "intros/SmartPointers.org"
+
+*** U13 Intro - Algorithm efficiency
+#+INCLUDE: "../share/intros/AlgorithmEfficiency.org"
+
+*** U14 Intro - Overloading
+#+INCLUDE: "../share/intros/OverloadFunctions.org"
+#+INCLUDE: "../share/intros/OverloadOperators.org"
+
+*** U15 Intro - Recursion
+#+INCLUDE: "../share/intros/Recursion.org"
+
+*** U16 Intro - Anonymous functions
+#+INCLUDE: "intros/AnonymousFunctions.org"
+
+*** U17 Intro - Linking libraries
+\workinprogress
+
+
 # #+INCLUDE:"../share/intros/RWCourse.org"
 \newpage
 
@@ -494,47 +496,51 @@ Run your program in the terminal with:
 * Appendix A: Additional resources
 
 # ------------------------------------------------------------------ Reference
-** VS Code
-*** How to open your project
-#+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
+** C++ quick reference
 
-*** How to build and run your program
-#+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
+#+INCLUDE: "../reference/cpp/quick_reference.org"
 
-*** How to *clone* your GitLab repository in VS Code
-#+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
-
-*** How to *add, commit, and sync* changes to GitLab in VS Code
-#+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
-
-*** Checking out a different GitLab *branch* to work on
-#+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
-
-*** Common errors in VS Code
-#+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
-
-
-** GitLab
-
-*** TODO How to view and claim tickets (issues)
-\workinprogress
-
-*** Common errors with Git
-#+INCLUDE: "../reference/git_gitlab/git-errors.org"
-
-** g++ and make
-
-*** Build in the terminal with g++
-#+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
-
-*** Build in the terminal with make
-#+INCLUDE: "../reference/compiler_gcc/make-build.org"
-
-*** Common errors with g++
-#+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
-
-** TODO Debuggers gdb and lldb
-\workinprogress
+# ... # ** VS Code
+# ... # *** How to open your project
+# ... # #+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
+# ... # 
+# ... # *** How to build and run your program
+# ... # #+INCLUDE: "../reference/ide_vscode/vscode-buildrun.org"
+# ... # 
+# ... # *** How to *clone* your GitLab repository in VS Code
+# ... # #+INCLUDE: "../reference/ide_vscode/vscode-clonerepo.org"
+# ... # 
+# ... # *** How to *add, commit, and sync* changes to GitLab in VS Code
+# ... # #+INCLUDE: "../reference/ide_vscode/vscode-commitsync.org"
+# ... # 
+# ... # *** Checking out a different GitLab *branch* to work on
+# ... # #+INCLUDE: "../reference/ide_vscode/vscode-branch.org"
+# ... # 
+# ... # *** Common errors in VS Code
+# ... # #+INCLUDE: "../reference/ide_vscode/vscode-errors.org"
+# ... # 
+# ... # 
+# ... # ** GitLab
+# ... # 
+# ... # *** TODO How to view and claim tickets (issues)
+# ... # \workinprogress
+# ... # 
+# ... # *** Common errors with Git
+# ... # #+INCLUDE: "../reference/git_gitlab/git-errors.org"
+# ... # 
+# ... # ** g++ and make
+# ... # 
+# ... # *** Build in the terminal with g++
+# ... # #+INCLUDE: "../reference/compiler_gcc/gcc-build.org"
+# ... # 
+# ... # *** Build in the terminal with make
+# ... # #+INCLUDE: "../reference/compiler_gcc/make-build.org"
+# ... # 
+# ... # *** Common errors with g++
+# ... # #+INCLUDE: "../reference/compiler_gcc/gcc-errors.org"
+# ... # 
+# ... # ** TODO Debuggers gdb and lldb
+# ... # \workinprogress
 
 # # ------------------------------------------------------------------ Errors
 # \newpage

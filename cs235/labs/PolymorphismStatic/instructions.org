@@ -1,0 +1,413 @@
+x^#+HTML_HEAD: <style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+#+HTML_HEAD: <style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+#+HTML_HEAD: <style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+#+HTML_HEAD: <style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Assignment and policy info
+
+- Assignment info:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads][Practice and Graded programs]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads][Resubmission and regrading policy and procedure]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads][Due dates and available until dates]]
+- How To:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads][Build and Run your program in VS Code]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads][Turn in your lab]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads][Use Git and VS Code]]
+- Quick reference:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads][CS 200 code reference]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads][C++ program arguments]]
+  - Debugging with [[https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads][gdb]] / [[https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads][lldb]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads][Common issues on Mac]]
+- Links:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/student-repo/wk06_PolymorphismStatic/instructions.org][Assignment direct link]]
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]]
+
+--------------------------------------------------------------------------------
+
+* Included files:
+
+#+BEGIN_SRC
+
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice programs
+
+** Practice 1 - Polymorphism
+
+# *** Starter code
+
+# LINK
+
+*** Reference
+
+#+BEGIN_SRC form
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+--------------------------------------------------------------------------------
+ROUND 1
+Gorblin (11/11), AC: 14
+Dalfin (9/9), AC: 15
+
+### Gorblin's turn! ###
+Gorblin attacks with a Crossbow!
+Hit! Dalfin takes 7 points of damage!
+
+### Dalfin's turn! ###
+1. Attack with Rapier    2. Attack with Short Bow
+CHOICE: 1
+Dalfin attacks with a Rapier!
+Hit! Gorblin takes 5 points of damage!
+#+END_SRC
+
+*** Instructions
+
+In the CharacterFamily.h there is a base =ICharacter= that contains common
+functionality for any game character. I've already created the
+=NonPlayerCharacter= inheriting from =ICharacter=.
+
+In this file, implement a =PlayerCharacter= class. You'll also need the two
+constructors, a virtual destructor, the virtual DecideAction function, and the
+two virtual Action functions.
+
+Within CharacterFamily.cpp, for the NPC functions, I used a random roll for the
+NPC to decide which action to take. I've also implemented the two different
+attack actions.
+
+You will implement the PlayerCharacter versions:
+
+**** =PlayerCharacter::PlayerCharacter()=
+You can leave the function body here empty.
+
+
+**** =PlayerCharacter::PlayerCharacter( string new_name, int new_armor, int new_hp )=
+The function body here can be empty, but you should call the =ICharacter=
+parent class' constructor:
+
+#+BEGIN_SRC cpp
+PlayerCharacter::PlayerCharacter( string new_name, int new_armor, int new_hp )
+    : ICharacter( new_name, new_armor, new_hp )
+{
+}
+#+END_SRC
+
+
+**** =PlayerCharacter::~PlayerCharacter()=
+You can leave the function body here empty.
+
+
+**** =void PlayerCharacter::DecideAction( int& attack_roll, int& damage_roll )=
+In this function display a simple numbered menu, such as:
+
+#+BEGIN_SRC terminal
+1. Attack with Rapier       2. Attack with Short Bow
+#+END_SRC
+
+Ask the user to enter a choice and store it in an integer variable. Based on
+the player's selection call Action1 or Action2.
+
+
+**** =void PlayerCharacter::Action1( int& attack_roll, int& damage_roll )=
+Display a message that the player attacks with the weapon (e.g., Rapier).
+
+You'll also set values for the =attack_roll= and =damage_roll=. You can use the
+=RollDie= function. Example:
+
+- Attack roll: =RollDie( 20 ) + 3=
+- Damage roll: =RollDie( 8 ) + 3=
+
+
+**** =void PlayerCharacter::Action2( int& attack_roll, int& damage_roll )=
+Display a message that the player attack with the weapon (e.g., Short Bow).
+Same thing as above.
+
+- Attack roll: =RollDie( 20 ) + 4=
+- Damage roll: =RollDie( 6 ) + 3=
+
+
+**** main()
+Within the main function I've already created two NonPlayerCharacters:
+
+#+BEGIN_SRC cpp
+    players.push_back( new NonPlayerCharacter( "Gorblin", 14, 11 ) );
+    players.push_back( new NonPlayerCharacter( "Zeepboop", 13, 14 ) );
+#+END_SRC
+
+Go ahead and create a =PlayerCharacter= and push it into the =players= vector.
+
+I have the two NPCs targeting different indices:
+
+#+BEGIN_SRC cpp
+    players[0]->SetOpponentIndex( 1 );
+    players[1]->SetOpponentIndex( players.size()-1 );
+#+END_SRC
+
+Your player will be at =players[2]=, use the same function to set the Player's
+opponent to either 0 or 1.
+
+After that the rest of the game should work since we're utilizing polymorphism
+to treat all characters like an =ICharacter*= pointer.
+
+--------------------------------------------------------------------------------
+
+** Practice 2 - Static
+
+*** Example output
+
+#+BEGIN_SRC terminal
+Total students: 0
+Total students: 1
+Total students: 2
+Total students: 3
+Total students: 4
+Total students: 4
+#+END_SRC
+
+*** Instructions
+
+**** Student.h file:
+
+- Add a class-level (static) variable to count how many students get
+  instantiated.
+- Declare a static =int= variable named =total_students=.
+
+**** Student.cpp file:
+- At the top of the file outside of all of the functions initialize the
+  =Student::total_students= static variable. (See the reference section).
+- In the =Student= constructor add a line of code that increments the
+  =total_students= by 1. This counts up each time a new student object is
+  created.
+- Within the =GetTotalStudents= function return the =total_students= static
+  variable.
+
+--------------------------------------------------------------------------------
+
+* Practice 2 - Static manager
+
+** Instructions
+
+Within Product.h the =Product= class is declared and =ProductManager= is also
+specified as a friend class. The Product class has three private member
+variables: =name=, =price=, and =year=. These normally wouldn't be accessible
+to functions or classes outside of itself but since =ProductManager= has
+been specified as a friend the manager class will be able to access these.
+
+Within ProductManager.h declare the =ProductManager= class with the following:
+
+- =AddProduct=, a static void function that takes in a =Product= as its
+  parameter.
+- =AddProduct=, a static void function that takes in a =name=, =price=, and
+  =year= as its parameters.
+- =Display=, a static void function.
+- =products=, a static vector of =Product= objects.
+
+Within ProductManager.cpp you will need to initialize the static member vector:
+
+#+BEGIN_SRC cpp
+vector<Product> ProductManager::products;
+#+END_SRC
+
+And define each of its member functions:
+
+**** =void ProductManager::AddProduct( Product new_product )=
+
+- Push the =new_product= into the =products= vector.
+
+**** =void ProductManager::AddProduct( string name, float price, int year )=
+
+- Create a new =Product= object, initialize it with the =name=, =price=, and
+  =year=, and push this object into the =products= vector.
+
+*** =void ProductManager::Display()=
+
+- Use this code as the header:
+  #+BEGIN_SRC cpp
+  cout << left << fixed << setprecision(2);
+  cout << setw( 5 ) << "ID"
+       << setw( 20 ) << "NAME"
+       << setw( 10 ) << "PRICE"
+       << setw( 10 ) << "YEAR"
+       << endl;
+  cout << string( 80, '-' ) << endl;
+  #+END_SRC
+
+  then iterate through all of the =products= and display each item's index
+  (=i=), name, price, and year.
+
+*** Example output
+
+#+BEGIN_SRC terminal
+LAUNCH PRICES
+
+ID   NAME                PRICE     YEAR
+--------------------------------------------------------------------------------
+0    NES                 199.00    1985
+1    SNES                199.00    1991
+2    Nintendo 64         199.00    1996
+3    GameCube            199.00    2001
+4    Wii                 249.00    2006
+5    Wii U               299.00    2012
+6    Nintendo Switch     299.00    2017
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Graded programs
+
+** Graded program
+
+# *** Starter code
+
+# LINK
+
+*** Example output
+
+You can run the program with either the =run= argument or =test= argument. The
+test argument runs automated tests.
+
+#+BEGIN_SRC terminal
+./quiz.exe run
+--------------------------------------------------------------------------------
+True or false     - Pineapple belongs on pizza.
+1. TRUE          2. FALSE
+Your answer: 1
+Correct!
+
+--------------------------------------------------------------------------------
+True or false     - Salmon is a mammal.
+1. TRUE          2. FALSE
+Your answer: 1
+Wrong!
+
+--------------------------------------------------------------------------------
+Fill in the blank - Olathe is in which state?
+Your answer: Missouri
+Wrong!
+
+--------------------------------------------------------------------------------
+Fill in the blank - 2+2 = ?
+Your answer: 4
+Wrong!
+
+--------------------------------------------------------------------------------
+Multiple choice   - What is the Hindi word for cat?
+1. aap
+2. billee
+3. kutta
+4. kela
+Your answer: 2
+Correct!
+
+RESULTS:
+2 out of 5 correct
+#+END_SRC
+
+*** Instructions
+
+- Within *QuestionManager* files we will implement a static manager class
+  that stores and handles the Question types.
+- Within *QuestionFamily* files there is an =IQuestion= abstract interface
+  class and child classes. I've implemented =IQuestion= and =TrueFalseQuestion=
+  and you will implement an additional 2 types. We will utilize polymorphism
+  to store all of the questions as a vector of =IQuestion*= pointers in the
+  QuestionManager.
+
+**** QuestionFamily.h
+
+Within QuestionFamily.h I've already implemented =IQuestion=. Every type of
+quiz question has question text (=string question=), but different types of
+questions store their answers differently. I've already implemented
+=TrueFalseQuestion= - it stores =bool answer= to store the correct answer here.
+
+In the same file, create two more classes that inherit from =IQuestion=:
+
+- =FillInQuestion=
+  - Protected member variable =answer= is a string.
+  - Your =IsCorrect= function should take in a =string guess= parameter.
+  - Also implement a parameterized constructor (takes in a string for the
+     question and a string for the answer).
+  - The default constructor and destructors' function bodies can be left empty.
+
+- =MultipleChoiceQuestion=
+  - Protected member variable =vector<string> options= for the multiple choices
+  - Protected member variable =int correct= to store the index of the correct
+     answer.
+  - Your =IsCorrect= function should take in a =int guess= parameter.
+  - Also implement a parameterized constructor (takes in a string for the
+     question, vector of strings for the options, and an integer for the
+      correct answer).
+  - The default constructor and destructors' function bodies can be left empty.
+
+
+**** QuestionFamily.cpp
+
+Within QuestionFamily.cpp implement the function definitions. You can use
+the =TrueFalseQuestion= for reference.
+
+**** QuestionManager.h
+
+The QuestionManager has the following static functions:
+
+- =static void AddQuestion( IQuestion* newQuestion );=
+- =static void RunQuiz();=
+
+And the following static variable:
+
+- =static vector<IQuestion*> questions;=
+
+You don't have to update anything in this file, just look at it to see that
+it's declared static functions/variables.
+
+**** QuestionManager.cpp
+
+At the top of the file make sure to include this "definition" of the static
+variable:
+
+#+BEGIN_SRC cpp
+vector<IQuestion*> QuestionManager::questions;
+#+END_SRC
+
+Within the *AddQuestion* function, push the =newQuestion= parameter into the
+=questions= vector.
+
+Within the *RunQuiz*, create a variable to keep track of the amount of
+questions answered correctly.
+
+Use a for loop to iterate over all of the question pointers in the =questions=
+vector. Within the for loop, call the question's =AskQuestion()= function.
+This function returns =true= if the user answered it correctly and =false=
+otherwise. If the user answered the question correctly, add 1 to the total
+correct counter.
+
+After the for loop, display the amount of questions answered correctly and the
+total amount of questions.
+
+**** main.cpp
+
+Within main, create at least one of each type of question (not IQuestion), for
+example:
+
+#+BEGIN_SRC cpp
+QuestionManager::AddQuestion(
+    new TrueFalseQuestion( "Pineapple belongs on pizza.",
+        true ) );
+#+END_SRC
+
+Afterwards, call the manager's =RunQuiz()= function.
+
+#+BEGIN_SRC cpp
+QuestionManager::RunQuiz();
+#+END_SRC

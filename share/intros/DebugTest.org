@@ -1,0 +1,479 @@
+# -*- mode: org -*-
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/reading_u04_DebugTest_tests.png]]
+
+* *Testing: Validating your work*
+
+How do you know that your program actually works?
+
+Sure, you may have manually tested your code, running the program
+and typing in test data and checking the output.
+
+After a while, manual testing becomes a chore. Maybe you start entering
+"asdjhfklq" as the test data and just make sure nothing
+breaks while running the program.
+
+But are you sure your program runs, doesn't crash, and gives the correct
+output for /all reasonable cases/?
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:images/reading_u04_DebugTest_hopeitworks.png]]
+
+A skill that is good to develop as a software developer is how
+to test and validate your work. You can break down parts of your code
+into little transactions of "inputs" and "outputs", and then
+develop *test cases*.
+
+*Test case:* A test case is a single test.
+You specify some *input(s)* that you will give your program,
+and the *expected output(s)* it should return.
+
+When you run the actual program with your inputs, it will return
+*actual output(s)*. Compare the actual output with the
+expected output to validate whether the program worked as expected.
+
+Test cases can be built without any of the program built so far.
+In fact, it can be handy to write your tests /ahead of time/
+so you have a better understanding of how things are supposed to work.
+
+*Example: Bank withdrawals*
+In this example, the program keeps track of a bank balance and the
+amount the user wants to withdraw, but it shouldn't let the balance fall
+below 0.
+
+#+ATTR_LATEX: :mode table :align c p{0.2\textwidth} p{0.3\textwidth} p{0.3\textwidth}
+| Test case | Input(s)                      | Expected output   | Actual output         |
+|-----------+-------------------------------+-------------------+-----------------------|
+|         1 | balance = 100, withdraw = 10  | balance is now 90 | (enter after testing) |
+|         2 | balance = 0, withdraw = 100   | can't withdraw!   |                       |
+|         3 | balance = 100, withdraw = 100 | balance is now 0  |                       |
+
+
+You would make a list of inputs and what /should/ be the result
+for each case, and then run your program and check each scenario.
+If something doesn't match, it could mean that there's an error in a
+calculation somewhere, or other logic in the program.
+(And yes, sometimes tests can be wrong, too.)
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** *The role of testing in software development*
+
+Companies that write big software products will often have
+multiple types of testing that they do to ensure the validity
+of their software.
+
+*QA* (Quality Assurance) people generally will be responsible
+for writing *test cases and running through *manual tests*
+to validate the software works as intended. They might also
+write *test scripts* that automate going through the UI of
+the software, or automate other parts of testing.
+
+*Software Engineers* will regularly need to be able to write
+*unit tests* along with whatever features they're working on
+in order to validate that their new feature works as intended /and/
+they will run older unit tests to ensure that their new feature
+*doesn't break anything already there*.
+
+Testing is an important part of software development and,
+from a student perspective, it is also a handy tool in ensuring that
+your programming projects work as intended before turning them in.
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** *Designing tests*
+
+*** *Test cases*
+
+When writing out test cases, it's important to try to think
+of valid inputs and invalid inputs that could be entered in,
+and account for how the program will respond to that input.
+
+There are three main pieces to defining a test case:
+
+1. Inputs entered in.
+2. What the expected output of the program is.
+3. What the program /actually did/.
+
+By comparing the *expected result* with the *actual result*,
+you can validate whether your program is working as intended.
+If they match - the test passes. If they don't match - the test failed.
+
+If a test fails, you can investigate the expected output and the actual
+output to help you get an idea of perhaps where it went wrong - perhaps
+a formula is wrong somewhere.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:images/reading_u04_DebugTest_validation.png]]
+
+
+*Example: Calculate price plus tax*
+When ringing up a product at a store, there will be a price for that product
+and a sales tax that gets added onto it. Using a test case can
+help us make sure that the program's calculations are correct.
+
+Let's say that the programmer implemented the formula like this: =total = price + tax=
+
+We could validate the program's actual output vs. the expected output,
+and see that there's an error.
+
+#+ATTR_LATEX: :mode table :align c p{0.2\textwidth} p{0.2\textwidth} p{0.3\textwidth}
+| Test case | Input(s)                   | Expected output | Actual output         |
+|-----------+----------------------------+-----------------+-----------------------|
+|         1 | price = $10.00, tax = 0.09 | total = $10.90  | total = $10.09 (FAIL) |
+|         2 | price = $5.45, tax = 0.06  | total = $5.78   | total = $5.51 (FAIL)  |
+|         3 | price = $2.25, tax = 0.095 | total = $2.46   | total = $2.35 (FAIL)  |
+
+What is the problem with the formula? Well, we don't just /add tax/
+as a flat number; "0.09" is supposed to represent 9%, not 9 cents!
+
+The correct formula would be: =total = price + (price * tax)=
+
+
+
+
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** *Manual testing*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/reading_u04_DebugTest_dontexplode.png]]
+
+You can manually test your program effectively by documenting
+your test cases and running through each of them each time you
+decide to test your program. Of course it can take a while,
+but by using your test cases instead of entering in gibberish
+or only testing one scenario, you make sure your program works,
+even as you keep adding onto it.
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** *Automated unit tests*
+
+#+ATTR_LATEX: :width \textwidth
+[[file:images/reading_u04_DebugTest_inputoutput.png]]
+
+Our test cases can be a handy roadmap to follow when running through your program's
+various features and validating it all works manually, but you can
+speed up the process by letting the computer do these checks for you.
+
+After all, when you manually validate outputs yourself, you're basically asking
+yourself,
+
+/"If the actual output DOES NOT match the expected output, then the test failed."/
+
+
+A test that only validates *one function* is known as a
+*unit test*, testing the smallest possible unit of a program.
+You could also write automated tests that checks several functions,
+but unit tests are good to validate each function on its own, independently of the rest.
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** *Unit tests in the real world*
+
+#+BEGIN_QUOTE
+/"Tests just mean more code to maintain. We don't keep tests."/
+#+END_QUOTE
+
+I was told this at a job interview once. I didn't take the job.
+
+
+At companies that maintain tests,
+the software engineers will usually write unit tests to validate their work
+as they're adding in new functionality or making modifications to the existing code.
+
+This means that /ideally/ each feature of the program has one or more
+test to validate that it works.
+
+This also means that, when adding or modifying features, you can run the
+entire test suite to make sure that /all features still work/.
+
+Many software companies have something called *Continuous Integration (CI)*,
+which is an automated system that kicks off a build of the software and
+runs all the tests each time a developer commits code to the repository.
+
+
+
+*Example: Area function*
+Let's say we have a function with the header
+
+=int Area( int width, int length )=
+
+and we don't necessarily know what's in it (we don't need that to test).
+We can write a series of test cases with inputs we specify and outputs
+we know to be correct in order to check the logic of the =Area= function...
+
+#+ATTR_LATEX: :mode table :align c p{0.2\textwidth} c c
+| Test case | Input(s)                | Expected output | Actual output |
+|-----------+-------------------------+-----------------+---------------|
+|         1 | width = 10, length = 20 |             120 |               |
+|         2 | width = 2, length = 5   |              10 |               |
+
+...and so on.
+
+We could use this to manually test by calling =Area= and checking the output it gives you,
+but you could also *write a function to validate it for us*...
+
+#+ATTR_LATEX: :width \textwidth
+[[file:images/reading_u04_DebugTest_tedious.png]]
+
+Here's some example code of a function that tests =Area()= for us.
+
+#+BEGIN_HTML
+\begin{lstlisting}[style=cpp]
+void Test_Area()
+{
+  // Variables used for each test
+  int width, length;
+  int expectedOutput;
+  int actualOutput;
+
+  // Test 1
+  width = 10;
+  length = 20;
+  expectedOutput = 200;
+  actualOutput = Area( width, length );
+
+  if ( actualOutput != expectedOutput ) {
+    cout << "Test failed!"
+         << "\n width: " << width
+         << "\n length: " << length
+         << "\n expected output: " << expectedOutput
+         << "\n actual output: " << actualOutput
+         << endl;
+  }
+  else {
+    cout << "Test 1 passed" << endl;
+  }
+}
+\end{lstlisting}
+#+END_HTML
+
+You can add as many tests as you'd like inside one function, testing
+different permutations of inputs against outputs to make sure that
+any reasonable scenarios are covered.
+To test, just call the function in your program, and check the output:
+
+#+BEGIN_HTML
+\begin{lstlisting}[style=terminal]
+Test failed!
+width: 10
+length: 20
+expected output: 200
+actual output: 30
+\end{lstlisting}
+#+END_HTML
+
+If the test fails, you can =cout= your variables' values
+to help you figure out what might be wrong with the logic.
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** *Other automated tests*
+
+*Unit tests* test the smallest unit of code - a single function.
+
+(It /should/ be the smallest "unit", if your function is really long you should probably split it up!)
+
+There are other types of automated tests as well, and software tools to help
+developers create and run those tests.
+
+An *integration test* is when you test multiple units together.
+A /unit/ might work fine on its own, but when multiple units are
+put together, the resulting system may not work as intended.
+
+(Look up "integration test unit test" online for some good gif examples. :))
+
+#+ATTR_LATEX: :width 0.9\textwidth
+[[file:images/reading_u04_DebugTest_integrationtest.png]]
+
+Tests can also be written to test *user interfaces* of a program,
+running a script to drive the cursor around the screen, or defining
+text that should be typed into fields, running through features of
+the program from the user's perspective, and validating that
+data updates and is displayed when some action is performed from the UI.
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* *Using debugging tools*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/errorinmain.png]]
+
+Utilizing debugging tools are an important part of software development.
+Especially as you begin working in large codebases on the job,
+being able to step through the execution of a program to find
+variable values, how the program flows, and where exceptions are thrown
+is something you will have to do frequently.
+
+The lab contains more of the steps for learning these tools with your IDE,
+but here is some general information for now.
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*Breakpoints*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/reading_u04_DebugTest_setbreakpoint.png]]
+
+A breakpoint can be toggled in your code by clicking to the /left/ of the code screen.
+The exact placement differs between IDEs, but usually a red circle pops up once clicked
+to show that the program execution will *stop here* once we reach it.
+
+You can set breakpoints in your program at various places to begin stepping through
+to see where the program goes, if it's "flowing" the way you expect it to, and to
+navigate into other function calls as they're hit.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/reading_u04_DebugTest_stepover.png]]
+
+The "next line" or "step over" button will let you move to the next line of code execution.
+If your pause line is at a function call, it /will not enter the function/, and just continue on
+the next line after the function call is done.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:images/reading_u04_DebugTest_stepinto.png]]
+
+The "step into" button will take you to /inside a function/ if you're currently paused on a line
+that is a function call.
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*Watch/Local/Auto window*
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:images/reading_u04_DebugTest_watchwindow.png]]
+
+Watch, Local, and Auto windows do similar things - they all display a variable's name
+and its current value (while paused in the program execution).
+
+Visual Studio has (and other IDEs may have) an *auto* view, which shows variables that
+are around the current statement we're paused on. The *locals* view shows variables that
+are currently in scope. (Information from https://learn.microsoft.com/en-us/visualstudio/debugger/autos-and-locals-windows?view=vs-2022)
+
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*Call stack*
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:images/reading_u04_DebugTest_callstack.png]]
+
+The call stack will show you all the functions that have been called, leading up until the point
+where you are currently paused at. The current function is listed on the top,
+with the function immediately below it being the one that made the call to the function you're in.
+The function listed at the bottom is the "oldest" function, or the first one called, usually =main()=.
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* *Researching, designing, and problem solving*
+
+Developers often need to search for references and solutions while working on their company's code.
+Companies often have guidelines on what is and is not appropriate, such as plagiarising (wholesale copy/pasting
+code) from other places like Stack Overflow or ChatGPT is a no-no. Similarly, pasting your company's
+proprietary code to these places is usually a fireable offense. Companies are very serious about their
+"intellectual property".
+
+When trying to come up with solutions to problems, common techniques for developers are...:
+
+- *Documentation:* When working with third party solutions often there is documentation, sometimes you just have
+  to sit down and read through it.
+
+
+
+- *Test program:* Sometimes when working with a new solution it can be helpful to create a separate test project
+  to practice with the item in question "in a vacuum".
+
+
+
+- *Web search / Stack Overflow:* Doing web searches for error messages can be helpful to figure out /why/ an
+  error is occuring, though this is mostly useful for programming language syntax errors
+  or errors with APIs that other people might be using; it's not going to help for any internal company errors.
+
+
+
+- *Pair programming:* Some IDEs have a mode where both people can be in the same code file and see what
+  each other is doing at the same time. In the office, developers might sit side-by-side and work together.
+  This can be useful for having a more experienced developer help guide a newer developer to help them learn.
+  Can be helpful when troubleshooting and debugging complex issues - multiple perspectives can help detect
+  different things.
+
+
+
+- *Rubber duck debugging:* Explaining the issue or challenge you're having to a rubber duck
+  (or other inanimate object). Sometimes by explaining the issue it helps you figure out a solution.
+
+
+
+- *Whiteboarding:* Drawing out a design on a whiteboard visually, maybe collaborating or getting
+  input from other developers. Brainstorming together on a design, workflow, user interface style, etc.
+
+
+
+(Fun fact, I /"Pair Wrote"/ this with my cousin Rebekah, who is also a developer. We /brainstormed/ ideas. :)

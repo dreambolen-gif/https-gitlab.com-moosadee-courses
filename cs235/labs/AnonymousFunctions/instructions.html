@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-04-04 Fri 19:26 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+<style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+<style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+<style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+<style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+<style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+<style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+<style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+<style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orge0e47c9">1. Assignment and policy info</a></li>
+<li><a href="#org6b851bb">2. Reference</a></li>
+<li><a href="#org5686d88">3. Practice 1 - No capture</a>
+<ul>
+<li><a href="#org11cbac1">3.1. Starter code</a></li>
+<li><a href="#org3263157">3.2. Instructions</a></li>
+<li><a href="#org5a2decb">3.3. Example output</a></li>
+</ul>
+</li>
+<li><a href="#org90e4ceb">4. Practice 2 - By-value capture</a>
+<ul>
+<li><a href="#orgcab62bc">4.1. Starter code</a></li>
+<li><a href="#orgd87cf2b">4.2. Instructions</a></li>
+<li><a href="#orge32f50d">4.3. Example output</a></li>
+</ul>
+</li>
+<li><a href="#org00ecd2d">5. Practice 3 - By-reference capture</a>
+<ul>
+<li><a href="#orgbf1e296">5.1. Starter code</a></li>
+<li><a href="#orgcc5b645">5.2. Instructions</a></li>
+<li><a href="#org4c745c0">5.3. Example output</a></li>
+</ul>
+</li>
+<li><a href="#org6b4017b">6. Graded program</a>
+<ul>
+<li><a href="#orgd653463">6.1. Instructions</a>
+<ul>
+<li><a href="#orgd377b8d">6.1.1. <code>std::vector&lt;Restaurant&gt; RestaurantManager::FindByCity(std::string city)</code></a></li>
+<li><a href="#orgc898c7f">6.1.2. <code>std::vector&lt;Restaurant&gt; RestaurantManager::FindByState(std::string state)</code></a></li>
+<li><a href="#orgb52e8d5">6.1.3. <code>std::vector&lt;Restaurant&gt; RestaurantManager::FindByZipcode(int zipcode)</code></a></li>
+</ul>
+</li>
+<li><a href="#org58d54d6">6.2. Example output</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orge0e47c9" class="outline-2">
+<h2 id="orge0e47c9"><span class="section-number-2">1.</span> Assignment and policy info</h2>
+<div class="outline-text-2" id="text-1">
+<ul class="org-ul">
+<li>Assignment info:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads">Practice and Graded programs</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads">Resubmission and regrading policy and procedure</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads">Due dates and available until dates</a></li>
+</ul></li>
+<li>How To:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads">Build and Run your program in VS Code</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads">Turn in your lab</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads">Use Git and VS Code</a></li>
+</ul></li>
+<li>Quick reference:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads">CS 200 code reference</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads">C++ program arguments</a></li>
+<li>Debugging with <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads">gdb</a> / <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads">lldb</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads">Common issues on Mac</a></li>
+</ul></li>
+<li>Links:
+<ul class="org-ul">
+<li><a href="https://moosadee.gitlab.io/courses/">R.W.'s courses homepage</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/cs235/labs/wk11_AnonymousFunctions/instructions.org?ref_type=heads">Assignment direct link</a></li>
+</ul></li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org6b851bb" class="outline-2">
+<h2 id="org6b851bb"><span class="section-number-2">2.</span> Reference</h2>
+<div class="outline-text-2" id="text-2">
+<p>
+Anonymous function form:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">CAPTURE</span><span style="color: #8c8c8c;">](</span>PARAMETERS<span style="color: #8c8c8c;">)</span> -&gt; RETURNTYPE <span style="color: #8c8c8c;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">FUNCTION BODY</span>
+<span style="color: #8c8c8c;">}(</span> ARGUMENTS <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Capture types:
+</p>
+<ul class="org-ul">
+<li><code>[]</code> - No capture; don't pull any variables from surrounding scope.</li>
+<li><code>[=]</code> - Capture in-scope variables by-value.</li>
+<li><code>[VAR]</code> - Capture VAR by-value.</li>
+<li><code>[&amp;]</code> - Capture in-scope variables by-reference.</li>
+<li><code>[&amp;VAR]</code> - Capture VAR by-reference.</li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org5686d88" class="outline-2">
+<h2 id="org5686d88"><span class="section-number-2">3.</span> Practice 1 - No capture</h2>
+<div class="outline-text-2" id="text-3">
+</div>
+<div id="outline-container-org11cbac1" class="outline-3">
+<h3 id="org11cbac1"><span class="section-number-3">3.1.</span> Starter code</h3>
+<div class="outline-text-3" id="text-3-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">vector</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">data</span> = <span style="color: #93a8c6;">{</span> <span style="color: #ff6347;">"cheese"</span>, <span style="color: #ff6347;">"lettuce"</span>, <span style="color: #ff6347;">"tomato"</span>, <span style="color: #ff6347;">"mayo"</span>, <span style="color: #ff6347;">"bread"</span> <span style="color: #93a8c6;">}</span>;
+
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">findme</span>;
+    cout &lt;&lt; <span style="color: #ff6347;">"Search for which term? "</span>;
+    cin &gt;&gt; findme;
+
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">match</span> =
+        <span style="color: #93a8c6;">[]</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Capture clause - capture nothing</span>
+        <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #b0b1a3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #b0b1a3;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">input</span>, <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">findme</span> <span style="color: #93a8c6;">)</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Input parameters</span>
+        -&gt; <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Output return type</span>
+            <span style="color: #93a8c6;">{</span>
+                <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">This function has to be given specific things via arguments in order to work with that data.</span>
+                <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">- STUDENT CODE ----------------------------------------------------------</span>
+                <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">TODO: Implement linear search</span>
+
+                <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">-------------------------------------------------------------------------</span>
+                <span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #6a5acd;">1</span>;
+            <span style="color: #93a8c6;">}</span>
+        <span style="color: #93a8c6;">(</span> data, findme <span style="color: #93a8c6;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Function call with arguments</span>
+
+    cout &lt;&lt; <span style="color: #ff6347;">"Result: "</span> &lt;&lt; match &lt;&lt; endl;
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org3263157" class="outline-3">
+<h3 id="org3263157"><span class="section-number-3">3.2.</span> Instructions</h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+For this program I've already set up the anonymous function, which takes this form:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">CAPTURE</span><span style="color: #8c8c8c;">](</span>PARAMETERS<span style="color: #8c8c8c;">)</span> -&gt; RETURNTYPE <span style="color: #8c8c8c;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">FUNCTION BODY</span>
+<span style="color: #8c8c8c;">}(</span> ARGUMENTS <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Each part has been split into its own line and you will implement a basic <b>linear search</b> within the
+anonymous function's body. Iterate over all of the elements of the <code>input</code> vector checking if
+each one matches the <code>findme</code> parameter. If it matches, return the current index <code>i</code>.
+Otherwise, if the for loop completes and nothing has been returned, keep the <code>return -1;</code>
+to represent nothing found.
+</p>
+</div>
+</div>
+<div id="outline-container-org5a2decb" class="outline-3">
+<h3 id="org5a2decb"><span class="section-number-3">3.3.</span> Example output</h3>
+<div class="outline-text-3" id="text-3-3">
+<div class="org-src-container">
+<pre class="src src-nil">Search for which term? mayo
+Result: 3
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org90e4ceb" class="outline-2">
+<h2 id="org90e4ceb"><span class="section-number-2">4.</span> Practice 2 - By-value capture</h2>
+<div class="outline-text-2" id="text-4">
+</div>
+<div id="outline-container-orgcab62bc" class="outline-3">
+<h3 id="orgcab62bc"><span class="section-number-3">4.1.</span> Starter code</h3>
+<div class="outline-text-3" id="text-4-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">vector</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #93a8c6;">&gt;</span>&amp; <span style="color: #FF0779; font-weight: bold;">vec</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"["</span>;
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; vec.size<span style="color: #b0b1a3;">()</span>; i++ <span style="color: #93a8c6;">)</span>
+    <span style="color: #93a8c6;">{</span>
+        <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> i != <span style="color: #6a5acd;">0</span> <span style="color: #b0b1a3;">)</span> <span style="color: #b0b1a3;">{</span> cout &lt;&lt; <span style="color: #ff6347;">", "</span>; <span style="color: #b0b1a3;">}</span>
+        cout &lt;&lt; i &lt;&lt; <span style="color: #ff6347;">"="</span> &lt;&lt; vec<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span>;
+    <span style="color: #93a8c6;">}</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"]"</span>;
+    cout &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">data</span> = <span style="color: #93a8c6;">{</span> <span style="color: #ff6347;">"bread"</span>, <span style="color: #ff6347;">"cheese"</span>, <span style="color: #ff6347;">"lettuce"</span>, <span style="color: #ff6347;">"tomato"</span>, <span style="color: #ff6347;">"mayo"</span>, <span style="color: #ff6347;">"bread"</span> <span style="color: #93a8c6;">}</span>;
+
+    cout &lt;&lt; endl &lt;&lt; <span style="color: #ff6347;">"Vector:"</span> &lt;&lt; endl;
+    Display<span style="color: #93a8c6;">(</span> data <span style="color: #93a8c6;">)</span>;
+
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">findme</span>, <span style="color: #FF0779; font-weight: bold;">replacewith</span>;
+    cout &lt;&lt; endl &lt;&lt; <span style="color: #ff6347;">"Search for which term? "</span>;
+    cin &gt;&gt; findme;
+
+    <span style="color: #93a8c6;">[</span>=<span style="color: #93a8c6;">]</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Capture clause - Everything in scope by-value</span>
+        <span style="color: #93a8c6;">()</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">No input parameters</span>
+        -&gt; <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">No return type</span>
+        <span style="color: #93a8c6;">{</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">This function has access to variables in scope but can't overwrite them.</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">- STUDENT CODE ----------------------------------------------------------</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">TODO: Implement linear search</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">-------------------------------------------------------------------------</span>
+        <span style="color: #93a8c6;">}</span>
+        <span style="color: #93a8c6;">()</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Function call with arguments</span>
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgd87cf2b" class="outline-3">
+<h3 id="orgd87cf2b"><span class="section-number-3">4.2.</span> Instructions</h3>
+<div class="outline-text-3" id="text-4-2">
+<p>
+For this program I've already set up the anonymous function, which takes this form:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">CAPTURE</span><span style="color: #8c8c8c;">](</span>PARAMETERS<span style="color: #8c8c8c;">)</span> -&gt; RETURNTYPE <span style="color: #8c8c8c;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">FUNCTION BODY</span>
+<span style="color: #8c8c8c;">}(</span> ARGUMENTS <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+In this example we're using <code>[=]</code> to capture all in-scope variables as a pass-by-value.
+This means that the data <b>cannot change within the anonymous function</b>, but we can access
+any variables that exist at this scope.
+</p>
+
+<p>
+Within the function body write out a linear search over <code>data</code> and if <code>findme</code> is found
+then just display a message that the search term was found at position <code>i</code>.
+</p>
+</div>
+</div>
+<div id="outline-container-orge32f50d" class="outline-3">
+<h3 id="orge32f50d"><span class="section-number-3">4.3.</span> Example output</h3>
+<div class="outline-text-3" id="text-4-3">
+<div class="org-src-container">
+<pre class="src src-nil">Vector:
+[0=bread, 1=cheese, 2=lettuce, 3=tomato, 4=mayo, 5=bread]
+
+Search for which term? bread
+Item "bread" found at position 0
+Item "bread" found at position 5
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org00ecd2d" class="outline-2">
+<h2 id="org00ecd2d"><span class="section-number-2">5.</span> Practice 3 - By-reference capture</h2>
+<div class="outline-text-2" id="text-5">
+</div>
+<div id="outline-container-orgbf1e296" class="outline-3">
+<h3 id="orgbf1e296"><span class="section-number-3">5.1.</span> Starter code</h3>
+<div class="outline-text-3" id="text-5-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">vector</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #93a8c6;">&gt;</span>&amp; <span style="color: #FF0779; font-weight: bold;">vec</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"["</span>;
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; vec.size<span style="color: #b0b1a3;">()</span>; i++ <span style="color: #93a8c6;">)</span>
+    <span style="color: #93a8c6;">{</span>
+        <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> i != <span style="color: #6a5acd;">0</span> <span style="color: #b0b1a3;">)</span> <span style="color: #b0b1a3;">{</span> cout &lt;&lt; <span style="color: #ff6347;">", "</span>; <span style="color: #b0b1a3;">}</span>
+        cout &lt;&lt; i &lt;&lt; <span style="color: #ff6347;">"="</span> &lt;&lt; vec<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span>;
+    <span style="color: #93a8c6;">}</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"]"</span>;
+    cout &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">string</span><span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">data</span> = <span style="color: #93a8c6;">{</span> <span style="color: #ff6347;">"bread"</span>, <span style="color: #ff6347;">"cheese"</span>, <span style="color: #ff6347;">"lettuce"</span>, <span style="color: #ff6347;">"tomato"</span>, <span style="color: #ff6347;">"mayo"</span>, <span style="color: #ff6347;">"bread"</span> <span style="color: #93a8c6;">}</span>;
+
+    cout &lt;&lt; endl &lt;&lt; <span style="color: #ff6347;">"Vector before anonymous function:"</span> &lt;&lt; endl;
+    Display<span style="color: #93a8c6;">(</span> data <span style="color: #93a8c6;">)</span>;
+
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">findme</span>, <span style="color: #FF0779; font-weight: bold;">replacewith</span>;
+    cout &lt;&lt; endl &lt;&lt; <span style="color: #ff6347;">"Search for which term? "</span>;
+    cin &gt;&gt; findme;
+    cout &lt;&lt; <span style="color: #ff6347;">"Replace with what? "</span>;
+    cin &gt;&gt; replacewith;
+
+    <span style="color: #93a8c6;">[</span>&amp;<span style="color: #93a8c6;">]</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Capture clause - Capture everything in scope by-reference</span>
+        <span style="color: #93a8c6;">()</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">No parameters</span>
+        -&gt; <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">No return type</span>
+        <span style="color: #93a8c6;">{</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Changes made to data[i] within here will be reflected in main().</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">- STUDENT CODE ----------------------------------------------------------</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">TODO: Implement linear search</span>
+            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">-------------------------------------------------------------------------</span>
+        <span style="color: #93a8c6;">}</span>
+        <span style="color: #93a8c6;">()</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Function call with arguments</span>
+
+    cout &lt;&lt; endl &lt;&lt;  <span style="color: #ff6347;">"Vector after anonymous function:"</span> &lt;&lt; endl;
+    Display<span style="color: #93a8c6;">(</span> data <span style="color: #93a8c6;">)</span>;
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgcc5b645" class="outline-3">
+<h3 id="orgcc5b645"><span class="section-number-3">5.2.</span> Instructions</h3>
+<div class="outline-text-3" id="text-5-2">
+<p>
+For this program I've already set up the anonymous function, which takes this form:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">CAPTURE</span><span style="color: #8c8c8c;">](</span>PARAMETERS<span style="color: #8c8c8c;">)</span> -&gt; RETURNTYPE <span style="color: #8c8c8c;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">FUNCTION BODY</span>
+<span style="color: #8c8c8c;">}(</span> ARGUMENTS <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Here we have <code>[&amp;]</code> for the capture clause which captures all in-scope variables by-reference
+so we can modify the variables within the anonymous function's body.
+</p>
+
+<p>
+Implement another linear search but whenever the <code>findme</code> search term is found
+replace the item (<code>data[i]</code>) with the <code>replacewith</code> value.
+</p>
+
+<p>
+After the anonymous function is ran the <code>data</code> vector will show the changes.
+</p>
+</div>
+</div>
+<div id="outline-container-org4c745c0" class="outline-3">
+<h3 id="org4c745c0"><span class="section-number-3">5.3.</span> Example output</h3>
+<div class="outline-text-3" id="text-5-3">
+<div class="org-src-container">
+<pre class="src src-nil">Vector before anonymous function:
+[0=bread, 1=cheese, 2=lettuce, 3=tomato, 4=mayo, 5=bread]
+
+Search for which term? bread
+Replace with what? toast
+Item #0 replace bread with toast
+Item #5 replace bread with toast
+
+Vector after anonymous function:
+[0=toast, 1=cheese, 2=lettuce, 3=tomato, 4=mayo, 5=toast]
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org6b4017b" class="outline-2">
+<h2 id="org6b4017b"><span class="section-number-2">6.</span> Graded program</h2>
+<div class="outline-text-2" id="text-6">
+</div>
+<div id="outline-container-orgd653463" class="outline-3">
+<h3 id="orgd653463"><span class="section-number-3">6.1.</span> Instructions</h3>
+<div class="outline-text-3" id="text-6-1">
+<p>
+For this program you will be working within the RestaurantManager.cpp file, implementing the three search functions using anonymous functions within.
+</p>
+
+<p>
+The Restaurant object has the following functions you will be using:
+</p>
+<ul class="org-ul">
+<li><code>GetCity()</code></li>
+<li><code>GetState()</code></li>
+<li><code>GetZipcode()</code></li>
+</ul>
+
+<p>
+And the RestaurantManager has a vector <code>m_restaurants</code> which stores all of the Restaurant objects.
+</p>
+
+
+<p>
+I've already implemented the <code>FindByName</code> function without an anonymous function.
+Your versions will be similar but you'll implement an <b>anonymous function</b> within each one.
+</p>
+</div>
+<div id="outline-container-orgd377b8d" class="outline-4">
+<h4 id="orgd377b8d"><span class="section-number-4">6.1.1.</span> <code>std::vector&lt;Restaurant&gt; RestaurantManager::FindByCity(std::string city)</code></h4>
+<div class="outline-text-4" id="text-6-1-1">
+<p>
+For this one use the <b>no capture</b> clause and write in two parameters -
+the vector of Restaurant objects and the string search term (city).
+It will have a vector of Restaurants as its return type.
+</p>
+
+<p>
+Within the function body, create a vector of Restaurants to store your <code>matches</code>.
+Iterate through all of the items in the restaurants vector and if a match is found
+(if the city matches) then push the match into your `matches` vector.
+Return your matches vector at the end.
+</p>
+
+<p>
+Don't forget that at the end of the anonymous function you'll need to
+pass in arguments - in this case, <code>m_restaurants</code> and <code>city</code>.
+</p>
+</div>
+</div>
+<div id="outline-container-orgc898c7f" class="outline-4">
+<h4 id="orgc898c7f"><span class="section-number-4">6.1.2.</span> <code>std::vector&lt;Restaurant&gt; RestaurantManager::FindByState(std::string state)</code></h4>
+<div class="outline-text-4" id="text-6-1-2">
+<p>
+For this one use the <b>capture by-value</b> clause. You won't need parameters or arguments
+for this version. Same sort of function body here except you're comparing the State instead of the City.
+</p>
+</div>
+</div>
+<div id="outline-container-orgb52e8d5" class="outline-4">
+<h4 id="orgb52e8d5"><span class="section-number-4">6.1.3.</span> <code>std::vector&lt;Restaurant&gt; RestaurantManager::FindByZipcode(int zipcode)</code></h4>
+<div class="outline-text-4" id="text-6-1-3">
+<p>
+For this one use the <b>capture by-reference</b> clause. You once again won't need any parameters or
+arguments for this version. Look for matching Zipcode.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org58d54d6" class="outline-3">
+<h3 id="org58d54d6"><span class="section-number-3">6.2.</span> Example output</h3>
+<div class="outline-text-3" id="text-6-2">
+<div class="org-src-container">
+<pre class="src src-nil">MAIN MENU
+--------------------------------------------------------------------------------
+0. SAVE AND QUIT
+1. Add new restaurant
+2. View all restaurants
+3. Search restaurants by name
+4. Search restaurants by city
+5. Search restaurants by state
+6. Search restaurants by zipcode
+
+&gt;&gt; 4
+
+
+
+Enter search term: Lenexa
+#  NAME                          STREET                   CITY           STATE   ZIP
+--------------------------------------------------------------------------------
+0  Hawaiian Bros                 16179 W 87th St          Lenexa         KS      66219
+1  Black Dog Coffeehouse         12815 W 87th St Pkwy     Lenexa         KS      66215
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-04-04 Fri 19:26</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>
