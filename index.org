@@ -20,13 +20,11 @@
 
 *** (CS 235) Course 3: Object Oriented Programming with C++
 
-- Textbook / Course content:  *[[file:cs235/web/index.html][HTML format]]*
-# | *[[file:cs235/book.pdf][PDF format]]*
+- Textbook / Course content:  *[[file:cs235/web/index.html][HTML format]]* | *[[file:cs235/book.pdf][PDF format]]*
 
 *** (CS 250) Course 4: Data Structures with C++
 
-- Textbook / Course content: *[[file:cs250/web/index.html][HTML format]]*
-# | *[[file:cs250/book.pdf][PDF format]]*
+- Textbook / Course content: *[[file:cs250/web/index.html][HTML format]]* | *[[file:cs250/book.pdf][PDF format]]*
 
 *** Semester changelog
 I make changes to the courses each semester. You can see the [[https://gitlab.com/moosadee/courses/-/blob/main/changelog.org?ref_type=heads][changelog here]].
