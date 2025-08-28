@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 22:41 -->
+<!-- 2025-08-27 Wed 23:34 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -234,44 +234,44 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org414b28e">1. <b>Introduction</b></a></li>
-<li><a href="#org435abcd">2. <b>Smart fixed array structure</b></a>
+<li><a href="#orgb6e4495">1. <b>Introduction</b></a></li>
+<li><a href="#orgea9f133">2. <b>Smart fixed array structure</b></a>
 <ul>
-<li><a href="#org1897ffe">2.1. <b>SmartFixedArray - Functionality</b></a>
+<li><a href="#orgd17139d">2.1. <b>SmartFixedArray - Functionality</b></a>
 <ul>
-<li><a href="#org7c20664">2.1.1. <b>Creating the array:</b></a></li>
-<li><a href="#org42f3a32">2.1.2. <b>Adding onto the array:</b></a></li>
-<li><a href="#org84bb370">2.1.3. <b>Removing items from the array:</b></a></li>
-<li><a href="#orgdc7c01d">2.1.4. <b>Searching for an item:</b></a></li>
-<li><a href="#org45cc25d">2.1.5. <b>Retrieving an item at some index:</b></a></li>
-<li><a href="#org74d077d">2.1.6. <b>Visualizing the array:</b></a></li>
+<li><a href="#org9b6edd3">2.1.1. <b>Creating the array:</b></a></li>
+<li><a href="#org8e57ad6">2.1.2. <b>Adding onto the array:</b></a></li>
+<li><a href="#org72b37bc">2.1.3. <b>Removing items from the array:</b></a></li>
+<li><a href="#orge10016a">2.1.4. <b>Searching for an item:</b></a></li>
+<li><a href="#orgf609cdf">2.1.5. <b>Retrieving an item at some index:</b></a></li>
+<li><a href="#orgdf84145">2.1.6. <b>Visualizing the array:</b></a></li>
 </ul>
 </li>
-<li><a href="#orgb192130">2.2. <b>SmartFixedArray - Predicting errors/exceptions</b></a>
+<li><a href="#org9417486">2.2. <b>SmartFixedArray - Predicting errors/exceptions</b></a>
 <ul>
-<li><a href="#org0d1171b">2.2.1. <b>Invalid indices:</b></a></li>
-<li><a href="#org51fb1e8">2.2.2. <b>Array is full:</b></a></li>
+<li><a href="#org40fef11">2.2.1. <b>Invalid indices:</b></a></li>
+<li><a href="#org6c577fa">2.2.2. <b>Array is full:</b></a></li>
 </ul>
 </li>
-<li><a href="#org0ce400c">2.3. <b>SmartFixedArray - Creating a class to wrap the array</b></a>
+<li><a href="#orga2dae76">2.3. <b>SmartFixedArray - Creating a class to wrap the array</b></a>
 <ul>
-<li><a href="#orge75e525">2.3.1. <b>Constructor - Preparing the array to be used</b></a></li>
-<li><a href="#org8d31b10">2.3.2. <b>int Size() const</b></a></li>
-<li><a href="#org3a14d55">2.3.3. <b>bool IsEmpty() const</b></a></li>
-<li><a href="#org8a1f396">2.3.4. <b>bool IsFull() const</b></a></li>
-<li><a href="#orge3f913d">2.3.5. <b>void Display() const</b></a></li>
-<li><a href="#orgc9a467a">2.3.6. <b>int Search( T item ) const</b></a></li>
-<li><a href="#org1b647a4">2.3.7. <b>void ShiftRight( int index )</b></a></li>
-<li><a href="#org8440774">2.3.8. <b>void ShiftLeft( int index )</b></a></li>
-<li><a href="#orga882e9a">2.3.9. <b>void PushBack( T newItem )</b></a></li>
-<li><a href="#org7b4d14d">2.3.10. <b>void PushFront( T newItem )</b></a></li>
-<li><a href="#orgf1fd54a">2.3.11. <b>void PushAt( T newItem, int index )</b></a></li>
-<li><a href="#org6ec6b35">2.3.12. <b>T GetBack() const</b></a></li>
-<li><a href="#org5edfa8a">2.3.13. <b>T GetFront() const</b></a></li>
-<li><a href="#orgc0d9ebb">2.3.14. <b>T GetAt( int index ) const</b></a></li>
-<li><a href="#org0c6797c">2.3.15. <b>void PopBack()</b></a></li>
-<li><a href="#org5f3c7da">2.3.16. <b>void PopFront()</b></a></li>
-<li><a href="#orge81117c">2.3.17. <b>void PopAt( int index )</b></a></li>
+<li><a href="#org62581b2">2.3.1. <b>Constructor - Preparing the array to be used</b></a></li>
+<li><a href="#orgc4fb790">2.3.2. <b>int Size() const</b></a></li>
+<li><a href="#org564aa85">2.3.3. <b>bool IsEmpty() const</b></a></li>
+<li><a href="#org4cea6b6">2.3.4. <b>bool IsFull() const</b></a></li>
+<li><a href="#org4360aaf">2.3.5. <b>void Display() const</b></a></li>
+<li><a href="#orge659234">2.3.6. <b>int Search( T item ) const</b></a></li>
+<li><a href="#org43814ea">2.3.7. <b>void ShiftRight( int index )</b></a></li>
+<li><a href="#org1e9e204">2.3.8. <b>void ShiftLeft( int index )</b></a></li>
+<li><a href="#orge0162e0">2.3.9. <b>void PushBack( T newItem )</b></a></li>
+<li><a href="#orgd574056">2.3.10. <b>void PushFront( T newItem )</b></a></li>
+<li><a href="#orgb663759">2.3.11. <b>void PushAt( T newItem, int index )</b></a></li>
+<li><a href="#org64f42b1">2.3.12. <b>T GetBack() const</b></a></li>
+<li><a href="#org3ddedce">2.3.13. <b>T GetFront() const</b></a></li>
+<li><a href="#org65b8aba">2.3.14. <b>T GetAt( int index ) const</b></a></li>
+<li><a href="#org314de39">2.3.15. <b>void PopBack()</b></a></li>
+<li><a href="#orgacbb5c0">2.3.16. <b>void PopFront()</b></a></li>
+<li><a href="#org3ba7219">2.3.17. <b>void PopAt( int index )</b></a></li>
 </ul>
 </li>
 </ul>
@@ -280,12 +280,12 @@
 </div>
 </div>
 
-<div id="org023de19" class="figure">
-<p><img src="../../images/bytopic/arrays/arrays.png" alt="arrays.png" />
+<div id="orgfaf74ab" class="figure">
+<p><img src="../../images/bytopic/arrays/array.png" alt="array.png" />
 </p>
 </div>
-<div id="outline-container-org414b28e" class="outline-2">
-<h2 id="org414b28e"><span class="section-number-2">1.</span> <b>Introduction</b></h2>
+<div id="outline-container-orgb6e4495" class="outline-2">
+<h2 id="orgb6e4495"><span class="section-number-2">1.</span> <b>Introduction</b></h2>
 <div class="outline-text-2" id="text-1">
 <p>
 First we're going to start off by building a "Smart" fixed-length array,
@@ -315,8 +315,8 @@ in common between these two "Smart" Arrays, but also some differences.
 <hr />
 </div>
 </div>
-<div id="outline-container-org435abcd" class="outline-2">
-<h2 id="org435abcd"><span class="section-number-2">2.</span> <b>Smart fixed array structure</b></h2>
+<div id="outline-container-orgea9f133" class="outline-2">
+<h2 id="orgea9f133"><span class="section-number-2">2.</span> <b>Smart fixed array structure</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 In previous programming courses you've probably worked with <b>arrays</b> to store
@@ -332,8 +332,8 @@ about how it's implemented.
 So, what will our array actually <i>do</i>?
 </p>
 </div>
-<div id="outline-container-org1897ffe" class="outline-3">
-<h3 id="org1897ffe"><span class="section-number-3">2.1.</span> <b>SmartFixedArray - Functionality</b></h3>
+<div id="outline-container-orgd17139d" class="outline-3">
+<h3 id="orgd17139d"><span class="section-number-3">2.1.</span> <b>SmartFixedArray - Functionality</b></h3>
 <div class="outline-text-3" id="text-2-1">
 <p>
 Pretend you're licensing out a special Data Structures library that other
@@ -355,15 +355,15 @@ different types of data structures.
 So how do we achieve this core functionality?
 </p>
 
-<div class="LATEX" id="org58caaa6">
+<div class="LATEX" id="orga3019a1">
 <p>
 \vspace{1cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org7c20664" class="outline-4">
-<h4 id="org7c20664"><span class="section-number-4">2.1.1.</span> <b>Creating the array:</b></h4>
+<div id="outline-container-org9b6edd3" class="outline-4">
+<h4 id="org9b6edd3"><span class="section-number-4">2.1.1.</span> <b>Creating the array:</b></h4>
 <div class="outline-text-4" id="text-2-1-1">
 <p>
 If we weren't storing our array inside a class, we might declare it in a
@@ -439,7 +439,7 @@ no data is stored in it. Then, when new data is added, we could increment
 </tbody>
 </table>
 
-<div class="LATEX" id="org8686706">
+<div class="LATEX" id="orgaa0baef">
 <p>
 \vspace{1cm}
 </p>
@@ -447,8 +447,8 @@ no data is stored in it. Then, when new data is added, we could increment
 </div>
 </div>
 </div>
-<div id="outline-container-org42f3a32" class="outline-4">
-<h4 id="org42f3a32"><span class="section-number-4">2.1.2.</span> <b>Adding onto the array:</b></h4>
+<div id="outline-container-org8e57ad6" class="outline-4">
+<h4 id="org8e57ad6"><span class="section-number-4">2.1.2.</span> <b>Adding onto the array:</b></h4>
 <div class="outline-text-4" id="text-2-1-2">
 <p>
 Adding on to the array would mean choosing an index to put new data. If we
@@ -519,7 +519,7 @@ totalItems++;
 </table>
 
 
-<div class="LATEX" id="org3a21138">
+<div class="LATEX" id="orgb8703ad">
 <p>
 \newpage
 </p>
@@ -527,8 +527,8 @@ totalItems++;
 </div>
 </div>
 </div>
-<div id="outline-container-org84bb370" class="outline-4">
-<h4 id="org84bb370"><span class="section-number-4">2.1.3.</span> <b>Removing items from the array:</b></h4>
+<div id="outline-container-org72b37bc" class="outline-4">
+<h4 id="org72b37bc"><span class="section-number-4">2.1.3.</span> <b>Removing items from the array:</b></h4>
 <div class="outline-text-4" id="text-2-1-3">
 <p>
 We may also want to remove an item at a specific index from the array. There's
@@ -556,7 +556,7 @@ for here, we <b>don't want gaps in the array</b> and we're
 <b>filling it up from left-to-right</b>.
 </p>
 
-<div class="LATEX" id="orgbce5dc9">
+<div class="LATEX" id="orgb5a2546">
 <p>
 \vspace{0.5cm}
 </p>
@@ -608,7 +608,7 @@ for here, we <b>don't want gaps in the array</b> and we're
 </tbody>
 </table>
 
-<div class="LATEX" id="orga595e70">
+<div class="LATEX" id="orgcd6a240">
 <p>
 \vspace{0.5cm}
 </p>
@@ -660,7 +660,7 @@ for here, we <b>don't want gaps in the array</b> and we're
 </tbody>
 </table>
 
-<div class="LATEX" id="orgf7b9359">
+<div class="LATEX" id="orgbb78293">
 <p>
 \vspace{0.5cm}
 </p>
@@ -680,7 +680,7 @@ backwards to "overwrite" the empty spot. This also solves our issue with
 <code>totalItems</code> not aligning to the <i>next-index-to-insert-at</i>.
 </p>
 
-<div class="LATEX" id="org651185c">
+<div class="LATEX" id="orgf98c30a">
 <p>
 \vspace{0.5cm}
 </p>
@@ -738,7 +738,7 @@ and shifted everything backwards by 1, so now "Snakes" is at position 3
 instead of 4.
 </p>
 
-<div class="LATEX" id="org61226fc">
+<div class="LATEX" id="org2a63922">
 <p>
 \newpage
 </p>
@@ -746,8 +746,8 @@ instead of 4.
 </div>
 </div>
 </div>
-<div id="outline-container-orgdc7c01d" class="outline-4">
-<h4 id="orgdc7c01d"><span class="section-number-4">2.1.4.</span> <b>Searching for an item:</b></h4>
+<div id="outline-container-orge10016a" class="outline-4">
+<h4 id="orge10016a"><span class="section-number-4">2.1.4.</span> <b>Searching for an item:</b></h4>
 <div class="outline-text-4" id="text-2-1-4">
 <p>
 Another thing a user of this data structure might want to do is search for an
@@ -765,7 +765,7 @@ it <b>isn't in the array</b> so we would have to return something to symbolize
 numbers are invalid indices), or perhaps throwing an <b>exception</b>.
 </p>
 
-<div class="LATEX" id="org32b97dc">
+<div class="LATEX" id="org0221e99">
 <p>
 \vspace{0.5cm}
 </p>
@@ -850,7 +850,7 @@ function that returns data - this is just an example as if we were writing
 a program in main().
 </p>
 
-<div class="LATEX" id="org93bd94c">
+<div class="LATEX" id="org2f8b90c">
 <p>
 \newpage
 </p>
@@ -858,8 +858,8 @@ a program in main().
 </div>
 </div>
 </div>
-<div id="outline-container-org45cc25d" class="outline-4">
-<h4 id="org45cc25d"><span class="section-number-4">2.1.5.</span> <b>Retrieving an item at some index:</b></h4>
+<div id="outline-container-orgf609cdf" class="outline-4">
+<h4 id="orgf609cdf"><span class="section-number-4">2.1.5.</span> <b>Retrieving an item at some index:</b></h4>
 <div class="outline-text-4" id="text-2-1-5">
 <p>
 Besides adding, removing, and searching for items, users will want to retrieve
@@ -876,7 +876,7 @@ cout &lt;&lt; data<span style="color: #3a81c3;">[</span>index<span style="color:
 </pre>
 </div>
 
-<div class="LATEX" id="org7a3ca90">
+<div class="LATEX" id="org5ad86f0">
 <p>
 \vspace{1cm}
 </p>
@@ -884,8 +884,8 @@ cout &lt;&lt; data<span style="color: #3a81c3;">[</span>index<span style="color:
 </div>
 </div>
 </div>
-<div id="outline-container-org74d077d" class="outline-4">
-<h4 id="org74d077d"><span class="section-number-4">2.1.6.</span> <b>Visualizing the array:</b></h4>
+<div id="outline-container-orgdf84145" class="outline-4">
+<h4 id="orgdf84145"><span class="section-number-4">2.1.6.</span> <b>Visualizing the array:</b></h4>
 <div class="outline-text-4" id="text-2-1-6">
 <p>
 Another feature could be to display all elements of the array, which might look
@@ -902,7 +902,7 @@ something like this:
 </div>
 
 
-<div class="LATEX" id="orgde99dc4">
+<div class="LATEX" id="org1b88f7f">
 <p>
 \vspace{0.5cm}
 </p>
@@ -911,12 +911,12 @@ something like this:
 </div>
 </div>
 </div>
-<div id="outline-container-orgb192130" class="outline-3">
-<h3 id="orgb192130"><span class="section-number-3">2.2.</span> <b>SmartFixedArray - Predicting errors/exceptions</b></h3>
+<div id="outline-container-org9417486" class="outline-3">
+<h3 id="org9417486"><span class="section-number-3">2.2.</span> <b>SmartFixedArray - Predicting errors/exceptions</b></h3>
 <div class="outline-text-3" id="text-2-2">
 </div>
-<div id="outline-container-org0d1171b" class="outline-4">
-<h4 id="org0d1171b"><span class="section-number-4">2.2.1.</span> <b>Invalid indices:</b></h4>
+<div id="outline-container-org40fef11" class="outline-4">
+<h4 id="org40fef11"><span class="section-number-4">2.2.1.</span> <b>Invalid indices:</b></h4>
 <div class="outline-text-4" id="text-2-2-1">
 <p>
 When working with arrays one of the most common errors encountered are
@@ -937,7 +937,7 @@ they would retrieve data that is invalid, though this wouldn't crash the
 program if it is still less than <code>ARR_SIZE</code>.
 </p>
 
-<div class="LATEX" id="org0db85a1">
+<div class="LATEX" id="org62a1a18">
 <p>
 \vspace{0.5cm}
 </p>
@@ -945,8 +945,8 @@ program if it is still less than <code>ARR_SIZE</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-org51fb1e8" class="outline-4">
-<h4 id="org51fb1e8"><span class="section-number-4">2.2.2.</span> <b>Array is full:</b></h4>
+<div id="outline-container-org6c577fa" class="outline-4">
+<h4 id="org6c577fa"><span class="section-number-4">2.2.2.</span> <b>Array is full:</b></h4>
 <div class="outline-text-4" id="text-2-2-2">
 <p>
 With the fixed-length array, we could also run out of space, and we would have
@@ -967,7 +967,7 @@ reasonable scenarios that would cause the program to crash and guard against
 logic errors. This would all be part of how we implement the functionality.
 </p>
 
-<div class="LATEX" id="org1002102">
+<div class="LATEX" id="orged0d200">
 <p>
 \newpage
 </p>
@@ -976,8 +976,8 @@ logic errors. This would all be part of how we implement the functionality.
 </div>
 </div>
 </div>
-<div id="outline-container-org0ce400c" class="outline-3">
-<h3 id="org0ce400c"><span class="section-number-3">2.3.</span> <b>SmartFixedArray - Creating a class to wrap the array</b></h3>
+<div id="outline-container-orga2dae76" class="outline-3">
+<h3 id="orga2dae76"><span class="section-number-3">2.3.</span> <b>SmartFixedArray - Creating a class to wrap the array</b></h3>
 <div class="outline-text-3" id="text-2-3">
 <p>
 For our wrapper class we will need the array and array size / item count
@@ -1184,18 +1184,18 @@ With this class structure set up, lets look into how to
 actually implement the functionality.
 </p>
 
-<div class="LATEX" id="org0042282">
+<div class="LATEX" id="org4708eb0">
 <p>
 \vspace{0.5cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-orge75e525" class="outline-4">
-<h4 id="orge75e525"><span class="section-number-4">2.3.1.</span> <b>Constructor - Preparing the array to be used</b></h4>
+<div id="outline-container-org62581b2" class="outline-4">
+<h4 id="org62581b2"><span class="section-number-4">2.3.1.</span> <b>Constructor - Preparing the array to be used</b></h4>
 <div class="outline-text-4" id="text-2-3-1">
 
-<div id="org59fe5c0" class="figure">
+<div id="org52aa8fb" class="figure">
 <p><img src="../../images/bytopic/arrays/array_constructor.png" alt="array_constructor.png" />
 </p>
 </div>
@@ -1217,7 +1217,7 @@ since are creating an empty array.
 </pre>
 </div>
 
-<div class="LATEX" id="org062fdcf">
+<div class="LATEX" id="orge7689b8">
 <p>
 \newpage
 </p>
@@ -1225,11 +1225,11 @@ since are creating an empty array.
 </div>
 </div>
 </div>
-<div id="outline-container-org8d31b10" class="outline-4">
-<h4 id="org8d31b10"><span class="section-number-4">2.3.2.</span> <b>int Size() const</b></h4>
+<div id="outline-container-orgc4fb790" class="outline-4">
+<h4 id="orgc4fb790"><span class="section-number-4">2.3.2.</span> <b>int Size() const</b></h4>
 <div class="outline-text-4" id="text-2-3-2">
 
-<div id="orgece9511" class="figure">
+<div id="org3ba2849" class="figure">
 <p><img src="../../images/bytopic/arrays/array_size.png" alt="array_size.png" />
 </p>
 </div>
@@ -1239,7 +1239,7 @@ This function returns the value from <code>m_itemCount</code> - the current amou
 items in the array.
 </p>
 
-<div class="LATEX" id="org0f71e33">
+<div class="LATEX" id="org0eea822">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1247,11 +1247,11 @@ items in the array.
 </div>
 </div>
 </div>
-<div id="outline-container-org3a14d55" class="outline-4">
-<h4 id="org3a14d55"><span class="section-number-4">2.3.3.</span> <b>bool IsEmpty() const</b></h4>
+<div id="outline-container-org564aa85" class="outline-4">
+<h4 id="org564aa85"><span class="section-number-4">2.3.3.</span> <b>bool IsEmpty() const</b></h4>
 <div class="outline-text-4" id="text-2-3-3">
 
-<div id="org75b8854" class="figure">
+<div id="org516eb71" class="figure">
 <p><img src="../../images/bytopic/arrays/array_empty.png" alt="array_empty.png" />
 </p>
 </div>
@@ -1260,7 +1260,7 @@ items in the array.
 Returns <code>true</code> if the array is empty and <code>false</code> if not. The array is empty if <code>m_itemCount</code> is 0.
 </p>
 
-<div class="LATEX" id="orgb4ed1c6">
+<div class="LATEX" id="org37bac0c">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1268,11 +1268,11 @@ Returns <code>true</code> if the array is empty and <code>false</code> if not. T
 </div>
 </div>
 </div>
-<div id="outline-container-org8a1f396" class="outline-4">
-<h4 id="org8a1f396"><span class="section-number-4">2.3.4.</span> <b>bool IsFull() const</b></h4>
+<div id="outline-container-org4cea6b6" class="outline-4">
+<h4 id="org4cea6b6"><span class="section-number-4">2.3.4.</span> <b>bool IsFull() const</b></h4>
 <div class="outline-text-4" id="text-2-3-4">
 
-<div id="orgebaf0ea" class="figure">
+<div id="org4427fc5" class="figure">
 <p><img src="../../images/bytopic/arrays/array_full.png" alt="array_full.png" />
 </p>
 </div>
@@ -1282,7 +1282,7 @@ Returns <code>true</code> if the array is full and <code>false</code> if not. Th
 if <code>m_itemCount</code> is equal to <code>m_arraySize</code>.
 </p>
 
-<div class="LATEX" id="org7fb2cac">
+<div class="LATEX" id="org09970eb">
 <p>
 \vspace{1cm}
 </p>
@@ -1290,11 +1290,11 @@ if <code>m_itemCount</code> is equal to <code>m_arraySize</code>.
 </div>
 </div>
 </div>
-<div id="outline-container-orge3f913d" class="outline-4">
-<h4 id="orge3f913d"><span class="section-number-4">2.3.5.</span> <b>void Display() const</b></h4>
+<div id="outline-container-org4360aaf" class="outline-4">
+<h4 id="org4360aaf"><span class="section-number-4">2.3.5.</span> <b>void Display() const</b></h4>
 <div class="outline-text-4" id="text-2-3-5">
 
-<div id="org6c8c7c5" class="figure">
+<div id="orge984e1a" class="figure">
 <p><img src="../../images/bytopic/arrays/array_display.png" alt="array_display.png" />
 </p>
 </div>
@@ -1314,7 +1314,7 @@ Iterates over all the elements of the array displaying each item.
 </pre>
 </div>
 
-<div class="LATEX" id="orgec747f2">
+<div class="LATEX" id="org9c37590">
 <p>
 \newpage
 </p>
@@ -1322,11 +1322,11 @@ Iterates over all the elements of the array displaying each item.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc9a467a" class="outline-4">
-<h4 id="orgc9a467a"><span class="section-number-4">2.3.6.</span> <b>int Search( T item ) const</b></h4>
+<div id="outline-container-orge659234" class="outline-4">
+<h4 id="orge659234"><span class="section-number-4">2.3.6.</span> <b>int Search( T item ) const</b></h4>
 <div class="outline-text-4" id="text-2-3-6">
 
-<div id="org2d70d17" class="figure">
+<div id="org193ec54" class="figure">
 <p><img src="../../images/bytopic/arrays/array_search.png" alt="array_search.png" />
 </p>
 </div>
@@ -1351,7 +1351,7 @@ design decision).
 </pre>
 </div>
 
-<div class="LATEX" id="org90a3b9b">
+<div class="LATEX" id="org92170fc">
 <p>
 \vspace{1cm}
 </p>
@@ -1359,11 +1359,11 @@ design decision).
 </div>
 </div>
 </div>
-<div id="outline-container-org1b647a4" class="outline-4">
-<h4 id="org1b647a4"><span class="section-number-4">2.3.7.</span> <b>void ShiftRight( int index )</b></h4>
+<div id="outline-container-org43814ea" class="outline-4">
+<h4 id="org43814ea"><span class="section-number-4">2.3.7.</span> <b>void ShiftRight( int index )</b></h4>
 <div class="outline-text-4" id="text-2-3-7">
 
-<div id="org2ef9684" class="figure">
+<div id="org329d416" class="figure">
 <p><img src="../../images/bytopic/arrays/array_shiftright.png" alt="array_shiftright.png" />
 </p>
 </div>
@@ -1401,7 +1401,7 @@ Loop until hitting the <i>index</i>.</li>
 </pre>
 </div>
 
-<div class="LATEX" id="org1244a0f">
+<div class="LATEX" id="org4fc784b">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1409,11 +1409,11 @@ Loop until hitting the <i>index</i>.</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org8440774" class="outline-4">
-<h4 id="org8440774"><span class="section-number-4">2.3.8.</span> <b>void ShiftLeft( int index )</b></h4>
+<div id="outline-container-org1e9e204" class="outline-4">
+<h4 id="org1e9e204"><span class="section-number-4">2.3.8.</span> <b>void ShiftLeft( int index )</b></h4>
 <div class="outline-text-4" id="text-2-3-8">
 
-<div id="org02ac5f9" class="figure">
+<div id="orgd25d7ba" class="figure">
 <p><img src="../../images/bytopic/arrays/array_shiftleft.png" alt="array_shiftleft.png" />
 </p>
 </div>
@@ -1448,7 +1448,7 @@ element. Copy each neighbor from the right to the current index until we
 </pre>
 </div>
 
-<div class="LATEX" id="org20704fe">
+<div class="LATEX" id="org347d885">
 <p>
 \vspace{1cm}
 </p>
@@ -1459,7 +1459,7 @@ element. Copy each neighbor from the right to the current index until we
 (Continued&#x2026;)
 </p>
 
-<div class="LATEX" id="orge0a54c8">
+<div class="LATEX" id="orgcba2410">
 <p>
 \vspace{1cm}
 </p>
@@ -1467,7 +1467,7 @@ element. Copy each neighbor from the right to the current index until we
 </div>
 
 
-<div class="LATEX" id="org9886bab">
+<div class="LATEX" id="org2c2c581">
 <p>
 \newpage
 </p>
@@ -1475,11 +1475,11 @@ element. Copy each neighbor from the right to the current index until we
 </div>
 </div>
 </div>
-<div id="outline-container-orga882e9a" class="outline-4">
-<h4 id="orga882e9a"><span class="section-number-4">2.3.9.</span> <b>void PushBack( T newItem )</b></h4>
+<div id="outline-container-orge0162e0" class="outline-4">
+<h4 id="orge0162e0"><span class="section-number-4">2.3.9.</span> <b>void PushBack( T newItem )</b></h4>
 <div class="outline-text-4" id="text-2-3-9">
 
-<div id="orgce0ff8e" class="figure">
+<div id="org574438b" class="figure">
 <p><img src="../../images/bytopic/arrays/array_pushback.png" alt="array_pushback.png" />
 </p>
 </div>
@@ -1490,7 +1490,7 @@ parts of the array, which will each require slightly different logic.
 <code>PushBack</code> adds a new item to the <b>end</b> of the list of elements.
 </p>
 
-<div class="LATEX" id="org8af2e8c">
+<div class="LATEX" id="orgdb206b3">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1514,7 +1514,7 @@ array&#x2026; Add the <code>newItem</code> to the <code>m_array</code> at the in
 </ol></li>
 </ol>
 
-<div class="LATEX" id="org13dedf1">
+<div class="LATEX" id="orgd3fb266">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1571,7 +1571,7 @@ array&#x2026; Add the <code>newItem</code> to the <code>m_array</code> at the in
 <code>m_itemCount</code> is 4.
 </p>
 
-<div class="LATEX" id="orgcc68928">
+<div class="LATEX" id="org32bb898">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1628,7 +1628,7 @@ array&#x2026; Add the <code>newItem</code> to the <code>m_array</code> at the in
 <code>m_itemCount</code> is now 5.
 </p>
 
-<div class="LATEX" id="orgddf4b31">
+<div class="LATEX" id="org6263267">
 <p>
 \newpage
 </p>
@@ -1636,11 +1636,11 @@ array&#x2026; Add the <code>newItem</code> to the <code>m_array</code> at the in
 </div>
 </div>
 </div>
-<div id="outline-container-org7b4d14d" class="outline-4">
-<h4 id="org7b4d14d"><span class="section-number-4">2.3.10.</span> <b>void PushFront( T newItem )</b></h4>
+<div id="outline-container-orgd574056" class="outline-4">
+<h4 id="orgd574056"><span class="section-number-4">2.3.10.</span> <b>void PushFront( T newItem )</b></h4>
 <div class="outline-text-4" id="text-2-3-10">
 
-<div id="orgddc7a6e" class="figure">
+<div id="org6ed0e3b" class="figure">
 <p><img src="../../images/bytopic/arrays/array_pushback.png" alt="array_pushback.png" />
 </p>
 </div>
@@ -1650,7 +1650,7 @@ array&#x2026; Add the <code>newItem</code> to the <code>m_array</code> at the in
 This requires shifting everything forward to make space for the new item&#x2026;
 </p>
 
-<div class="LATEX" id="orgff291d8">
+<div class="LATEX" id="orga043ca5">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1675,7 +1675,7 @@ item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1
 </ol></li>
 </ol>
 
-<div class="LATEX" id="org35d39be">
+<div class="LATEX" id="org97ad981">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1732,7 +1732,7 @@ item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1
 <code>m_itemCount</code> is 4.
 </p>
 
-<div class="LATEX" id="orga6c09be">
+<div class="LATEX" id="orgdc4ee8d">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1789,7 +1789,7 @@ item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1
 <code>m_itemCount</code> is now 5.
 </p>
 
-<div class="LATEX" id="org20c32b8">
+<div class="LATEX" id="orgedabbda">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1842,7 +1842,7 @@ item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1
 </tbody>
 </table>
 
-<div class="LATEX" id="orgda21024">
+<div class="LATEX" id="org4ab5cc6">
 <p>
 \newpage
 </p>
@@ -1850,11 +1850,11 @@ item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1
 </div>
 </div>
 </div>
-<div id="outline-container-orgf1fd54a" class="outline-4">
-<h4 id="orgf1fd54a"><span class="section-number-4">2.3.11.</span> <b>void PushAt( T newItem, int index )</b></h4>
+<div id="outline-container-orgb663759" class="outline-4">
+<h4 id="orgb663759"><span class="section-number-4">2.3.11.</span> <b>void PushAt( T newItem, int index )</b></h4>
 <div class="outline-text-4" id="text-2-3-11">
 
-<div id="orga4f88d1" class="figure">
+<div id="org1975fb9" class="figure">
 <p><img src="../../images/bytopic/arrays/array_pushat.png" alt="array_pushat.png" />
 </p>
 </div>
@@ -1864,7 +1864,7 @@ item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1
 forward to make space for the new item&#x2026;
 </p>
 
-<div class="LATEX" id="orgc860175">
+<div class="LATEX" id="org89e9bc6">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1898,7 +1898,7 @@ by 1 space.</li>
 </ol></li>
 </ol>
 
-<div class="LATEX" id="orgb394c69">
+<div class="LATEX" id="org5c4b0bb">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1955,7 +1955,7 @@ by 1 space.</li>
 <code>m_itemCount</code> is 4.
 </p>
 
-<div class="LATEX" id="orgf3ef853">
+<div class="LATEX" id="org2e40a94">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2008,7 +2008,7 @@ by 1 space.</li>
 </tbody>
 </table>
 
-<div class="LATEX" id="orgd21cf83">
+<div class="LATEX" id="org61d07a8">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2065,7 +2065,7 @@ by 1 space.</li>
 <code>m_itemCount</code> is now 5.
 </p>
 
-<div class="LATEX" id="org9ed134e">
+<div class="LATEX" id="orgef472ba">
 <p>
 \newpage
 </p>
@@ -2073,11 +2073,11 @@ by 1 space.</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org6ec6b35" class="outline-4">
-<h4 id="org6ec6b35"><span class="section-number-4">2.3.12.</span> <b>T GetBack() const</b></h4>
+<div id="outline-container-org64f42b1" class="outline-4">
+<h4 id="org64f42b1"><span class="section-number-4">2.3.12.</span> <b>T GetBack() const</b></h4>
 <div class="outline-text-4" id="text-2-3-12">
 
-<div id="orgd18320a" class="figure">
+<div id="org2ca1851" class="figure">
 <p><img src="../../images/bytopic/arrays/array_getback.png" alt="array_getback.png" />
 </p>
 </div>
@@ -2089,7 +2089,7 @@ be at <code>m_itemCount-1</code> (the last valid index), the "Front" of the arra
 if the array is empty, we can't retrieve any data!
 </p>
 
-<div class="LATEX" id="orgf415966">
+<div class="LATEX" id="orgae8ca6a">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2112,7 +2112,7 @@ is, then throw an exception, because we can't retrieve from an
 </ol></li>
 </ol>
 
-<div class="LATEX" id="orgae645ba">
+<div class="LATEX" id="org9d101cd">
 <p>
 \vspace{2cm}
 </p>
@@ -2120,11 +2120,11 @@ is, then throw an exception, because we can't retrieve from an
 </div>
 </div>
 </div>
-<div id="outline-container-org5edfa8a" class="outline-4">
-<h4 id="org5edfa8a"><span class="section-number-4">2.3.13.</span> <b>T GetFront() const</b></h4>
+<div id="outline-container-org3ddedce" class="outline-4">
+<h4 id="org3ddedce"><span class="section-number-4">2.3.13.</span> <b>T GetFront() const</b></h4>
 <div class="outline-text-4" id="text-2-3-13">
 
-<div id="orgd8a7794" class="figure">
+<div id="orgb926496" class="figure">
 <p><img src="../../images/bytopic/arrays/array_getfront.png" alt="array_getfront.png" />
 </p>
 </div>
@@ -2145,7 +2145,7 @@ is, then throw an exception, because we can't retrieve from an
 </ol></li>
 </ol>
 
-<div class="LATEX" id="orge3be74d">
+<div class="LATEX" id="org9f491a2">
 <p>
 \newpage
 </p>
@@ -2153,11 +2153,11 @@ is, then throw an exception, because we can't retrieve from an
 </div>
 </div>
 </div>
-<div id="outline-container-orgc0d9ebb" class="outline-4">
-<h4 id="orgc0d9ebb"><span class="section-number-4">2.3.14.</span> <b>T GetAt( int index ) const</b></h4>
+<div id="outline-container-org65b8aba" class="outline-4">
+<h4 id="org65b8aba"><span class="section-number-4">2.3.14.</span> <b>T GetAt( int index ) const</b></h4>
 <div class="outline-text-4" id="text-2-3-14">
 
-<div id="orgb26e39f" class="figure">
+<div id="orgff825dd" class="figure">
 <p><img src="../../images/bytopic/arrays/array_getat.png" alt="array_getat.png" />
 </p>
 </div>
@@ -2180,7 +2180,7 @@ then throw an exception, because we can't retrieve from an empty array!</li>
 </ol></li>
 </ol>
 
-<div class="LATEX" id="orga759085">
+<div class="LATEX" id="orga09aa60">
 <p>
 \vspace{1cm}
 </p>
@@ -2188,11 +2188,11 @@ then throw an exception, because we can't retrieve from an empty array!</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org0c6797c" class="outline-4">
-<h4 id="org0c6797c"><span class="section-number-4">2.3.15.</span> <b>void PopBack()</b></h4>
+<div id="outline-container-org314de39" class="outline-4">
+<h4 id="org314de39"><span class="section-number-4">2.3.15.</span> <b>void PopBack()</b></h4>
 <div class="outline-text-4" id="text-2-3-15">
 
-<div id="orgde92e0d" class="figure">
+<div id="orga2a36b4" class="figure">
 <p><img src="../../images/bytopic/arrays/array_popback.png" alt="array_popback.png" />
 </p>
 </div>
@@ -2214,7 +2214,7 @@ will overwrite this location!)</li>
 </ol></li>
 </ol>
 
-<div class="LATEX" id="orgaac1208">
+<div class="LATEX" id="orgfc73af0">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2271,7 +2271,7 @@ will overwrite this location!)</li>
 <code>m_itemCount</code> is 5.
 </p>
 
-<div class="LATEX" id="org9ef3c95">
+<div class="LATEX" id="org3547c66">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2329,7 +2329,7 @@ will overwrite this location!)</li>
 </p>
 
 
-<div class="LATEX" id="org9aab751">
+<div class="LATEX" id="org1e3dfb1">
 <p>
 \newpage
 </p>
@@ -2337,11 +2337,11 @@ will overwrite this location!)</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org5f3c7da" class="outline-4">
-<h4 id="org5f3c7da"><span class="section-number-4">2.3.16.</span> <b>void PopFront()</b></h4>
+<div id="outline-container-orgacbb5c0" class="outline-4">
+<h4 id="orgacbb5c0"><span class="section-number-4">2.3.16.</span> <b>void PopFront()</b></h4>
 <div class="outline-text-4" id="text-2-3-16">
 
-<div id="org272ea0f" class="figure">
+<div id="orgaa7856e" class="figure">
 <p><img src="../../images/bytopic/arrays/array_popfront.png" alt="array_popfront.png" />
 </p>
 </div>
@@ -2364,7 +2364,7 @@ overwriting it.</li>
 </ol></li>
 </ol>
 
-<div class="LATEX" id="orgde6f8f5">
+<div class="LATEX" id="orgc0d208f">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2421,7 +2421,7 @@ overwriting it.</li>
 <code>m_itemCount</code> is 5.
 </p>
 
-<div class="LATEX" id="orge9baad2">
+<div class="LATEX" id="org0143b20">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2478,7 +2478,7 @@ overwriting it.</li>
 <code>m_itemCount</code> is now 4.
 </p>
 
-<div class="LATEX" id="org6f16aa4">
+<div class="LATEX" id="org78f248f">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2489,7 +2489,7 @@ overwriting it.</li>
 (Continued&#x2026;)
 </p>
 
-<div class="LATEX" id="org2f3290e">
+<div class="LATEX" id="orge8d7ecc">
 <p>
 \newpage
 </p>
@@ -2497,11 +2497,11 @@ overwriting it.</li>
 </div>
 </div>
 </div>
-<div id="outline-container-orge81117c" class="outline-4">
-<h4 id="orge81117c"><span class="section-number-4">2.3.17.</span> <b>void PopAt( int index )</b></h4>
+<div id="outline-container-org3ba7219" class="outline-4">
+<h4 id="org3ba7219"><span class="section-number-4">2.3.17.</span> <b>void PopAt( int index )</b></h4>
 <div class="outline-text-4" id="text-2-3-17">
 
-<div id="org2b66e5e" class="figure">
+<div id="org97dc196" class="figure">
 <p><img src="../../images/bytopic/arrays/array_popat.png" alt="array_popat.png" />
 </p>
 </div>
@@ -2527,7 +2527,7 @@ overwriting it.</li>
 </ol></li>
 </ol>
 
-<div class="LATEX" id="org3069c58">
+<div class="LATEX" id="org652ba93">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2584,7 +2584,7 @@ overwriting it.</li>
 <code>m_itemCount</code> is 5.
 </p>
 
-<div class="LATEX" id="orgaf18bec">
+<div class="LATEX" id="org8085f9a">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2641,7 +2641,7 @@ overwriting it.</li>
 <code>m_itemCount</code> is now 4.
 </p>
 
-<div class="LATEX" id="org8c75bc6">
+<div class="LATEX" id="orgcb3be18">
 <p>
 \vspace{0.5cm}
 </p>
@@ -2654,7 +2654,7 @@ overwriting it.</li>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 22:41</p>
+<p class="date">Created: 2025-08-27 Wed 23:34</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
