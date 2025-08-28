@@ -1,0 +1,505 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Hash tables, or Dictionary, or Map, or Associative Array...*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructure-hashtable/hash-table.png]]
+
+As you might remember with =std::map= in C++ or something like a *Dictionary* in
+Python, sometimes we don't just want a series of elements in an array with
+indices like 0, 1, 2, 3, ... etc. Why use positional indices when we can also
+use the "index" to store useful data?
+
+Instead, we can store data as *key/value* pairs, where some key (unique
+identifier) is mapped to some value.
+
+The Key and the Value can each be any data type, and they can be different data
+types from each other. Often, the key will be a basic data type like an integer
+or string, while the value will be a class that contains more data.
+
+Hash Tables are how we can implement our own Map or Dictionary type.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-hashtable/hash-employees.png]]
+
+With this, we utilize a Hashing Function to convert a unique key into an index
+of an array.
+
+Because we're taking a key, doing a simple math operation, and getting an index
+from that, the best case access-time for a Hash Table is O(1)... However,
+sometimes different keys might map to the same index - that's where collision
+strategies come into play.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Key-value pairs*
+
+Dictionaries are often thought of as "key-value pairs," where we have some data
+to store (this is the value), and we can look it up by its key (some searchable
+identifier).
+
+When designing a class around this, we can reuse some piece of information as
+the *key*, as long as it's going to be unique in the table.
+
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} | p{0.6\textwidth} |
+|---------------------+-----------------------------------------------------|
+| *Employee ID (key)* | *Employee object (value)*                           |
+|---------------------+-----------------------------------------------------|
+|                1024 | Name: Amina,   Employee ID: 1024, Department: Dev   |
+|---------------------+-----------------------------------------------------|
+|                2048 | Name: Benita,  Employee ID: 2048, Department: Sales |
+|---------------------+-----------------------------------------------------|
+|                1280 | Name: Caiyun,  Employee ID: 1280, Department: QA    |
+|---------------------+-----------------------------------------------------|
+
+
+The *key* should be a datatype that can be easily put into a mathematical
+function - such as an integer. Strings can also be used, but a complex data
+type like a class wouldn't work very well as a key.
+
+The *value* can be any data type, usually a specific class that stores more
+data.
+
+Some examples of key-value uses are:
+
+- People lookup - Associating an employee ID, student ID, etc. (key) to an
+  Employee or Student object (value).
+- Address book - Associating a phone number (key) with a contact entry (value).
+- Dictionaries - searching for a word (key), finding the definition (value).
+- Book lookup - Associating an ISBN (key) to a Book object (value).
+- Word counter - Associating each word (key) with the amount of times it has
+  shown up in a document (value).
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Hashing the Key to get the index*
+With our Hash Tables, each *element* in the array will be associated with a
+*key* - similar to our Binary Search Trees. The *key* is a unique identifier,
+allowing us to access a set of data mapped to the key.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-hashtable/hash-employees.png]]
+
+The way we do this is we use this *key* as the input of a function that converts
+the key into an *index* - somewhere from 0 (the beginning of the array)
+to /(n-1)/ (the end of the array). This is known as the *hash function*. A
+simple hash function could be taking the key and using the modulus operator
+with the size of the array to get an index.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-hashtable/hash-function.png]]
+
+Because of this hash function, the efficiency of both *inserting* and
+*searching* is /(O(1))/ - unless there are *collisions*, where multiple keys
+map to the same index. This also means that, with minimal collisions, the speed
+to insert/search is going to be near instantaneous whether we have 10 items or
+10,000 items.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Hashing functions*
+
+The simplest hashing function will just take the *key* and the
+*size of the array* and use modulus to find a resulting index:
+
+
+=Hash(key) = key % ARRAY_SIZE=
+
+
+Using the modulus operator restricts the resulting indices so that they will be
+between =0= and =ARRAY_SIZE-1=. For example, if we had an array of size 5 and
+were generating indices, everything would be between 0 and 4:
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c | c | c |
+|---------+----+----+----+----+----|
+| *index* |  0 |  1 |  2 |  3 |  4 |
+|---------+----+----+----+----+----|
+| *key*   |  0 |  1 |  2 |  3 |  4 |
+|         |  5 |  6 |  7 |  8 |  9 |
+|         | 10 | 11 | 12 | 13 | 14 |
+|         | 15 | 16 | 17 | 18 | 19 |
+|---------+----+----+----+----+----|
+
+Looking at the table above, if we had something with the key 5 and the key 10,
+this would cause a *collision* - they would both map to the index position 0.
+If we do encounter a collision, we will need a strategy to find a new index --
+more on that later.
+
+As an example of a hash function, let’s say we’re going to store employees in a
+Hash Table by their unique employee IDs. Employee IDs begin at 1000 (not 0 like
+the array index) and can be any 4-digit number. They’re not sequential. We want
+to assign an array index to each employee ID so we can quickly search for an
+employee by their ID. For this, we need a hash function. The simple hash
+function would look like this:
+
+#+BEGIN_SRC cpp :class cpp
+// Input: employee ID integer (key)
+// Output: array index
+int Hash(int employeeId) {
+    return employeeId % ARRAY_SIZE;
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Collision strategies*
+
+Sooner or later, a collision will occur, and you will need a way to take care of
+it - basically, to generate a different index than the one that our hash function
+gives us. There are several ways we can design our hash tables and collision
+strategies. We're going to cover 3 in this course:
+
+- *Linear Probing:* Just move forward by 1 index until an available space is
+  found. The form here would generally be:
+  #+BEGIN_SRC form
+  newIndex = originalIndex + collisionCount
+  #+END_SRC
+- *Quadratic Probing:* Move forward by collisions2 until an available space is
+  found. The form here would generally be:
+  #+BEGIN_SRC form
+  newIndex = originalIndex + ( collisionCount * collisionCount )
+  #+END_SRC
+- *Double Hashing:* Use a secondary hash function and the collision count to
+   compute a new index. The form here would generally be:
+  #+BEGIN_SRC form
+  newIndex = Hash1( key ) + collisionCount * Hash2( key )
+  #+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+**** *Linear Probing (Open Addressing)*
+With linear probing, the solution to a collision is simply to go forward by one
+index and see if that position is free. If not, continue stepping forward by 1
+until an available space is found.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+1. Initial hash table:
+   #+ATTR_LATEX: :mode table :align | l | c | c | c | c | c |
+   |---------+---+---+----+---+---|
+   | *index* | 0 | 1 |  2 | 3 | 4 |
+   |---------+---+---+----+---+---|
+   | *value* |   | 6 | 12 |   |   |
+   |---------+---+---+----+---+---|
+
+  #+BEGIN_LATEX
+\vspace{0.5cm}
+  #+END_LATEX
+
+2. Insert new employee ID 16...
+
+   =H(16) = 16 % 5 = 1=
+
+   *COLLISION: Index 1 is already taken!*
+
+  #+BEGIN_LATEX
+\vspace{0.5cm}
+  #+END_LATEX
+
+3. Move forward by 1...
+
+   =H(16) + 1 = (16 % 5) + 1 = (1) + 1 = 2=
+
+   *COLLISION: Index 2 is already taken!*
+
+  #+BEGIN_LATEX
+\vspace{0.5cm}
+  #+END_LATEX
+
+4. Move forward by 1...
+
+   =H(16) + 2 = (16 % 5) + 2 = (1) + 2 = 3=
+
+   *Index 3 is available!*
+
+   #+ATTR_LATEX: :mode table :align | l | c | c | c | c | c |
+   |---------+---+---+----+----+---|
+   | *index* | 0 | 1 |  2 |  3 | 4 |
+   |---------+---+---+----+----+---|
+   | *value* |   | 6 | 12 | 16 |   |
+   |---------+---+---+----+----+---|
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+As an example of a hash function, let’s say we’re going to store employees in a
+Hash Table by their unique employee IDs. Employee IDs begin at 1000 (not 0 like
+the array index) and can be any 4 digit number. They’re not sequential. We want
+to assign an array index to each employee ID so we can quickly search for an
+employee by their ID. For this, we need a hash function. The simple hash
+function would look like this:
+
+#+BEGIN_SRC cpp :class cpp
+// Input: employee ID integer (key)
+// Output: array index
+int Hash( int employeeId )
+{
+    return employeeId % ARRAY_SIZE;
+}
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+**** *Quadratic Probing (Open Addressing)*
+With quadratic probing, we will keep stepping forward until we find an available
+spot, just like with linear probing. However, the amount we step forward by
+changes each time we hit a collision on an insert.
+
+1. Initial hash table:
+   #+ATTR_LATEX: :mode table :align | l | c | c | c | c | c | c | c | c | c | c | c | c | c |
+   |---------+---+----+----+---+---+----+---+---+---+---+----+----+----|
+   | *index* | 0 |  1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+   |---------+---+----+----+---+---+----+---+---+---+---+----+----+----|
+   | *value* |   | 14 | 41 |   |   | 18 |   |   |   |   |    |    |    |
+   |---------+---+----+----+---+---+----+---+---+---+---+----+----+----|
+
+   #+BEGIN_LATEX
+\vspace{0.5cm}
+   #+END_LATEX
+
+2. Insert new employee ID 27...
+
+   =H(27) = 27 % 13 = 1=
+
+   *COLLISION: Index 1 is already taken!*
+
+   #+BEGIN_LATEX
+\vspace{0.5cm}
+   #+END_LATEX
+
+3. Collisions = 1, shift over by $collisions^2$...
+
+   =H(27) + 1^2 = (27 % 13) + 1^2 = (1) + 1^2 = 2=
+
+   *COLLISION: Index 2 is already taken!*
+
+   #+BEGIN_LATEX
+\vspace{0.5cm}
+   #+END_LATEX
+
+4. Collisions = 2, shift over by $collisions^2$...
+
+   =H(27) + 2^2 = (27 % 13) + 2^2 = (1) + 2^2 = 5=
+
+   *COLLISION: Index 5 is already taken!*
+
+   #+BEGIN_LATEX
+\vspace{0.5cm}
+   #+END_LATEX
+
+5. Collisions = 3, shift over by $collisions^2$...
+
+   =H(27) + 3^2 = (27 % 13) + 3^2 = (1) + 3^2 = 10=
+
+   *Index 10 is available!*
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Each time there's a collision, we search further from the original hashed index:
++1 space, then +4 spaces, then +9 spaces.
+
+[[file:../../images/bytopic/datastructure-hashtable/collisions.png]]
+
+The probing function would look something like this:
+
+#+BEGIN_SRC cpp :class cpp
+int QuadraticProbe( int originalIndex,
+   int collisionCount )
+{
+  return originalIndex + pow( collisionCount, 2 );
+}
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+**** *Double Hashing (Open Addressing)*
+With double hashing, we have two hash functions. If the first hash function
+returns an index that is already taken, then we use the second hash function on
+the key to generate an offset, instead of just using a linear or quadratic
+formula.
+
+With this method, our new index after a collision will be:
+
+$newIndex=Hash(key)+collisionCount⋅Hash2(key)$
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+It is up to our design to figure out a second hash function, but generally it
+should also work with prime numbers. For example:
+
+#+BEGIN_SRC cpp :class cpp
+int Hash( int key )
+{
+  return key % ARRAY_SIZE;
+}
+
+int Hash2( int key )
+{
+  return 7 - ( key % 7 );
+}
+#+END_SRC
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+**** *Additional considerations*
+
+*Index wrap-around*
+Note that with all of these operations, we will also do an additional operation
+of =index % ARRAY_SIZE= to make sure the index stays within the bounds of the
+array.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*The problem of clustering*
+Clustering is a problem that arises, particularly when using linear probing.
+If we’re only stepping forward by 1 index every time there’s a collision, then
+we tend to get a Dictionary table where all the elements are clustered together
+in groups.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c | c | c | c | c | c | c | c |
+|---------+---+---+---+---+---+---+---+---+---+---|
+| *index* | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---------+---+---+---+---+---+---+---+---+---+---|
+| *value* |   | A | B | C |   |   | X | Y | Z |   |
+|---------+---+---+---+---+---+---+---+---+---+---|
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Because of this, the more full the Hash Table gets, the less efficient it
+becomes when using linear probing.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Sizing a Hash Table Array*
+When we’re writing a hash function, we will want to take into account how
+likely a collision will be. A general design rule is that making your array size
+a prime number helps reduce collisions.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Pushing to a Hash Table*
+When Pushing a new { key : value } pair to a hash table first we try to use the
+Hash function to turn key into an index. If there is no collision, then we're
+good and we insert the new item to the table with that index.
+
+However, while there is a collision, we need to add 1 to a collision counter and
+generate a new index. As long as that position in the table is taken, we
+encounter another collision and repeat.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Getting from a Hash Table*
+
+Similarly for the Get function we continue looping to find the index for our
+key. In this case, we're looping while we see a taken index but that item's key
+doesn't match. This means our loop ends if: (1) We've found an empty spot in the
+array (so our key isn't in the hash table at all), or (2) We've found an index
+where our key matches.
+
+In the case where we find our desired key, then we return the value at that
+position, the array[index].
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+***  *Hash Table Efficiency*
+In an ideal world with no collisions, a Hash Table would have an $O(1)$
+growth rate for its Search, Insert, and Deletion no matter how many items it
+stores. However, since collisions may occur, the efficiency of the Hash Table
+can vary.
+
+*Pros*
+
+- *Searching and Inserting is relatively quick:* Since we use hash functions and
+   collision   functions to find the index to insert at and to access, it is
+   just one math operation (at best)   to find an index, and with collisions,
+   hopefully just a few more calculations.
+
+- *Mapping a key to a value is useful:* With a normal Array vs. Linked List,
+  there's not really additional logic that goes into the storage - we just need
+  to   store data and it is thrown into a structure. With a Hash Table, we can
+  have a more   intentional design for our data.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Cons*
+
+- *Many things affect Hash Table efficiency:* The efficiency of finding an index
+   can vary   based on the size of the array, how full it is, the quality of the
+    hashing function and   collision strategy, and even the data being stored
+    in it.
+
+- *A bad hash function can cause more collisions:* Different hash functions can
+  affect how   many collisions occur, so different functions can cause different
+  speeds.
+
+- *They are difficult to resize:* If we were to resize a hash table, not only
+  would we have   to copy all the data over (which would be $O(n)$), we would
+  also need to rehash all of the   keys to get new indices based on the new
+  table size.   Because resizing a hash table is expensive, if we can reasonably
+  estimate the needed size of   the hash table ahead of time, that only helps
+  us out. If we under-estimate the size, that can   be costly in having to
+  resize things.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+** *See Also*
+
+You can find out about more hashing techniques by looking on Wikipedia.
+
+- Separate chaining
+- Coalesced hashing
+- Robin-hood hashing

@@ -1,0 +1,751 @@
+#+HTML_HEAD: <style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+#+HTML_HEAD: <style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+#+HTML_HEAD: <style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+#+HTML_HEAD: <style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Assignment and policy info
+
+- Assignment info:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads][Practice and Graded programs]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads][Resubmission and regrading policy and procedure]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads][Due dates and available until dates]]
+- How To:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads][Build and Run your program in VS Code]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads][Turn in your lab]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads][Use Git and VS Code]]
+- Quick reference:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads][CS 200 code reference]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads][C++ program arguments]]
+  - Debugging with [[https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads][gdb]] / [[https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads][lldb]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads][Common issues on Mac]]
+- Links:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/cs235/labs/wk13_AnonymousFunctions/instructions.org?ref_type=heads][Assignment direct link]]
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]]
+- [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/student-repo/wk04_STLandExceptions/instructions.org][Assignment direct link]]
+
+--------------------------------------------------------------------------------
+
+* Included files:
+
+#+BEGIN_SRC
+wk04_STLandExceptions
+├── graded_program
+│   ├── FixedArray.h
+│   ├── FixedArrayTester.cpp
+│   ├── FixedArrayTester.h
+│   └── main.cpp
+├── instructions.html
+├── instructions.org
+├── practice1_stdexcept
+│   └── stdexcept.cpp
+├── practice2_customexcept
+│   └── customexcept.cpp
+├── practice3_array
+│   └── array.cpp
+├── practice4_vector
+│   └── vector.cpp
+├── practice5_list
+│   └── list.cpp
+├── practice6_map
+│   └── map.cpp
+├── practice7_stack
+│   └── stack.cpp
+└── practice8_queue
+    └── queue.cpp
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice programs
+
+Within your repository folder in this week's folder you'll see a set of practice programs to work on.
+Follow along with the instructions in this document.
+
+** Practice 1 - Standard library exceptions
+
+With this program we have some risky functions that need us to check for error scenarios and throw an exception if found. We will also update main() to wrap the calls to those risky functions in try/catch statements.
+
+*** Risky functions
+
+1. For the `Divide` function check if `denom` is 0. If this is the case, throw an `invalid_argument` exception.
+
+2. For the `Display` function check if `index` is invalid (less than 0 or greater than/equal to `arr.size()`). If it's invalid, then throw an `out_of_range` exception.
+
+3. For the `PtrDisplay` function check if `arr` is pointing to `nullptr`. If it is, then throw an `invalid_argument` exception.
+
+*** Updating function calls
+
+1. Wrap the function call `quotient = Divide( num, denom );` in a try/catch statement. This risky function might throw an `invalid_argument` exception so that is what you'll listen for in the catch portion. When the exception is caught, display what the exception was (`ex.what()`).
+
+2. Wrap the function call `Display(my_array, index);` in a try/catch statement. The catch should listen for an `out_of_range` exception. Display the error message when detected.
+
+3. There are two calls to `PtrDisplay`, each should have **their own** try/catch blocks surrounding them. For both, listen for an `invalid_argument` exception and display the error when detected.
+
+*** Example output
+#+BEGIN_SRC terminal :class terminal
+--------------------------------------------------------------------------------
+DIVISION EXAMPLE
+Enter a numerator and denominator, separated by a space: 5 0
+invalid_argument Exception: Division by 0 not allowed!
+
+--------------------------------------------------------------------------------
+DISPLAY EXAMPLE
+Enter an index between 0 and 4: 10
+out_of_range Exception: Invalid index!
+
+--------------------------------------------------------------------------------
+POINTER EXAMPLE
+Display good_ptr...
+Item being pointed to is: 10
+
+Display bad_pointer...
+invalid_argument Exception: ptr is null!
+#+END_SRC
+
+*** Reference
+Exception family documentation: [[https://en.cppreference.com/w/cpp/error/exception]]
+
+THROWing exceptions - Detect problem states and THROW as a result within the function that could cause problems.
+#+BEGIN_SRC form
+void SOME_RISKY_FUNCTION( PARAMS )
+{
+  if ( BAD_SCENARIO )
+  {
+    throw SOME_EXCEPTION( "Message!" );
+  }
+  // ...
+}
+#+END_SRC
+
+TRY/CATCH exceptions - Wrap the function call to the risky function in try, catch any possible exception types with catch.
+
+#+BEGIN_SRC form
+try
+{
+  SOME_RISKY_FUNCTION( XYZ );
+}
+catch( const SOME_EXCEPTION& ex )
+{
+  cout << "Exception: " << ex.what() << endl;
+}
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 2 - Custom exceptions
+
+At the top of the file declare two new exception classes - =NotEnoughFriendsException= and =NotEnoughPizzaException=. You can have these inherit from the =runtime_error= exception class (see reference for a template).
+
+Within these exceptions' constructors you will pass the =message= to the parent constructor, and within the constructor function body you can add additional instructions. In this case, we're just going to =cout= an extra message, though usually this would be used to clean up the program or log errors.
+
+- =NotEnoughFriendsException=: Display "You should really make more friends."
+- =NotEnoughPizzaException=: Display "You can't have a pizza party without pizza!"
+
+*** Risky function definition - `int SlicesPerPerson(int friends, int pizzaSlices)`
+
+This function does the math to figure out how many slices of pizza per person. However, since there is division, it's possible that we could end up with **divide by zero**. In this case (if =friends= is 0) we need to throw the =NotEnoughFriendsException=. You can also add an error message at this point, like "Zero friends at party!" to give more context as to why the exception was thrown.
+
+Secondly, if there are 0 =pizzaSlices= at the party, while it won't cause an arithmetic error, it is a logic error for this pizza party planning program. If we detect this state, then we throw the =NotEnoughPizzaException= with an error message like "Zero pizza at party!".
+
+***  Calling the risky function in main()
+
+Finally we need to make sure our program actually detects the exceptions and handles them when found. Currently, the function call is just: =slices = SlicesPerPerson(friendCount, pizzaSliceCount);=. We need to **wrap** this function call in a =try {}= statement.
+
+The two exceptions that could be thrown are =NotEnoughFriendsException= or =NotEnoughPizzaException=, so we need two =catch= cases following the try statement. Within the catch code blocks I usually just =cout= the error message, which you can also do here. This would also be a good place to write the exceptions out to a log file if this were the real world.
+
+*** Example output
+
+OK amount of friends / pizza:
+#+BEGIN_SRC terminal :class terminal
+PIZZA PARTY
+How many pizza slices at pizza party? 50
+How many friends at party? 4
+
+Give each friend 12 slices of pizza
+#+END_SRC
+
+0 friends:
+#+BEGIN_SRC terminal :class terminal
+PIZZA PARTY
+How many pizza slices at pizza party? 10
+How many friends at party? 0
+
+You should really make more friends.
+Exception: Zero friends at party!
+#+END_SRC
+
+0 pizza:
+#+BEGIN_SRC terminal :class terminal
+PIZZA PARTY
+How many pizza slices at pizza party? 0
+How many friends at party? 10
+
+You can't have a pizza party without pizza!
+Exception: Zero pizza at party!
+#+END_SRC
+
+*** Reference
+
+Example of inheriting from `runtime_error`, with a constructor that calls the `runtime_error` constructor:
+
+#+BEGIN_SRC form
+class NEWEXCEPTION : public std::runtime_error
+{
+public:
+  NEWEXCEPTION(std::string message)  // Constructor definition
+    : std::runtime_error(message)    // This calls the parent class' constructor, which handles the message
+  {
+    // Additional code
+  }
+};
+#+END_SRC
+
+THROWing exceptions - Detect problem states and THROW as a result within the function that could cause problems.
+#+BEGIN_SRC form
+void SOME_RISKY_FUNCTION( PARAMS )
+{
+  if ( BAD_SCENARIO )
+  {
+    throw SOME_EXCEPTION( "Message!" );
+  }
+  // ...
+}
+#+END_SRC
+
+TRY/CATCH exceptions - Wrap the function call to the risky function in try, catch any possible exception types with catch.
+
+#+BEGIN_SRC form
+try
+{
+  SOME_RISKY_FUNCTION( XYZ );
+}
+catch( const SOME_EXCEPTION& ex )
+{
+  cout << "Exception: " << ex.what() << endl;
+}
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 3 - Array
+
+For this program we're going to look at using the STL `array` object.
+
+1. Declare an array of strings of size 4 named `course_list`.
+2. Hard-code the items at index 0 through 3 with some course names (e.g., "CS 200").
+3. Use a for loop to iterate over all the elements of the array, displaying each element's index and value.
+
+*** Example output
+#+BEGIN_SRC terminal
+ARRAY PROGRAM
+
+1. Declare an array of strings of size 4...
+
+2. Hard coding data into the array...
+
+Iterating over the array to display each element index and value...
+0: CS 134
+1: CS 200
+2: CS 235
+3: CS 250
+
+THE END
+#+END_SRC
+
+*** Reference
+
+array documentation: [[https://cplusplus.com/reference/array/array/]]
+
+Declare an array object:
+#+BEGIN_SRC form
+array<TYPE, SIZE> ARRAYNAME;
+#+END_SRC
+
+Access an element of the array:
+#+BEGIN_SRC form
+ARRAYNAME[INDEX]
+#+END_SRC
+
+Get an array's size:
+#+BEGIN_SRC form
+ARRAYNAME.size()
+#+END_SRC
+
+Iterate over an array:
+#+BEGIN_SRC form
+for ( size_t i = 0; i < ARRAY.size(); i++ )
+{
+    // i is the index, ARRAY[i] is the value
+}
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 4 - Vector
+
+For this program we are using the STL vector which is basically a dynamic array.
+
+1. At the beginning of the program declare a vector of strings named =course_list=.
+
+2. Within the while loop after the if statement the user has entered a course name in the =input= variable. Push this item into the =course_list= using the vector's =push_back= functionality.
+
+3. Near the end of the program use a for loop to iterate over all the elements of the vector. Display each element's index and value.
+
+
+*** Example output
+#+BEGIN_SRC terminal
+VECTOR PROGRAM
+
+Declare a vector of strings...
+Enter a new course, or STOP to finish: CS 134
+
+Pushing new item into the vector...
+Enter a new course, or STOP to finish: CS 200
+
+Pushing new item into the vector...
+Enter a new course, or STOP to finish: CS 235
+
+Pushing new item into the vector...
+Enter a new course, or STOP to finish: STOP
+
+Iterating over the vector to display each element's index and value...
+0: CS 134
+1: CS 200
+2: CS 235
+
+THE END
+#+END_SRC
+
+*** Reference
+vector documentation: [[https://cplusplus.com/reference/vector/vector/]]
+
+Declare a vector object:
+#+BEGIN_SRC form
+vector<TYPE> VECNAME;
+#+END_SRC
+
+Add an item to the vector:
+#+BEGIN_SRC form
+VECNAME.push_back( VALUE );
+#+END_SRC
+
+Get the size of a vector:
+#+BEGIN_SRC form
+VECNAME.size()
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 5 - List
+
+For this program we will be using the STL list object.
+
+1. Near the start of the program declare a list of strings named =course_list=.
+
+2. After the user enters a =position= if they selected "F" then use the list's =push_front= function to add the =input= to the front of the =course_list=.
+
+3. Otherwise, if the user selected "B" then use the list's =push_back= function to add the =input= to the back of the =course_list=.
+
+4. Before the program ends, iterate through all the elements of the list, displaying each value.
+
+*** Example output
+#+BEGIN_SRC terminal
+LIST PROGRAM
+
+Declare a list of strings...
+Enter a new course, or STOP to finish: CS 134
+Insert at (F) FRONT or (B) BACK? F
+
+Pushing new item to front of list...
+Enter a new course, or STOP to finish: CS 200
+Insert at (F) FRONT or (B) BACK? F
+
+Pushing new item to front of list...
+Enter a new course, or STOP to finish: CS 235
+Insert at (F) FRONT or (B) BACK? B
+
+Pushing new item to back of list...
+Enter a new course, or STOP to finish: STOP
+
+Iterating over the list to display each element's  value...
+CS 200
+CS 134
+CS 235
+
+THE END
+#+END_SRC
+
+*** Reference
+list documentation: [[https://cplusplus.com/reference/list/]]
+
+Declare a list:
+#+BEGIN_SRC form
+list<TYPE> LISTNAME;
+#+END_SRC
+
+Add a new item to the front of the list:
+#+BEGIN_SRC form
+LISTNAME.push_front( VALUE );
+#+END_SRC
+
+Add a new item to the back of the list:
+#+BEGIN_SRC form
+LISTNAME.push_back( VALUE );
+#+END_SRC
+
+Get the size of a list:
+#+BEGIN_SRC form
+LISTNAME.size()
+#+END_SRC
+
+Iterate over all the items in a list:
+#+BEGIN_SRC form
+for ( TYPE item : LISTNAME )
+{
+    // item is the current element
+}
+
+
+--------------------------------------------------------------------------------
+
+** Practice 6 - Map
+
+For this program we will be using the STL map.
+
+1. Near the top of the program declare a map with string keys and float values, the variable name should be =product_prices=.
+
+2. Afterwards, hard-code 3 products, use the product name as the KEY and the price of the product as a VALUE. (e.g., "burrito" and 1.29).
+
+3. Use a for loop to iterate over all of the elements of =product_prices=, display each element's key and value.
+
+4. After the user has entered a food, display the price of the item by accessing the element of =product_prices= with =choice= as the key.
+
+*** Example output
+#+BEGIN_SRC terminal
+MAP PROGRAM
+
+Declare a map with string keys and float values...
+
+Set up 3 product names and their prices in the map...
+
+Iterating over the map to display each element's key and value...
+Item: burrito, Price: $1.29
+Item: quesadilla, Price: $2.36
+Item: taco, Price: $1.29
+
+Enter a food: burrito
+The price of this item is... $1.29
+
+THE END
+#+END_SRC
+
+*** Reference
+map documentation: [[https://cplusplus.com/reference/map/map/]]
+
+Declare a map with TYPE1 key and TYPE2 value:
+#+BEGIN_SRC form
+map<TYPE1, TYPE2> MAPNAME;
+#+END_SRC
+
+Add a (key, value) pair to the map:
+#+BEGIN_SRC form
+MAPNAME[KEY] = VALUE;
+#+END_SRC
+
+Get the amount of items in the map:
+#+BEGIN_SRC form
+MAPNAME.size()
+#+END_SRC
+
+Iterate over all of the pairs in a map:
+#+BEGIN_SRC form
+for ( auto item : product_prices )
+{
+    // KEY: item.first
+    // VALUE: item.second
+}
+#+END_SRC
+
+Get the value of an item from a map given some key:
+#+BEGIN_SRC form
+MAPNAME[ KEY ]
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 7 - Stack
+
+For this program we will use the STL stack. A stack structure is a "first-in, last-out" structure, where the first item ends up at the bottom of the stack and all newer items are stacked on top of it.
+
+1. Near the start of the program declare a stack of strings named =my_stack=.
+
+2. Within the while loop, check if the stack is empty. If it is, display "STACK IS EMPTY". Otherwise, display the TOP item of the stack. Use the =top= function to do this.
+
+3. During case 1 of the switch statement the user wants to add =text= to the stack. Use the stack's =push= function to do this.
+
+4. During case 2 of the switch statement the user wants to pop the top-most item off the stack. Use the stack's =pop= function to do this.
+
+5. After the while loop is over we will display each item of the stack, popping each item after we've seen it. While the stack is not empty, do the following:
+   5a. Display the item at the top of the stack.
+   5b. Pop the item at the top of the stack.
+
+*** Example output
+#+BEGIN_SRC terminal
+STACK PROGRAM
+
+Declaring a stack of strings...
+--------------------------------------------------
+STACK IS EMPTY
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 1
+Enter new text to push on stack: C
+
+Pushing the new item onto the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 1
+Enter new text to push on stack: A
+
+Pushing the new item onto the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: A
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 1
+Enter new text to push on stack: T
+
+Pushing the new item onto the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: T
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 2
+
+Popping the top item off the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: A
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 0
+
+--------------------------------------------------
+
+Iterate over stack until it's empty... show the top item then pop it...
+TOP OF STACK: A
+TOP OF STACK: C
+
+THE END
+#+END_SRC
+
+*** Reference
+stack documentation: [[https://cplusplus.com/reference/stack/stack/]]
+
+Declare a stack:
+#+BEGIN_SRC form
+stack<TYPE> STACKNAME;
+#+END_SRC
+
+Push an item to the top of the stack:
+#+BEGIN_SRC form
+STACKNAME.push( VALUE );
+#+END_SRC
+
+Access the item at the top of the stack:
+#+BEGIN_SRC form
+STACKNAME.top()
+#+END_SRC
+
+Pop an off the top of the stack:
+#+BEGIN_SRC form
+STACKNAME.pop();
+#+END_SRC
+
+Get the total amount of items stored in the stack:
+#+BEGIN_SRC form
+STACKNAME.size()
+#+END_SRC
+
+Check if a stack is empty:
+#+BEGIN_SRC form
+STACKNAME.empty()
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+** Practice 8 - Queue
+
+For this program we will use the STL queue. A queue structure is a "first-in, first-out" structure, where the first item will be at the front of the queue and items that enter the queue after it must wait for the front-most item to get finished before they can be accessed.
+
+1. Near the start of the program declare a queue of strings named =my_queue=.
+
+2. Within the while loop, check if the queue is empty. If it is, display "QUEUE IS EMPTY". Otherwise, display the FRONT item of the queue. Use the =front= function to do this.
+
+3. During case 1 of the switch statement the user wants to add =text= to the queue. Use the queue's =push= function to do this.
+
+4. During case 2 of the switch statement the user wants to pop the front-most item out of the queue. Use the queue's =pop= function to do this.
+
+5. After the while loop is over we will display each item of the queue, popping each item after we've seen it. While the queue is not empty, do the following:
+   5a. Display the item at the front of the queue.
+   5b. Pop the item at the front of the queue.
+
+*** Example output
+#+BEGIN_SRC terminal
+QUEUE PROGRAM
+
+Declaring a queue of strings...
+--------------------------------------------------
+QUEUE IS EMPTY
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 1
+Enter new text to push on queue: C
+
+Pushing the new item into the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 1
+Enter new text to push on queue: A
+
+Pushing the new item into the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 1
+Enter new text to push on queue: T
+
+Pushing the new item into the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 2
+
+Popping the front item out of the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: A
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+>> 0
+
+--------------------------------------------------
+
+Iterate over queue until it's empty... show the front item then pop it...
+FRONT OF QUEUE: A
+FRONT OF QUEUE: T
+
+THE END
+#+END_SRC
+
+*** Reference
+queue documentation: [[https://cplusplus.com/reference/queue/queue/]]
+
+Declare a queue:
+#+BEGIN_SRC form
+queue<TYPE> QUEUENAME;
+#+END_SRC
+
+Push an item to the back of the queue:
+#+BEGIN_SRC form
+QUEUENAME.push( VALUE );
+#+END_SRC
+
+Access the item at the front of the queue:
+#+BEGIN_SRC form
+QUEUENAME.front()
+#+END_SRC
+
+Pop an from the front of the queue:
+#+BEGIN_SRC form
+QUEUENAME.pop();
+#+END_SRC
+
+Get the total amount of items stored in the queue:
+#+BEGIN_SRC form
+QUEUENAME.size()
+#+END_SRC
+
+Check if a queue is empty:
+#+BEGIN_SRC form
+QUEUENAME.empty()
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Graded programs
+** Graded program - Fixed Array structure
+
+This program is a continuation of your =wk02_TestDebugFriendTemplate/graded_program=. You can copy/paste your function implementations into =FixedArray.h=.
+
+*** Adding error checks and exceptions
+
+Previously, without exceptions, if we encountered an error state we would have to just ignore it, return some bad "default" data, or let the program crash.
+Now we can fix up the functions to use exceptions when an error state occurs.
+
+1. =void FixedArray<T>::PushBack( T newItem )= - If the array is full, then throw a =length_error=.
+2. =void FixedArray<T>::PopBack()= - If the array is empty, then throw a =runtime_error=.
+3. =T& FixedArray<T>::GetBack()= - If the array is empty, then throw a =runtime_error=.
+4. =T& FixedArray<T>::GetFront()= - If the array is empty, then throw a =runtime_error=.
+5. =T& FixedArray<T>::GetAt( size_t index )=
+   1. If the array is empty, then throw a =runtime_error=.
+   2. If the =index= is out of range, then throw an =out_of_range= exception.
+6. =size_t FixedArray<T>::Search( T item ) const= - If the item isn't found, then throw a =runtime_error=.
+
+
+*** Bonus points - Updating the tests
+
+If you would like to udpate your tests from the wk02 version, you can now add checks to make sure exceptions are thrown when an error state occurs. You would surround the "risky" function calls in =try= and listen for the appropriate exception, or =...= to catch all exceptions...
+
+#+BEGIN_SRC cpp :class cpp
+  FixedArray<int> testArray;
+  testArray.m_itemCount = 0;
+
+  bool expectOut_exception = true;
+  bool actualOut_exception = false;
+
+  try
+  {
+      testArray.PopBack();
+  }
+  catch( const runtime_error& ex )
+  {
+      actualOut_exception = true;
+      cout << ex.what() << endl;
+  }
+
+  // If expected out matches actual out...
+#+END_SRC

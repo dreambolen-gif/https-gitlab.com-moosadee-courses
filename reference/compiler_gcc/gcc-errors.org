@@ -1,14 +1,9 @@
 # -*- mode: org -*-
-#+TITLE: RW's courses - Quick reference
-#+AUTHOR: Rachel Wil Sha "Moose" Singh
-
-#+OPTIONS: toc:nil
-#+OPTIONS: num:nil
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
-* g++: error: "No such file or directory. fatal error: no input files."
+* *g++: error: "No such file or directory. fatal error: no input files."*
 
 *Error:*
 
@@ -24,7 +19,7 @@ This means that you used "Open Folder" in the wrong location. Please make sure t
 \vspace{1cm}
 #+END_LATEX
 
-* make: "make is not recognized as the name of a cmdlet."
+* *make: "make is not recognized as the name of a cmdlet."*
 
 *Error:*
 

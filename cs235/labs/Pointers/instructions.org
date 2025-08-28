@@ -1,0 +1,373 @@
+#+HTML_HEAD: <style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+#+HTML_HEAD: <style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+#+HTML_HEAD: <style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+#+HTML_HEAD: <style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Assignment and policy info
+
+- Assignment info:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads][Practice and Graded programs]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads][Resubmission and regrading policy and procedure]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads][Due dates and available until dates]]
+- How To:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads][Build and Run your program in VS Code]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads][Turn in your lab]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads][Use Git and VS Code]]
+- Quick reference:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads][CS 200 code reference]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads][C++ program arguments]]
+  - Debugging with [[https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads][gdb]] / [[https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads][lldb]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads][Common issues on Mac]]
+- Links:
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/cs235/student-repo/wk05_Pointers/instructions.org][Assignment direct link]]
+
+--------------------------------------------------------------------------------
+
+* Included files:
+
+#+BEGIN_SRC
+wk05_Pointers
+├── graded_program
+│   └── map.cpp
+├── instructions.org
+├── practice1_sizes
+│   └── sizes.cpp
+├── practice2_addresses
+│   └── addresses.cpp
+├── practice3_pointers
+│   └── pointers.cpp
+├── practice4_dereferencing
+│   └── dereference.cpp
+└── practice5_dynamicarray
+    └── ptrarray.cpp
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 1 - Type sizes
+
+** Instructions
+
+A =cout= statement is provided that displays the =sizeof( int )=. Add additional lines to display the size of float, double, bool, char, and string.
+
+~
+
+** Reference
+
+You can use the =sizeof= function to see how much space, in bytes, a data type takes up.
+
+#+BEGIN_SRC form
+cout << sizeof( VARIABLE );
+cout << sizeof( DATATYPE );
+#+END_SRC
+
+~
+
+** Example output
+
+#+BEGIN_SRC terminal
+integer size:  4
+float size:    4
+double size:   8
+bool size:     1
+char size:     1
+string size:   32
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 2 - Variables' addresses
+
+** Instructions
+
+The address of variables =int1= and =bool1= are already being displayed with =cout= statements. Finish up this program by displaying the addresses of all int and bool variables.
+
+~
+
+** Reference
+
+You can access the address of a declared variable by using the address-of operator =&=.
+
+#+BEGIN_SRC form
+cout << &VARIABLE;
+#+END_SRC
+
+~
+
+** Example output
+
+#+BEGIN_SRC terminal
+int1's address is: 0x7ffd2b5fa974
+int2's address is: 0x7ffd2b5fa978
+int3's address is: 0x7ffd2b5fa97c
+int4's address is: 0x7ffd2b5fa980
+int5's address is: 0x7ffd2b5fa984
+
+bool1's address is: 0x7ffd2b5fa96f
+bool2's address is: 0x7ffd2b5fa970
+bool3's address is: 0x7ffd2b5fa971
+bool4's address is: 0x7ffd2b5fa972
+bool5's address is: 0x7ffd2b5fa973
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 3 - Pointers
+
+** Instructions
+
+At the start of this program the addresses and values of =studentA=, =studentB=, and =studentC= are displayed.
+
+I have one example written where I set =ptrStudent= to point at =studentA='s address, then it displays the location where =ptrStudent= is pointing.
+
+Follow along and do the same to point =ptrStudent= to =studentB= and =studentC= and display the updated address stored in =ptrStudent= each time.
+
+~
+
+** Reference
+A pointer-variable is another type of variable... except its VALUE isn't an integer or character or float, it's a memory address!
+
+To declare a pointer, we use the datatype of the thing it's going to /point to/, plus an asterisk to mark it as a pointer, then give it a name. The * can be attached to the data type or the variable name or neither, but I prefer the first way here:
+
+#+BEGIN_SRC cpp
+int* integerPointer;
+float * floatPointer;
+string *stringPointer;
+#+END_SRC
+
+To assign a pointer-variable the /address/ of a different variable, we prefix the variable's name with the `&` address-of operator:
+
+#+BEGIN_SRC form
+integerPointer = &someInteger;
+#+END_SRC
+
+~
+
+** Example output
+
+#+BEGIN_SRC terminal
+studentA address: 0x61fef0, value: Luna
+studentB address: 0x61fed8, value: Kabe
+studentC address: 0x61fec0, value: Korra
+
+ptrStudent is now pointing to: 0
+ptrStudent is now pointing to address: 0x61fef0
+ptrStudent is now pointing to address: 0x61fed8
+ptrStudent is now pointing to address: 0x61fec0
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 4 - Dereferencing pointers
+
+** Instructions
+
+In this program the table of students is shown at the start. I have code that sets =ptrStudent= to point to =studentA=, display the address that =ptrStudent= is pointing to, the value at that address, and then ask the user to enter a new value for that student, which is done via the dereferenced pointer.
+
+Repeat the same for =studentB= and =studentC= beneath it.
+
+~
+
+** Reference
+
+To assign a pointer-variable the /address/ of a different variable, we prefix the variable's name with the `&` address-of operator:
+
+#+BEGIN_SRC form
+integerPointer = &someInteger;
+#+END_SRC
+
+You can then *de-reference* a pointer to access the value at the address it's pointing to. You can display values, overwrite values, and more - indirectly, through the pointer.
+
+#+BEGIN_SRC cpp
+*integerPointer = 1000;
+cout << "someInteger is now " << *integerPointer << endl;
+#+END_SRC
+
+~
+
+** Example output
+
+#+BEGIN_SRC terminal
+ORIGINAL TABLE
+studentA address: 0x7fff050dde10, value: Luna
+studentB address: 0x7fff050dde30, value: Kabe
+studentC address: 0x7fff050dde50, value: Korra
+
+ptrStudent is pointing to address: 0
+
+ptrStudent is now pointing to address: 0x7fff050dde10
+CURRENT VALUE: Luna
+Enter a new name: Buddy
+
+ptrStudent is now pointing to address: 0x7fff050dde30
+CURRENT VALUE: Kabe
+Enter a new name: Daisy
+
+ptrStudent is now pointing to address: 0x7fff050dde50
+CURRENT VALUE: Korra
+Enter a new name: Freya
+
+
+UPDATED TABLE
+studentA address: 0x7fff050dde10, value: Buddy
+studentB address: 0x7fff050dde30, value: Daisy
+studentC address: 0x7fff050dde50, value: Freya
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Practice 5 - Dynamic array
+
+** Instructions
+
+1. After the user enters =total_classes=, create a dynamic array of strings. Use =total_classes= as the size.
+
+2. After the "Getting input:" text, write a for loop that goes from =i=0= to the size of the array =total_classes=, incrementing by 1 each time. Within the loop, do the following:
+    a. Display "Enter class #" and the value of =i=.
+    b. Get the user's input from the keyboard and store it in the array element at position =i=.
+
+3. After the "Resulting array" text, within this second for loop, display the value of =i= and the element at that position.
+
+4. Before =return 0;=, make sure to free the array's memory.
+
+~
+
+** Reference
+Create a dynamic array:
+
+#+BEGIN_SRC form
+TYPE* ARRAYNAME = new TYPE[SIZE];
+#+END_SRC
+
+Free array's memory:
+#+BEGIN_SRC form
+delete [] ARRAYNAME;
+#+END_SRC
+
+Iterate through an array, given some SIZE:
+
+#+BEGIN_SRC form
+for ( size_t i = 0; i < SIZE; i++ )
+{
+    // index is i
+    // element is ARRAYNAME[i]
+}
+#+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+MY CLASSES
+
+How many classes do you have? 3
+
+Getting input:
+
+Enter class #0: CS134
+
+Enter class #1: CS200
+
+Enter class #2: CS235
+
+Resulting array:
+0 = CS134
+1 = CS200
+2 = CS235
+#+END_SRC
+
+--------------------------------------------------------------------------------
+
+* Graded program
+
+** Reference
+
+Dereferencing a pointer and access a member: If your pointer is pointing to an object variable, you can dereference the pointer and access a member variable or function using the =->= operator:
+
+#+BEGIN_SRC form
+cout << ptrThing->name << endl;
+#+END_SRC
+
+When pointers are not in use they should be set to =nullptr=, then you can use an if statement to tell whether that pointer is being used or not:
+
+#+BEGIN_SRC form
+if ( ptrThing->anotherPointer != nullptr )
+{
+  // Safe to do the thing
+}
+#+END_SRC
+
+** Instructions
+
+In this program I've created a =Map= struct, which is a location in a text adventure. Each =Map= has up to 4 neighbor maps, which are pointed to via the map pointers =ptrNorth=, =ptrSouth=, =ptrWest=, and =ptrEast=.
+
+*** void SetNeighbors( vector<Map>& maps )
+
+Set each of the maps' neighbors according to the map given. Make sure that the neighborship is transitive - i.e., map 0's north neighbor is map 1, so map 1's south neighbor is map 0.
+
+~
+
+*** void Game()
+
+In the game, we use =Map* currentMap= to store a pointer to the current map.
+
+- Within the game loop display the current map's name and description.
+- Afterwards, check to see if each of current map's neighbors is not nullptr... if it's not nullptr, that means there's a Map in that direction. Display that the player can go in THAT direction.
+- After the user enters a selection in =userInput=, create a set of branching statements. You will need to check the direction they wish to go AND whether that neighbor is a nullptr pointer or not.
+  - If the user wants to go ='n'= AND there is a map to the north...
+  - If the user wants to go ='s'= AND there is a map to the south...
+  - If the user wants to go ='e'= AND there is a map to the east...
+  - If the user wants to go ='w'= AND there is a map to the west...
+  - For these scenarios, create an assignment statement to update =currentMap=, set it equal to its north/south/east/west pointer.
+    #+BEGIN_SRC form
+      ptrThing = ptrThing->otherPointer;
+    #+END_SRC
+
+** Example output
+
+#+BEGIN_SRC terminal
+
+--------------------------------------------------------------------------------
+Turn: 1
+--------------------------------------------------------------------------------
+West of House
+  You are standing in an open field west of a white house.
+
+You can move... NORTH  SOUTH  WEST   EAST
+
+What do you want to do? (N/S/E/W): s
+
+You move south.
+
+--------------------------------------------------------------------------------
+Turn: 2
+--------------------------------------------------------------------------------
+South of House
+  You are facing the south side of a white house. There is no door.
+
+You can move... NORTH  EAST
+
+What do you want to do? (N/S/E/W): e
+
+You move east.
+
+--------------------------------------------------------------------------------
+Turn: 3
+--------------------------------------------------------------------------------
+Kitchen
+  A table seems to have been used recently for the preparation of food.
+
+You can move... WEST
+
+What do you want to do? (N/S/E/W):
+#+END_SRC
+

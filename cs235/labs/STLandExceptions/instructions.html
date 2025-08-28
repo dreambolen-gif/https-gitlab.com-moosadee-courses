@@ -1,0 +1,1313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-02-26 Wed 18:53 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+<style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+<style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+<style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+<style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+<style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+<style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+<style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+<style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgf097758">1. Assignment and policy info</a></li>
+<li><a href="#org761d0ed">2. Included files:</a></li>
+<li><a href="#orgb3b4fd7">3. Practice programs</a>
+<ul>
+<li><a href="#org2f9db1d">3.1. Practice 1 - Standard library exceptions</a>
+<ul>
+<li><a href="#org0d8f71c">3.1.1. Risky functions</a></li>
+<li><a href="#org87d090d">3.1.2. Updating function calls</a></li>
+<li><a href="#orgcb5bdb4">3.1.3. Example output</a></li>
+<li><a href="#orgaca90be">3.1.4. Reference</a></li>
+</ul>
+</li>
+<li><a href="#org584e7e0">3.2. Practice 2 - Custom exceptions</a>
+<ul>
+<li><a href="#org9c008cb">3.2.1. Risky function definition - `int SlicesPerPerson(int friends, int pizzaSlices)`</a></li>
+<li><a href="#org66ad489">3.2.2. Calling the risky function in main()</a></li>
+<li><a href="#org0b888d6">3.2.3. Example output</a></li>
+<li><a href="#org98a1c97">3.2.4. Reference</a></li>
+</ul>
+</li>
+<li><a href="#org3f89010">3.3. Practice 3 - Array</a>
+<ul>
+<li><a href="#orgef14268">3.3.1. Example output</a></li>
+<li><a href="#org35e065a">3.3.2. Reference</a></li>
+</ul>
+</li>
+<li><a href="#org88f2e6e">3.4. Practice 4 - Vector</a>
+<ul>
+<li><a href="#org4827e1b">3.4.1. Example output</a></li>
+<li><a href="#orgc8a159c">3.4.2. Reference</a></li>
+</ul>
+</li>
+<li><a href="#orgd1887e9">3.5. Practice 5 - List</a>
+<ul>
+<li><a href="#org69201a2">3.5.1. Example output</a></li>
+<li><a href="#org2a1f3fc">3.5.2. Reference</a></li>
+</ul>
+</li>
+<li><a href="#org7e57e4a">3.6. Practice 6 - Map</a>
+<ul>
+<li><a href="#org6b7aaa2">3.6.1. Example output</a></li>
+<li><a href="#org1bc7e4a">3.6.2. Reference</a></li>
+</ul>
+</li>
+<li><a href="#orgd4895a0">3.7. Practice 7 - Stack</a>
+<ul>
+<li><a href="#org832cebb">3.7.1. Example output</a></li>
+<li><a href="#org15f5114">3.7.2. Reference</a></li>
+</ul>
+</li>
+<li><a href="#org7cdb2b5">3.8. Practice 8 - Queue</a>
+<ul>
+<li><a href="#orge687d7f">3.8.1. Example output</a></li>
+<li><a href="#org07b8006">3.8.2. Reference</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org3a2291f">4. Graded programs</a>
+<ul>
+<li><a href="#org0f9a4cc">4.1. Graded program - Fixed Array structure</a>
+<ul>
+<li><a href="#org2fce4a2">4.1.1. Adding error checks and exceptions</a></li>
+<li><a href="#orgec13770">4.1.2. Bonus points - Updating the tests</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgf097758" class="outline-2">
+<h2 id="orgf097758"><span class="section-number-2">1.</span> Assignment and policy info</h2>
+<div class="outline-text-2" id="text-1">
+<ul class="org-ul">
+<li>Assignment info:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads">Practice and Graded programs</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads">Resubmission and regrading policy and procedure</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads">Due dates and available until dates</a></li>
+</ul></li>
+<li>How To:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads">Build and Run your program in VS Code</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads">Turn in your lab</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads">Use Git and VS Code</a></li>
+</ul></li>
+<li>Quick reference:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads">CS 200 code reference</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads">C++ program arguments</a></li>
+<li>Debugging with <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads">gdb</a> / <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads">lldb</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads">Common issues on Mac</a></li>
+</ul></li>
+<li>Links:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/cs235/labs/wk13_AnonymousFunctions/instructions.org?ref_type=heads">Assignment direct link</a></li>
+<li><a href="https://moosadee.gitlab.io/courses/">R.W.'s courses homepage</a></li>
+</ul></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/student-repo/wk04_STLandExceptions/instructions.org">Assignment direct link</a></li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org761d0ed" class="outline-2">
+<h2 id="org761d0ed"><span class="section-number-2">2.</span> Included files:</h2>
+<div class="outline-text-2" id="text-2">
+<div class="org-src-container">
+<pre class="src src-nil">wk04_STLandExceptions
+├── graded_program
+│   ├── FixedArray.h
+│   ├── FixedArrayTester.cpp
+│   ├── FixedArrayTester.h
+│   └── main.cpp
+├── instructions.html
+├── instructions.org
+├── practice1_stdexcept
+│   └── stdexcept.cpp
+├── practice2_customexcept
+│   └── customexcept.cpp
+├── practice3_array
+│   └── array.cpp
+├── practice4_vector
+│   └── vector.cpp
+├── practice5_list
+│   └── list.cpp
+├── practice6_map
+│   └── map.cpp
+├── practice7_stack
+│   └── stack.cpp
+└── practice8_queue
+    └── queue.cpp
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgb3b4fd7" class="outline-2">
+<h2 id="orgb3b4fd7"><span class="section-number-2">3.</span> Practice programs</h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Within your repository folder in this week's folder you'll see a set of practice programs to work on.
+Follow along with the instructions in this document.
+</p>
+</div>
+<div id="outline-container-org2f9db1d" class="outline-3">
+<h3 id="org2f9db1d"><span class="section-number-3">3.1.</span> Practice 1 - Standard library exceptions</h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+With this program we have some risky functions that need us to check for error scenarios and throw an exception if found. We will also update main() to wrap the calls to those risky functions in try/catch statements.
+</p>
+</div>
+<div id="outline-container-org0d8f71c" class="outline-4">
+<h4 id="org0d8f71c"><span class="section-number-4">3.1.1.</span> Risky functions</h4>
+<div class="outline-text-4" id="text-3-1-1">
+<ol class="org-ol">
+<li>For the `Divide` function check if `denom` is 0. If this is the case, throw an `invalid<sub>argument</sub>` exception.</li>
+
+<li>For the `Display` function check if `index` is invalid (less than 0 or greater than/equal to `arr.size()`). If it's invalid, then throw an `out<sub>of</sub><sub>range</sub>` exception.</li>
+
+<li>For the `PtrDisplay` function check if `arr` is pointing to `nullptr`. If it is, then throw an `invalid<sub>argument</sub>` exception.</li>
+</ol>
+</div>
+</div>
+<div id="outline-container-org87d090d" class="outline-4">
+<h4 id="org87d090d"><span class="section-number-4">3.1.2.</span> Updating function calls</h4>
+<div class="outline-text-4" id="text-3-1-2">
+<ol class="org-ol">
+<li>Wrap the function call `quotient = Divide( num, denom );` in a try/catch statement. This risky function might throw an `invalid<sub>argument</sub>` exception so that is what you'll listen for in the catch portion. When the exception is caught, display what the exception was (`ex.what()`).</li>
+
+<li>Wrap the function call `Display(my<sub>array</sub>, index);` in a try/catch statement. The catch should listen for an `out<sub>of</sub><sub>range</sub>` exception. Display the error message when detected.</li>
+
+<li>There are two calls to `PtrDisplay`, each should have <b><b>their own</b></b> try/catch blocks surrounding them. For both, listen for an `invalid<sub>argument</sub>` exception and display the error when detected.</li>
+</ol>
+</div>
+</div>
+<div id="outline-container-orgcb5bdb4" class="outline-4">
+<h4 id="orgcb5bdb4"><span class="section-number-4">3.1.3.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-1-3">
+<div class="org-src-container">
+<pre class="src src-terminal">--------------------------------------------------------------------------------
+DIVISION EXAMPLE
+Enter a numerator and denominator, separated by a space: 5 0
+invalid_argument Exception: Division by 0 not allowed!
+
+--------------------------------------------------------------------------------
+DISPLAY EXAMPLE
+Enter an index between 0 and 4: 10
+out_of_range Exception: Invalid index!
+
+--------------------------------------------------------------------------------
+POINTER EXAMPLE
+Display good_ptr...
+Item being pointed to is: 10
+
+Display bad_pointer...
+invalid_argument Exception: ptr is null!
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgaca90be" class="outline-4">
+<h4 id="orgaca90be"><span class="section-number-4">3.1.4.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-1-4">
+<p>
+Exception family documentation: <a href="https://en.cppreference.com/w/cpp/error/exception">https://en.cppreference.com/w/cpp/error/exception</a>
+</p>
+
+<p>
+THROWing exceptions - Detect problem states and THROW as a result within the function that could cause problems.
+</p>
+<div class="org-src-container">
+<pre class="src src-form">void SOME_RISKY_FUNCTION( PARAMS )
+{
+  if ( BAD_SCENARIO )
+  {
+    throw SOME_EXCEPTION( "Message!" );
+  }
+  // ...
+}
+</pre>
+</div>
+
+<p>
+TRY/CATCH exceptions - Wrap the function call to the risky function in try, catch any possible exception types with catch.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">try
+{
+  SOME_RISKY_FUNCTION( XYZ );
+}
+catch( const SOME_EXCEPTION&amp; ex )
+{
+  cout &lt;&lt; "Exception: " &lt;&lt; ex.what() &lt;&lt; endl;
+}
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org584e7e0" class="outline-3">
+<h3 id="org584e7e0"><span class="section-number-3">3.2.</span> Practice 2 - Custom exceptions</h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+At the top of the file declare two new exception classes - <code>NotEnoughFriendsException</code> and <code>NotEnoughPizzaException</code>. You can have these inherit from the <code>runtime_error</code> exception class (see reference for a template).
+</p>
+
+<p>
+Within these exceptions' constructors you will pass the <code>message</code> to the parent constructor, and within the constructor function body you can add additional instructions. In this case, we're just going to <code>cout</code> an extra message, though usually this would be used to clean up the program or log errors.
+</p>
+
+<ul class="org-ul">
+<li><code>NotEnoughFriendsException</code>: Display "You should really make more friends."</li>
+<li><code>NotEnoughPizzaException</code>: Display "You can't have a pizza party without pizza!"</li>
+</ul>
+</div>
+<div id="outline-container-org9c008cb" class="outline-4">
+<h4 id="org9c008cb"><span class="section-number-4">3.2.1.</span> Risky function definition - `int SlicesPerPerson(int friends, int pizzaSlices)`</h4>
+<div class="outline-text-4" id="text-3-2-1">
+<p>
+This function does the math to figure out how many slices of pizza per person. However, since there is division, it's possible that we could end up with <b><b>divide by zero</b></b>. In this case (if <code>friends</code> is 0) we need to throw the <code>NotEnoughFriendsException</code>. You can also add an error message at this point, like "Zero friends at party!" to give more context as to why the exception was thrown.
+</p>
+
+<p>
+Secondly, if there are 0 <code>pizzaSlices</code> at the party, while it won't cause an arithmetic error, it is a logic error for this pizza party planning program. If we detect this state, then we throw the <code>NotEnoughPizzaException</code> with an error message like "Zero pizza at party!".
+</p>
+</div>
+</div>
+<div id="outline-container-org66ad489" class="outline-4">
+<h4 id="org66ad489"><span class="section-number-4">3.2.2.</span> Calling the risky function in main()</h4>
+<div class="outline-text-4" id="text-3-2-2">
+<p>
+Finally we need to make sure our program actually detects the exceptions and handles them when found. Currently, the function call is just: <code>slices = SlicesPerPerson(friendCount, pizzaSliceCount);</code>. We need to <b><b>wrap</b></b> this function call in a <code>try {}</code> statement.
+</p>
+
+<p>
+The two exceptions that could be thrown are <code>NotEnoughFriendsException</code> or <code>NotEnoughPizzaException</code>, so we need two <code>catch</code> cases following the try statement. Within the catch code blocks I usually just <code>cout</code> the error message, which you can also do here. This would also be a good place to write the exceptions out to a log file if this were the real world.
+</p>
+</div>
+</div>
+<div id="outline-container-org0b888d6" class="outline-4">
+<h4 id="org0b888d6"><span class="section-number-4">3.2.3.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-2-3">
+<p>
+OK amount of friends / pizza:
+</p>
+<div class="org-src-container">
+<pre class="src src-terminal">PIZZA PARTY
+How many pizza slices at pizza party? 50
+How many friends at party? 4
+
+Give each friend 12 slices of pizza
+</pre>
+</div>
+
+<p>
+0 friends:
+</p>
+<div class="org-src-container">
+<pre class="src src-terminal">PIZZA PARTY
+How many pizza slices at pizza party? 10
+How many friends at party? 0
+
+You should really make more friends.
+Exception: Zero friends at party!
+</pre>
+</div>
+
+<p>
+0 pizza:
+</p>
+<div class="org-src-container">
+<pre class="src src-terminal">PIZZA PARTY
+How many pizza slices at pizza party? 0
+How many friends at party? 10
+
+You can't have a pizza party without pizza!
+Exception: Zero pizza at party!
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org98a1c97" class="outline-4">
+<h4 id="org98a1c97"><span class="section-number-4">3.2.4.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-2-4">
+<p>
+Example of inheriting from `runtime<sub>error</sub>`, with a constructor that calls the `runtime<sub>error</sub>` constructor:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">class NEWEXCEPTION : public std::runtime_error
+{
+public:
+  NEWEXCEPTION(std::string message)  // Constructor definition
+    : std::runtime_error(message)    // This calls the parent class' constructor, which handles the message
+  {
+    // Additional code
+  }
+};
+</pre>
+</div>
+
+<p>
+THROWing exceptions - Detect problem states and THROW as a result within the function that could cause problems.
+</p>
+<div class="org-src-container">
+<pre class="src src-form">void SOME_RISKY_FUNCTION( PARAMS )
+{
+  if ( BAD_SCENARIO )
+  {
+    throw SOME_EXCEPTION( "Message!" );
+  }
+  // ...
+}
+</pre>
+</div>
+
+<p>
+TRY/CATCH exceptions - Wrap the function call to the risky function in try, catch any possible exception types with catch.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">try
+{
+  SOME_RISKY_FUNCTION( XYZ );
+}
+catch( const SOME_EXCEPTION&amp; ex )
+{
+  cout &lt;&lt; "Exception: " &lt;&lt; ex.what() &lt;&lt; endl;
+}
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org3f89010" class="outline-3">
+<h3 id="org3f89010"><span class="section-number-3">3.3.</span> Practice 3 - Array</h3>
+<div class="outline-text-3" id="text-3-3">
+<p>
+For this program we're going to look at using the STL `array` object.
+</p>
+
+<ol class="org-ol">
+<li>Declare an array of strings of size 4 named `course<sub>list</sub>`.</li>
+<li>Hard-code the items at index 0 through 3 with some course names (e.g., "CS 200").</li>
+<li>Use a for loop to iterate over all the elements of the array, displaying each element's index and value.</li>
+</ol>
+</div>
+<div id="outline-container-orgef14268" class="outline-4">
+<h4 id="orgef14268"><span class="section-number-4">3.3.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-3-1">
+<div class="org-src-container">
+<pre class="src src-terminal">ARRAY PROGRAM
+
+1. Declare an array of strings of size 4...
+
+2. Hard coding data into the array...
+
+Iterating over the array to display each element index and value...
+0: CS 134
+1: CS 200
+2: CS 235
+3: CS 250
+
+THE END
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org35e065a" class="outline-4">
+<h4 id="org35e065a"><span class="section-number-4">3.3.2.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-3-2">
+<p>
+array documentation: <a href="https://cplusplus.com/reference/array/array/">https://cplusplus.com/reference/array/array/</a>
+</p>
+
+<p>
+Declare an array object:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">array&lt;TYPE, SIZE&gt; ARRAYNAME;
+</pre>
+</div>
+
+<p>
+Access an element of the array:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">ARRAYNAME[INDEX]
+</pre>
+</div>
+
+<p>
+Get an array's size:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">ARRAYNAME.size()
+</pre>
+</div>
+
+<p>
+Iterate over an array:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">for ( size_t i = 0; i &lt; ARRAY.size(); i++ )
+{
+    // i is the index, ARRAY[i] is the value
+}
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org88f2e6e" class="outline-3">
+<h3 id="org88f2e6e"><span class="section-number-3">3.4.</span> Practice 4 - Vector</h3>
+<div class="outline-text-3" id="text-3-4">
+<p>
+For this program we are using the STL vector which is basically a dynamic array.
+</p>
+
+<ol class="org-ol">
+<li>At the beginning of the program declare a vector of strings named <code>course_list</code>.</li>
+
+<li>Within the while loop after the if statement the user has entered a course name in the <code>input</code> variable. Push this item into the <code>course_list</code> using the vector's <code>push_back</code> functionality.</li>
+
+<li>Near the end of the program use a for loop to iterate over all the elements of the vector. Display each element's index and value.</li>
+</ol>
+</div>
+<div id="outline-container-org4827e1b" class="outline-4">
+<h4 id="org4827e1b"><span class="section-number-4">3.4.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-4-1">
+<div class="org-src-container">
+<pre class="src src-terminal">VECTOR PROGRAM
+
+Declare a vector of strings...
+Enter a new course, or STOP to finish: CS 134
+
+Pushing new item into the vector...
+Enter a new course, or STOP to finish: CS 200
+
+Pushing new item into the vector...
+Enter a new course, or STOP to finish: CS 235
+
+Pushing new item into the vector...
+Enter a new course, or STOP to finish: STOP
+
+Iterating over the vector to display each element's index and value...
+0: CS 134
+1: CS 200
+2: CS 235
+
+THE END
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgc8a159c" class="outline-4">
+<h4 id="orgc8a159c"><span class="section-number-4">3.4.2.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-4-2">
+<p>
+vector documentation: <a href="https://cplusplus.com/reference/vector/vector/">https://cplusplus.com/reference/vector/vector/</a>
+</p>
+
+<p>
+Declare a vector object:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">vector&lt;TYPE&gt; VECNAME;
+</pre>
+</div>
+
+<p>
+Add an item to the vector:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">VECNAME.push_back( VALUE );
+</pre>
+</div>
+
+<p>
+Get the size of a vector:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">VECNAME.size()
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgd1887e9" class="outline-3">
+<h3 id="orgd1887e9"><span class="section-number-3">3.5.</span> Practice 5 - List</h3>
+<div class="outline-text-3" id="text-3-5">
+<p>
+For this program we will be using the STL list object.
+</p>
+
+<ol class="org-ol">
+<li>Near the start of the program declare a list of strings named <code>course_list</code>.</li>
+
+<li>After the user enters a <code>position</code> if they selected "F" then use the list's <code>push_front</code> function to add the <code>input</code> to the front of the <code>course_list</code>.</li>
+
+<li>Otherwise, if the user selected "B" then use the list's <code>push_back</code> function to add the <code>input</code> to the back of the <code>course_list</code>.</li>
+
+<li>Before the program ends, iterate through all the elements of the list, displaying each value.</li>
+</ol>
+</div>
+<div id="outline-container-org69201a2" class="outline-4">
+<h4 id="org69201a2"><span class="section-number-4">3.5.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-5-1">
+<div class="org-src-container">
+<pre class="src src-terminal">LIST PROGRAM
+
+Declare a list of strings...
+Enter a new course, or STOP to finish: CS 134
+Insert at (F) FRONT or (B) BACK? F
+
+Pushing new item to front of list...
+Enter a new course, or STOP to finish: CS 200
+Insert at (F) FRONT or (B) BACK? F
+
+Pushing new item to front of list...
+Enter a new course, or STOP to finish: CS 235
+Insert at (F) FRONT or (B) BACK? B
+
+Pushing new item to back of list...
+Enter a new course, or STOP to finish: STOP
+
+Iterating over the list to display each element's  value...
+CS 200
+CS 134
+CS 235
+
+THE END
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org2a1f3fc" class="outline-4">
+<h4 id="org2a1f3fc"><span class="section-number-4">3.5.2.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-5-2">
+<p>
+list documentation: <a href="https://cplusplus.com/reference/list/">https://cplusplus.com/reference/list/</a>
+</p>
+
+<p>
+Declare a list:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">list&lt;TYPE&gt; LISTNAME;
+</pre>
+</div>
+
+<p>
+Add a new item to the front of the list:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">LISTNAME.push_front( VALUE );
+</pre>
+</div>
+
+<p>
+Add a new item to the back of the list:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">LISTNAME.push_back( VALUE );
+</pre>
+</div>
+
+<p>
+Get the size of a list:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">LISTNAME.size()
+</pre>
+</div>
+
+<p>
+Iterate over all the items in a list:
+#+BEGIN<sub>SRC</sub> form
+for ( TYPE item : LISTNAME )
+{
+    // item is the current element
+}
+</p>
+
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org7e57e4a" class="outline-3">
+<h3 id="org7e57e4a"><span class="section-number-3">3.6.</span> Practice 6 - Map</h3>
+<div class="outline-text-3" id="text-3-6">
+<p>
+For this program we will be using the STL map.
+</p>
+
+<ol class="org-ol">
+<li>Near the top of the program declare a map with string keys and float values, the variable name should be <code>product_prices</code>.</li>
+
+<li>Afterwards, hard-code 3 products, use the product name as the KEY and the price of the product as a VALUE. (e.g., "burrito" and 1.29).</li>
+
+<li>Use a for loop to iterate over all of the elements of <code>product_prices</code>, display each element's key and value.</li>
+
+<li>After the user has entered a food, display the price of the item by accessing the element of <code>product_prices</code> with <code>choice</code> as the key.</li>
+</ol>
+</div>
+<div id="outline-container-org6b7aaa2" class="outline-4">
+<h4 id="org6b7aaa2"><span class="section-number-4">3.6.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-6-1">
+<div class="org-src-container">
+<pre class="src src-terminal">MAP PROGRAM
+
+Declare a map with string keys and float values...
+
+Set up 3 product names and their prices in the map...
+
+Iterating over the map to display each element's key and value...
+Item: burrito, Price: $1.29
+Item: quesadilla, Price: $2.36
+Item: taco, Price: $1.29
+
+Enter a food: burrito
+The price of this item is... $1.29
+
+THE END
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org1bc7e4a" class="outline-4">
+<h4 id="org1bc7e4a"><span class="section-number-4">3.6.2.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-6-2">
+<p>
+map documentation: <a href="https://cplusplus.com/reference/map/map/">https://cplusplus.com/reference/map/map/</a>
+</p>
+
+<p>
+Declare a map with TYPE1 key and TYPE2 value:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">map&lt;TYPE1, TYPE2&gt; MAPNAME;
+</pre>
+</div>
+
+<p>
+Add a (key, value) pair to the map:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">MAPNAME[KEY] = VALUE;
+</pre>
+</div>
+
+<p>
+Get the amount of items in the map:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">MAPNAME.size()
+</pre>
+</div>
+
+<p>
+Iterate over all of the pairs in a map:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">for ( auto item : product_prices )
+{
+    // KEY: item.first
+    // VALUE: item.second
+}
+</pre>
+</div>
+
+<p>
+Get the value of an item from a map given some key:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">MAPNAME[ KEY ]
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgd4895a0" class="outline-3">
+<h3 id="orgd4895a0"><span class="section-number-3">3.7.</span> Practice 7 - Stack</h3>
+<div class="outline-text-3" id="text-3-7">
+<p>
+For this program we will use the STL stack. A stack structure is a "first-in, last-out" structure, where the first item ends up at the bottom of the stack and all newer items are stacked on top of it.
+</p>
+
+<ol class="org-ol">
+<li>Near the start of the program declare a stack of strings named <code>my_stack</code>.</li>
+
+<li>Within the while loop, check if the stack is empty. If it is, display "STACK IS EMPTY". Otherwise, display the TOP item of the stack. Use the <code>top</code> function to do this.</li>
+
+<li>During case 1 of the switch statement the user wants to add <code>text</code> to the stack. Use the stack's <code>push</code> function to do this.</li>
+
+<li>During case 2 of the switch statement the user wants to pop the top-most item off the stack. Use the stack's <code>pop</code> function to do this.</li>
+
+<li>After the while loop is over we will display each item of the stack, popping each item after we've seen it. While the stack is not empty, do the following:
+5a. Display the item at the top of the stack.
+5b. Pop the item at the top of the stack.</li>
+</ol>
+</div>
+<div id="outline-container-org832cebb" class="outline-4">
+<h4 id="org832cebb"><span class="section-number-4">3.7.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-7-1">
+<div class="org-src-container">
+<pre class="src src-terminal">STACK PROGRAM
+
+Declaring a stack of strings...
+--------------------------------------------------
+STACK IS EMPTY
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 1
+Enter new text to push on stack: C
+
+Pushing the new item onto the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 1
+Enter new text to push on stack: A
+
+Pushing the new item onto the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: A
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 1
+Enter new text to push on stack: T
+
+Pushing the new item onto the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: T
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 2
+
+Popping the top item off the stack...
+--------------------------------------------------
+TOP ITEM IN STACK: A
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 0
+
+--------------------------------------------------
+
+Iterate over stack until it's empty... show the top item then pop it...
+TOP OF STACK: A
+TOP OF STACK: C
+
+THE END
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org15f5114" class="outline-4">
+<h4 id="org15f5114"><span class="section-number-4">3.7.2.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-7-2">
+<p>
+stack documentation: <a href="https://cplusplus.com/reference/stack/stack/">https://cplusplus.com/reference/stack/stack/</a>
+</p>
+
+<p>
+Declare a stack:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">stack&lt;TYPE&gt; STACKNAME;
+</pre>
+</div>
+
+<p>
+Push an item to the top of the stack:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">STACKNAME.push( VALUE );
+</pre>
+</div>
+
+<p>
+Access the item at the top of the stack:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">STACKNAME.top()
+</pre>
+</div>
+
+<p>
+Pop an off the top of the stack:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">STACKNAME.pop();
+</pre>
+</div>
+
+<p>
+Get the total amount of items stored in the stack:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">STACKNAME.size()
+</pre>
+</div>
+
+<p>
+Check if a stack is empty:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">STACKNAME.empty()
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org7cdb2b5" class="outline-3">
+<h3 id="org7cdb2b5"><span class="section-number-3">3.8.</span> Practice 8 - Queue</h3>
+<div class="outline-text-3" id="text-3-8">
+<p>
+For this program we will use the STL queue. A queue structure is a "first-in, first-out" structure, where the first item will be at the front of the queue and items that enter the queue after it must wait for the front-most item to get finished before they can be accessed.
+</p>
+
+<ol class="org-ol">
+<li>Near the start of the program declare a queue of strings named <code>my_queue</code>.</li>
+
+<li>Within the while loop, check if the queue is empty. If it is, display "QUEUE IS EMPTY". Otherwise, display the FRONT item of the queue. Use the <code>front</code> function to do this.</li>
+
+<li>During case 1 of the switch statement the user wants to add <code>text</code> to the queue. Use the queue's <code>push</code> function to do this.</li>
+
+<li>During case 2 of the switch statement the user wants to pop the front-most item out of the queue. Use the queue's <code>pop</code> function to do this.</li>
+
+<li>After the while loop is over we will display each item of the queue, popping each item after we've seen it. While the queue is not empty, do the following:
+5a. Display the item at the front of the queue.
+5b. Pop the item at the front of the queue.</li>
+</ol>
+</div>
+<div id="outline-container-orge687d7f" class="outline-4">
+<h4 id="orge687d7f"><span class="section-number-4">3.8.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-8-1">
+<div class="org-src-container">
+<pre class="src src-terminal">QUEUE PROGRAM
+
+Declaring a queue of strings...
+--------------------------------------------------
+QUEUE IS EMPTY
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 1
+Enter new text to push on queue: C
+
+Pushing the new item into the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 1
+Enter new text to push on queue: A
+
+Pushing the new item into the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 1
+Enter new text to push on queue: T
+
+Pushing the new item into the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: C
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 2
+
+Popping the front item out of the queue...
+--------------------------------------------------
+FRONT ITEM IN QUEUE: A
+--------------------------------------------------
+0. Quit
+1. PUSH item
+2. POP item
+&gt;&gt; 0
+
+--------------------------------------------------
+
+Iterate over queue until it's empty... show the front item then pop it...
+FRONT OF QUEUE: A
+FRONT OF QUEUE: T
+
+THE END
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org07b8006" class="outline-4">
+<h4 id="org07b8006"><span class="section-number-4">3.8.2.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-8-2">
+<p>
+queue documentation: <a href="https://cplusplus.com/reference/queue/queue/">https://cplusplus.com/reference/queue/queue/</a>
+</p>
+
+<p>
+Declare a queue:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">queue&lt;TYPE&gt; QUEUENAME;
+</pre>
+</div>
+
+<p>
+Push an item to the back of the queue:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">QUEUENAME.push( VALUE );
+</pre>
+</div>
+
+<p>
+Access the item at the front of the queue:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">QUEUENAME.front()
+</pre>
+</div>
+
+<p>
+Pop an from the front of the queue:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">QUEUENAME.pop();
+</pre>
+</div>
+
+<p>
+Get the total amount of items stored in the queue:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">QUEUENAME.size()
+</pre>
+</div>
+
+<p>
+Check if a queue is empty:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">QUEUENAME.empty()
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org3a2291f" class="outline-2">
+<h2 id="org3a2291f"><span class="section-number-2">4.</span> Graded programs</h2>
+<div class="outline-text-2" id="text-4">
+</div>
+<div id="outline-container-org0f9a4cc" class="outline-3">
+<h3 id="org0f9a4cc"><span class="section-number-3">4.1.</span> Graded program - Fixed Array structure</h3>
+<div class="outline-text-3" id="text-4-1">
+<p>
+This program is a continuation of your <code>wk02_TestDebugFriendTemplate/graded_program</code>. You can copy/paste your function implementations into <code>FixedArray.h</code>.
+</p>
+</div>
+<div id="outline-container-org2fce4a2" class="outline-4">
+<h4 id="org2fce4a2"><span class="section-number-4">4.1.1.</span> Adding error checks and exceptions</h4>
+<div class="outline-text-4" id="text-4-1-1">
+<p>
+Previously, without exceptions, if we encountered an error state we would have to just ignore it, return some bad "default" data, or let the program crash.
+Now we can fix up the functions to use exceptions when an error state occurs.
+</p>
+
+<ol class="org-ol">
+<li><code>void FixedArray&lt;T&gt;::PushBack( T newItem )</code> - If the array is full, then throw a <code>length_error</code>.</li>
+<li><code>void FixedArray&lt;T&gt;::PopBack()</code> - If the array is empty, then throw a <code>runtime_error</code>.</li>
+<li><code>T&amp; FixedArray&lt;T&gt;::GetBack()</code> - If the array is empty, then throw a <code>runtime_error</code>.</li>
+<li><code>T&amp; FixedArray&lt;T&gt;::GetFront()</code> - If the array is empty, then throw a <code>runtime_error</code>.</li>
+<li><code>T&amp; FixedArray&lt;T&gt;::GetAt( size_t index )</code>
+<ol class="org-ol">
+<li>If the array is empty, then throw a <code>runtime_error</code>.</li>
+<li>If the <code>index</code> is out of range, then throw an <code>out_of_range</code> exception.</li>
+</ol></li>
+<li><code>size_t FixedArray&lt;T&gt;::Search( T item ) const</code> - If the item isn't found, then throw a <code>runtime_error</code>.</li>
+</ol>
+</div>
+</div>
+<div id="outline-container-orgec13770" class="outline-4">
+<h4 id="orgec13770"><span class="section-number-4">4.1.2.</span> Bonus points - Updating the tests</h4>
+<div class="outline-text-4" id="text-4-1-2">
+<p>
+If you would like to udpate your tests from the wk02 version, you can now add checks to make sure exceptions are thrown when an error state occurs. You would surround the "risky" function calls in <code>try</code> and listen for the appropriate exception, or <code>...</code> to catch all exceptions&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">FixedArray</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">testArray</span>;
+testArray.m_itemCount = <span style="color: #6a5acd;">0</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #FF0779; font-weight: bold;">expectOut_exception</span> = <span style="color: #6a5acd;">true</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #FF0779; font-weight: bold;">actualOut_exception</span> = <span style="color: #6a5acd;">false</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">try</span>
+<span style="color: #8c8c8c;">{</span>
+    testArray.PopBack<span style="color: #93a8c6;">()</span>;
+<span style="color: #8c8c8c;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">catch</span><span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">runtime_error</span>&amp; <span style="color: #FF0779; font-weight: bold;">ex</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    actualOut_exception = <span style="color: #6a5acd;">true</span>;
+    cout &lt;&lt; ex.what<span style="color: #93a8c6;">()</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">If expected out matches actual out...</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-02-26 Wed 18:53</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

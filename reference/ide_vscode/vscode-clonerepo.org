@@ -1,14 +1,9 @@
 # -*- mode: org -*-
-#+TITLE: RW's courses - Quick reference
-#+AUTHOR: Rachel Wil Sha "Moose" Singh
-
-#+OPTIONS: toc:nil
-#+OPTIONS: num:nil
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 #+HTML_HEAD:  <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
 
-* How to clone a Git repo in VS Code
+* *How to clone a Git repo in VS Code*
 - Once you have a GitLab account, the instructor
   will set up a *course repository* for you.
   This is a folder on a server where you can keep

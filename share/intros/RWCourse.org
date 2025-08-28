@@ -1,3 +1,6 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
 #+ATTR_LATEX: :width 0.2\textwidth
 [[file:../../images/rw/greet.png]]

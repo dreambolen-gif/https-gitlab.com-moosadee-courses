@@ -1,0 +1,684 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Introduction to searching and sorting*
+
+[[file:../../images/bytopic/searchsort/algorithms.png]]
+
+Searching and sorting algorithms are things that we'll study in college,
+and perhaps see during job interviews, but for the most part in the daily
+life of an average developer we may not be implementing these algorithms
+from scratch.
+
+Like data structures, these algorithms have already been implemented
+and are available in various forms, usually already tested and optimized
+by someone else, and you can use them in your programs by adding in
+third party libraries.
+
+I'm just saying this because a some of this functionality of sorting
+algorithms may not make "intuitive" sense, and I find the code pretty
+ugly for a lot of these, but you won't have to worry about these in
+the real world. Unless you decide to go for a masters degree and
+sorting algorithms are your special area of study, but why would
+you do such a thing? :/
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+* *Searching*
+
+
+[[file:../../images/bytopic/searchsort/goose.png]]
+
+We're going to keep this section short for now because we're mostly
+going to be focusing on sorting algorithms.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Linear search*
+
+When we're searching for items in an */unsorted/ linear structure*
+there's not much we can do to speed up the process. We can basically
+either start at the beginning and move forward, or start and the end
+and move backward, checking each item in the structure for what
+you're looking for.
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+int LinearSearch( const vector<T>& arr, T findme )
+{
+  int size = arr.size();
+  for ( int i = 0; i < size; i++ )
+  {
+    if ( arr[i] == findme )
+    {
+      return i; // Item was found at this index
+    }
+  }
+
+  return -1; // Item was not found; return an invalid index
+}
+#+END_SRC
+
+- We begin at the first index 0 and iterate until we hit the last
+  index. Within the loop, if the element at index =i= matches
+  what we're looking for, we return this index.
+- If the loop completes and we haven't returned an index yet that
+  means we've searched the entire structure and have not found
+  the item. In this case, it is not in the structure and we can
+  throw an exception to be dealt with elseware or return something
+  like -1 to symbolize "no valid index".
+
+This search algorithm's growth rate is /O(n)/ -- the more items in
+the structure, the time linearly increases to search through it. Not
+much we can do about that, which is why we have different types of
+data structures that sort data as it is inserted - more on those later on.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+(Note, instead of -1, if you want to return a =size_t= to avoid compiler
+warnings, you could instead return the max value of =size_t= by using
+=numeric_limits<size_t>::max= from the =<limits>= library.)
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** *Linear search - Returning multiple matches*
+
+We could also adjust this linear search so that it returns an array
+of matches - either matching indices or matching values. This might
+be useful if we're doing a partial search on a term and want to find
+all strings that contain our search term. For this, we create an
+array/vector of matches within the function and add to it when the
+search term is found. We return this "matches" vector at the end of
+the function, so it may contain 0 items (nothing found), one item,
+or multiple items.
+
+#+BEGIN_SRC cpp
+vector<string> LinearSearch(vector<string> original, string findme)
+{
+    vector<string> matches;
+
+    for (size_t i = 0; i < original.size(); i++)
+    {
+        if (StringContains(original[i], findme))
+        {
+            matches.push_back(original[i]);
+        }
+    }
+
+    return matches;
+}
+#+END_SRC
+
+(Note: You could also return =vector<size_t=, to return all indices
+where a match was found.)
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** *Binary search*
+
+*OK, but what if the structure /is/ sorted?*
+
+We're going to be learning about sorting algorithms, so what if we
+happen to have a structure that /is/ sorted? How can we more
+intelligently look for some /value/ in the structure?
+
+
+Let's say we have a simple array like this:
+
+| Value: | "aardvark" | "bat" | "cat" | "dog" | "elephant" | "fox" |
+| Index: |          0 |     1 |     2 |     3 |          4 |     5 |
+
+And we want to see if ="dog"= is in the array. We could investigate
+what the first item is (Hm, starts with an ="a"=)
+and the last item (="f"=), and realize that ="d"= is about halfish
+way between both values. Maybe we should start in the middle and
+move left or right?
+
+
+-  Index 0 is ="aardvark"=. Index 5 is ="fox"=.
+  Middle value $\frac{0+5}{2}$ is 2.5 (or 2, for integer division).
+  What is at position 2? -- ="cat"=.
+  If arr[2] $<$ findme, move left (investigate arr[1] next)
+  Or if arr[2] $>$ findme, move right (investigate arr[3] next).
+-  ="d"= is greater than ="c"= so we'll move right...
+  Index 3 gives us ="dog"= - we've found the item! Return 3.
+
+
+In this case, we basically have two iterations of a loop to find
+"dog" and return its index. If we were searching linearly, we would
+have to go from 0 to 1 to 2 to 3, so four iterations.
+
+
+This still isn't the most efficient way to search this array - just
+starting at the midpoint and moving left or moving right each time.
+However, we can build a better search that imitates that first step:
+Checking the mid-way point each time.
+
+Here is the code:
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+int BinarySearch( vector<T> arr, T findme )
+{
+  int size = arr.size();
+  int left = 0;
+  int right = size - 1;
+
+  while ( left <= right ) {
+    int mid = ( left + right ) / 2;
+
+    if ( arr[mid] < findme ) {
+      left = mid + 1;
+    }
+    else if ( arr[mid] > findme ) {
+      right = mid - 1;
+    }
+    else if ( arr[mid] == findme ) {
+      return mid;
+    }
+  }
+
+  return -1; // not found
+}
+#+END_SRC
+
+With the binary search we look at the left-most index, right-most
+index, and mid-point. Each iteration of the loop, we look at our
+search value =findme= -- is its value greater than the middle or
+less than the middle?
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+**** *Example: Binary search on a sorted array*
+
+Let's say we have this array, and we are searching for ='p'=.
+
+| Value: | ='a'= | ='c'= | ='e'= | ='h'= | ='i'= | ='k'= | ='m'= | ='o'= | ='p'= | ='r'= |
+| Index: |     0 |     1 |     2 |     3 |     4 |     5 |     6 |     7 |     8 |     9 |
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+--------------------------------------------------------------------------------
+*Step 1:* =left= is at 0, =right= is at 9, =mid= is $\frac{0+9}{2}$ = 4 (integer division).
+
+| Value: | ='a'=                   | ='c'= | ='e'= | ='h'= | ='i'= | ='k'= | ='m'= | ='o'= | ='p'= | ='r'= |
+| Index: | 0                       |     1 |     2 |     3 | 4     |     5 |     6 |     7 |     8 | 9     |
+|        | left                    |       |       |       | mid   |       |       |       |       | right |
+
+Next we compare =i= to ='p'=. ='p'= comes later in the alphabet (so =p > i=),
+so next we're going to change the =left= value to look at =mid+1=
+and keep =right= as it is.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+--------------------------------------------------------------------------------
+*Step 2:* =left= is at 5, =right= is at 9, =mid= is $\frac{5+9}{2} = \frac{14}{2}$ = 7.
+
+| Value: | ='a'= | ='c'= | ='e'= | ='h'= | ='i'= | ='k'= | ='m'= | ='o'= | ='p'= | ='r'= |
+| Index: |     0 |     1 |     2 |     3 |     4 | 5     |     6 | 7     |     8 | 9     |
+|        |       |       |       |       |       | left  |       | mid   |       | right |
+
+Now we compare the item at =arr[mid]= ='o'= to what we're searching
+for (='p'=). =p > o= so we adjust our left point again to our current midpoint.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+--------------------------------------------------------------------------------
+*Step 3:* =left= is at 7, =right= is at 9, =mid= is $\frac{7+9}{2} = \frac{16}{2}$ = 8.
+
+| Value: | ='a'= | ='c'= | ='e'= | ='h'= | ='i'= | ='k'= | ='m'= | ='o'= | ='p'= | ='r'= |
+| Index: |     0 |     1 |     2 |     3 |     4 |     5 |     6 | 7     | 8     | 9     |
+|        |       |       |       |       |       |       |       | left  | mid   | right |
+
+Now we compare the item at =arr[mid]= (='p'=) to what we're searching
+for (='p'=). The values match! So the result is =mid= as the index
+where we found our item.
+
+Each step through the process we *cut out half the search area* by
+investigating mid and deciding to ignore everything either /before it/
+(like our example) or /after it/. We do this every iteration, cutting
+out half the search region each time, effectively giving us an
+efficiency of $O(log(n))$ - the inverse of an exponential increase.
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+* *Sorting*
+
+I'll update the text here later for next semester but I never liked
+sorting algorithms. I always found the approach to studying them really
+tedious in uni. I'm not going to make you have to figure out these
+algorithms yourself - the algorithms are online.
+
+I'm just going to give you the code and we can visually step through
+how they work. It's possible you'll be asked to implement some sorting
+algorithms in a job interview if the company is really annoying, but
+for the most part you're going to be using sorting algorithms already
+implemented in your day-to-day life rather than implementing these
+yourself from scratch each time.
+
+You'll find animations and stuff on the class webpage that hopefully
+illustrate it better than we could in a typewritten format.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Sorting algorithm efficiency* (From https://www.bigocheatsheet.com/)
+
+| Algorithm      | Best time          | Average time       | Worst time    |
+|----------------+--------------------+--------------------+---------------|
+| Bubble Sort    | $\Omega(n)$        | $\Theta(n^{2})$    | $O(n^{2})$    |
+| Insertion Sort | $\Omega(n)$        | $\Theta(n^{2})$    | $O(n^{2})$    |
+| Selection Sort | $\Omega(n^{2})$    | $\Theta(n^{2})$    | $O(n^{2})$    |
+| Merge Sort     | $\Omega(n log(n))$ | $\Theta(n log(n))$ | $O(n log(n))$ |
+| Quick Sort     | $\Omega(n log(n))$ | $\Theta(n log(n))$ | $O(n^{2})$    |
+
+
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Bubble Sort*
+
+*Note that the code you are implementing in class may use different
+variable names.*
+
+- Visualization of Bubble Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=Cq7SMsQBEUw]]
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+void BubbleSort( vector<T>& arr )
+{
+  for ( int i = 0; i < arr.size() - 1; i++ )
+  {
+    for ( int j = 0; j < arr.size() - i - 1; j++ )
+    {
+      if ( arr[j] > arr[j+1] )
+      {
+        swap( arr[j], arr[j+1] );
+      }
+    }
+  }
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Insertion Sort*
+
+- Visualization of Insertion Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=8oJS1BMKE64]]
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+void InsertionSort( vector<T>& arr )
+{
+  size_t arraySize = arr.size();
+  size_t i = 1;
+
+  while ( i < arraySize )
+  {
+    int j = i;
+    while ( j > 0 && arr[j-1] > arr[j] )
+    {
+        swap( arr[j], arr[j-1] );
+        j = j - 1;
+    }
+
+    i = i + 1;
+  }
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Selection Sort*
+
+- Visualization of Selection Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=92BfuxHn2XE]]
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+void SelectionSort( vector<T>& arr )
+{
+  int arraySize = arr.size();
+
+  for ( size_t i = 0; i < arraySize - 1; i++ )
+  {
+    int minIndex = i;
+
+    for ( size_t j = i + 1; j < arraySize; j++ )
+    {
+      if ( arr[j] < arr[minIndex] )
+      {
+          minIndex = j;
+      }
+    }
+
+    if ( minIndex != i )
+    {
+      swap( arr[i], arr[minIndex] );
+    }
+  }
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Merge Sort*
+
+- Visualization of Merge Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=ZRPoEKHXTJg]]
+
+#+BEGIN_SRC cpp :class cpp
+// Declarations
+template <typename T>
+void MergeSort( vector<T>& arr );
+
+template <typename T>
+void MergeSort( vector<T>& arr, int left, int right );
+
+template <typename T>
+void Merge( vector<T>& arr, int left, int mid, int right );
+
+// Definitions
+template <typename T>
+void MergeSort( vector<T>& arr )
+{
+  MergeSort( arr, 0, arr.size() - 1 );
+}
+
+template <typename T>
+void MergeSort( vector<T>& arr, int left, int right )
+{
+  if ( left < right )
+  {
+    int mid = ( left + right ) / 2;
+
+    MergeSort( arr, left, mid );
+    MergeSort( arr, mid+1, right );
+    Merge( arr, left, mid, right );
+  }
+}
+
+template <typename T>
+void Merge( vector<T>& arr, int left, int mid, int right )
+{
+  const int n1 = mid - left + 1;
+  const int n2 = right - mid;
+
+  vector<T> leftVec;
+  vector<T> rightVec;
+
+  for ( int i = 0; i < n1; i++ )
+  {
+    leftVec.push_back( arr[left + i] );
+  }
+
+  for ( int j = 0; j < n2; j++ )
+  {
+    rightVec.push_back( arr[mid + 1 + j] );
+  }
+
+  int i = 0;
+  int j = 0;
+  int k = left;
+
+  while ( i < n1 && j < n2 )
+  {
+    if ( leftVec[i] <= rightVec[j] )
+    {
+      arr[k] = leftVec[i];
+      i++;
+    }
+    else
+    {
+      arr[k] = rightVec[j];
+      j++;
+    }
+    k++;
+  }
+
+  while ( i < n1 )
+  {
+    arr[k] = leftVec[i];
+    i++;
+    k++;
+  }
+
+  while ( j < n2 )
+  {
+    arr[k] = rightVec[j];
+    j++;
+    k++;
+  }
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Quick Sort*
+
+- Visualization of Quick Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=8hEyhs3OV1w]]
+
+#+BEGIN_SRC cpp :class cpp
+// Declarations
+template <typename T>
+void QuickSort( vector<T>& arr );
+
+template <typename T>
+void QuickSort( vector<T>& arr, int low, int high );
+
+template <typename T>
+int Partition( vector<T>& arr, int low, int high );
+
+// Definitions
+template <typename T>
+void QuickSort( vector<T>& arr )
+{
+  QuickSort( arr, 0, arr.size() - 1 );
+}
+
+template <typename T>
+void QuickSort( vector<T>& arr, int low, int high )
+{
+  if ( low < high )
+  {
+    int partIndex = Partition( arr, low, high );
+    QuickSort( arr, low, partIndex - 1 );
+    QuickSort( arr, partIndex + 1, high );
+  }
+}
+
+template <typename T>
+int Partition( vector<T>& arr, int low, int high )
+{
+  T pivotValue = arr[high];
+  int i = low - 1;
+
+  for ( int j = low; j <= high - 1; j++ )
+  {
+    if ( arr[j] <= pivotValue )
+    {
+      i++;
+      swap( arr[i], arr[j] );
+    }
+  }
+
+  swap( arr[i+1], arr[high] );
+  return i + 1;
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Radix Sort*
+
+- Visualization of Radix Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=LyRWppObda4]]
+
+#+BEGIN_SRC cpp :class cpp
+// Adapted from https://www.geeksforgeeks.org/radix-sort/
+
+void CountSort( vector<int>& arr, int n, int exp )
+{
+  int * output = new int[n];
+  int count[10] = { 0 };
+
+  for ( int i = 0; i < n; i++ )
+  {
+    count[ (arr[i] / exp ) % 10 ]++;
+  }
+
+  for ( int i = 1; i < 10; i++ )
+  {
+    count[i] += count[i-1];
+  }
+
+  for ( int i = n-1; i >= 0; i-- )
+  {
+    output[ count[ (arr[i] / exp ) % 10 ] - 1] = arr[i];
+    count[ (arr[i] / exp ) % 10 ]--;
+  }
+
+  for ( int i = 0; i < n; i++ )
+  {
+    arr[i] = output[i];
+  }
+
+  delete [] output;
+}
+
+int GetMax( vector<int>& arr )
+{
+  int max_value = arr[0];
+  for ( int i = 1; i < arr.size(); i++ )
+  {
+    if ( arr[i] > max_value )
+    {
+      max_value = arr[i];
+    }
+  }
+  return max_value;
+}
+
+void RadixSort( vector<int>& arr )
+{
+  int max_value = GetMax( arr );
+
+  for ( int exponent = 1; max_value / exponent > 0; exponent *= 10 )
+  {
+    CountSort( arr, arr.size(), exponent );
+  }
+}
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+*** *Heap Sort*
+
+- Visualization of Heap Sort by Timo Bingmann:
+   [[https://www.youtube.com/watch?v=_bkow6IykGM]]
+
+#+BEGIN_SRC cpp :class cpp
+// https://en.wikipedia.org/wiki/Heapsort
+
+int LeftChildIndex( int index )
+{
+  return 2 * index + 1;
+}
+
+int RightChildIndex( int index )
+{
+  return 2 * index + 2;
+}
+
+int ParentIndex( int index )
+{
+  return int( ( index - 1 ) / 2 );
+}
+
+void SiftDown( vector<int>& arr, int root, int end )
+{
+  while ( LeftChildIndex( root ) < end )
+  {
+    int child = LeftChildIndex( root );
+
+    if ( child + 1 < end && arr[child] < arr[child+1] )
+    {
+      child++;
+    }
+
+    if ( arr[root] < arr[child] )
+    {
+      swap( arr[root], arr[child] );
+      root = child;
+    }
+    else
+    {
+      return;
+    }
+  }
+}
+
+void Heapify( vector<int>& arr, size_t size )
+{
+  int start = ParentIndex( size-1 ) + 1;
+
+  while ( start > 0 )
+  {
+    start--;
+    SiftDown( arr, start, size );
+  }
+}
+
+void HeapSort( vector<int>& arr )
+{
+  Heapify( arr, arr.size() );
+  int end = arr.size();
+
+  while ( end > 1 )
+  {
+    end--;
+    swap( arr[end], arr[0] );
+    SiftDown( arr, 0, end );
+  }
+}
+#+END_SRC

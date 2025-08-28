@@ -1,0 +1,26 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *About this course*
+
+This course is about *Data Structures and Algorithm Analysis*. I also have
+some topics in this course that I also present in my
+*CS 235: Object Oriented Programming with C++* because there are certain
+post-CS200 topics I want to make sure you know, even if you didn't take CS 235.
+If you haven't or aren't taking CS 235 I would suggest looking up the topics
+and doing some independent study (also my book and lectures for that are free,
+too) just so you have an idea of some of the more advanced C++ topics.
+
+As far as this course, we are going to be focused on *Data*: Storing data
+(data structures) and working with data efficiently (algorithm analysis).
+While you probably won't be implementing a /Binary Search Tree/ from scratch
+in a real world job, it's important to know how these structures work and
+what the trade-offs are as far as how fast or slow they run given lots of data.
+We will also experiment working with lots of data in some labs so that you can
+see how much different running a program with /a million records/ differs
+from a lot of our earlier programs where we had a lot less data.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX

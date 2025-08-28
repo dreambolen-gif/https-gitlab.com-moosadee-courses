@@ -1,0 +1,2661 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 23:34 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<style type='text/css'> table { width: 100%; text-align: center; } table, th, td { border: 1px solid #000; border-collapse: collapse; }  .uml { width: 50%; margin: 0 auto; border: solid 1px #000; background: #fff5b5; } .uml th, .uml td { border: none; } </style>
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgb6e4495">1. <b>Introduction</b></a></li>
+<li><a href="#orgea9f133">2. <b>Smart fixed array structure</b></a>
+<ul>
+<li><a href="#orgd17139d">2.1. <b>SmartFixedArray - Functionality</b></a>
+<ul>
+<li><a href="#org9b6edd3">2.1.1. <b>Creating the array:</b></a></li>
+<li><a href="#org8e57ad6">2.1.2. <b>Adding onto the array:</b></a></li>
+<li><a href="#org72b37bc">2.1.3. <b>Removing items from the array:</b></a></li>
+<li><a href="#orge10016a">2.1.4. <b>Searching for an item:</b></a></li>
+<li><a href="#orgf609cdf">2.1.5. <b>Retrieving an item at some index:</b></a></li>
+<li><a href="#orgdf84145">2.1.6. <b>Visualizing the array:</b></a></li>
+</ul>
+</li>
+<li><a href="#org9417486">2.2. <b>SmartFixedArray - Predicting errors/exceptions</b></a>
+<ul>
+<li><a href="#org40fef11">2.2.1. <b>Invalid indices:</b></a></li>
+<li><a href="#org6c577fa">2.2.2. <b>Array is full:</b></a></li>
+</ul>
+</li>
+<li><a href="#orga2dae76">2.3. <b>SmartFixedArray - Creating a class to wrap the array</b></a>
+<ul>
+<li><a href="#org62581b2">2.3.1. <b>Constructor - Preparing the array to be used</b></a></li>
+<li><a href="#orgc4fb790">2.3.2. <b>int Size() const</b></a></li>
+<li><a href="#org564aa85">2.3.3. <b>bool IsEmpty() const</b></a></li>
+<li><a href="#org4cea6b6">2.3.4. <b>bool IsFull() const</b></a></li>
+<li><a href="#org4360aaf">2.3.5. <b>void Display() const</b></a></li>
+<li><a href="#orge659234">2.3.6. <b>int Search( T item ) const</b></a></li>
+<li><a href="#org43814ea">2.3.7. <b>void ShiftRight( int index )</b></a></li>
+<li><a href="#org1e9e204">2.3.8. <b>void ShiftLeft( int index )</b></a></li>
+<li><a href="#orge0162e0">2.3.9. <b>void PushBack( T newItem )</b></a></li>
+<li><a href="#orgd574056">2.3.10. <b>void PushFront( T newItem )</b></a></li>
+<li><a href="#orgb663759">2.3.11. <b>void PushAt( T newItem, int index )</b></a></li>
+<li><a href="#org64f42b1">2.3.12. <b>T GetBack() const</b></a></li>
+<li><a href="#org3ddedce">2.3.13. <b>T GetFront() const</b></a></li>
+<li><a href="#org65b8aba">2.3.14. <b>T GetAt( int index ) const</b></a></li>
+<li><a href="#org314de39">2.3.15. <b>void PopBack()</b></a></li>
+<li><a href="#orgacbb5c0">2.3.16. <b>void PopFront()</b></a></li>
+<li><a href="#org3ba7219">2.3.17. <b>void PopAt( int index )</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+
+<div id="orgfaf74ab" class="figure">
+<p><img src="../../images/bytopic/arrays/array.png" alt="array.png" />
+</p>
+</div>
+<div id="outline-container-orgb6e4495" class="outline-2">
+<h2 id="orgb6e4495"><span class="section-number-2">1.</span> <b>Introduction</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+First we're going to start off by building a "Smart" fixed-length array,
+taking a traditional C-style array:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">myArray</span><span style="color: #3a81c3;">[</span><span style="color: #4e3163;">100</span><span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+
+<p>
+and <b>wrapping</b> it within a class, so that we can create functions and helper
+variables to provide a nice <b>interface</b> for a user, so they don't have to worry
+about the specifics of <i>how</i> the array is implemented, they just know that they
+can <b>add</b>, <b>remove</b>, and <b>access</b> their data. (In this context the "user" would
+be another programmer using your data structure.)
+</p>
+
+<p>
+With the Smart Fixed-Length Array, we'll work through the steps together. Then,
+for a little more challenge, you'll work on a Smart Dynamic Array, which uses
+pointers to allow "resizing" of the array. There will be a lot of functionality
+in common between these two "Smart" Arrays, but also some differences.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgea9f133" class="outline-2">
+<h2 id="orgea9f133"><span class="section-number-2">2.</span> <b>Smart fixed array structure</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+In previous programming courses you've probably worked with <b>arrays</b> to store
+data. You've probably encountered out-of-bounds errors and had to deal with
+array indices, moving items around, and generally micro-managing your array's
+data as the program goes. With our traditional array <b>wrapped</b> inside of a
+class, we can look out for these error states and how to manage our array,
+and do it within the functions - the "programmer-user" doesn't have to think
+about how it's implemented.
+</p>
+
+<p>
+So, what will our array actually <i>do</i>?
+</p>
+</div>
+<div id="outline-container-orgd17139d" class="outline-3">
+<h3 id="orgd17139d"><span class="section-number-3">2.1.</span> <b>SmartFixedArray - Functionality</b></h3>
+<div class="outline-text-3" id="text-2-1">
+<p>
+Pretend you're licensing out a special Data Structures library that other
+developers use. Our "programmer-user" is going to want to do some basic tasks:
+</p>
+<ul class="org-ul">
+<li>Store data (PUSH)</li>
+<li>Access data (GET)</li>
+<li>Discard data (POP)</li>
+</ul>
+
+<p>
+There could also be other features like Search. We'll be implementing these
+features and seeing how the implementations are different for each of our
+different types of data structures.
+</p>
+
+<p>
+So how do we achieve this core functionality?
+</p>
+
+<div class="LATEX" id="orga3019a1">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org9b6edd3" class="outline-4">
+<h4 id="org9b6edd3"><span class="section-number-4">2.1.1.</span> <b>Creating the array:</b></h4>
+<div class="outline-text-4" id="text-2-1-1">
+<p>
+If we weren't storing our array inside a class, we might declare it in a
+program like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Create an array + helper variables</span>
+<span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">ARR_SIZE</span> = <span style="color: #4e3163;">100</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">totalItems</span> = <span style="color: #4e3163;">0</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">data</span><span style="color: #3a81c3;">[</span>ARR_SIZE<span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+
+<p>
+With a fixed-length array, we have to keep track of the array size
+<code>ARRAY_SIZE</code> to ensure we don't go out-of-bounds in the array&#x2026; valid indices
+will be <code>0</code> until <code>ARRAY_SIZE - 1</code>.
+</p>
+
+<p>
+We are also keeping track of the <code>totalItems</code> in the array, because even though
+we have an array with some size, it could be useful to know that currently
+no data is stored in it. Then, when new data is added, we could increment
+<code>totalItems</code> by 1.
+</p>
+
+<p>
+~
+</p>
+
+<p>
+<b>Our empty array (<code>totalItems = 0</code>):</b>
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgaa0baef">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org8e57ad6" class="outline-4">
+<h4 id="org8e57ad6"><span class="section-number-4">2.1.2.</span> <b>Adding onto the array:</b></h4>
+<div class="outline-text-4" id="text-2-1-2">
+<p>
+Adding on to the array would mean choosing an index to put new data. If we
+were wanting to fill the array from <b>left-to-right</b>, we would start at index
+0, then 1, then 2, then 3, and so on.
+</p>
+
+<p>
+The <code>totalItems</code> variable begins at 0. Once the first item is added, it is
+then 1. Once a second item is added, it is then 2. Basically, the
+<code>totalItems</code> corresponds to the <i>next index to store new data at</i>&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Add new item</span>
+data<span style="color: #3a81c3;">[</span>totalItems<span style="color: #3a81c3;">]</span> = myNewData;
+totalItems++;
+</pre>
+</div>
+
+<p>
+~
+</p>
+
+<p>
+<b>One item added (<code>totalItems = 1</code>):</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+
+<div class="LATEX" id="orgb8703ad">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org72b37bc" class="outline-4">
+<h4 id="org72b37bc"><span class="section-number-4">2.1.3.</span> <b>Removing items from the array:</b></h4>
+<div class="outline-text-4" id="text-2-1-3">
+<p>
+We may also want to remove an item at a specific index from the array. There's
+not really a way to "delete" an item from an array, but we can overwrite it,
+if we wanted to&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Remove an item</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Remove which index? "</span>;
+cin &gt;&gt; index;
+
+data<span style="color: #3a81c3;">[</span>index<span style="color: #3a81c3;">]</span> = <span style="color: #2d9574;">""</span>;
+totalItems--;
+</pre>
+</div>
+
+<p>
+But if we did it this way we would create an array with gaps in it.
+Additionally now <code>totalItems</code> doesn't align to the <i>next index to insert at</i>.
+While we <i>could</i> design our SmartArray this way (I have this type of array as
+the base for our eventual HashTable data structure), but the design we're going
+for here, we <b>don't want gaps in the array</b> and we're
+<b>filling it up from left-to-right</b>.
+</p>
+
+<div class="LATEX" id="orgb5a2546">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Before removing an item (<code>totalItems = 6</code>):</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">"Snakes"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgcd6a240">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>After removing an item (<code>totalItems = 5</code>):</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">""</td>
+<td class="org-right">"Snakes"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgbb78293">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+If we designed our array to allow gaps, we would then have to add code to find
+a new <i>available</i> place to add an item we'd have to use a for loop to look for
+an empty spot to use - this means every time we add a new item it would be
+<i>less efficient</i> because of the "search" operation.
+</p>
+
+<p>
+Instead, we could design our arrays so that after a remove, we shift elements
+backwards to "overwrite" the empty spot. This also solves our issue with
+<code>totalItems</code> not aligning to the <i>next-index-to-insert-at</i>.
+</p>
+
+<div class="LATEX" id="orgf98c30a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>After removing an item with a "Shift Left" (<code>totalItems = 5</code>):</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Snakes"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Here, we've shifted everything after index 3 (where we removed "Birds" from)
+and shifted everything backwards by 1, so now "Snakes" is at position 3
+instead of 4.
+</p>
+
+<div class="LATEX" id="org2a63922">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge10016a" class="outline-4">
+<h4 id="orge10016a"><span class="section-number-4">2.1.4.</span> <b>Searching for an item:</b></h4>
+<div class="outline-text-4" id="text-2-1-4">
+<p>
+Another thing a user of this data structure might want to do is search for an
+item - is this thing stored in the array? If so, what is the index?
+If the array is <b>unsorted</b> (we're not going to do sorting yet), then really
+the only way to search for the item is to start at the beginning and keep
+searching until the end. If we find a match, we return that <b>index number</b>
+to let the user know <i>where</i> in the array that data was found.
+</p>
+
+<p>
+If we get to the end of the loop and nothing has been returned, that means
+it <b>isn't in the array</b> so we would have to return something to symbolize
+"it's not in the array &#x2013; such as returning <code>-1</code> as the index (negative
+numbers are invalid indices), or perhaps throwing an <b>exception</b>.
+</p>
+
+<div class="LATEX" id="org0221e99">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Populated array (<code>totalItems = 5</code>):</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">"Snakes</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Searching through the array would look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Search for an item</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #715ab1;">findme</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Find what? "</span>;
+getline<span style="color: #3a81c3;">(</span> cin, findme <span style="color: #3a81c3;">)</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">foundIndex</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; totalItems; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> data<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span> == findme <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+        foundIndex = i;   <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Found it</span>
+        <span style="color: #3a81c3; font-weight: bold;">break</span>;
+    <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+
+<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Did not find it</span>
+foundIndex = -<span style="color: #4e3163;">1</span>;
+</pre>
+</div>
+
+
+<p>
+Once we implement this structure within a class, we will turn this into a
+function that returns data - this is just an example as if we were writing
+a program in main().
+</p>
+
+<div class="LATEX" id="org2f8b90c">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf609cdf" class="outline-4">
+<h4 id="orgf609cdf"><span class="section-number-4">2.1.5.</span> <b>Retrieving an item at some index:</b></h4>
+<div class="outline-text-4" id="text-2-1-5">
+<p>
+Besides adding, removing, and searching for items, users will want to retrieve
+the data located at some index. This would be a simple return once we're
+writing our class, but generally accessing <i>item at index</i> looks like:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Display element at index</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Which index? "</span>;
+cin &gt;&gt; index;
+cout &lt;&lt; data<span style="color: #3a81c3;">[</span>index<span style="color: #3a81c3;">]</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<div class="LATEX" id="org5ad86f0">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgdf84145" class="outline-4">
+<h4 id="orgdf84145"><span class="section-number-4">2.1.6.</span> <b>Visualizing the array:</b></h4>
+<div class="outline-text-4" id="text-2-1-6">
+<p>
+Another feature could be to display all elements of the array, which might look
+something like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Display all items</span>
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; totalItems; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">". "</span> &lt;&lt; data<span style="color: #6c3163;">[</span>i<span style="color: #6c3163;">]</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="org1b88f7f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org9417486" class="outline-3">
+<h3 id="org9417486"><span class="section-number-3">2.2.</span> <b>SmartFixedArray - Predicting errors/exceptions</b></h3>
+<div class="outline-text-3" id="text-2-2">
+</div>
+<div id="outline-container-org40fef11" class="outline-4">
+<h4 id="org40fef11"><span class="section-number-4">2.2.1.</span> <b>Invalid indices:</b></h4>
+<div class="outline-text-4" id="text-2-2-1">
+<p>
+When working with arrays one of the most common errors encountered are
+<b>out-of-bounds</b> errors: When we have an index that is less than 0, or equal
+to or greater than the size of the array&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Out of bounds!</span>
+cout &lt;&lt; data<span style="color: #3a81c3;">[</span>-<span style="color: #4e3163;">1</span><span style="color: #3a81c3;">]</span>        &lt;&lt; endl;    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">error!</span>
+cout &lt;&lt; data<span style="color: #3a81c3;">[</span>ARR_SIZE<span style="color: #3a81c3;">]</span>  &lt;&lt; endl;    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">error!</span>
+</pre>
+</div>
+
+<p>
+Additionally, if the user tries to access an index \(\geq\) <code>totalItems</code> then
+they would retrieve data that is invalid, though this wouldn't crash the
+program if it is still less than <code>ARR_SIZE</code>.
+</p>
+
+<div class="LATEX" id="org62a1a18">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org6c577fa" class="outline-4">
+<h4 id="org6c577fa"><span class="section-number-4">2.2.2.</span> <b>Array is full:</b></h4>
+<div class="outline-text-4" id="text-2-2-2">
+<p>
+With the fixed-length array, we could also run out of space, and we would have
+to design a way to deal with it. For example, if <code>totalItems</code> was equal to
+<code>ARR_SIZE</code>, then we are out of space and doing this would also cause an
+out-of-bounds error.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">data<span style="color: #3a81c3;">[</span>totalItems<span style="color: #3a81c3;">]</span> = <span style="color: #2d9574;">"Ferrets"</span>;       <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">error if full!</span>
+totalItems++;
+</pre>
+</div>
+
+<p>
+As part of designing our data structure, we need to make sure we account for
+reasonable scenarios that would cause the program to crash and guard against
+logic errors. This would all be part of how we implement the functionality.
+</p>
+
+<div class="LATEX" id="orged0d200">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orga2dae76" class="outline-3">
+<h3 id="orga2dae76"><span class="section-number-3">2.3.</span> <b>SmartFixedArray - Creating a class to wrap the array</b></h3>
+<div class="outline-text-3" id="text-2-3">
+<p>
+For our wrapper class we will need the array and array size / item count
+integers as part of the private member variables. The public functions would
+include the "interface" of what the user will want to do with the array, and
+we could also add private/protected helper functions.
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides" class="uml">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">SmartFixedArray</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>m_array</code></td>
+<td class="org-left">: TYPE[100]</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_itemCount</code></td>
+<td class="org-left">: int</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_arraySize</code></td>
+<td class="org-left">: const int</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>SmartFixedArray()</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PushFront( newData : TYPE )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PushBack( newData : TYPE )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PushAtIndex( index : int, newData : TYPE )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PopFront()</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PopBack()</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PopAt( index : int )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetFront()</code></td>
+<td class="org-left">: TYPE&amp;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetBack()</code></td>
+<td class="org-left">: TYPE&amp;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetAtIndex( index : int )</code></td>
+<td class="org-left">: TYPE&amp;</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Search( item : TYPE )</code></td>
+<td class="org-left">: int</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Clear()</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>IsEmpty()</code></td>
+<td class="org-left">: bool</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>IsFull()</code></td>
+<td class="org-left">: bool</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Size()</code></td>
+<td class="org-left">: int</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>ShiftLeft( index : int )</code></td>
+<td class="org-left">: int</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>ShiftRight( index : int )</code></td>
+<td class="org-left">: int</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<p>
+The class declaration could look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">SmartFixedArray</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #6c3163; font-weight: bold;">SmartFixedArray</span><span style="color: #6c3163;">()</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PushBack</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">newItem</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PushFront</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">newItem</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PushAt</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">newItem</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PopBack</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PopFront</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PopAt</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #6c3163; font-weight: bold;">GetBack</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #6c3163; font-weight: bold;">GetFront</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #6c3163; font-weight: bold;">GetAt</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Search</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">item</span> <span style="color: #6c3163;">)</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Display</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsFull</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">m_arraySize</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">m_array</span><span style="color: #6c3163;">[</span><span style="color: #4e3163;">100</span><span style="color: #6c3163;">]</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">m_itemCount</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">ShiftLeft</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">ShiftRight</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+For this example data structure, we are hard-coding the array size to 100
+elements. It is unlikely that anyone would use this data structure for anything,
+but I wanted to start off with a basic fixed-length array. Next,
+we will move to a dynamic array, which <i>will</i> be more useful.
+</p>
+
+<p>
+With this class structure set up, lets look into how to
+actually implement the functionality.
+</p>
+
+<div class="LATEX" id="org4708eb0">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org62581b2" class="outline-4">
+<h4 id="org62581b2"><span class="section-number-4">2.3.1.</span> <b>Constructor - Preparing the array to be used</b></h4>
+<div class="outline-text-4" id="text-2-3-1">
+
+<div id="org52aa8fb" class="figure">
+<p><img src="../../images/bytopic/arrays/array_constructor.png" alt="array_constructor.png" />
+</p>
+</div>
+
+<p>
+When the constructor is called, we need to set the value of <code>m_arraySize</code> as
+part of the initializer list since it is a const member and needs to be
+initialized right away. Otherwise, we can initialize <code>m_itemCount</code> to 0 as well,
+since are creating an empty array.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #4e3163;">SmartFixedArray</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">SmartFixedArray</span><span style="color: #3a81c3;">()</span>
+    : m_arraySize<span style="color: #3a81c3;">(</span> <span style="color: #4e3163;">100</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  m_itemCount = <span style="color: #4e3163;">0</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orge7689b8">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgc4fb790" class="outline-4">
+<h4 id="orgc4fb790"><span class="section-number-4">2.3.2.</span> <b>int Size() const</b></h4>
+<div class="outline-text-4" id="text-2-3-2">
+
+<div id="org3ba2849" class="figure">
+<p><img src="../../images/bytopic/arrays/array_size.png" alt="array_size.png" />
+</p>
+</div>
+
+<p>
+This function returns the value from <code>m_itemCount</code> - the current amount of
+items in the array.
+</p>
+
+<div class="LATEX" id="org0eea822">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org564aa85" class="outline-4">
+<h4 id="org564aa85"><span class="section-number-4">2.3.3.</span> <b>bool IsEmpty() const</b></h4>
+<div class="outline-text-4" id="text-2-3-3">
+
+<div id="org516eb71" class="figure">
+<p><img src="../../images/bytopic/arrays/array_empty.png" alt="array_empty.png" />
+</p>
+</div>
+
+<p>
+Returns <code>true</code> if the array is empty and <code>false</code> if not. The array is empty if <code>m_itemCount</code> is 0.
+</p>
+
+<div class="LATEX" id="org37bac0c">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org4cea6b6" class="outline-4">
+<h4 id="org4cea6b6"><span class="section-number-4">2.3.4.</span> <b>bool IsFull() const</b></h4>
+<div class="outline-text-4" id="text-2-3-4">
+
+<div id="org4427fc5" class="figure">
+<p><img src="../../images/bytopic/arrays/array_full.png" alt="array_full.png" />
+</p>
+</div>
+
+<p>
+Returns <code>true</code> if the array is full and <code>false</code> if not. The array is full
+if <code>m_itemCount</code> is equal to <code>m_arraySize</code>.
+</p>
+
+<div class="LATEX" id="org09970eb">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org4360aaf" class="outline-4">
+<h4 id="org4360aaf"><span class="section-number-4">2.3.5.</span> <b>void Display() const</b></h4>
+<div class="outline-text-4" id="text-2-3-5">
+
+<div id="orge984e1a" class="figure">
+<p><img src="../../images/bytopic/arrays/array_display.png" alt="array_display.png" />
+</p>
+</div>
+
+<p>
+Iterates over all the elements of the array displaying each item.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">SmartFixedArray</span><span style="color: #3a81c3;">&lt;</span>T<span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">Display</span><span style="color: #3a81c3;">()</span> <span style="color: #3a81c3; font-weight: bold;">const</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; m_itemCount; i++ <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    cout &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">". "</span> &lt;&lt; m_array<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span> &lt;&lt; endl;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org9c37590">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge659234" class="outline-4">
+<h4 id="orge659234"><span class="section-number-4">2.3.6.</span> <b>int Search( T item ) const</b></h4>
+<div class="outline-text-4" id="text-2-3-6">
+
+<div id="org193ec54" class="figure">
+<p><img src="../../images/bytopic/arrays/array_search.png" alt="array_search.png" />
+</p>
+</div>
+
+<p>
+Iterates over all the elements of the array searching for the <i>item</i>. If a
+match is found, it returns the index of that element. Otherwise, if it
+finishes looping over the array and has not yet returned, it means that
+nothing was found. Return -1 in this case, or throw an exception (this is a
+design decision).
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #4e3163;">SmartFixedArray</span><span style="color: #3a81c3;">&lt;</span>T<span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">Search</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">item</span> <span style="color: #3a81c3;">)</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; m_itemCount; i++ <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> m_array<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span> == item <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">return</span> i;
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">throw</span> runtime_error<span style="color: #6c3163;">(</span> <span style="color: #2d9574;">"Could not find item!"</span> <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org92170fc">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org43814ea" class="outline-4">
+<h4 id="org43814ea"><span class="section-number-4">2.3.7.</span> <b>void ShiftRight( int index )</b></h4>
+<div class="outline-text-4" id="text-2-3-7">
+
+<div id="org329d416" class="figure">
+<p><img src="../../images/bytopic/arrays/array_shiftright.png" alt="array_shiftright.png" />
+</p>
+</div>
+
+<p>
+<b>Error checks:</b>
+</p>
+<ul class="org-ul">
+<li>If the array is full, then throw an exception.</li>
+<li>If the index is invalid, then throw an exception.</li>
+</ul>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ul class="org-ul">
+<li>Iterate over the array, starting at the index of the first empty space.
+Moving backwards, copy each item over from the previous index.
+Loop until hitting the <i>index</i>.</li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">SmartFixedArray</span><span style="color: #3a81c3;">&lt;</span>T<span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">ShiftRight</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span><span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> index &lt; <span style="color: #4e3163;">0</span> || index &gt;= m_itemCount <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+        <span style="color: #3a81c3; font-weight: bold;">throw</span> out_of_range<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Index is out of bounds!"</span> <span style="color: #2d9574;">)</span>;
+    <span style="color: #6c3163;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> IsFull<span style="color: #2d9574;">()</span> <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+        <span style="color: #3a81c3; font-weight: bold;">throw</span> length_error<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Array is full!"</span> <span style="color: #2d9574;">)</span>;
+    <span style="color: #6c3163;">}</span>
+
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = m_itemCount; i &gt; index; i-- <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span>
+        m_array<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span> = m_array<span style="color: #2d9574;">[</span>i-<span style="color: #4e3163;">1</span><span style="color: #2d9574;">]</span>;
+    <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org4fc784b">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org1e9e204" class="outline-4">
+<h4 id="org1e9e204"><span class="section-number-4">2.3.8.</span> <b>void ShiftLeft( int index )</b></h4>
+<div class="outline-text-4" id="text-2-3-8">
+
+<div id="orgd25d7ba" class="figure">
+<p><img src="../../images/bytopic/arrays/array_shiftleft.png" alt="array_shiftleft.png" />
+</p>
+</div>
+
+<p>
+<b>Error checks:</b>
+</p>
+<ul class="org-ul">
+<li>If the index is invalid, then throw an exception.</li>
+</ul>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ul class="org-ul">
+<li>Iterate over the array, starting at the index given and going until the last
+element. Copy each neighbor from the right to the current index until we
+ get to the end.</li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">SmartFixedArray</span><span style="color: #3a81c3;">&lt;</span>T<span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">ShiftLeft</span><span style="color: #3a81c3;">(</span><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span><span style="color: #3a81c3;">)</span> <span style="color: #3a81c3;">{</span>
+<span style="color: #6c3163;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> index &lt; <span style="color: #4e3163;">0</span> || index &gt;= m_itemCount <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">throw</span> out_of_range<span style="color: #67b11d;">(</span> <span style="color: #2d9574;">"Index is out of bounds!"</span> <span style="color: #67b11d;">)</span>;
+  <span style="color: #2d9574;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #2d9574;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = index; i &lt; m_itemCount-<span style="color: #4e3163;">1</span>; i++ <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span>
+    m_array<span style="color: #67b11d;">[</span>i<span style="color: #67b11d;">]</span> = m_array<span style="color: #67b11d;">[</span>i+<span style="color: #4e3163;">1</span><span style="color: #67b11d;">]</span>;
+  <span style="color: #2d9574;">}</span>
+<span style="color: #6c3163;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org347d885">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<p>
+(Continued&#x2026;)
+</p>
+
+<div class="LATEX" id="orgcba2410">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+
+<div class="LATEX" id="org2c2c581">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge0162e0" class="outline-4">
+<h4 id="orge0162e0"><span class="section-number-4">2.3.9.</span> <b>void PushBack( T newItem )</b></h4>
+<div class="outline-text-4" id="text-2-3-9">
+
+<div id="org574438b" class="figure">
+<p><img src="../../images/bytopic/arrays/array_pushback.png" alt="array_pushback.png" />
+</p>
+</div>
+
+<p>
+We have three different Push functions in order to add an item to different
+parts of the array, which will each require slightly different logic.
+<code>PushBack</code> adds a new item to the <b>end</b> of the list of elements.
+</p>
+
+<div class="LATEX" id="orgdb206b3">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsFull()</code> function to check if the array is full&#x2026; if it is,
+then throw an exception, because we can't resize this type of array!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>The <code>m_itemCount</code> is also the index of the next available space in the
+array&#x2026; Add the <code>newItem</code> to the <code>m_array</code> at the index <code>m_itemCount</code>.</li>
+<li>Increment <code>m_itemCount</code> by 1.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="orgd3fb266">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BEFORE:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is 4.
+</p>
+
+<div class="LATEX" id="org32bb898">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>AFTER:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right"><b>"Ferrets"</b></td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is now 5.
+</p>
+
+<div class="LATEX" id="org6263267">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgd574056" class="outline-4">
+<h4 id="orgd574056"><span class="section-number-4">2.3.10.</span> <b>void PushFront( T newItem )</b></h4>
+<div class="outline-text-4" id="text-2-3-10">
+
+<div id="org6ed0e3b" class="figure">
+<p><img src="../../images/bytopic/arrays/array_pushback.png" alt="array_pushback.png" />
+</p>
+</div>
+
+<p>
+<code>PushFront</code> adds a new item to the beginning of the list of elements.
+This requires shifting everything forward to make space for the new item&#x2026;
+</p>
+
+<div class="LATEX" id="orga043ca5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsFull()</code> function to check if the array is full&#x2026; if it is,
+then throw an exception, because we can't resize this type of array!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>The front of the array is always index <code>0</code>. To make space for our new
+item, we need to call <code>ShiftRight( 0 )</code> to scoot everything over by 1 space.</li>
+<li>Add the <code>newItem</code> to the <code>m_array</code> at the index <code>0</code>.</li>
+<li>Increment <code>m_itemCount</code> by 1.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="org97ad981">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BEFORE:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is 4.
+</p>
+
+<div class="LATEX" id="orgdc4ee8d">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>MAKE ROOM by calling <code>ShiftRight(0)</code></b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">""</td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is now 5.
+</p>
+
+<div class="LATEX" id="orgedabbda">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>AFTER:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right"><b>"Ferrets"</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org4ab5cc6">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgb663759" class="outline-4">
+<h4 id="orgb663759"><span class="section-number-4">2.3.11.</span> <b>void PushAt( T newItem, int index )</b></h4>
+<div class="outline-text-4" id="text-2-3-11">
+
+<div id="org1975fb9" class="figure">
+<p><img src="../../images/bytopic/arrays/array_pushat.png" alt="array_pushat.png" />
+</p>
+</div>
+
+<p>
+<code>PushAt</code> adds a new item to the index given. This requires shifting everything
+forward to make space for the new item&#x2026;
+</p>
+
+<div class="LATEX" id="org89e9bc6">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+
+<ol class="org-ol">
+<li>ERROR CHECKS:
+<ol class="org-ol">
+<li>Use the <code>IsFull()</code> function to check if the array is full&#x2026; if it is,
+then throw an exception, because we can't resize this type of array!</li>
+<li>If <code>index</code> is out of bounds (less than 0 or greater than <code>m_itemCount</code>!)
+then throw an exception - can't add at an invalid index!</li>
+</ol></li>
+<li>DRY (Don't Repeat Yourself) checks:
+<ol class="org-ol">
+<li>If the index is 0, call <code>PushFront(newItem)</code> instead.</li>
+<li>If the index is <code>m_itemCount</code>, call <code>PushBack(newItem)</code> instead.</li>
+</ol></li>
+<li>ELSE:
+<ol class="org-ol">
+<li>The <code>index</code> for our new item has been passed in. To make space for our
+new item, we need to call <code>ShiftRight(index)</code> to scoot everything over
+by 1 space.</li>
+<li>Add the <code>newItem</code> to the <code>m_array</code> at the index <code>index</code>.</li>
+<li>Increment <code>m_itemCount</code> by 1.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="org5c4b0bb">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BEFORE:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is 4.
+</p>
+
+<div class="LATEX" id="org2e40a94">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>MAKE ROOM by calling <code>ShiftRight( 2 )</code></b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">""</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org61d07a8">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>AFTER <code>PushAt("Ferrets", 2)</code></b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right"><b>"Ferrets"</b></td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is now 5.
+</p>
+
+<div class="LATEX" id="orgef472ba">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org64f42b1" class="outline-4">
+<h4 id="org64f42b1"><span class="section-number-4">2.3.12.</span> <b>T GetBack() const</b></h4>
+<div class="outline-text-4" id="text-2-3-12">
+
+<div id="org2ca1851" class="figure">
+<p><img src="../../images/bytopic/arrays/array_getback.png" alt="array_getback.png" />
+</p>
+</div>
+
+<p>
+The Get functions just return data from the array. The "Back" of the array will
+be at <code>m_itemCount-1</code> (the last valid index), the "Front" of the array is at
+<code>0</code>. Note that with the Get functions, we need to check <code>IsEmpty()</code> first -
+if the array is empty, we can't retrieve any data!
+</p>
+
+<div class="LATEX" id="orgae8ca6a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsEmpty()</code> function to check if the array is empty&#x2026; if it
+is, then throw an exception, because we can't retrieve from an
+ empty array!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>Return the item from <code>m_array</code> at the index <code>m_itemCount-1</code>.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="org9d101cd">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org3ddedce" class="outline-4">
+<h4 id="org3ddedce"><span class="section-number-4">2.3.13.</span> <b>T GetFront() const</b></h4>
+<div class="outline-text-4" id="text-2-3-13">
+
+<div id="orgb926496" class="figure">
+<p><img src="../../images/bytopic/arrays/array_getfront.png" alt="array_getfront.png" />
+</p>
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsEmpty()</code> function to check if the array is empty&#x2026; if it
+is, then throw an exception, because we can't retrieve from an
+ empty array!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>Return the item from <code>m_array</code> at the index <code>0</code>.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="org9f491a2">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org65b8aba" class="outline-4">
+<h4 id="org65b8aba"><span class="section-number-4">2.3.14.</span> <b>T GetAt( int index ) const</b></h4>
+<div class="outline-text-4" id="text-2-3-14">
+
+<div id="orgff825dd" class="figure">
+<p><img src="../../images/bytopic/arrays/array_getat.png" alt="array_getat.png" />
+</p>
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsEmpty()</code> function to check if the array is empty&#x2026; if it is,
+then throw an exception, because we can't retrieve from an empty array!</li>
+<li>If <code>index</code> is out of bounds (less than 0 or greater than or equal to
+<code>m_itemCount</code>!) then throw an exception - can't retrieve from an
+ invalid index!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>Return the item from <code>m_array</code> at the index <code>index</code>.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="orga09aa60">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org314de39" class="outline-4">
+<h4 id="org314de39"><span class="section-number-4">2.3.15.</span> <b>void PopBack()</b></h4>
+<div class="outline-text-4" id="text-2-3-15">
+
+<div id="orga2a36b4" class="figure">
+<p><img src="../../images/bytopic/arrays/array_popback.png" alt="array_popback.png" />
+</p>
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsEmpty()</code> function to check if the array is empty&#x2026;
+if it is, then throw an exception, because we can't remove data from an
+ empty array!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>Just decrement <code>m_itemCount</code> by 1. (Next time something is added, it
+will overwrite this location!)</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="orgfc73af0">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BEFORE:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Ferrets"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is 5.
+</p>
+
+<div class="LATEX" id="org3547c66">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>AFTER <code>PopBack()</code></b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Ferrets"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is now 4.
+</p>
+
+
+<div class="LATEX" id="org1e3dfb1">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgacbb5c0" class="outline-4">
+<h4 id="orgacbb5c0"><span class="section-number-4">2.3.16.</span> <b>void PopFront()</b></h4>
+<div class="outline-text-4" id="text-2-3-16">
+
+<div id="orgaa7856e" class="figure">
+<p><img src="../../images/bytopic/arrays/array_popfront.png" alt="array_popfront.png" />
+</p>
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsEmpty()</code> function to check if the array is empty&#x2026; if it
+is, then throw an exception, because we can't remove data from an
+ empty array!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>Call <code>ShiftLeft(0)</code>, which will essentially "erase" the item by
+overwriting it.</li>
+<li>Decrement <code>m_itemCount</code> by 1.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="orgc0d208f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BEFORE:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Ferrets"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is 5.
+</p>
+
+<div class="LATEX" id="org0143b20">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>AFTER <code>PopFront()</code></b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Ferrets"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is now 4.
+</p>
+
+<div class="LATEX" id="org78f248f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+(Continued&#x2026;)
+</p>
+
+<div class="LATEX" id="orge8d7ecc">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org3ba7219" class="outline-4">
+<h4 id="org3ba7219"><span class="section-number-4">2.3.17.</span> <b>void PopAt( int index )</b></h4>
+<div class="outline-text-4" id="text-2-3-17">
+
+<div id="org97dc196" class="figure">
+<p><img src="../../images/bytopic/arrays/array_popat.png" alt="array_popat.png" />
+</p>
+</div>
+
+<p>
+<b>Functionality:</b>
+</p>
+<ol class="org-ol">
+<li>ERROR CHECK:
+<ol class="org-ol">
+<li>Use the <code>IsEmpty()</code> function to check if the array is empty&#x2026; if it
+is, then throw an exception, because we can't remove data from an
+ empty array!</li>
+<li>If <code>index</code> is out of bounds (less than 0 or greater than or equal
+to <code>m_itemCount</code>!) then throw an exception - can't remove data from an
+ invalid index!</li>
+</ol></li>
+<li>All good to go:
+<ol class="org-ol">
+<li>Call <code>ShiftLeft(index)</code>, which will essentially "erase" the item by
+overwriting it.</li>
+<li>Decrement <code>m_itemCount</code> by 1.</li>
+</ol></li>
+</ol>
+
+<div class="LATEX" id="org652ba93">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BEFORE:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Ferrets"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is 5.
+</p>
+
+<div class="LATEX" id="org8085f9a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>AFTER <code>PopAt(2)</code> and <code>ShiftLeft(2)</code></b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>index</b></th>
+<th scope="col" class="org-right">0</th>
+<th scope="col" class="org-right">1</th>
+<th scope="col" class="org-right">2</th>
+<th scope="col" class="org-right">3</th>
+<th scope="col" class="org-right">4</th>
+<th scope="col" class="org-right">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>value</b></td>
+<td class="org-right">"Cats"</td>
+<td class="org-right">"Dogs"</td>
+<td class="org-right">"Mice"</td>
+<td class="org-right">"Birds"</td>
+<td class="org-right">""</td>
+<td class="org-right">""</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<code>m_itemCount</code> is now 4.
+</p>
+
+<div class="LATEX" id="orgcb3be18">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 23:34</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

@@ -1,4 +1,6 @@
 # -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 #+LATEX_HEADER: \hypersetup{colorlinks=true,linkcolor=blue}
 #+LATEX_HEADER: \usepackage[left=2cm,top=2cm,right=2cm,bottom=2cm,bindingoffset=0.5cm]{geometry}
 

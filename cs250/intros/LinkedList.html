@@ -1,0 +1,1712 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 23:21 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org147d606">1. <b>Coming from arrays&#x2026;</b></a>
+<ul>
+<li><a href="#orgaa9595b">1.1. <b>Investigating arrays and memory addresses:</b></a></li>
+<li><a href="#org050620a">1.2. <b>Pros and Cons of arrays for storing data:</b></a></li>
+</ul>
+</li>
+<li><a href="#org59aab2e">2. Building a Linked List</a>
+<ul>
+<li><a href="#orgd269512">2.1. Anatomy of a Node class</a></li>
+<li><a href="#orgf2c2f26">2.2. <b>Anatomy of a List class</b></a></li>
+<li><a href="#org9a0b147">2.3. <b>Functionality of a Doubly-Linked List</b></a>
+<ul>
+<li><a href="#orgd4af43f">2.3.1. <b>Constructor and destructor</b></a></li>
+<li><a href="#orgfc041b7">2.3.2. <b>Helper functions</b></a></li>
+<li><a href="#orgc444d6b">2.3.3. <b>Walking the list</b></a></li>
+<li><a href="#org7586423">2.3.4. <b>Accessing data</b></a></li>
+<li><a href="#orgbf3d29f">2.3.5. <b>Adding data</b></a></li>
+<li><a href="#org4cc3639">2.3.6. <b>Removing data</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+
+<div id="orge9d1625" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/linked-list.png" alt="linked-list.png" />
+</p>
+</div>
+<div id="outline-container-org147d606" class="outline-2">
+<h2 id="org147d606"><span class="section-number-2">1.</span> <b>Coming from arrays&#x2026;</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Before taking a Data Structures course, you've probably only managed data in
+your program via <b>arrays</b>.
+</p>
+
+<p>
+When we declare an array in C++, we must give it a size (whether we're making a
+dynamic array or a vanilla array). This ensures that memory can be allocated so
+that each element of the array is side-by-side with other elements.
+</p>
+</div>
+<div id="outline-container-orgaa9595b" class="outline-3">
+<h3 id="orgaa9595b"><span class="section-number-3">1.1.</span> <b>Investigating arrays and memory addresses:</b></h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+Let's write a simple program to look at how arrays are stored in memory, in case
+you don't remember.
+</p>
+
+<p>
+First, how big is one element? We can use the <code>sizeof</code> function to find out how
+big, in bytes, a given data type is:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"The size of a int is: "</span>
+     &lt;&lt; <span style="color: #3a81c3; font-weight: bold;">sizeof</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #3a81c3;">)</span> &lt;&lt; <span style="color: #2d9574;">" bytes."</span> &lt;&lt; endl;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org680dff0">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<div class="org-src-container">
+<pre class="src src-nil">The size of a int is: 4 bytes.
+</pre>
+</div>
+
+<p>
+One integer is 4 bytes. Next, we can declare an array of integers and look at
+how many bytes that takes up:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">SIZE</span> = <span style="color: #4e3163;">10</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">intArr</span><span style="color: #3a81c3;">[</span>SIZE<span style="color: #3a81c3;">]</span>;
+cout &lt;&lt; <span style="color: #2d9574;">"Size of a int array with "</span>
+     &lt;&lt; SIZE &lt;&lt; <span style="color: #2d9574;">" elements: "</span>
+     &lt;&lt; <span style="color: #3a81c3; font-weight: bold;">sizeof</span><span style="color: #3a81c3;">(</span> intArr <span style="color: #3a81c3;">)</span> &lt;&lt; <span style="color: #2d9574;">" bytes."</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<div class="org-src-container">
+<pre class="src src-nil">Size of a int array with 10 elements: 40 bytes.
+</pre>
+</div>
+
+<div class="LATEX" id="org93b21f6">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Now, let's look at the memory addresses of each element:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Memory addresses for the int array:"</span> &lt;&lt; endl;
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; SIZE; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    cout &lt;&lt; <span style="color: #2d9574;">"Element "</span> &lt;&lt; i &lt;&lt; <span style="color: #2d9574;">": "</span> &lt;&lt; &amp;<span style="color: #6c3163;">(</span>intArr<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span><span style="color: #6c3163;">)</span> &lt;&lt; endl;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+<div class="org-src-container">
+<pre class="src src-nil">Memory addresses for the int array:
+Element 0: 0x7ffff9867d00
+Element 1: 0x7ffff9867d04
+Element 2: 0x7ffff9867d08
+Element 3: 0x7ffff9867d0c
+Element 4: 0x7ffff9867d10
+Element 5: 0x7ffff9867d14
+Element 6: 0x7ffff9867d18
+Element 7: 0x7ffff9867d1c
+Element 8: 0x7ffff9867d20
+Element 9: 0x7ffff9867d24
+</pre>
+</div>
+
+
+<p>
+Each time this program runs, we will have different memory addresses for the
+<b>intArr</b>, but those addresses
+<b>will always be contiguous in memory, 4 bytes apart.</b>
+</p>
+
+
+<div id="org4c6e667" class="figure">
+<p><img src="../../images/bytopic/datastructure-array/contiguousarray.png" alt="contiguousarray.png" />
+</p>
+</div>
+
+<dl class="org-dl">
+<dt>Sidenote 1: Hexadecimal</dt><dd>When we write in hexadecimal, we want each number to only
+take up one character space. So, we have 0-9 to be 0 through 9,
+but then 10 is A, 11 is B, 12 is C, 13 is D, 14 is E, and 15 is F.</dd>
+</dl>
+
+
+
+<dl class="org-dl">
+<dt>Sidenote 2: Address of the beginning of the array</dt><dd>The address of <code>intArr</code>  is the same as the address of <code>intArr[0]</code>.</dd>
+</dl>
+
+
+<div id="orgdbf7eb2" class="figure">
+<p><img src="../../images/bytopic/datastructure-array/arrays.png" alt="arrays.png" />
+</p>
+</div>
+
+<div class="LATEX" id="org91a3ed2">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org050620a" class="outline-3">
+<h3 id="org050620a"><span class="section-number-3">1.2.</span> <b>Pros and Cons of arrays for storing data:</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<dl class="org-dl">
+<dt>Pros:</dt><dd><ul class="org-ul">
+<li><b>Random access is instant:</b> This means, we can access an element at
+<i>any arbitrary index</i> instantaneously. How? Well, we have the address of
+the 0th element, and to get an item at position \(i\), we just have to
+add <code>i * sizeof(int)</code>. A simple math operation is virtually instant.
+<code>AddressOf( i ) = AddressOf( 0 ) + i * sizeof( dataType )</code></li>
+</ul></dd>
+</dl>
+
+
+<dl class="org-dl">
+<dt>Cons:</dt><dd><ul class="org-ul">
+<li><b>Resizing a dynamic array is costly:</b> Any time our array is full, to
+resize it we have to allocate memory for a <i>new array</i> of a bigger size.
+Then, we have to copy each element from the old array to the new array.
+This takes time any time resize occurs.</li>
+<li><b>We have to over-estimate the array size:</b> We don't want to have to
+resize the entire array every time a new item is inserted, so we generally
+will resize it by some quantity each time (not just adding 1 to the size
+of the array). This means we're allocating more space than we're
+<i>actually using</i> if the array isn't full.</li>
+</ul></dd>
+</dl>
+
+
+<p>
+The study of Data Structures is all about the trade-offs between different data
+types: Some are faster to access data but slower to insert new data and vice
+versa. Instead of storing data in an <b>array-based structure</b>, we can make a
+tradeoff of <b>less memory used, instant insertion of new data</b> in exchange for
+<b>slower access</b> using a <b>linked structure</b>.
+</p>
+
+<div class="LATEX" id="org2d40a81">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<p>
+A dynamic array:
+</p>
+
+
+<div id="orgca73e3a" class="figure">
+<p><img src="../../images/bytopic/datastructure-array/dynamicarray.png" alt="dynamicarray.png" />
+</p>
+</div>
+
+<p>
+A linked list:
+</p>
+
+
+<div id="orgf6dbf95" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/linkedlist.png" alt="linkedlist.png" />
+</p>
+</div>
+<div class="LATEX" id="org08ebf1b">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org59aab2e" class="outline-2">
+<h2 id="org59aab2e"><span class="section-number-2">2.</span> Building a Linked List</h2>
+<div class="outline-text-2" id="text-2">
+</div>
+<div id="outline-container-orgd269512" class="outline-3">
+<h3 id="orgd269512"><span class="section-number-3">2.1.</span> Anatomy of a Node class</h3>
+<div class="outline-text-3" id="text-2-1">
+
+<div id="org8af2650" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/nodes.png" alt="nodes.png" />
+</p>
+</div>
+
+<p>
+The <b>Node</b> is one of the two structures we build when implementing a linked list
+or other linked type structure. The node is responsible for storing the data
+itself, and storing one or more pointers.
+</p>
+
+<div class="LATEX" id="orgeec9dee">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<dl class="org-dl">
+<dt>Singly-linked List's Nodes</dt><dd></dd>
+</dl>
+
+
+<div id="org78f33a4" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/singly-linked-nodes.png" alt="singly-linked-nodes.png" />
+</p>
+</div>
+
+<p>
+With a <b>singly-linked list</b>, the nodes only point to the <b>next Node</b> after them.
+These nodes don't know what comes before each of themselves.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">SinglyLinkedNode</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>data</code></td>
+<td class="org-left">: TYPE</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>ptrNext</code></td>
+<td class="org-left">Node&lt;TYPE&gt;*</td>
+</tr>
+</tbody>
+</table>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Node</span> <span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #6c3163; font-weight: bold;">Node</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrNext</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">data</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org6b5e00c">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<dl class="org-dl">
+<dt>Doubly-linked List's Nodes</dt><dd></dd>
+</dl>
+
+
+<div id="org9220d2e" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/doubly-linked-nodes.png" alt="doubly-linked-nodes.png" />
+</p>
+</div>
+
+<p>
+With a <b>doubly-linked list</b>, the nodes point to both the <b>next Node</b> and the
+<b>previous Node</b>.
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">DoublyLinkedNode</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>data</code></td>
+<td class="org-left">: TYPE</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>ptrPrev</code></td>
+<td class="org-left">Node&lt;TYPE&gt;*</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>ptrNext</code></td>
+<td class="org-left">Node&lt;TYPE&gt;*</td>
+</tr>
+</tbody>
+</table>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Node</span> <span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #6c3163; font-weight: bold;">Node</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrNext</span>;
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrPrev</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">data</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+
+<div class="LATEX" id="orge3a2d78">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Warning!</b> Remember that any class with pointers in it should be setting
+those pointers to <code>nullptr</code> in its constructor!
+</p>
+
+<div class="LATEX" id="org29bc27a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+A Node is simple enough that you could implement it as a <b>struct</b> instead of a
+<b>class</b>, but it's up to you. A Node is only used by the List (or linked
+structure) itself, the user wouldn't be accessing the Node or know about it.
+</p>
+
+<p>
+<b>Single vs. Double?</b>
+</p>
+
+<p>
+I generally prefer to teach how to implement a doubly-linked list first, because
+the functionality is easier to implement when each Node is aware of what comes
+before itself.
+</p>
+
+<p>
+Once you understand how a doubly-linked list works, you can figure out a
+singly-linked list; it just means having to iterate through the list more often.
+</p>
+
+<div class="LATEX" id="orgf5d9b24">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf2c2f26" class="outline-3">
+<h3 id="orgf2c2f26"><span class="section-number-3">2.2.</span> <b>Anatomy of a List class</b></h3>
+<div class="outline-text-3" id="text-2-2">
+
+<div id="orge47a126" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/list-and-node.png" alt="list-and-node.png" />
+</p>
+</div>
+
+<p>
+The List class itself is what handles interfacing with the "user" (or other
+programmers using your List). Data Structures generally will have <b>Access</b>,
+<b>Add</b>, <b>Remove</b>, and <b>Search</b> functionality, and those functions (and helper
+functions) are stored in our List.
+</p>
+
+<p>
+The List will also keep track of the <b>first Node</b> in the list, and often also
+the <b>last Node</b> by storing <code>Node*</code> pointers. (You could get by without the last
+Node pointer, but it's just easier, dude.)
+</p>
+
+<p>
+The list is also responsible for the <b>memory management</b> - it will allocate
+memory for a new <code>Node</code> when it's needed, and free the memory of a <code>Node</code> when
+it's to be removed.
+</p>
+
+
+<div id="org80e6ddf" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/delete-node.png" alt="delete-node.png" />
+</p>
+</div>
+
+<p>
+Generally, a List will have functionality like:
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>DoublyLinkedList</b></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>ptrFirst</code></td>
+<td class="org-left">: Node&lt;TYPE&gt;*</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>ptrLast</code></td>
+<td class="org-left">: Node&lt;TYPE&gt;*</td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>itemCount</code></td>
+<td class="org-left">: int</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>DoublyLinkedList()</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>~DoublyLinkedList()</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PushFront( newData: T )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PopFront()</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetFront()</code></td>
+<td class="org-left">: TYPE&amp;</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PushBack( newData: T )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PopBack()</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetBack()</code></td>
+<td class="org-left">: TYPE&amp;</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PushAt( index: int, newData: T )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>PopAt( index: int )</code></td>
+<td class="org-left">: void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetAt( index: int )</code></td>
+<td class="org-left">: TYPE&amp;</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The <b>Push</b> functions are to add new items. There are three varieties: Add to
+the <i>start</i> of the list (PushFront), Add to the <code>end</code> of the list (PushBack),
+and Add to <b>somewhere in the middle</b> of the list (PushAtIndex).
+</p>
+
+<p>
+The <b>Pop</b> functions are to remove items.
+</p>
+
+<p>
+And the <b>Get</b> functions are to access data stored in Nodes.
+</p>
+
+<p>
+Depending on the design of the List, sometimes the "AtIndex" functions won't
+be implemented.
+</p>
+
+
+<dl class="org-dl">
+<dt>Example Linked List declaration:</dt><dd></dd>
+</dl>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">LinkedList</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrFirst</span>;
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrLast</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">itemCount</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #6c3163; font-weight: bold;">LinkedList</span><span style="color: #6c3163;">()</span>;
+  ~<span style="color: #6c3163; font-weight: bold;">LinkedList</span><span style="color: #6c3163;">()</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PushFront</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PushBack</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PushAtIndex</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span>, <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PopFront</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">noexcept</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PopBack</span><span style="color: #6c3163;">()</span> <span style="color: #3a81c3; font-weight: bold;">noexcept</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PopAtIndex</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">GetFront</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">GetBack</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">GetAtIndex</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">index</span> <span style="color: #6c3163;">)</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Clear</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org6f13a85">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9a0b147" class="outline-3">
+<h3 id="org9a0b147"><span class="section-number-3">2.3.</span> <b>Functionality of a Doubly-Linked List</b></h3>
+<div class="outline-text-3" id="text-2-3">
+
+<div id="org3302903" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/list-juggle.png" alt="list-juggle.png" />
+</p>
+</div>
+
+
+<p>
+We're going to look at the way functions work, assuming we're using
+doubly-linked Nodes. This is because it's more straightforward, and once you
+understand how doubly-linked lists work, you can figure out how a singly-linked
+list works (it just means more traversing).
+</p>
+
+
+<div class="LATEX" id="org43af261">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgd4af43f" class="outline-4">
+<h4 id="orgd4af43f"><span class="section-number-4">2.3.1.</span> <b>Constructor and destructor</b></h4>
+<div class="outline-text-4" id="text-2-3-1">
+</div>
+<ol class="org-ol">
+<li><a id="org3262b29"></a><b>Constructor</b><br />
+<div class="outline-text-5" id="text-2-3-1-1">
+
+<div id="orge6d0fad" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/emptylist.png" alt="emptylist.png" />
+</p>
+</div>
+
+<p>
+When a new LinkedList is created, it is empty. This means setup includes:
+</p>
+<ul class="org-ul">
+<li>Set your pointer to the first node (<code>ptrFirst</code>) and the last node (<code>ptrLast</code>)
+each to <code>nullptr</code>!</li>
+<li>Set the amount of items stored in the list (<code>m_itemCount</code>) to 0.</li>
+</ul>
+
+<div class="LATEX" id="org58f7cce">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org877688b"></a><b>Destructor</b><br />
+<div class="outline-text-5" id="text-2-3-1-2">
+<p>
+The destructor should make sure that all memory is freed when the LinkedList is
+destroyed. I've moved this functionality into the <code>Clear()</code> function, so just
+make sure to call <code>Clear()</code> within the destructor.
+</p>
+</div>
+</li>
+</ol>
+</div>
+<div id="outline-container-orgfc041b7" class="outline-4">
+<h4 id="orgfc041b7"><span class="section-number-4">2.3.2.</span> <b>Helper functions</b></h4>
+<div class="outline-text-4" id="text-2-3-2">
+</div>
+<ol class="org-ol">
+<li><a id="orgab3da9f"></a><b>Clear</b><br />
+<div class="outline-text-5" id="text-2-3-2-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Clear</span><span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+The Clear function will be responsible to freeing the memory of all the nodes.
+You can implement this function by writing a while loop that continues looping
+while there are still items in the list, calling a Pop function until it is
+finally empty.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #3a81c3;">(</span> <span style="color: #4e3163;">!</span>IsEmpty<span style="color: #6c3163;">()</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    PopFront<span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="org16174a3">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org73fdd74"></a><b>IsEmpty</b><br />
+<div class="outline-text-5" id="text-2-3-2-2">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+This should simply return <code>true</code> if <code>itemCount</code> is 0. Otherwise, return <code>false</code>.
+</p>
+
+
+<div class="LATEX" id="orgb7612ee">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org76abf1e"></a><b>Size</b><br />
+<div class="outline-text-5" id="text-2-3-2-3">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #3a81c3;">()</span>;
+</pre>
+</div>
+
+<p>
+Return the value of <code>itemCount</code>.
+</p>
+
+
+
+
+
+
+<div class="LATEX" id="orgecec16f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div id="outline-container-orgc444d6b" class="outline-4">
+<h4 id="orgc444d6b"><span class="section-number-4">2.3.3.</span> <b>Walking the list</b></h4>
+<div class="outline-text-4" id="text-2-3-3">
+
+<div id="org1eace97" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+The STL List only allows you to access items at the <i>front</i> and <i>back</i> of the
+list, but with our list we are going to also be able to work with the <i>middle</i> -
+but to do so, we need to add some logic to <b>walk the list</b>. All of the "At"
+functions below will use this functionality to get to a certain <b>index</b>.
+</p>
+
+
+<div id="orgaf921ae" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/walker.png" alt="walker.png" />
+</p>
+</div>
+
+<p>
+First, we need to create a Node pointer. We aren't going to allocate space for
+this pointer, we will just use it to point at each item we're currently
+investigating.
+</p>
+
+<p>
+When we want to get <i>to</i> somewhere, we will have an <b>index</b> position. This will
+be our goal location.
+</p>
+
+<p>
+We will need to create a <b>counter</b> variable as well to count how many steps
+we've taken to that position.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Point to list's first item</span>
+<span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">walker</span> = <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrFirst;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">counter</span> = <span style="color: #4e3163;">0</span>;
+</pre>
+</div>
+
+
+
+<div id="org361e821" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/walkA.png" alt="walkA.png" />
+</p>
+</div>
+
+<p>
+We begin by pointing our <i>walker</i> Node pointer to wherever the list's <code>ptrFirst</code>
+is pointing to, and we set our <b>counter</b> to 0.
+</p>
+
+<p>
+<i>while counter is not the index we want</i>&#x2026; walk forward. To walk forward, we
+set our <i>walker</i> node to point to the current location's <code>ptrNext</code>.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #3a81c3;">(</span> counter != index <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  walker = walker-&gt;ptrNext;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+<div id="org032dcda" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/walkB.png" alt="walkB.png" />
+</p>
+</div>
+
+<p>
+We keep moving forward&#x2026;
+</p>
+
+
+<div id="orgaec133a" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/walkC.png" alt="walkC.png" />
+</p>
+</div>
+
+<p>
+&#x2026;And once our loop ends, we have arrived at the index desired.
+</p>
+
+<div class="LATEX" id="orgdbc9f56">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Keep this functionality in mind as we continue, it will be needed for the
+"PushAt", "PopAt", and "GetAt" functions.
+</p>
+
+<div class="LATEX" id="org817d627">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org7586423" class="outline-4">
+<h4 id="org7586423"><span class="section-number-4">2.3.4.</span> <b>Accessing data</b></h4>
+<div class="outline-text-4" id="text-2-3-4">
+</div>
+<ol class="org-ol">
+<li><a id="org098dd40"></a><b>GetFront - Retrieving the data at the beginning of the list</b><br />
+<div class="outline-text-5" id="text-2-3-4-1">
+<p>
+Return the data stored in the <code>ptrFirst</code> node.
+</p>
+</div>
+</li>
+<li><a id="org623b705"></a><b>GetBack - Retrieving the data at the end of the list</b><br />
+<div class="outline-text-5" id="text-2-3-4-2">
+<p>
+Return the data stored in the <code>ptrLast</code> node.
+</p>
+</div>
+</li>
+<li><a id="org6e34ade"></a><b>GetAt - Retrieving the data in the middle of the list</b><br />
+<div class="outline-text-5" id="text-2-3-4-3">
+<p>
+Use a <b>walker</b> to get to a certain index, and return the data at the <code>walker</code>
+node.
+</p>
+
+<div class="LATEX" id="org4d7028e">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div id="outline-container-orgbf3d29f" class="outline-4">
+<h4 id="orgbf3d29f"><span class="section-number-4">2.3.5.</span> <b>Adding data</b></h4>
+<div class="outline-text-4" id="text-2-3-5">
+<p>
+The <b>Push</b> functions are to add data to our list. We will be passing in some
+data and it will be added at the <i>front</i>, <i>back</i>, or maybe in the <i>middle</i>.
+</p>
+
+<p>
+We're going to have slightly different instructions to follow based on whether
+our list is starting out <b>empty</b>, or if we already have some items stored in it,
+so make sure to take notice of the <b>multiple scenarios</b>.
+</p>
+
+<div class="LATEX" id="orge0b2433">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+<ol class="org-ol">
+<li><a id="orgf4fcb5a"></a><b>Adding data to an EMPTY LIST</b><br />
+<div class="outline-text-5" id="text-2-3-5-1">
+<p>
+An empty list is one that has its <code>ptrFirst</code> and <code>ptrLast</code> both pointing to
+<code>nullptr</code>.
+</p>
+
+
+<div id="org77a79c0" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/emptylist.png" alt="emptylist.png" />
+</p>
+</div>
+
+<p>
+First, we allocate space for a <b>new Node</b> and set its data:
+</p>
+
+
+<div id="org2502fc9" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/newnode.png" alt="newnode.png" />
+</p>
+</div>
+
+<p>
+Then, we update the LinkedList's pointers - the new node is now our new <b>first</b>
+and <b>last</b> item:
+</p>
+
+
+<div id="orga1dd857" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/newnode2.png" alt="newnode2.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="org8fbb039">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org60f1834"></a><b>PushFront - Add a new item to the beginning of the list</b><br />
+<div class="outline-text-5" id="text-2-3-5-2">
+<p>
+<b>Scenario 1:</b> If the list is currently empty, then follow the "Adding data to
+an EMPTY LIST" steps above.
+</p>
+
+<p>
+<b>Scenario 2:</b> If the list contains at least one item, then follow this.
+</p>
+
+<p>
+First, the list begins in a state with nodes already stored:
+</p>
+
+
+<div id="org2122216" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+Next, we create a new node and set its data:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">newNode</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>;
+newNode-&gt;data = data_from_parameter;
+</pre>
+</div>
+
+<p>
+Then we update the pointers:
+</p>
+
+
+<div id="orgb60c52f" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/pushfront.png" alt="pushfront.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li>The <code>newNode</code>'s <code>ptrNext</code> is the list's current <code>ptrFirst</code>.</li>
+<li>The list's current <code>ptrFirst</code>'s new <code>ptrPrev</code> is the <code>newNode</code>.</li>
+<li>The list's new <code>ptrFirst</code> is the <code>newNode</code>.</li>
+</ul>
+
+
+
+<div class="LATEX" id="org0b95e0f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orga3fe447"></a><b>PushBack - Add a new item to the end of the list</b><br />
+<div class="outline-text-5" id="text-2-3-5-3">
+<p>
+<b>Scenario 1:</b> If the list is currently empty, then follow the "Adding data to
+an EMPTY LIST" steps above.
+</p>
+
+<p>
+<b>Scenario 2:</b> If the list contains at least one item, then follow this.
+</p>
+
+<p>
+First, the list begins in a state with nodes already stored:
+</p>
+
+
+<div id="org0054e60" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+Next, we create a new node and set its data:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">newNode</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>;
+newNode-&gt;data = data_from_parameter;
+</pre>
+</div>
+
+<p>
+Then we update the pointers:
+</p>
+
+
+<div id="org1b3e170" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/pushback.png" alt="pushback.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li>The <code>newNode</code>'s <code>ptrPrev</code> is the list's current <code>ptrLast</code>.</li>
+<li>The list's current <code>ptrLast</code>'s new <code>ptrNext</code> is the <code>newNode</code>.</li>
+<li>The list's new <code>ptrLast</code> is the <code>newNode</code>.</li>
+</ul>
+
+
+<div class="LATEX" id="orga0f3c15">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org3741fab"></a><b>PushAt - Add a new item to the <i>middle</i> of the list</b><br />
+<div class="outline-text-5" id="text-2-3-5-4">
+<p>
+<b>Scenario 1:</b> If the list is currently empty, then follow the "Adding data to
+an EMPTY LIST" steps above.
+</p>
+
+<p>
+<b>Scenario 2:</b> If the list contains at least one item, then follow this.
+</p>
+
+<p>
+First, the list begins in a state with nodes already stored:
+</p>
+
+
+<div id="org6221023" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+Next, we create a new node and set its data:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">newNode</span> = <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>;
+newNode-&gt;data = data_from_parameter;
+</pre>
+</div>
+
+<p>
+Now we need to <b>walk the list</b> to find the proper location:
+</p>
+
+
+<div id="orgdb961d1" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/pushat2.png" alt="pushat2.png" />
+</p>
+</div>
+
+<p>
+Then we update the pointers:
+</p>
+
+
+<div id="orga9a4da4" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/pushat.png" alt="pushat.png" />
+</p>
+</div>
+
+<p>
+The walker node will be pointing at the item that will go <i>before</i> the
+<code>newNode</code>, so we can use it to adjust pointers. I also like to make some
+temporary pointers to "previous" and "next" to keep the code clean.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">previous</span> = walker;
+<span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>TYPE<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">next</span> = walker-&gt;ptrNext;
+
+newNode-&gt;ptrPrev = previous;
+newNode-&gt;ptrNext = next;
+
+next-&gt;ptrPrev = newNode;
+previous-&gt;ptrNext = newNode;
+</pre>
+</div>
+
+<p>
+If you didn't create these "aliases" for the previous/next nodes, it would look
+like this instead:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">newNode-&gt;ptrPrev = walker;
+newNode-&gt;ptrNext = walker-&gt;ptrNext;
+
+walker-&gt;ptrNext-&gt;ptrPrev = newNode;
+walker-&gt;ptrNext = newNode;
+</pre>
+</div>
+
+
+
+
+<div id="orgb908073" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/node-parade.png" alt="node-parade.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="org86d4abb">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+</ol>
+</div>
+<div id="outline-container-org4cc3639" class="outline-4">
+<h4 id="org4cc3639"><span class="section-number-4">2.3.6.</span> <b>Removing data</b></h4>
+<div class="outline-text-4" id="text-2-3-6">
+<p>
+We will also be able to remove data from the <i>front</i>, <i>back</i>, or in the <i>middle</i>
+of our list. We will again have two scenarios: If we're removing the last item
+in the list, or if there is more than one item in the list.
+</p>
+
+<p>
+We will need an error check as well: If the list is empty, we can't remove any
+data!
+</p>
+
+<div class="LATEX" id="orgf0743f8">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+<ol class="org-ol">
+<li><a id="org8b4e29e"></a><b>Removing the LAST ITEM in the list</b><br />
+<div class="outline-text-5" id="text-2-3-6-1">
+<p>
+A list with 1 item remaining in it means that its <code>ptrFirst</code> and <code>ptrLast</code> are
+both pointing at the same node.
+</p>
+
+
+
+<div id="orgfd04779" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/lastitem.png" alt="lastitem.png" />
+</p>
+</div>
+
+<p>
+In this case, we delete the node via one of these pointers:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-nil">\begin{lstlisting}[style=cpp]
+delete this-&gt;ptrFirst;
+\end{lstlisting}
+</pre>
+</div>
+
+<p>
+And then we reset the list's <code>ptrFirst</code> and <code>ptrLast</code> to point to <code>nullptr</code>.
+</p>
+
+
+<div id="org18966b9" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/emptylist.png" alt="emptylist.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="orgce954eb">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orge0267d8"></a><b>PopFront - Remove the item at the front of the list</b><br />
+<div class="outline-text-5" id="text-2-3-6-2">
+<p>
+<b>Scenario 1:</b> If there's only 1 item in the list, then follow the "Removing the
+LAST ITEM in the list" steps above.
+</p>
+
+<p>
+<b>Scenario 2:</b> If the list has more than 1 item in it, then follow this.
+</p>
+
+<p>
+First, the list begins in a state with nodes already stored:
+</p>
+
+
+<div id="org97d0b48" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+We want to assign a new <code>ptrFirst</code> - whatever node is after the first one
+becomes the new first:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrFirst = <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrFirst-&gt;ptrNext;
+</pre>
+</div>
+
+<p>
+Then we can delete the "old first" item, and set the "new first"'s <code>ptrPrev</code>
+to nullptr:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">delete</span> <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrFirst-&gt;ptrPrev;
+<span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrFirst-&gt;ptrPrev = <span style="color: #4e3163;">nullptr</span>;
+</pre>
+</div>
+
+
+<div id="org0262566" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/popfront.png" alt="popfront.png" />
+</p>
+</div>
+
+
+
+<div class="LATEX" id="orge3c372a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orgc4235e2"></a><b>PopBack - Remove the item at the end of the list</b><br />
+<div class="outline-text-5" id="text-2-3-6-3">
+<p>
+<b>Scenario 1:</b> If there's only 1 item in the list, then follow the "Removing the
+LAST ITEM in the list" steps above.
+</p>
+
+<p>
+<b>Scenario 2:</b> If the list has more than 1 item in it, then follow this.
+</p>
+
+<p>
+First, the list begins in a state with nodes already stored:
+</p>
+
+
+<div id="orgfc3ce44" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+We want to assign a new <code>ptrLast</code> - whatever node is before the last one becomes
+the new last:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrLast = <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrLast-&gt;ptrPrev;
+</pre>
+</div>
+
+<p>
+Then we can delete the "old last" item, and set the "new last"'s <code>ptrNext</code> to
+nullptr:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">delete</span> <span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrLast-&gt;ptrNext;
+<span style="color: #3a81c3; font-weight: bold;">this</span>-&gt;ptrLast-&gt;ptrNext = <span style="color: #4e3163;">nullptr</span>;
+</pre>
+</div>
+
+
+<div id="orgd5de66c" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/popback.png" alt="popback.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="org7334fa1">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orga5b4d6c"></a><b>PopAt - Remove an item from the middle of the list</b><br />
+<div class="outline-text-5" id="text-2-3-6-4">
+<p>
+<b>Scenario 1:</b> If there's only 1 item in the list, then follow the "Removing the
+LAST ITEM in the list" steps above.
+</p>
+
+<p>
+<b>Scenario 2:</b> If the list has more than 1 item in it, then follow this.
+</p>
+
+<p>
+First, the list begins in a state with nodes already stored:
+</p>
+
+
+<div id="org5bb3208" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/initiallist.png" alt="initiallist.png" />
+</p>
+</div>
+
+<p>
+We need to use a <b>walker</b> to get to the index that we want to remove. Then, we
+can update the item <i>before</i> and <i>after</i> the <code>walker</code> to point to each other.
+</p>
+
+
+<p>
+With aliases:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>T<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">before</span> = walker-&gt;ptrPrev;
+<span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span>T<span style="color: #3a81c3;">&gt;</span>* <span style="color: #715ab1;">after</span> = walker-&gt;ptrNext;
+before-&gt;ptrNext = after;
+after-&gt;ptrPrev = before;
+</pre>
+</div>
+
+<p>
+Without aliases:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">walker-&gt;ptrPrev-&gt;ptrNext = walker-&gt;ptrNext;
+walker-&gt;ptrNext-&gt;ptrPrev = walker-&gt;ptrPrev;
+</pre>
+</div>
+
+<p>
+We then delete the Node at the <code>walker</code> location and we're done.
+</p>
+
+
+<div id="org4e4cc27" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/popat.png" alt="popat.png" />
+</p>
+</div>
+
+
+<div id="orga73a07a" class="figure">
+<p><img src="../../images/bytopic/datastructure-linkedlist/new-node2.png" alt="new-node2.png" />
+</p>
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 23:21</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 23:26 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org3f4102b">1. <b>OK but how does that relate to <i>this</i> class?</b></a></li>
+<li><a href="#org36c1934">2. <b>Example: Spotify</b></a></li>
+<li><a href="#orgbe814ee">3. <b>Additional APIs</b></a></li>
+</ul>
+</div>
+</div>
+
+<div id="org6f21dea" class="figure">
+<p><img src="../../images/bytopic/datastructures/shopkeep.png" alt="shopkeep.png" />
+</p>
+</div>
+
+<p>
+For a moment, let's forget about computers and think about an old timey shop
+ran by one fella. Let's call this enthusiastic entrepreneur "Stan", and he
+sells snacks. What kind of data does he have access to, as he sells items
+to customers?
+</p>
+
+<p>
+He probably keeps a log of inventory - how much of each item he's bought. He can
+see from how much has sold, which items are popular and what he needs to order
+more of. Perhaps the Butterscotch Bars are very popular so he needs to make
+sure to order double the stock to keep up with demand.
+</p>
+
+<div class="LATEX" id="org8f882e1">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+If it's just ole' Stan here manning the shoppe, perhaps he notices patterns
+as well - little Sally tends to buy Nickel Candies after school, so whenever
+he sees her he knows what she's going to order.
+</p>
+
+<p>
+Larry the Lad likes buying Cinnamon Firecrackers, but he buys Lemondrop Llamas
+on Fridays. Good ole' Stan asks Larry the Lad, "So when do you have a hankerin'
+for these Llamas?" and Larry the Lad tells Stan, "I visit my grand pappy's house
+on Fridays, and he sure likes them Lemondrops!". With or without that
+context, Stan can still see the pattern of Larry the Lady purchasing Cinnamon
+Firecrackers on Monday and Wednesday, and Lemondrop Llamas on Friday.
+</p>
+
+<div class="LATEX" id="orgddd1d01">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+The longer he runs the shoppe and the more regular customers he gets, he keeps
+a mental note of the patterns of his customers. And for a small olde timey
+shoppe like his, this can create good customer service, perhaps he offers a
+more customized experience than his competitor, Big City Candy Co.
+</p>
+
+<p>
+Back to the modern day&#x2026;
+</p>
+
+
+
+<div id="orgf577899" class="figure">
+<p><img src="../../images/bytopic/datastructures/shopkeep2.png" alt="shopkeep2.png" />
+</p>
+</div>
+
+<p>
+Virtually everything we do on the internet generates data, whether we are
+actively providing data or not. Merely just <i>browsing</i> websites generates data
+that companies use to optimize sales or ad revenue. Some pages track where your
+mouse cursor sits while you visit a page, because people often point their
+mouse cursor to what they're reading - this data creates a heat map that
+companies can use to figure out the best layout for their pages to funnel
+potential customers to where they want them.
+</p>
+
+<div class="LATEX" id="orgefda297">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Even in-person systems we use are digitized and recording data. When you
+purchase something with a card at a store, they can keep a record for you as
+a customer and relate your purchases to that card - even better if you have
+a "super saver" type membership card as well.
+</p>
+
+<div class="LATEX" id="org94d58ef">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+Scrolling through social media? Which ads do you pause over? Maybe you got
+distracted by your dog, but the data shows potential interest - you spent a
+few seconds longer looking at <i>this</i> ad over the <i>other</i> ads. (And if you click
+the ad, then they really have a lead!) And of course your order history can be
+used to figure out what to market to you and when.
+</p>
+
+<div class="LATEX" id="orgc3972ad">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+As you carry your phone around with you, location data is often tracked. When
+you get together with a friend, you might start seeing ads influenced by your
+friend - you're hanging out, so perhaps <i>their ads</i> will appeal to <i>you</i>.
+</p>
+
+<div class="LATEX" id="org62bf2b8">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+With the speed of the internet and relatively cheap cost of storage, data is
+being tracked all the time, and in large quantities. "Big Data", as well as
+using Machine Learning to do what Good Ole' Stan does, are part of our modern
+tech landscape.
+</p>
+
+<p>
+~
+</p>
+<div id="outline-container-org3f4102b" class="outline-2">
+<h2 id="org3f4102b"><span class="section-number-2">1.</span> <b>OK but how does that relate to <i>this</i> class?</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Data needs to be stored, and while long-term storage means putting it in some
+kind of database, receiving data to save, or pulling data to crunch, requires
+software at some level. We need to be able to store the data in a
+<b>data structure</b>, and we need to choose the structure that is the most
+<b>efficient</b> for the goals we have - do we prioritize <b>access speed</b> or
+<b>insert speed</b>? Do we want a structure that <b>auto-sorts</b> incoming data so we
+can find records more quickly? What kind of <b>sorting</b> algorithm do we use to
+sort the unsorted data?
+</p>
+
+<p>
+In this class we'll be focusing on common data structures you'll see as a
+software developer - array-based structures, link-based structures,
+binary search trees, hash tables, stacks, and queues. We're going to learn
+<i>how</i> they work, and the efficiency of their functionality. While you probably
+won't be writing these structures from scratch <i>after</i> this course, knowing how
+they work helps you make an informed design decision on what is the best tool
+for the job.
+</p>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-org36c1934" class="outline-2">
+<h2 id="org36c1934"><span class="section-number-2">2.</span> <b>Example: Spotify</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+We can get some kind of idea of the underlying structure of a system by
+looking at the <b>API</b> (Application Programming Interface) that it exposes to the
+outside world. Many modern websites offer APIs in order to allow third parties
+to create helper programs and services that work with the data stored by the
+original service.
+</p>
+
+<p>
+Looking at the Spotify API documentation (<a href="https://developer.spotify.com/documentation/web-api">https://developer.spotify.com/documentation/web-api</a>), we can see several
+main "objects" it provides:
+</p>
+
+
+<div class="org-src-container">
+<pre class="src src-artist">1. Albums       6. Episodes     11. Search
+2. Artists      7. Genres       12. Shows
+3. Audiobooks   8. Markets      13. Tracks
+4. Categories   9. Player       14. Users
+5. Chapters     10. Playlists
+</pre>
+</div>
+
+
+<p>
+If you click on one of the objects, it will show an example of requests that an
+external program can call, such as <b>Get Album</b>, <b>Get Album Tracks</b>,
+<b>Save Albums for Current User</b>, and so on.
+</p>
+
+<p>
+Clicking on a request type will also show a <b>Response Sample</b>, which shows
+what kind of information may be returned with a call, such as <b>Get Album</b>:
+</p>
+
+<div class="LATEX" id="orgc8f908a">
+<p>
+\newpage
+</p>
+
+</div>
+
+
+<div class="org-src-container">
+<label class="org-src-name"><span class="listing-number">Listing 1: </span>Example response data from the Spotify API documentation</label><pre class="src src-json"><span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">"album_type"</span>: <span style="color: #2d9574;">"compilation"</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"total_tracks"</span>: <span style="color: #4e3163;">9</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"available_markets"</span>: <span style="color: #6c3163;">[</span> <span style="color: #2d9574;">"CA"</span>, <span style="color: #2d9574;">"BR"</span>, <span style="color: #2d9574;">"IT"</span> <span style="color: #6c3163;">]</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"id"</span>: <span style="color: #2d9574;">"2up3OPMp9Tb4dAKM2erWXQ"</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"images"</span>: <span style="color: #6c3163;">[</span>
+    <span style="color: #2d9574;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">"url"</span>: <span style="color: #2d9574;">"https://i.scdn.co/image/ab676..."</span>,
+      <span style="color: #3a81c3; font-weight: bold;">"height"</span>: <span style="color: #4e3163;">300</span>, <span style="color: #3a81c3; font-weight: bold;">"width"</span>: <span style="color: #4e3163;">300</span>
+    <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">]</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"release_date"</span>: <span style="color: #2d9574;">"1981-12"</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"type"</span>: <span style="color: #2d9574;">"album"</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"artists"</span>: <span style="color: #6c3163;">[</span>
+    <span style="color: #2d9574;">{</span> <span style="color: #3a81c3; font-weight: bold;">"id"</span>: <span style="color: #2d9574;">"string"</span>, <span style="color: #3a81c3; font-weight: bold;">"name"</span>: <span style="color: #2d9574;">"string"</span>, <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">]</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"tracks"</span>: <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">"total"</span>: <span style="color: #4e3163;">4</span>,
+    <span style="color: #3a81c3; font-weight: bold;">"href"</span>: <span style="color: #2d9574;">"https://api.spotify.com/v1/me/shows?offset=0&amp;limit=20"</span>,
+    <span style="color: #3a81c3; font-weight: bold;">"next"</span>: <span style="color: #2d9574;">"https://api.spotify.com/v1/me/shows?offset=1&amp;limit=1"</span>,
+    <span style="color: #3a81c3; font-weight: bold;">"previous"</span>: <span style="color: #2d9574;">"https://api.spotify.com/v1/me/shows?offset=1&amp;limit=1"</span>
+  <span style="color: #6c3163;">}</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"copyrights"</span>: <span style="color: #6c3163;">[</span>
+    <span style="color: #2d9574;">{</span> <span style="color: #3a81c3; font-weight: bold;">"text"</span>: <span style="color: #2d9574;">"string"</span>, <span style="color: #3a81c3; font-weight: bold;">"type"</span>: <span style="color: #2d9574;">"string"</span> <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">]</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"genres"</span>: <span style="color: #6c3163;">[</span> <span style="color: #2d9574;">"Egg punk"</span>, <span style="color: #2d9574;">"Noise rock"</span> <span style="color: #6c3163;">]</span>,
+  <span style="color: #3a81c3; font-weight: bold;">"popularity"</span>: <span style="color: #4e3163;">0</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The data and the form it's returned in via API response isn't necessarily how
+the data is stored in the database itself, or how the data is stored in objects
+when worked on by the Spotify servers themselves. Usually, API systems pulls
+data from multiple sources and bundles it together to return as a response.
+But, this can at least give us some idea of how the actual system may
+be organized.
+</p>
+
+
+<div id="orga4abfcb" class="figure">
+<p><img src="../../images/bytopic/datastructures/spotify.png" alt="spotify.png" />
+</p>
+</div>
+
+<p>
+This is just a small example, containing a "Music" section (Artist, Album,
+Track) and a "User" section (User, Playlist). The arrows show relationships
+<i>between</i> the objects. But this diagram is also lacking any of the back-end
+functionality that helps everything actually <i>do</i> something. On their own, it's
+just data stored somewhere. A program has to be written around it.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgbe814ee" class="outline-2">
+<h2 id="orgbe814ee"><span class="section-number-2">3.</span> <b>Additional APIs</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+In the Tech Literacy assignment you will brainstorm about data used for
+specific types of software. You may want to reference the API pages for these
+common apps for ideas:
+</p>
+
+<ul class="org-ul">
+<li>Instagram: <a href="https://developers.facebook.com/docs/instagram-api/reference">https://developers.facebook.com/docs/instagram-api/reference</a></li>
+<li>Canvas LMS: <a href="https://canvas.instructure.com/doc/api/all_resources.html">https://canvas.instructure.com/doc/api/all_resources.html</a></li>
+<li>Grubhub: <a href="https://developer.grubhub.com/">https://developer.grubhub.com/</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 23:26</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

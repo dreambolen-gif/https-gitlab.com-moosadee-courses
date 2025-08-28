@@ -1,3 +1,7 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 Basically, I come from industry where I worked as a software
 developer. I think it is reasonable to expect that students will have
 access to their textbooks, their IDE to write code, other people, AI,

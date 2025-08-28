@@ -1,0 +1,462 @@
+#+HTML_HEAD: <style type='text/css'> body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } </style>
+#+HTML_HEAD: <style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+#+HTML_HEAD: <style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+#+HTML_HEAD: <style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+#+HTML_HEAD: <style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+#+HTML_HEAD: <style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+
+#+HTML_HEAD: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+#+HTML_HEAD: <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+#+HTML_HEAD: <script>hljs.initHighlightingOnLoad();</script>
+
+* Assignment and policy info
+
+- Assignment info:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads][Practice and Graded programs]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads][Resubmission and regrading policy and procedure]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads][Due dates and available until dates]]
+- How To:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads][Build and Run your program in VS Code]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads][Turn in your lab]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads][Use Git and VS Code]]
+- Quick reference:
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads][CS 200 code reference]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads][C++ program arguments]]
+  - Debugging with [[https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads][gdb]] / [[https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads][lldb]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads][Common issues on Mac]]
+- Links:
+  - [[https://moosadee.gitlab.io/courses/][R.W.'s courses homepage]]
+  - [[https://gitlab.com/moosadee/courses/-/blob/main/current/share/student-repo/wk10_Recursion/instructions.org][Assignment direct link]]
+
+# ------------------------------------------------------------------------------
+
+* Included files:
+
+#+BEGIN_SRC
+xyz
+├── graded_program
+#+END_SRC
+
+# ------------------------------------------------------------------------------
+
+* Practice programs
+
+** Practice 1 - Count Up
+
+*** Starter code
+
+#+BEGIN_SRC cpp
+  #include <iostream>
+  using namespace std;
+
+  void CountUp_Iterative( int start, int end )
+  {
+      // TODO: Implement me!
+  }
+
+  void CountUp_Recursive( int start, int end )
+  {
+      // TODO: Implement me!
+  }
+
+  int main()
+  {
+      // Manual tests :) You'll have to verify the output when running
+      cout << "CountUp_Iterative( 2, 5 ): ";
+      CountUp_Iterative( 2, 5 );
+      cout << endl;
+
+      cout << "CountUp_Recursive( 2, 5 ): ";
+      CountUp_Recursive( 2, 5 );
+      cout << endl << endl;
+
+      cout << "CountUp_Iterative( 10, 20 ): ";
+      CountUp_Iterative( 10, 20 );
+      cout << endl;
+
+      cout << "CountUp_Recursive( 10, 20 ): ";
+      CountUp_Recursive( 10, 20 );
+      cout << endl;
+
+      return 0;
+  }
+#+END_SRC
+
+*** Reference
+
+A recursive function must have at least one terminating case and recursive case.
+
+*** Example output
+
+#+BEGIN_SRC terminal
+CountUp_Iterative( 2, 5 ): 2 3 4 5
+CountUp_Recursive( 2, 5 ): 2 3 4 5
+
+CountUp_Iterative( 10, 20 ): 10 11 12 13 14 15 16 17 18 19 20
+CountUp_Recursive( 10, 20 ): 10 11 12 13 14 15 16 17 18 19 20
+#+END_SRC
+
+*** Instructions
+
+For this program you will implement two functions, one counts up using a loop (=CountUp_Iterative=) and the other one counts up using recursion (=CountUp_Recursive=).
+
+Both functions take in a =start= value and an =end= value and are meant to display the numbers between =start= and =end=, inclusive.
+
+**** Iterative version
+A for loop is probably the easiest here.
+
+**** Recursive version
+Follow this line of logic to generalize and implement the recursive version of the function:
+
+- "What is CountUp( 2, 5 )?"
+- "It's 2, then CountUp( 3, 5 )."
+- "What's CountUp( 3, 5 )?"
+- "It's 3, then CountUp( 4, 5 )."
+- "What's CountUp( 4, 5 )?"
+- "It's 4, then CountUp( 5, 5 )."
+- "What's CountUp( 5, 5 )?"
+- "It's 5, then CountUp( 6, 5 )."
+- "What's CountUp( 6, 5 )?"
+- "Nothing, we've hit the terminating case."
+
+# ------------------------------------------------------------------------------
+
+** Practice 2 - A...B...C...
+
+*** Starter code
+
+#+BEGIN_SRC cpp
+  #include <iostream>
+  using namespace std;
+
+  string Abc_Iterative( char start, char end )
+  {
+      string built_string = "";
+      // TODO: Implement me!
+      return built_string;
+  }
+
+  string Abc_Recursive( char start, char end )
+  {
+      // TODO: Implement me!
+      return "X"; // TODO: Remove this line of code, it's a placeholder!
+  }
+
+  void Test_Abc();
+
+  int main()
+  {
+      cout << "MANUAL TESTS:" << endl;
+      cout << "Abc_Iterative( 'A', 'G' ): " << Abc_Iterative( 'A', 'G' ) << endl;
+      cout << "Abc_Recursive( 'A', 'G' ): " << Abc_Recursive( 'A', 'G' ) << endl;
+      cout << endl;
+      cout << "Abc_Iterative( 'm', 'p' ): " << Abc_Iterative( 'm', 'p' ) << endl;
+      cout << "Abc_Recursive( 'm', 'p' ): " << Abc_Recursive( 'm', 'p' ) << endl;
+      cout << endl;
+
+      return 0;
+  }
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+MANUAL TESTS:
+Abc_Iterative( 'A', 'G' ): ABCDEFG
+Abc_Recursive( 'A', 'G' ): ABCDEFG
+
+Abc_Iterative( 'm', 'p' ): mnop
+Abc_Recursive( 'm', 'p' ): mnop
+
+AUTOMATED TESTS:
+[PASS]  TEST 1, Abc_Recursive(a, f, "") = [abcdef]
+[PASS]  TEST 2, Abc_Recursive(C, G, "") = [CDEFG]
+#+END_SRC
+
+*** Instructions
+
+For these functions they take in a =start= letter and an =end= letter. The functions are supposed to return a string that contains all the letters between the start and end letter, inclusive.
+
+**** Iterative version
+Use a for loop with a =char i= counter, you can use =i++= to move to the next letter. Add on to the =built_string= and make sure it's returned at the end of the function.
+
+**** Recursive version
+Follow this line of logic to generalize and implement the recursive version of the function:
+
+- "What is Abc( 'A', 'D' )?"
+- "It's A + Abc( 'B', 'D' )."
+- "What is Abc( 'B', 'D' )?"
+- "It's B + Abc( 'C', 'D' )."
+- "What is Abc( 'C', 'D' )?"
+- "It's C + Abc( 'D', 'D' )."
+- "What is Abc( 'D', 'D' )?"
+- "It's D + Abc( 'E', 'D' )."
+- "What is Abc( 'E', 'D' )?"
+- "Hit a terminating case - return an empty character ''."
+
+# ------------------------------------------------------------------------------
+
+
+** Practice 3 - Count letter
+
+*** Starter code
+
+#+BEGIN_SRC cpp
+  #include <iostream>
+  using namespace std;
+
+  int CountLetter_Iterative( string text, char letter_to_count )
+  {
+      int total_letter = 0;
+      // TODO: Implement me!
+      return total_letter;
+  }
+
+  int CountLetter_Recursive( string text, char letter_to_count, size_t i )
+  {
+      // TODO: Implement me!
+      return 0; // TODO: Remove this line of code, it's a placeholder!
+  }
+
+  int main()
+  {
+      cout << "MANUAL TESTS:" << endl;
+      cout << "CountLetter_Iterative( \"Hello dello!\", 'e' ): "
+           << CountLetter_Iterative( "Hello dello!", 'e' ) << endl;
+      cout << "CountLetter_Recursive( \"Hello dello!\", 'e' ): "
+           << CountLetter_Recursive( "Hello dello!", 'e', 0 ) << endl;
+      cout << endl;
+      cout << "CountLetter_Iterative( \"abcd\", 'z' ): "
+           << CountLetter_Iterative( "abcd", 'z' ) << endl;
+      cout << "CountLetter_Recursive( \"abcd\", 'z' ): "
+           << CountLetter_Recursive( "abcd", 'z', 0 ) << endl;
+      cout << endl;
+
+      return 0;
+  }
+
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+MANUAL TESTS:
+CountLetter_Iterative( "Hello dello!", 'e' ): 2
+CountLetter_Recursive( "Hello dello!", 'e' ): 2
+
+CountLetter_Iterative( "abcd", 'z' ): 0
+CountLetter_Recursive( "abcd", 'z' ): 0
+
+AUTOMATED TESTS:
+[PASS]  TEST 1, CountLetter_Recursive("aabbcc", 'a', 0) = [2]
+[PASS]  TEST 2, CountLetter_Recursive("onethree", 'e', 0) = [3]
+[PASS]  TEST 3, CountLetter_Recursive("xyz", 'X', 0) = [0]
+#+END_SRC
+
+*** Instructions
+
+For these functions they take in a =text= string and a =letter_to_count= character. The recursive function has an extra variable =i= to mark the current position (if we didn't have this, we'd have to chop up =text= each time, which is also a viable strategy.)
+
+**** Iterative version
+You can iterate over all of the letters of a string like an array. Use =text.size()= to get its size and =text[i]= to access a single letter. If the current letter at =text[i]= matches the =letter_to_count=, then add 1 to your total counter.
+
+**** Recursive version
+Follow this line of logic to generalize and implement the recursive version of the function:
+
+- "What is CountLetter( "hello", 'l', 0 )?"
+- "I don't see an 'l' at position 0, so it's 0 + CountLetter( "hello", 'e', 1 )."
+- "What is CountLetter( "hello", 'l', 1 )?"
+- "I don't see an 'l' at position 1, so it's 0 + CountLetter( "hello", 'e', 2 )."
+- "What is CountLetter( "hello", 'l', 2 )?"
+- "There is an 'l' at this position, so it's 1 + CountLetter( "hello", 'e', 3 )."
+- "What is CountLetter( "hello", 'l', 3 )?"
+- "There is an 'l' at this position, so it's 1 + CountLetter( "hello", 'e', 4 )."
+- "What is CountLetter( "hello", 'l', 4 )?"
+- "I don't see an 'l' at position 1, so it's 0 + CountLetter( "hello", 'e', 5 )."
+- "What is CountLetter( "hello", 'l', 5 )?"
+- "This is past the end of the size of the string, so return 0."
+
+| letter | index |
+|--------|-------|
+| h      | 0     |
+| e      | 1     |
+| l      | 2     |
+| l      | 3     |
+| o      | 4     |
+
+
+# ------------------------------------------------------------------------------
+
+** Practice 4 - Factorial
+
+*** Starter code
+
+#+BEGIN_SRC cpp
+  #include <iostream>
+  using namespace std;
+
+  int Factorial_Iterative( int n )
+  {
+      int product = 1;
+      // TODO: Implement me!
+      return product;
+  }
+
+  int Factorial_Recursive( int n )
+  {
+      // TODO: Implement me!
+      return 0; // TODO: Remove this line of code, it's a placeholder!
+  }
+
+  int main()
+  {
+      cout << "MANUAL TESTS:" << endl;
+      cout << "Factorial_Iterative( 0 ): " << Factorial_Iterative( 0 ) << endl;
+      cout << "Factorial_Recursive( 0 ): " << Factorial_Recursive( 0 ) << endl;
+      cout << endl;
+      cout << "Factorial_Iterative( 1 ): " << Factorial_Iterative( 1 ) << endl;
+      cout << "Factorial_Recursive( 1 ): " << Factorial_Recursive( 1 ) << endl;
+      cout << endl;
+      cout << "Factorial_Iterative( 3 ): " << Factorial_Iterative( 3 ) << endl;
+      cout << "Factorial_Recursive( 3 ): " << Factorial_Recursive( 3 ) << endl;
+      cout << endl;
+      cout << "Factorial_Iterative( 5 ): " << Factorial_Iterative( 5 ) << endl;
+      cout << "Factorial_Recursive( 5 ): " << Factorial_Recursive( 5 ) << endl;
+      cout << endl;
+
+      return 0;
+  }
+
+#+END_SRC
+
+*** Example output
+
+#+BEGIN_SRC terminal
+MANUAL TESTS:
+Factorial_Iterative( 0 ): 1
+Factorial_Recursive( 0 ): 1
+
+Factorial_Iterative( 1 ): 1
+Factorial_Recursive( 1 ): 1
+
+Factorial_Iterative( 3 ): 6
+Factorial_Recursive( 3 ): 6
+
+Factorial_Iterative( 5 ): 120
+Factorial_Recursive( 5 ): 120
+
+AUTOMATED TESTS:
+[PASS]  TEST 1, Factorial_Recursive(0) = [1]
+[PASS]  TEST 2, Factorial_Recursive(1) = [1]
+[PASS]  TEST 3, Factorial_Recursive(3) = [6]
+[PASS]  TEST 4, Factorial_Recursive(5) = [120]
+#+END_SRC
+
+*** Instructions
+
+For these functions we calculate n!, where n! = n * (n-1) * (n-2) * ... * 2 * 1.
+
+Note that you can have either one or two terminating cases:
+- 1! = 1
+- 0! = 1
+
+Technically you can use just the "0! = 1" as a terminating case but that gives you an extra function call when running the recursive version.
+
+**** Iterative version
+Use a for loop to iterate over the range of numbers (n to 1) and multiply them onto the =product=.
+
+**** Recursive version
+Follow this line of logic to generalize and implement the recursive version of the function:
+
+- "What is Fac(3) ?"
+- "It is 3 * Fac(2)"
+- "What is Fac(2) ?"
+- "It is 2 * Fac(1)"
+- "What is Fac(1) ?"
+- "(Terminating case) It is 1."
+
+
+# ------------------------------------------------------------------------------
+
+* Graded programs
+
+** Graded program 1
+
+*** Starter code
+
+*** Example output
+
+Running the program:
+
+#+BEGIN_SRC terminal
+/
+ home/
+  school/
+   english/
+    essay1.txt
+    essay2.txt
+   compsci/
+    homeworkA.cpp
+    homeworkB.cpp
+  projects/
+   my_game/
+    game.cpp
+
+Enter name of FILE or FOLDER to find, or QUIT to stop: homeworkA.cpp
+Path: /home/school/compsci/homeworkA.cpp
+
+Enter name of FILE or FOLDER to find, or QUIT to stop: notthere.txt
+Path:
+
+Enter name of FILE or FOLDER to find, or QUIT to stop: QUIT
+#+END_SRC
+
+Running the tests:
+
+#+BEGIN_SRC terminal
+[PASS]   FindFile( ptr_root, "FOL" ) = "ROOTFOLDER/"
+[PASS]   FindFile( ptr_root, "CHILDFOLD" ) = "ROOTFOLDER/CHILDFOLDER/"
+[PASS]   FindFile( ptr_root, "CHILDFIL" ) = "ROOTFOLDER/CHILDFILE.TXT"
+[PASS]   FindFile( ptr_root, "FILEB" ) = "ROOTFOLDER/FOLDER2/FILEB.TXT"
+[PASS]   FindFile( ptr_root, "ZZZZ" ) = ""
+#+END_SRC
+
+*** Instructions
+
+You'll be working in **Functions.cpp** for this assignment, but you will be working with the =FilesystemNode= class. This item represents either a FILE or a FOLDER on a hard drive.
+
+=FilesystemNode= contains the following member variables:
+- =string name=, the name of the folder or file.
+- =node_type=, which will either be =NodeType::FOLDER= or =NodeType::FILE=.
+- =vector<shared_ptr<FilesystemNode>> contents;=, if this node is a FOLDER then it may contain other files and folders - other nodes.
+
+
+**** =void DisplayContents( shared_ptr<FilesystemNode> current_node, int tab )=
+This function is already implemented and you can use it for reference, though the implementation of FindFile won't be exactly the same. The way this function works is to display the =current_node= name then use a **loop** to iterate through all of its child nodes. It then **recurses** into each child node if that node is a folder.
+
+
+**** =string FindFile( shared_ptr<FilesystemNode> current_node, string find_me )=
+#+BEGIN_SRC
+INPUT PARAMETERS:
+@param    =current_node=    Pointer to the current file/folder node we're looking at
+@param    =find_me=         Partial name of file/folder we're looking for
+
+RETURN:
+@return                     Returns the path to the file/folder we're searching for, uses recursion.
+#+END_SRC
+
+1. If the current node's name has a partial match with the =find_me= parameter, then
+    - RETURN this current node's name as the result.
+    - PARTIAL STRING MATCH: =if ( current_node->name.find( find_me ) != string::npos )=
+    This is true if the name contains =find_me= anywhere within.
+
+2. Afterwards, use a loop to iterate over all of the current node's contents. Within the loop:
+    - RECURSE to the FindFile function, passing in this CHILD node and the =find_me= data. STORE the result in a string variable.
+    - IF the result is NOT an empty string "", then we've found the file: Return =current_node->name + result=.
+
+3. After the for loop, this means nothing was found in this recursive branch. In this case, just return an empty string "".
+
+

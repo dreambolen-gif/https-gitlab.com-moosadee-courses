@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 14:53 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org10f52b7">1. <b>Debugging strategies</b></a></li>
+<li><a href="#org286f95e">2. <b>Error message #1 (name = Rachel;)</b></a></li>
+<li><a href="#org9a182f1">3. <b>Error message #2 (float price = $9.99;)</b></a></li>
+<li><a href="#orgbffd037">4. <b>Error message #3 (adding a and b)</b></a></li>
+<li><a href="#orgcf7a68b">5. <b>Logic errors and basic techniques</b></a></li>
+<li><a href="#org0c78886">6. <b>Additional tips</b></a></li>
+</ul>
+</div>
+</div>
+<p>
+Being able to read and interpret error messages is really important
+in programming. Especially when just starting off, you will be
+making a lot of <b>syntax errors</b> until you learn the language better.
+</p>
+
+<p>
+Make sure you're reading the error messages that the compiler gives
+you. Usually it will give you a <b>line number</b> you can check, as well
+as a message to try to explain why the compiler doesn't understand.
+The messages can be a bit cryptic sometimes, but you can usually do
+a search and find forum posts explaining how to fix the error.
+</p>
+
+<p>
+Make sure to take your own notes while going through the concept
+introduction! That way you can refer back to this information more
+easily!
+</p>
+
+<div class="LATEX" id="orgdcaed68">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+<div id="outline-container-org10f52b7" class="outline-2">
+<h2 id="org10f52b7"><span class="section-number-2">1.</span> <b>Debugging strategies</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="org14ee784" class="figure">
+<p><img src="../../images/general/coding-strategy.png" alt="coding-strategy.png" />
+</p>
+</div>
+
+<p>
+I have been programming for over two decades. Beyond learning
+programming syntax, part of software development is also learning
+how to approach challenges and how to analyze problems.
+</p>
+
+<p>
+Early on, it's important to minimize bugs in your code so you don't
+have too many things to fix at once. Here are some important
+strategies I highly recommend you use to minimize <b>coding
+headaches</b>.
+</p>
+
+<div class="LATEX" id="org73456e5">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org286f95e" class="outline-2">
+<h2 id="org286f95e"><span class="section-number-2">2.</span> <b>Error message #1 (name = Rachel;)</b></h2>
+<div class="outline-text-2" id="text-2">
+
+<div id="org3163c8b" class="figure">
+<p><img src="../../images/general/nocomp.png" alt="nocomp.png" />
+</p>
+</div>
+
+<p>
+While trying to build some code, the following error is generated:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-nil">error: use of undeclared identifier 'Rachel'
+  name = Rachel;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>What does this error describe?
+<ol class="org-ol">
+<li>The compiler dislikes Rachel personally and will not allow them
+to write any C++ code.</li>
+<li>The compiler is expecting there to be a variable named Rachel
+that it can copy the value of into the name variable.</li>
+
+<li>The compiler thinks the name variable should be in double
+quotes because it is a string.</li>
+</ol></li>
+</ul>
+
+
+<ul class="org-ul">
+<li>Can you tell what the programmer's original intention was with
+this line of code?
+
+<ol class="org-ol">
+<li>To copy the value from the Rachel variable into the variable
+name.</li>
+
+<li>To assign the name Rachel to the variable name.</li>
+</ol></li>
+</ul>
+
+
+<ul class="org-ul">
+<li>The programmer probably wanted Rachel to be a string literal, a
+value to store into name. They probably didn't intend to create a
+variable named Rachel. So how could this be fixed?
+
+<ol class="org-ol">
+<li><p>
+Change the code to&#x2026;
+</p>
+<div class="org-src-container">
+<pre class="src src-nil">string Rachel;
+name = Rachel;
+</pre>
+</div></li>
+<li><p>
+Change the code to
+</p>
+<div class="org-src-container">
+<pre class="src src-nil">name = "Rachel";
+</pre>
+</div></li>
+</ol></li>
+</ul>
+
+
+<div class="LATEX" id="org89a6b23">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9a182f1" class="outline-2">
+<h2 id="org9a182f1"><span class="section-number-2">3.</span> <b>Error message #2 (float price = $9.99;)</b></h2>
+<div class="outline-text-2" id="text-3">
+
+<div id="orgfb3dff3" class="figure">
+<p><img src="../../images/general/nocomp.png" alt="nocomp.png" />
+</p>
+</div>
+
+<p>
+While trying to build some code, the following error is generated:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-nil">main.cpp:7:13: error: expected ';' after expression
+  float price = $9.99;
+            ^
+            ;
+main.cpp:7:11: error: use of undeclared identifier '$9'
+  float price = $9.99;
+</pre>
+</div>
+
+<p>
+These errors don't point to the actual issue with the code, but the
+compiler doesn't know how to read what has been written. Let's look
+at the errors and try to track down the issue&#x2026;
+</p>
+
+<ul class="org-ul">
+<li>What does the first error mean, from the compiler's point of view?
+<ol class="org-ol">
+<li>The compiler doesn't see the ; at the end of the line.</li>
+<li>The compiler expects there to be a ; after the "price" variable
+name, such as after the = or $9.</li>
+</ol></li>
+
+<li>What does the second error mean, from the compiler's point of view?
+<ol class="org-ol">
+<li>The $9 should be in double quotes.</li>
+<li>No variable named $9 has been declared at the time of usage.</li>
+<li>The $ should be in single quotes.</li>
+</ol></li>
+
+<li>The error messages pop up at the line that is causing a problem,
+but the compiler literally cannot read what we wrote, so it's
+giving us errors that it  sees, but aren't useful to us. Can you
+tell which part of the code is causing an error?
+
+<ol class="org-ol">
+<li>Float values can't have .</li>
+<li>Floats must be set with cin</li>
+<li>Float values can't have $</li>
+</ol></li>
+
+<li>What is the proper way to assign a value of 9.99 to the price variable?
+<ol class="org-ol">
+<li>price = "$9.99";</li>
+<li>price = '$' + 9.99;</li>
+<li>price = 9.99;</li>
+</ol></li>
+</ul>
+
+<div class="LATEX" id="org698b0a5">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgbffd037" class="outline-2">
+<h2 id="orgbffd037"><span class="section-number-2">4.</span> <b>Error message #3 (adding a and b)</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+While trying to build some code, the following error is generated:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-nil">main.cpp:14:3: error: use of undeclared identifier 'c'
+  c = a + b;
+  ^
+main.cpp:15:25: error: use of undeclared identifier 'c'
+  cout &lt;&lt; "Result: " &lt;&lt; c &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+And the program code looks like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6c3163;">#include</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #2d9574;">iostream</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #6c3163;">#include</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #2d9574;">string</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #4e3163;">std</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">main</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">a</span>, <span style="color: #715ab1;">b</span>;
+
+  cout &lt;&lt; <span style="color: #2d9574;">"Enter a: "</span>;
+  cin &gt;&gt; a;
+
+  cout &lt;&lt; <span style="color: #2d9574;">"Enter b: "</span>;
+  cin &gt;&gt; b;
+
+  c = a + b;
+  cout &lt;&lt; <span style="color: #2d9574;">"Result: "</span> &lt;&lt; c &lt;&lt; endl;
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">0</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>What do the error messages mean?
+<ol class="org-ol">
+<li>The compiler is expecting "c" to store the sum of "a" and "b",
+but the data types don't match.</li>
+
+<li>The compiler is expecting there to be a variable named "c" but
+the variable has not been declared.</li>
+
+<li>The compiler doesn't allow variables named "c" because "C" is a
+programming language.</li>
+</ol></li>
+</ul>
+
+
+<ul class="org-ul">
+<li>Can you tell what is wrong with the program?
+<ol class="org-ol">
+<li><p>
+a and b are being input with cin, but c is not. We should add
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">cin &gt;&gt; c;
+</pre>
+</div></li>
+<li><p>
+c is being outputted with the result but it should be "c"
+instead. We should write:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Result: c"</span> &lt;&lt; endl;
+</pre>
+</div></li>
+<li><p>
+a and b are declared as integers, but c is not declared
+anywhere. We should add
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">c</span>;
+</pre>
+</div></li>
+</ol></li>
+
+<li>Can you tell what is wrong with this line of code?
+<ol class="org-ol">
+<li>endl cannot be used with cin statements.</li>
+<li>The cin should be a cout instead.</li>
+<li>The stream operators should be &lt;&lt; instead of &gt;&gt;</li>
+</ol></li>
+</ul>
+
+
+
+<div class="LATEX" id="org5a25079">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgcf7a68b" class="outline-2">
+<h2 id="orgcf7a68b"><span class="section-number-2">5.</span> <b>Logic errors and basic techniques</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+Here are some "oldie" ways to track down errors without an actual debugger:
+</p>
+
+<ul class="org-ul">
+<li><code>cout</code> at each step: If you're trying to figure out where a
+program is crashing, it can be handy to add a cout statement every
+few lines of code to track which step it crashed afterwards.</li>
+
+<li><code>cout</code> variable values: It can also be handy to display the value
+of variables as the program is running to make sure the variables
+are storing the data you're expecting.</li>
+
+<li>adding error checks to your programs: You can add if statements to
+check for errors, such as making sure you don't divide by 0 before
+the division occurs.</li>
+</ul>
+
+<div class="LATEX" id="org8f7701a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org0c78886" class="outline-2">
+<h2 id="org0c78886"><span class="section-number-2">6.</span> <b>Additional tips</b></h2>
+<div class="outline-text-2" id="text-6">
+<ul class="org-ul">
+<li>When you encounter a compile error you should&#x2026; (Multiple answers)
+<ol class="org-ol">
+<li>Look at the line number referenced in the error</li>
+<li>Scream</li>
+<li>Read the error message</li>
+<li>Search for the error message online if you can't tell why the
+error is occurring</li>
+</ol></li>
+</ul>
+
+
+<ul class="org-ul">
+<li>You should always tackle programming assignments by programming
+the <i>entire thing</i> before doing any building or testing - true or
+false?</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 14:53</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

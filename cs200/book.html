@@ -1,0 +1,2405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 16:05 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CS 200: Concepts of Programming using C++ (Fall 2025) CS200 - Intro: High-level Overview</title>
+<meta name="author" content="Rachel Wil Sha &quot;Moose&quot; Singh Rachel Wil Sha &quot;Moose&quot; Singh" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<h1 class="title">CS 200: Concepts of Programming using C++ (Fall 2025) CS200 - Intro: High-level Overview</h1>
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org6fd62bb">1. Fall 2025</a>
+<ul>
+<li><a href="#org0217f6c">1.1. Navigating the course and this book</a></li>
+<li><a href="#orge607219">1.2. Tentative schedule</a></li>
+<li><a href="#org5bd5cde">1.3. Syllabus</a></li>
+<li><a href="#orgfc3c7a5">1.4. JCCC resources for students</a>
+<ul>
+<li><a href="#org7090081">1.4.1. <b>How do I get accommodations? - Access Services</b></a></li>
+<li><a href="#orga558650">1.4.2. <b>What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center</b></a></li>
+<li><a href="#orgd5a2695">1.4.3. <b>Is there someone I can talk to for my degree plan? - Academic Advising</b></a></li>
+<li><a href="#org1d9fe28">1.4.4. <b>Is there someone I can talk to for emotional support? - Personal Counseling</b></a></li>
+<li><a href="#orgf431aba">1.4.5. <b>How do I get a tutor? - The Academic Achievement Center</b></a></li>
+<li><a href="#org0dc4323">1.4.6. <b>What job resources are there? - The Career Development Center</b></a></li>
+<li><a href="#org10dcf6c">1.4.7. <b>How can I report ethical concerns? - Ethics Report Line</b></a></li>
+<li><a href="#org5cf036e">1.4.8. <b>What other student resources are there? - Student Resources Directory</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org0d70498">2. Weekly directory</a>
+<ul>
+<li><a href="#orgb5e84b3">2.1. Week 01 (<b>\weekI</b>) \unitA</a></li>
+</ul>
+</li>
+<li><a href="#org8633bd9">3. Assignment documentation</a>
+<ul>
+<li><a href="#org38861f3">3.1. Concept introductions</a>
+<ul>
+<li><a href="#orgdfa47ff">3.1.1. U01 Intro 1: Welcome to CS 200!</a></li>
+<li><a href="#org000af2d">3.1.2. U01 Intro 2: High-level overview</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<hr />
+
+<ul class="org-ul">
+<li>Rachel Wil Sha Singh's Core C++ Course © 2025 by Rachel Wil Sha Singh
+is licensed under CC BY 4.0. To view a copy of this license,
+visit <a href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</a></li>
+<li>Digital textbooks: <a href="https://moosadee.gitlab.io/courses/">https://moosadee.gitlab.io/courses/</a></li>
+<li>These course documents are written in <b>emacs orgmode</b> and utilizing
+\LaTeX \ and the files can be found here:
+<a href="https://gitlab.com/moosadee/courses">https://gitlab.com/moosadee/courses</a></li>
+<li>Dedicated to a better world, and those who work to try to create one.</li>
+</ul>
+
+
+<div class="LATEX" id="orgd555ff6">
+<p>
+\newpage
+</p>
+
+</div>
+<div id="outline-container-org6fd62bb" class="outline-2">
+<h2 id="org6fd62bb"><span class="section-number-2">1.</span> Fall 2025</h2>
+<div class="outline-text-2" id="text-1">
+</div>
+<div id="outline-container-org0217f6c" class="outline-3">
+<h3 id="org0217f6c"><span class="section-number-3">1.1.</span> Navigating the course and this book</h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+I've written this book in hopes of collecting all of a semester's
+course content in one place. There are a few benefits to this:
+</p>
+<ul class="org-ul">
+<li>Archiving an entire course in one document.</li>
+<li>Students can have a copy of their course to reference afterwards
+and retain access to documentation, labs, lessons, etc.</li>
+<li>Can use CTRL+F to search for keywords throughout the entire
+course.</li>
+<li>Not built with any proprietary tools; the entire book is written
+in emacs' orgmode and stored in a git server.</li>
+</ul>
+
+<p>
+It's a little unorthodox, and I've tried to add in-book links to
+make it behave somewhat like a webpage, but it will still take a
+little getting used to.
+</p>
+
+<p>
+<b>Also note: I will make update and fixes to this book during the semester, so I
+would recommend \textit{not} printing the entire book out until the class is
+done - or just printing small sections at a time.</b>
+</p>
+
+<dl class="org-dl">
+<dt><b>Weekly directory</b></dt><dd>Think of this as the <b>landing page</b> for each
+week of class. Assignments will be given, as well as links to the
+assignment in Canvas and in the Textbook.</dd>
+<dt><b>Assignment documentation</b></dt><dd>Written portions of assignments.
+<dl class="org-dl">
+<dt><b>Concept introductions</b></dt><dd>In Canvas you'll encounter the
+<b>Intro</b> assignments, which contain reading material in a quiz
+format - questions are just meant to review as you're going
+through the material. The text in the quiz comes from the text
+in the book, though in some cases the book will go into more
+detail. The Intro quiz is the minimum you should know.</dd>
+<dt><b>Lab instructions</b></dt><dd>Instructions for the weekly programming labs.</dd>
+<dt><b>Tech literacy</b></dt><dd>The same text and links you'll find in the
+discussion boards on Canvas, if you want to reference the
+material in the future.</dd>
+<dt><b>Semester project</b></dt><dd>Documentation about how to navigate the
+codebase, the Git webpage, and project requirements.</dd>
+</dl></dd>
+<dt><b>Appendix A: Additional resources</b></dt><dd>Instructions on how to use
+and lists of common errors for VS Code, GitLab, git, g++, make,
+gdb, and lldb.</dd>
+<dt><b>Appendix B: Lab starter code</b></dt><dd>The starter code for the labs.
+You will have access to a download of the starter code, but this
+is here in case you want to reference it again outside of class.</dd>
+</dl>
+<p>
+\newpage
+</p>
+</div>
+</div>
+<div id="outline-container-orge607219" class="outline-3">
+<h3 id="orge607219"><span class="section-number-3">1.2.</span> Tentative schedule</h3>
+<div class="outline-text-3" id="text-1-2">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Week</th>
+<th scope="col" class="org-left">Tuesday</th>
+<th scope="col" class="org-left">Topics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1</td>
+<td class="org-left">AUG 26</td>
+<td class="org-left">Unit 00: Welcome, high-level overview</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">2</td>
+<td class="org-left">SEP 02</td>
+<td class="org-left">Unit 01: Setup, programs, variables, I/O</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">3</td>
+<td class="org-left">SEP 09</td>
+<td class="org-left">Unit 02: Control flow - Branching and looping</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">4</td>
+<td class="org-left">SEP 16</td>
+<td class="org-left">Unit 03: Structs</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">5</td>
+<td class="org-left">SEP 23</td>
+<td class="org-left">Unit 04: Strings, file I/O</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">6</td>
+<td class="org-left">SEP 30</td>
+<td class="org-left">Break week :)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">7</td>
+<td class="org-left">OCT 07</td>
+<td class="org-left">Unit 05: Arrays and vectors, Unit 06: Pointers</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">8</td>
+<td class="org-left">OCT 14</td>
+<td class="org-left">Unit 07: Functions</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">9</td>
+<td class="org-left">OCT 21</td>
+<td class="org-left">Unit 08: Classes</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">10</td>
+<td class="org-left">OCT 28</td>
+<td class="org-left">Unit 08: Classes (continued)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">11</td>
+<td class="org-left">NOV 04</td>
+<td class="org-left">Unit 09: Recursion basics</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">12</td>
+<td class="org-left">NOV 11</td>
+<td class="org-left">Unit 10: Searching and sorting algorithms</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">13</td>
+<td class="org-left">NOV 18</td>
+<td class="org-left">Unit 11: Composition and inheritance</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">14</td>
+<td class="org-left">NOV 25</td>
+<td class="org-left">Thanksgiving week</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">15</td>
+<td class="org-left">DEC 02</td>
+<td class="org-left">Exam week</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">16</td>
+<td class="org-left">DEC 09</td>
+<td class="org-left">Finals week</td>
+</tr>
+</tbody>
+</table>
+<p>
+\newpage
+</p>
+</div>
+</div>
+<div id="outline-container-org5bd5cde" class="outline-3">
+<h3 id="org5bd5cde"><span class="section-number-3">1.3.</span> Syllabus</h3>
+<div class="outline-text-3" id="text-1-3">
+</div>
+<div id="outline-container-org42313f6" class="outline-4">
+<h4 id="org42313f6">JOHNSON COUNTY COMMUNITY COLLEGE</h4>
+<div class="outline-text-4" id="text-org42313f6">
+<p>
+<b>COURSE SYLLABUS</b>
+</p>
+
+<p>
+<b>Division Department of <i>(Computer Science/Information Technology)</i></b>
+</p>
+
+<p>
+<b>CS 200: Concepts of Programming Algorithms Using C++</b>
+</p>
+
+<p>
+<b><i>Fall 2025</i></b>
+</p>
+</div>
+<ul class="org-ul">
+<li><a id="org928e46e"></a>Instructor<br />
+<div class="outline-text-5" id="text-org928e46e">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Office:</td>
+<td class="org-left"><b>RC 348H</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Office phone:</td>
+<td class="org-left"><b>(913) 799-3671</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Email:</td>
+<td class="org-left"><b>rsingh13@jccc.edu</b> (PLEASE EMAIL VIA CANVAS INBOX INSTEAD!)</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Office hours:</td>
+<td class="org-left"><b>RC 348H or via Zoom: <a href="https://jccc.zoom.us/my/rachelsingh">https://jccc.zoom.us/my/rachelsingh</a></b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>Tuesdays, 3:00 - 5:30 pm / Thursdays, 12:30 - 3:00 pm</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>This time is meant for students to drop in and ask questions.</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>You do not need to schedule a time with me beforehand.</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>If you'd like to meet at a <i>different</i> time, please email me</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>via Canvas to set up a meeting.</b></td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><a id="orgcb81d30"></a>Course Description<br />
+<div class="outline-text-5" id="text-orgcb81d30">
+<p>
+This course emphasizes problem solving using a high-level programming language and the software development process. Algorithm design and development, programming style, documentation, testing and debugging will be presented. Standard algorithms and data structures will be introduced. Data abstraction and an introduction to object-oriented programming will be studied and used to implement algorithms. 3 hrs. lecture, 2 hrs. lab by arrangement/wk.
+</p>
+</div>
+</li>
+<li><a id="org7b3d309"></a>Course Objectives<br />
+<div class="outline-text-5" id="text-org7b3d309">
+<ol class="org-ol">
+<li>Describe computer systems and examine ethics.</li>
+<li>Solve problems using a disciplined approach to software development.</li>
+<li>Utilize fundamental programming language features.</li>
+<li>Implement procedures.</li>
+<li>Employ fundamental data structures and algorithms.</li>
+<li>Write code using object-oriented techniques.</li>
+<li>Write code according to commonly accepted programming standards.</li>
+<li>Utilize a professional software development environment.</li>
+</ol>
+
+<p>
+Full course catalog and course competencies:
+</p>
+
+<p>
+<a href="https://catalog.jccc.edu/coursedescriptions/cs/#CS_200">https://catalog.jccc.edu/coursedescriptions/cs/#CS_200</a>
+</p>
+</div>
+</li>
+<li><a id="orgd29d420"></a>Course Information<br />
+<div class="outline-text-5" id="text-orgd29d420">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Class Meeting</td>
+<td class="org-left"><b>Section 400, CRN 80880</b></td>
+</tr>
+
+<tr>
+<td class="org-left">Times and Location:</td>
+<td class="org-left"><b>HyFlex delivery</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>Tuesdays/Thursdays, 11:00am - 12:15 pm, RC 361</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Credit Hours:</td>
+<td class="org-left"><b>4 credit hours</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Prerequisites  / corequisites:</td>
+<td class="org-left">(CS 134 with a grade of "C" or higher or CIS 142 with a grade of "C" or higher or department waiver test and MATH 131 or higher) or MATH 241 or Department approval.</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Textbook:</td>
+<td class="org-left"><a href="https://moosadee.gitlab.io/courses/">https://moosadee.gitlab.io/courses/</a></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">(Free PDF/HTML based textbook by the instructor)</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Supplies:</td>
+<td class="org-left"><b>Instructions for set up will be part of the first week or two of class.</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>Zoom</b> (for remote class or office hours)</td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left"><b>IDE: <a href="https://vscodium.com/">VS Codium</a> or <a href="https://code.visualstudio.com/">VS Code</a></b> or vim or emacs if you have experience with those. (We will be building from the terminal, so Visual Studio won't be appropriate.)</td>
+</tr>
+
+<tr>
+<td class="org-left">Windows Tools:</td>
+<td class="org-left"><b>MinGW Compiler (g++), make, gdb debugger, git</b></td>
+</tr>
+
+<tr>
+<td class="org-left">Mac Tools:</td>
+<td class="org-left"><b>XCode (g++/clang compiler), make, lldb debugger, git</b></td>
+</tr>
+
+<tr>
+<td class="org-left">Linux Tools:</td>
+<td class="org-left"><b>g++, make, gdb/lldb, git</b></td>
+</tr>
+
+<tr>
+<td class="org-left">Account:</td>
+<td class="org-left"><b>GitLab (<a href="https://gitlab.com">https://gitlab.com</a>) for semester project</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Computer skills:</td>
+<td class="org-left"><b>Installing software, running software, locating files on your filesystem, writing text documents/exporting to PDF, taking and saving screenshots, editing .txt and plaintext files, navigating websites, using links, sending emails, uploading attachments.</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">Learning skills:</td>
+<td class="org-left"><b>Breaking down problems into smaller parts, organizing your notes, keeping track of due dates, reading, brainstorming, recognizing when additional resources are needed, time management.</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">How to ask questions:</td>
+<td class="org-left"><b>What assignment are you on? What is not happening? What have you tried so far? Provide screenshots.</b></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+\newpage
+</p>
+</div>
+</li>
+</ul>
+</div>
+<div id="outline-container-org617988e" class="outline-4">
+<h4 id="org617988e">Course policies</h4>
+<div class="outline-text-4" id="text-org617988e">
+</div>
+<ul class="org-ul">
+<li><a id="orgfaa9fc2"></a>Attendance<br />
+<ul class="org-ul">
+<li><a id="org5cb1ff2"></a>First week of class<br />
+<div class="outline-text-6" id="text-org5cb1ff2">
+<ul class="org-ul">
+<li>The instructor is required to take attendance for the first week of class and
+enter it into the JCCC system. Any students marked as <i>not in attendance</i>
+during this first week get auto-dropped by the system. If this occurs, you
+will need to file a <i>Reinstatement</i> request.</li>
+
+<li><p>
+View more information on non-attendance and reinstatement here:
+</p>
+
+<p>
+<a href="https://www.jccc.edu/admissions/enrollment/reinstatement.html">https://www.jccc.edu/admissions/enrollment/reinstatement.html</a>
+</p></li>
+
+<li><b>Attendance for the first week of class in my courses count as completing the</b>
+<b>following assignments:</b>
+<ol class="org-ol">
+<li><b>U01 Setup 🛠️ Gitlab username</b>,</li>
+<li><b>U01 Intro 1 🆕 Welcome to CS 200!</b>,</li>
+<li><b>U01 Discussion 1 👋 Introductions!</b>, and</li>
+<li><b>U01 Discussion 2 💬 Study skills and course success overview</b>.</li>
+</ol></li>
+</ul>
+</div>
+</li>
+<li><a id="org74309e3"></a>General attendance<br />
+<div class="outline-text-6" id="text-org74309e3">
+<ul class="org-ul">
+<li>For a <b>HyFlex</b> course there is a scheduled class time and students may choose
+to attend (A) in person in the classroom, (B) remotely via Zoom, or (C) not
+attend the class but watch the archived class Zoom from Canvas.</li>
+<li>I generally count attendance as assignments being completed and turned in
+<b>on Canvas</b>.</li>
+<li>You should work towards staying on-track in the course and not
+fall too far behind - falling behind will make it harder to catch up.</li>
+</ul>
+</div>
+</li>
+<li><a id="org188a936"></a>Extended absenses and Faculty Initiated Withdrawal<br />
+<div class="outline-text-6" id="text-org188a936">
+<ul class="org-ul">
+<li>For short absenses, such as missing one class or one week, you don't need
+to report that to the instructor.
+For longer-term absenses you should reach out and let the instructor know
+how long you'll be away so that a catch-up plan can be set up.</li>
+<li><b>If a student fails to complete assignments for three weeks in a row,</b>
+<b>the instructor <i>may</i> do a Faculty Initiated Withdrawal.</b>
+<b>The instructor will send a warning to the student via Canvas Inbox</b>
+<b>at least one week before a Faculty Initiated Withdrawal.</b></li>
+<li><p>
+For more information see the Student Attendance Operating Procedure:
+</p>
+
+<p>
+<a href="https://www.jccc.edu/about/leadership-governance/policies/students/academic/procedure-attendance.html">jccc.edu/about/leadership-governance/policies/students/academic/procedure-attendance.html</a>
+</p></li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+<li><a id="orgde1b4ad"></a>Late Work and Makeup Policy<br />
+<div class="outline-text-5" id="text-orgde1b4ad">
+<ul class="org-ul">
+<li>Assignments on Canvas are given a <b>due date</b> and an <b>available-until date</b>.
+Students may still turn in assignments after the <i>due date</i>. Once the
+<i>available-until date</i> passes, the assignment will close.</li>
+<li>Assignments turned in after the due date will receive a <i>-1%</i> per day penalty
+to maximum grade.</li>
+<li>Students can resubmit their <b>labs and projects</b> for re-grading as long as the
+<i>available-until</i> date has not passed. If the lab/project was originally
+submitted <i>before</i> the due date (as a good-faith effort), then any subsequent
+submissions after the due date will have the <i>late penalty waived</i>.</li>
+<li>Students can retake the <b>concept introduction</b> assignments as many times
+as they would like. Highest score is saved.</li>
+</ul>
+</div>
+</li>
+<li><a id="orgabd960f"></a>Methods of Evaluation and Grading Scale<br />
+<div class="outline-text-5" id="text-orgabd960f">
+<ul class="org-ul">
+<li>Assignment <b>types</b> are given <b>weights</b>, the sum of all of those assignments
+count toward a portion of your grade. For example, "exercise" assignments are
+worth 10% total, so if you scored 100% on every <i>exercise</i> assignment, then
+you will have +10% to your overall final grade in the course.</li>
+<li>The final grade you end up with in the course is determined based on the sum
+of all assignments and their given weights.</li>
+</ul>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Letter grade</b></th>
+<th scope="col" class="org-right"><b>Minimum (Inclusive)</b></th>
+<th scope="col" class="org-right"><b>Maximum (Exclusive)</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">A</td>
+<td class="org-right">89.5%</td>
+<td class="org-right">no cap</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">B</td>
+<td class="org-right">79.5%</td>
+<td class="org-right">89.5%</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">C</td>
+<td class="org-right">69.5%</td>
+<td class="org-right">79.5%</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">D</td>
+<td class="org-right">59.5%</td>
+<td class="org-right">9.5%</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">F</td>
+<td class="org-right">0%</td>
+<td class="org-right">59.5%</td>
+</tr>
+</tbody>
+</table>
+
+<ul class="org-ul">
+<li>If you complete all coursework you will probably end up with an <i>A</i> or <i>B</i>.
+Generally, students that score lower are missing a significant amount of
+their coursework.</li>
+</ul>
+
+<p>
+\newpage
+</p>
+</div>
+<ul class="org-ul">
+<li><a id="org6e892e9"></a>Assignment types and weights<br />
+<div class="outline-text-6" id="text-org6e892e9">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right"><b>Weight</b></th>
+<th scope="col" class="org-left"><b>Assignment type</b></th>
+<th scope="col" class="org-left"><b>Description</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">40%</td>
+<td class="org-left">Mastery checks (exams)</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Core concepts</td>
+<td class="org-left">Concepts, vocabulary; multiple-choice style exam.</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Coding and analysis</td>
+<td class="org-left">Diagnosing, debugging, coding problems.</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Mock interview</td>
+<td class="org-left">A mock job interview with the instructor to assess knowledge of topics one-on-one.</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">20%</td>
+<td class="org-left">Semester project</td>
+<td class="org-left">A codebase meant to emulate a real-world application; the instructor acts as the project lead and students work together in GitLab to claim tickets, submit and review merge requests, and complete features.</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">25%</td>
+<td class="org-left">Weekly labs</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Concept intros</td>
+<td class="org-left">Reading and quiz questions.</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Coding labs</td>
+<td class="org-left">Practice programming labs for new topics.</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">15%</td>
+<td class="org-left">Exercises</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Status updates</td>
+<td class="org-left">Short text submissions on how things are going in the course.</td>
+</tr>
+
+<tr>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">- Tech literacy</td>
+<td class="org-left">Reading and discussion boards on tech related topics.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><a id="org5ed03a5"></a>Semester Incompletes<br />
+<div class="outline-text-6" id="text-org5ed03a5">
+<p>
+<b>"Can I get an "incomplete" and complete the work after the semester?"</b>
+</p>
+
+<p>
+Per the JCCC incomplete policy (<a href="https://www.jccc.edu/student-resources/records/grades.html">https://www.jccc.edu/student-resources/records/grades.html</a>):
+</p>
+
+<blockquote>
+<p>
+"Students who have experienced a severe extenuating circumstance that prevents
+completion of the course on time may request an “I” (incomplete) grade from the
+professor. In order to be considered, the student must have completed a
+significant portion of the course and have a passing grade at the time of the
+request. In certain courses, an incomplete grade cannot be given due to the
+nature of the course material or teaching methodology. Incomplete grades will
+be granted only for exceptional circumstances and are granted strictly at the
+discretion of the professor."
+</p>
+</blockquote>
+
+<p>
+<b>Additionally:</b>
+</p>
+
+<ul class="org-ul">
+<li>I <b>do not</b> give Incompletes for Summer/8-week semesters.</li>
+<li>Students must turn in the following with their email to me requesting
+an incomplete:
+<ul class="org-ul">
+<li>A statement as to why they need an incomplete for the course, as well as
+student understanding that they will need to self-study and work
+independently to make sure the work gets done.</li>
+<li>A spreadsheet of the remaining assignments not yet done and their
+road-map and schedule for getting it done when emailing me for their
+incomplete plan; I want to see that you've thought through the remaining
+coursework and checked your own schedule for what is viable.</li>
+<li>A contact plan for checking in with me periodically to update me on their
+progress; they will be responsible for reaching out, I won't be "pinging"
+them for these updates.</li>
+</ul></li>
+</ul>
+</div>
+</li>
+</ul>
+</li>
+<li><a id="orga9fee5e"></a>Tentative Course Schedule<br />
+<div class="outline-text-5" id="text-orga9fee5e">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Week</th>
+<th scope="col" class="org-left">Tuesday</th>
+<th scope="col" class="org-left">Topics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1</td>
+<td class="org-left">AUG 26</td>
+<td class="org-left">Unit 00: Welcome, high-level overview</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">2</td>
+<td class="org-left">SEP 02</td>
+<td class="org-left">Unit 01: Setup, programs, variables, I/O</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">3</td>
+<td class="org-left">SEP 09</td>
+<td class="org-left">Unit 02: Control flow - Branching and looping</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">4</td>
+<td class="org-left">SEP 16</td>
+<td class="org-left">Unit 03: Structs</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">5</td>
+<td class="org-left">SEP 23</td>
+<td class="org-left">Unit 04: Strings, file I/O</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">6</td>
+<td class="org-left">SEP 30</td>
+<td class="org-left">Break week :)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">7</td>
+<td class="org-left">OCT 07</td>
+<td class="org-left">Unit 05: Arrays and vectors, Unit 06: Pointers</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">8</td>
+<td class="org-left">OCT 14</td>
+<td class="org-left">Unit 07: Functions</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">9</td>
+<td class="org-left">OCT 21</td>
+<td class="org-left">Unit 08: Classes</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">10</td>
+<td class="org-left">OCT 28</td>
+<td class="org-left">Unit 08: Classes (continued)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">11</td>
+<td class="org-left">NOV 04</td>
+<td class="org-left">Unit 09: Recursion basics</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">12</td>
+<td class="org-left">NOV 11</td>
+<td class="org-left">Unit 10: Searching and sorting algorithms</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">13</td>
+<td class="org-left">NOV 18</td>
+<td class="org-left">Unit 11: Composition and inheritance</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">14</td>
+<td class="org-left">NOV 25</td>
+<td class="org-left">Thanksgiving week</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">15</td>
+<td class="org-left">DEC 02</td>
+<td class="org-left">Exam week</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-right">16</td>
+<td class="org-left">DEC 09</td>
+<td class="org-left">Finals week</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li><a id="orgf288d16"></a>Academic Integrity, Cheating, or Plagiarism<br />
+<div class="outline-text-5" id="text-orgf288d16">
+<ul class="org-ul">
+<li><b>Student Code of Conduct</b> Students are bound by all sections of the
+<a href="https://www.jccc.edu/about/leadership-governance/policies/students/student-code-of-conduct/student-code-conduct.html">JCCC Student Code of Conduct</a> as well as the <a href="https://www.jccc.edu/student-resources/student-handbook.html">Student Handbook</a>.</li>
+</ul>
+
+<p>
+<b>Additionally:</b>
+</p>
+
+<ul class="org-ul">
+<li>Assignments provided are meant to help the student build up their knowledge
+of the topics over time, starting from easier, step-by-step work to more
+challenging work that combines multiple topics. Nothing here is intended
+as "busy work", and effort has been made to try to keep the assignment
+quantity down to the minimal required to cover all required and important
+topics, according to the teacher's expertise.</li>
+<li>The instructor is always willing to help out, answer questions, give hints,
+and generally guide students in their learning process. The Academic
+Achievement Center also provides programming tutors.</li>
+<li>Brainstorming with peers is also an important skill to build up, as long
+as copying work or other plagiarism is happening.</li>
+<li>Doing independent research is also an important skill, and the instructor
+assumes that you will probably be looking at other resources, documentation,
+and guides in an <i>academically honest manner</i>.</li>
+<li>During the Core Concepts and Coding and Analysis exams, the instructor
+expects that you will have your IDE open (such as VS Code) to test out
+code before submitting questions and that you will be referencing your
+class notes and the textbook and class resources during these exams.
+<b>However, the instructor also expects that you work on the exams alone
+and write your own code without the use of AI tools.</b></li>
+<li><b>Plagiarism in this course includes: Copying another student's work,</b>
+<b>searching for past answers to the course online/elseware, copy/pasting</b>
+<b>code from an AI or person and presenting that work as your own.</b></li>
+</ul>
+
+<p>
+<b>Academic dishonesty reporting</b>
+</p>
+
+<ul class="org-ul">
+<li><b>I do not use "AI detection" tools as they frequently provide false positives.</b></li>
+<li>First catch: If I have reason to believe that a submission of yours is
+plagiarised, I will give that assignment a 0% and leave a note in the
+assignment feedback. <b>You may email me in order for us to set up a time</b>
+<b>to discuss the assignment</b>.</li>
+<li>Second catch: If I find a second instance of plagiarism, beyond the 0% score
+on the assignment I will then also report the incident and my collected proof
+to the appropriate JCCC channels.</li>
+</ul>
+</div>
+</li>
+<li><a id="org7f5e866"></a>How to be successful in this course<br />
+<div class="outline-text-5" id="text-org7f5e866">
+<ul class="org-ul">
+<li><b>I need to achieve a certain grade for my financial aid or student
+visa. What do I need to plan on?</b>
+<ul class="org-ul">
+<li>If you need to get a certain grade, such as an A for this course,
+to maintain your financial aid or student visa, then you need to
+set your mindset for this course immediately. You should
+prioritize working on assignments early and getting them in
+ahead of time so that you have the maximum amount of time to
+ask questions and get help. You should not be panicking at
+the end of the semester because you have a grade less than
+what you need. From week 1, make sure you're committed to
+staying on top of things.</li>
+</ul></li>
+<li><b>How do I contact the instructor?</b>
+<ul class="org-ul">
+<li>The best way to contact the instructor is via Canvas' email system.
+You can also email the instructor at rsingh13@jccc.edu, however,
+emails are more likely to be lost in the main inbox, since that's
+where all the instructor's work-related email goes. You can also
+attend Zoom office hours to ask questions.</li>
+</ul></li>
+<li><b>What are some suggestions for approaching studying and assignments
+for this course?</b>
+<ul class="org-ul">
+<li>Each week is generally designed with this "path" in mind:
+<ul class="org-ul">
+<li>Watch lecture videos, read assigned reading.</li>
+<li>Work on Concept Introduction assignment(s).</li>
+<li>Work on Programming Lab assignment.</li>
+<li>Work on Project.</li>
+</ul></li>
+<li>Those are the core topics for the class. The Tech Literacy
+assignments can be done a bit more casually.</li>
+<li>More information on the course exams will be available during the semester.</li>
+</ul></li>
+<li><b>Where do I find feedback on my work?</b>
+<ul class="org-ul">
+<li>Canvas should send you an email when there is feedback on your
+work, but you can also locate assignment feedback by going to
+your Grades view on Canvas, locating the assignment, and
+clicking on the speech balloon icon to open up comments.
+These will be important to look over during the semester,
+especially if you want to resubmit an assignment for a better grade.</li>
+</ul></li>
+<li><b>How do I find a tutor?</b>
+<ul class="org-ul">
+<li><a href="https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/">JCCC's Academic Achievement Center</a>
+provides tutoring services for our area. Make sure to look for the
+expert tutor service and you can learn more about getting a tutor.</li>
+</ul></li>
+<li><b>How do I keep track of assignments and due dates so I don't forget
+something?</b>
+<ul class="org-ul">
+<li>Canvas has a CALENDAR view, but it might also be useful to utilize
+something like Google Calendar, which can text and email you
+reminders, or even keeping a paper day planner that you check every day.</li>
+</ul></li>
+</ul>
+
+
+
+<p>
+\newpage
+</p>
+</div>
+</li>
+</ul>
+</div>
+<div id="outline-container-orgadcd03a" class="outline-4">
+<h4 id="orgadcd03a">Additional school information</h4>
+<div class="outline-text-4" id="text-orgadcd03a">
+</div>
+<ul class="org-ul">
+<li><a id="org7e538dd"></a>ADA Compliance<br />
+<div class="outline-text-6" id="text-org7e538dd">
+<p>
+If you are a student with a disability in need of accommodations or services,
+it is your responsibility to contact Access Services and make a formal request.
+To schedule an appointment with an Access Advisor or for additional information,
+email Access Services or call 913-469-3521.
+Access Services is located on the 2nd floor of the Student Center (SC 202).
+</p>
+
+<p>
+You can view the full <a href="https://www.jccc.edu/about/leadership-governance/policies/accessibility-statement.html">JCCC Accessibility Statement</a> on the website and
+report an accessibility issue as needed.
+</p>
+</div>
+</li>
+<li><a id="orgcc75b1e"></a>Counseling Resources<br />
+<div class="outline-text-6" id="text-orgcc75b1e">
+<p>
+For academic, career, and personal counseling, visit the JCCC Counseling Center
+on the second floor of the Student Center.
+</p>
+
+<p>
+<a href="https://www.jccc.edu/student-resources/counseling/academic-counseling/">https://www.jccc.edu/student-resources/counseling/academic-counseling/</a>
+</p>
+</div>
+</li>
+<li><a id="orgfd9d829"></a>Additional Resources<br />
+<div class="outline-text-6" id="text-orgfd9d829">
+<ul class="org-ul">
+<li><b><a href="https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/">Academic Achievement Center (AAC)</a>:</b>
+Find help with study skills, specific concepts (even programming!), schedule
+a time with a tutor.</li>
+<li><b><a href="https://www.jccc.edu/student-resources/career-development/">Career Develoment Center (CDC)</a>:</b>
+Utilize free resources for your career - training, mock interviews, job
+searching, and more!</li>
+<li><b><a href="https://www.jccc.edu/campus-life/student-life-leadership/basic-needs-center/">Student Basic Needs Center</a>:</b>
+Access the food and supplies pantry, get resources for help with
+housing insecurity and more.</li>
+<li><b><a href="https://www.jccc.edu/about/leadership-governance/administration/report-issue/ethics-line.html">Ethics Report Line</a></b>:
+Report ethical issues and inappropriate activites.</li>
+<li><b><a href="https://www.jccc.edu/student-resources/">Student resources directory</a></b> for links to more resources.</li>
+</ul>
+</div>
+</li>
+<li><a id="org3e1ec82"></a>Drop Deadlines<br />
+<div class="outline-text-6" id="text-org3e1ec82">
+<ul class="org-ul">
+<li><p>
+View the drop deadlines for this course:
+</p>
+
+<p>
+<a href="https://www.jccc.edu/admissions/enrollment/drop/">https://www.jccc.edu/admissions/enrollment/drop/</a>
+</p></li>
+
+<li>After the 100% refund date, you will be financially responsible for the
+tuition charges: for details, search on Student Financial Responsibility on
+the JCCC web page. Changing your schedule may reduce eligibility for financial
+aid and other third-party funding. Courses not dropped will be graded. For
+questions about dropping courses, contact the Student Success Center at
+913-469-3803.</li>
+</ul>
+</div>
+</li>
+<li><a id="orgffe5b28"></a>Campus Health and Safety Measures<br />
+<div class="outline-text-6" id="text-orgffe5b28">
+<ul class="org-ul">
+<li><p>
+Follow all College Wellness and Safety guidelines.
+</p>
+
+<p>
+<a href="https://www.jccc.edu/media-resources/wellness-safety/">https://www.jccc.edu/media-resources/wellness-safety/</a>
+</p></li>
+</ul>
+</div>
+</li>
+<li><a id="org7b3ef56"></a>Campus Safety<br />
+<div class="outline-text-6" id="text-org7b3ef56">
+<ul class="org-ul">
+<li><p>
+Information regarding student safety can be found at
+</p>
+
+<p>
+<a href="http://www.jccc.edu/studentsafety">http://www.jccc.edu/studentsafety</a>.
+</p></li>
+</ul>
+
+<p>
+Classroom and campus safety are of paramount importance at Johnson County
+Community College and are the shared responsibility of the entire campus
+population. Please review the following:
+</p>
+
+<ul class="org-ul">
+<li><b>Report Emergencies:</b>
+<ul class="org-ul">
+<li>to Campus Police (available 24 hours a day)</li>
+<li>In person at the Midwest Trust Center (MTC 115)</li>
+<li>Call 913-469-2500 (direct line) – <i>Tip: program in your cell phone</i></li>
+<li>Phone app – download the JCCC Guardian free campus safety app (<a href="http://www.jccc.edu/guardian">http://www.jccc.edu/guardian</a>)
+<ul class="org-ul">
+<li>Instant panic button and texting capability to Campus Police</li>
+<li>Edit your account to specify language (English/Spanish) for alerts</li>
+</ul></li>
+<li>Anonymous reports to KOPS-Watch – “If you see something…say something”
+<ul class="org-ul">
+<li>KOPS-Watch Reporting Site (<a href="http://www.jccc.edu/kops-watch">http://www.jccc.edu/kops-watch</a>)</li>
+<li>or 888-258-3230</li>
+</ul></li>
+</ul></li>
+<li><b>Be Alert:</b>
+<ul class="org-ul">
+<li>Be an extra set of eyes and ears to help maintain campus safety</li>
+<li>Trust your instincts</li>
+<li>Report suspicious or unusual behavior/circumstances to Campus Police (see above)</li>
+</ul></li>
+<li><b>Be Prepared:</b>
+<ul class="org-ul">
+<li>Identify the red/white stripe Building Emergency Response floorplan posters
+(<a href="https://www.jccc.edu/about/campus/maps/buildings">https://www.jccc.edu/about/campus/maps/buildings</a>)
+throughout campus and online that show egress routes, shelter, and equipment</li>
+<li>View ALICE training (critical incident response training – Alert, Lockdown,
+Inform, Counter and/or Evacuate) – Student training video
+(<a href="http://www.jccc.edu/alice">http://www.jccc.edu/alice</a>).</li>
+<li>Familiarize yourself with the College Emergency Response Plan
+(<a href="http://www.jccc.edu/emergencyresponse">http://www.jccc.edu/emergencyresponse</a>).</li>
+</ul></li>
+<li><b>During an Emergency:</b> Notifications/Alerts (emergencies and inclement weather)
+are sent to all employees and students using email and text messaging
+<ul class="org-ul">
+<li>students are automatically enrolled, see JCCC Alert –
+Emergency Notification (<a href="http://www.jccc.edu/alert">http://www.jccc.edu/alert</a>).
+<ul class="org-ul">
+<li>My JCCC/Links/JCCC Alert (RAVE) and keep your information current.</li>
+<li>Edit your profile to receive alerts in English/Spanish.</li>
+</ul></li>
+</ul></li>
+</ul>
+
+<p>
+\newpage
+</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgfc3c7a5" class="outline-3">
+<h3 id="orgfc3c7a5"><span class="section-number-3">1.4.</span> JCCC resources for students</h3>
+<div class="outline-text-3" id="text-1-4">
+</div>
+<div id="outline-container-org7090081" class="outline-4">
+<h4 id="org7090081"><span class="section-number-4">1.4.1.</span> <b>How do I get accommodations? - Access Services</b></h4>
+<div class="outline-text-4" id="text-1-4-1">
+<p>
+<a href="https://www.jccc.edu/student-resources/access-services/">https://www.jccc.edu/student-resources/access-services/</a>
+</p>
+
+<p>
+Access Services provides students with disabilities equal opportunity
+and access. Some of the accommodations and services include testing
+accommodations, note-taking assistance, sign language interpreting
+services, audiobooks/alternative text and assistive technology.
+</p>
+</div>
+</div>
+<div id="outline-container-orga558650" class="outline-4">
+<h4 id="orga558650"><span class="section-number-4">1.4.2.</span> <b>What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center</b></h4>
+<div class="outline-text-4" id="text-1-4-2">
+<p>
+<a href="https://www.jccc.edu/student-resources/basic-needs-center/">https://www.jccc.edu/student-resources/basic-needs-center/</a>
+</p>
+
+<p>
+Check website for schedule and location. The JCCC Student Assistance
+Fund is to help students facing a sudden and unforeseen emergency
+that has affected their ability to attend class or otherwise meet
+the academic obligations of a JCCC student. If you are
+experiencing food or housing insecurity, or other hardships,
+stop by COM 319 and visit with our helpful staff.
+</p>
+</div>
+</div>
+<div id="outline-container-orgd5a2695" class="outline-4">
+<h4 id="orgd5a2695"><span class="section-number-4">1.4.3.</span> <b>Is there someone I can talk to for my degree plan? - Academic Advising</b></h4>
+<div class="outline-text-4" id="text-1-4-3">
+<p>
+<a href="https://www.jccc.edu/student-resources/academic-counseling/">https://www.jccc.edu/student-resources/academic-counseling/</a>
+</p>
+
+<p>
+JCCC has advisors to help you with:
+</p>
+<ul class="org-ul">
+<li>Choose or change your major and stay on track for graduation.</li>
+<li>Ensure a smooth transfer process to a 4-year institution.</li>
+<li>Discover resources and tools available to help build your schedule,
+complete enrollment and receive help with coursework each semester.</li>
+<li>Learn how to get involved in Student Senate, clubs and orgs,
+athletics, study abroad, service learning, honors and other
+leadership programs.</li>
+<li>If there’s a hold on your account due to test scores, academic
+probation or suspension, you are required to meet with a counselor.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org1d9fe28" class="outline-4">
+<h4 id="org1d9fe28"><span class="section-number-4">1.4.4.</span> <b>Is there someone I can talk to for emotional support? - Personal Counseling</b></h4>
+<div class="outline-text-4" id="text-1-4-4">
+<p>
+<a href="https://www.jccc.edu/student-resources/personal-counseling/">https://www.jccc.edu/student-resources/personal-counseling/</a>
+</p>
+
+<p>
+JCCC counselors provide a safe and confidential environment to
+talk about personal concerns. We advocate for students and
+assist with personal issues and make referrals to appropriate
+agencies when needed.
+</p>
+</div>
+</div>
+<div id="outline-container-orgf431aba" class="outline-4">
+<h4 id="orgf431aba"><span class="section-number-4">1.4.5.</span> <b>How do I get a tutor? - The Academic Achievement Center</b></h4>
+<div class="outline-text-4" id="text-1-4-5">
+<p>
+<a href="https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/">https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/</a>
+</p>
+
+<p>
+The AAC is open for Zoom meetings and appointments. See the website
+for their schedule. Meet with a Learning Specialist for help with
+classes and study skills, a Reading Specialist to improve
+understanding of your academic reading, or a tutor to help you
+with specific courses and college study skills. You can sign
+up for workshops to get off to a Smart Start in your semester
+or analyze your exam scores!
+</p>
+</div>
+</div>
+<div id="outline-container-org0dc4323" class="outline-4">
+<h4 id="org0dc4323"><span class="section-number-4">1.4.6.</span> <b>What job resources are there? - The Career Development Center</b></h4>
+<div class="outline-text-4" id="text-1-4-6">
+<p>
+<a href="https://www.jccc.edu/student-resources/career-development/">https://www.jccc.edu/student-resources/career-development/</a>
+</p>
+
+<p>
+The CDC can help with reviewing resumes, doing mock interviews, checking out
+job and internship postings, connecting to companies and more.
+</p>
+</div>
+</div>
+<div id="outline-container-org10dcf6c" class="outline-4">
+<h4 id="org10dcf6c"><span class="section-number-4">1.4.7.</span> <b>How can I report ethical concerns? - Ethics Report Line</b></h4>
+<div class="outline-text-4" id="text-1-4-7">
+<p>
+<a href="https://www.jccc.edu/about/leadership-governance/administration/audit-advisory/ethics-line/">https://www.jccc.edu/about/leadership-governance/administration/audit-advisory/ethics-line/</a>
+</p>
+
+<p>
+You can report instances of discrimination and other ethical issues
+to JCCC via the EthicsPoint line.
+</p>
+</div>
+</div>
+<div id="outline-container-org5cf036e" class="outline-4">
+<h4 id="org5cf036e"><span class="section-number-4">1.4.8.</span> <b>What other student resources are there? - Student Resources Directory</b></h4>
+<div class="outline-text-4" id="text-1-4-8">
+<p>
+<a href="https://www.jccc.edu/student-resources/">https://www.jccc.edu/student-resources/</a>
+</p>
+
+
+<p>
+\newpage
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org0d70498" class="outline-2">
+<h2 id="org0d70498"><span class="section-number-2">2.</span> Weekly directory</h2>
+<div class="outline-text-2" id="text-2">
+</div>
+<div id="outline-container-orgb5e84b3" class="outline-3">
+<h3 id="orgb5e84b3"><span class="section-number-3">2.1.</span> Week 01 (<b>\weekI</b>) \unitA</h3>
+<div class="outline-text-3" id="text-2-1">
+<p>
+\dirsection{Before class}
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">[[*Syllabus][Textbook jump]</td>
+<td class="org-left">Syllabus</td>
+</tr>
+
+<tr>
+<td class="org-left"><a href="#orgdfa47ff">Textbook jump</a></td>
+<td class="org-left">U01 Intro 1 \icoNEW Welcome to CS 200! (HyFlex section)</td>
+</tr>
+
+<tr>
+<td class="org-left">On Canvas</td>
+<td class="org-left">U01 Discussion 1 \icoHYA Introductions!</td>
+</tr>
+
+<tr>
+<td class="org-left">On Canvas</td>
+<td class="org-left">U01 Setup \icoSET Gitlab username</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+\dirsection{Tuesday}
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">In-class</td>
+<td class="org-left">Course overview and discussion (Syllabus)</td>
+</tr>
+
+<tr>
+<td class="org-left">In-class</td>
+<td class="org-left">U01 Discussion 2 \icoTLD Study skills and course success overview</td>
+</tr>
+
+<tr>
+<td class="org-left">In-class</td>
+<td class="org-left">U01 Intro 2 \icoNEW High-level overview</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+\dirsection{Thursday}
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">In-class</td>
+<td class="org-left">Looking at APIs</td>
+</tr>
+
+<tr>
+<td class="org-left">In-class</td>
+<td class="org-left">UML overview</td>
+</tr>
+
+<tr>
+<td class="org-left">Textbook jump</td>
+<td class="org-left">U01 Project \icoPRJ Design (CS200)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+\newpage
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-org8633bd9" class="outline-2">
+<h2 id="org8633bd9"><span class="section-number-2">3.</span> Assignment documentation</h2>
+<div class="outline-text-2" id="text-3">
+</div>
+<div id="outline-container-org38861f3" class="outline-3">
+<h3 id="org38861f3"><span class="section-number-3">3.1.</span> Concept introductions</h3>
+<div class="outline-text-3" id="text-3-1">
+</div>
+<div id="outline-container-orgdfa47ff" class="outline-4">
+<h4 id="orgdfa47ff"><span class="section-number-4">3.1.1.</span> U01 Intro 1: Welcome to CS 200!</h4>
+<div class="outline-text-4" id="text-3-1-1">
+
+<div id="org122c5b7" class="figure">
+<p><img src="../images/rw/greet.png" alt="greet.png" />
+</p>
+</div>
+
+<p>
+Hi! I'm R.W.! Let's go over some of the aspects of my course and
+policies to get you acquainted with the way I design my courses.
+You can also find more specific details in the course <b>Syllabus</b>.
+</p>
+
+<div class="LATEX" id="orga158c1f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<ol class="org-ol">
+<li><a id="orgb56c593"></a><b>What grade do you need? What grade do you want?</b><br />
+<div class="outline-text-5" id="text-3-1-1-1">
+<p>
+Some students have criteria they need to meet in order to get
+financial aid or VA benefits or maintain visa status or other things.
+Keep this in mind - once it's towards the end of the semester, it
+will be harder to catch up on things if you're already really behind!
+</p>
+
+<div class="LATEX" id="org10e7201">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>It is pretty easy to get an A in my class.</b>
+</p>
+
+<p>
+Most students who receive F's just don't turn in work all semester.
+Similar for D's, and C's are usually also missing a big chunk of work.
+Completing all of the assignments should at least get you a B, if not an A.
+</p>
+
+<p>
+I try to make sure all my assignments are pertinent and as concise
+as I can make them; I don't just create busy work. All of what I
+design is meant to give you a foundation, scaffolding, and help you
+learn the concepts, learn how to learn, and practice problem solving.
+</p>
+
+<p>
+You can also redo your work. Turn in what you have by the due date -
+even if it's incomplete - and I'll give feedback and you can fix it
+up with no late penalty to the updates.
+</p>
+
+<div class="LATEX" id="org3f489f1">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org1b3bf97"></a><b>Delivery methods: Online or HyFlex</b><br />
+<div class="outline-text-5" id="text-3-1-1-2">
+<ul class="org-ul">
+<li><b>Online:</b> These courses don't have set meeting times, though I
+do have links to archived lectures on the topics.</li>
+<li><b>HyFlex:</b> These courses have a scheduled class time. I will be in
+the classroom at the scheduled class time and you can either:
+<ol class="org-ol">
+<li>Attend in person</li>
+<li>Attend via zoom</li>
+<li>Not attend, then watch the archived video later. (Please make
+sure you watch the archived videos to keep up with course
+news and topics we cover!)</li>
+</ol></li>
+</ul>
+
+<div class="LATEX" id="orga6f6148">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orgb709ed2"></a><b>Course supplies</b><br />
+<div class="outline-text-5" id="text-3-1-1-3">
+<p>
+We'll cover set up in another section, but the supplies for this
+course will be:
+</p>
+<ul class="org-ul">
+<li><b>Textbook:</b> (This document)</li>
+<li><b>Zoom:</b> You can use this to remotely join office hours or, if
+we have a scheduled class, you can removely join that way.</li>
+<li><b>GitLab account:</b> We will be using source control for storing
+source code throughout the semester. I'll have more info on
+setup later on.</li>
+<li><b>Compiler:</b> MinGW for Windows, g++ for Linux, and Mac
+technically uses clang but you can use it through the g++ comamnd.</li>
+<li><b>Debugger:</b> gdb for Windows and Linux, lldb for Mac.</li>
+<li><b>Additional:</b> make and the git software.</li>
+<li><b>IDE:</b> VS Codium (preferred) or VS Code.
+<ul class="org-ul">
+<li>You can use another code editor like vim, emacs, geany, etc.
+if you prefer (please not Visual Studio or Code::Blocks).
+We will be building and debugging our programs from the terminal.</li>
+</ul></li>
+</ul>
+
+<p>
+If you get stuck on any part of setup (covered later), please reach
+out to me <b>immediately</b> so we can get it ironed out! The best way
+to contact me is via the <b>Canvas inbox</b>.
+</p>
+
+<div class="LATEX" id="org63433e0">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org2a5649b"></a><b>Computer skills and study skills</b><br />
+<div class="outline-text-5" id="text-3-1-1-4">
+<p>
+I expect you to have these base level <b>computer skills.</b> If you do not,
+you can find tutorials online and on YouTube.
+</p>
+
+<ul class="org-ul">
+<li>Navigating your Operating System, including:
+<ul class="org-ul">
+<li>Installing software</li>
+<li>Running software</li>
+<li>Locating saved files on your computer</li>
+<li>Writing text documents, exporting to PDF</li>
+<li>Taking screenshots</li>
+<li>Editing .txt and other plaintext files</li>
+</ul></li>
+<li>Navigating the internet:
+<ul class="org-ul">
+<li>Navigating websites, using links</li>
+<li>Sending emails</li>
+<li>Uploading attachments</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="org525adee">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+For <b>study skills</b> you'll need to be able to keep up with dates and
+notes that you can reference back while working on assignments.
+You'll be practicing problem solving skills as well. You don't need
+to be a master of these yet, but you will be getting more practice
+this semester:
+</p>
+
+<ul class="org-ul">
+<li>Breaking down problems - Looking at a problem in small pieces and
+tackling them one part at a time.</li>
+<li>Organizing your notes so you can use them for reference while coding.</li>
+<li>Reading an entire part of an assignment before starting - these
+aren't step-by-step to-do lists.</li>
+<li>Learning how to ask a question - Where are you stuck, what are you
+stuck on, what have you tried?</li>
+<li>Recognizing when additional learning resources are needed and
+seeking them out - such as utilizing JCCC's Academic Achievement
+Center tutors.</li>
+<li>Managing your time to give yourself enough time to tackle challenges,
+rather than waiting until the last minute.</li>
+</ul>
+
+<div class="LATEX" id="orge05fe2c">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>How to ask questions</b> - When asking questions about a programming
+assignment via email, please include the following information so
+I can answer your question:
+</p>
+
+<ul class="org-ul">
+<li>Be sure to let me know WHICH ASSIGNMENT IT IS, the specific
+assignment name, so I can find it.</li>
+<li>Commit and push your code to the GitLab server so I can view it.</li>
+<li>Include a SCREENSHOT of what's going wrong.</li>
+<li>What have you tried so far?</li>
+</ul>
+
+<div class="LATEX" id="orgc8e4d8e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orgb1961fa"></a><b>Course attendance</b><br />
+<div class="outline-text-5" id="text-3-1-1-5">
+<p>
+I count attendance as completing one or more assignments assigned
+for a given week.
+</p>
+
+<div class="LATEX" id="org22aa233">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>First week attendance</b>
+</p>
+
+<p>
+During the first week of classes, instructors are required to log
+student attendance. Students who have not attended during the first
+week of classes will get auto-dropped by the system. You can get
+reinstated into a class if this happens.
+</p>
+
+<p>
+(JCCC Reinstatement info:
+<a href="https://www.jccc.edu/admissions/enrollment/reinstatement.html">https://www.jccc.edu/admissions/enrollment/reinstatement.html</a>)
+</p>
+
+<p>
+For my courses, to be counted as "in attendance", you must finish
+the setup assignments.
+</p>
+
+<div class="LATEX" id="org6451a0c">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>No auto-withdrawal</b>
+I do not auto-drop students for non-attendance. Make sure to keep on
+top of the last-withdrawal date and your grade and figure out what
+is best for you.
+</p>
+
+<div class="LATEX" id="orgb17c30a">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org1a525ec"></a><b>Due dates</b><br />
+<div class="outline-text-5" id="text-3-1-1-6">
+
+<div id="org6630ff8" class="figure">
+<p><img src="../images/coursenav/duedates.png" alt="duedates.png" />
+</p>
+</div>
+
+<p>
+Assignments have a Due Date and an Available Until Date (on the
+teacher side, it says "End Date" so sometimes I call it that).
+</p>
+
+<ul class="org-ul">
+<li><b>Due dates</b> are set as a guide for when you should have your
+assignments in by.
+<ul class="org-ul">
+<li>Assignments turned in after the due date will have a small daily
+penalty taken from the maximum available score.</li>
+</ul></li>
+<li><b>End dates/available until dates</b> are a hard-stop for when an
+assignment can be turned in. Assignments cannot be turned in after
+ this date.</li>
+<li><b>Resubmissions:</b>
+<ul class="org-ul">
+<li><b>Concept introductions:</b> You can take these as many times as
+you'd like. Highest grade is saved.</li>
+<li><b>Labs:</b> After I've graded your work and given feedback, you can
+go back and fix it up and turn it in again for an improved score.
+If you turned in a good-faith effort originally before the
+due-date then any fixes after the due date will not have the
+late penalty. If you're really stuck, turn in what you have
+and I'll give feedback and you can fix it afterwards.</li>
+<li><b>Project:</b> The project is a single assignment in multiple parts.
+You can turn it in multiple times to get updated scores, working
+ towards the final version.</li>
+<li><b>Exam:</b> The Mastery Check is cumulative and can be taken once a
+week. Highest score is saved. It is built from a pool of
+questions so each time might be a little different.</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="org517de8e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+
+<hr />
+</div>
+</li>
+<li><a id="org14c6e23"></a><b>Welcome to a programming course!</b><br />
+<div class="outline-text-5" id="text-3-1-1-7">
+<p>
+It feels weird to start a collection of notes (or a "textbook") without some
+sort of welcome, though at the same time I know that  people are probably <i>not</i>
+going to read the introduction (Unless I put some cute art and interesting
+footnotes, maybe.) I think that I will welcome you to my notes by
+addressing anxiety.
+</p>
+
+
+<div class="LATEX" id="orgf8db131">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<ol class="org-ol">
+<li><a id="org65bbb1d"></a><b>Belonging</b><br />
+<div class="outline-text-6" id="text-3-1-1-7-1">
+<p>
+Unfortunately there is a lot of bias in STEM fields and over decades there has
+been a narrative that computer science is <i>for</i> a certain type of person -
+antisocial, nerdy, people who started coding when they were 10 years old.
+</p>
+
+<p>
+Because of this, a lot of people who don't fit this description can be hesitant
+to get into computers or programming because they don't see people like
+themselves in media portrayals. Or perhaps previous professors or peers
+have acted like you're not a <i>real programmer</i> if you didn't start programming
+as a child.
+</p>
+
+<div class="org-center">
+<p>
+If you want to learn about coding, then you belong here.
+</p>
+
+<p>
+There are no prerequisites.
+</p>
+</div>
+
+<p>
+I will say from my own experience, I know developers who fell in love with
+programming by accident as an adult after having to take a computer class for
+a <i>different degree</i>. I know developers who are into all sorts of sports, or
+into photography, or into fashion. There is no specific "type" of programmer.
+You can be any religion, any gender, any color, from any country, and be
+a programmer.
+</p>
+
+
+<div id="org2843642" class="figure">
+<p><img src="../images/bytopic/welcome/gatekeepingbaby.png" alt="gatekeepingbaby.png" />
+</p>
+<p><span class="figure-number">Figure 1: </span>Don't be like Gatekeeper Baby. You can begin coding at any age!</p>
+</div>
+
+<div class="LATEX" id="org6ff50e4">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orgc522a9b"></a><b>Challenge</b><br />
+<div class="outline-text-6" id="text-3-1-1-7-2">
+<p>
+Programming can be hard sometimes. There are many aspects of learning
+to write software (or websites, apps, games, etc.) and you <b>will</b>
+get better at it with practice and with time. But I completely understand
+the feeling of hitting your head against a wall wondering <i>why won't this
+work?!</i> and even wondering <i>am I cut out for this?!</i> - Yes, you are.
+</p>
+
+
+
+<p>
+I will tell you right now, I <i>have</i> cried over programming assignments,
+over work, over software. I have taken my laptop with me to a family
+holiday celebration because I <i>couldn't figure out this program</i>
+and I <i>had to</i> get it done!!
+</p>
+
+<p>
+All developers struggle. Software is a really unique field. It's very
+intangible, and there are lots of programming languages, and all sorts
+of tools, and various techniques. Nobody knows everything, and there's
+always more to learn
+</p>
+
+<div class="LATEX" id="org82c3c72">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+Just because something is <i>hard</i> doesn't mean that it is <i>impossible</i>.
+</p>
+
+
+<div id="org06357b0" class="figure">
+<p><img src="../images/bytopic/welcome/justwork.png" alt="justwork.png" />
+</p>
+</div>
+
+<p>
+It's completely natural to hit roadblocks. To have to step away from
+your program and come back to it later with a clear head. It's natural
+to be confused. It's natural to <i>not know</i>.
+</p>
+
+<p>
+But some skills you will learn to make this process smoother are
+how to plan out your programs, test and verify your programs,
+how to phrase what you don't know as a question, how to ask for help.
+These are all skills that you will build up over time.
+Even if it feels like you're not making progress, I promise that you are,
+and hopefully at the end of our class you can look back to the start of it
+and realize how much you've learned and grown.
+</p>
+
+
+<div class="LATEX" id="org5d61524">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org915567b"></a><b>Learning</b><br />
+<div class="outline-text-6" id="text-3-1-1-7-3">
+<p>
+First and foremost, I am here to help you <b>learn</b>.
+</p>
+
+<p>
+My teaching style is influenced on all my experiences throughout
+my learning career, my software engineer career, and my teaching career.
+</p>
+
+<p>
+I have personally met teachers who have tried to <i>scare me away</i>
+from computers, I've had teachers who really encouraged me,
+I've had teachers who barely cared, I've had teachers who made
+class really fun and engaging.
+</p>
+
+<p>
+I've worked professionally in software and web development, and
+independently making apps and video games. I know what it's like
+to apply for jobs and work with teams of people and experience
+a software's development throughout its lifecycle.
+</p>
+
+<p>
+And as a teacher I'm always trying to improve my classes -
+making the learning resources easily available and accessible,
+making assignments help build up your knowledge of the topics,
+trying to give feedback to help you design and write good programs.
+</p>
+
+<p>
+As a teacher, I am not here to trick you with silly questions
+or decide whether you're a <i>real programmer</i> or not;
+I am here to help guide you to learn about programming,
+learn about design, learn about testing, and learn how to teach yourself.
+</p>
+
+
+<div id="org59a0f94" class="figure">
+<p><img src="../images/bytopic/welcome/buildingblocks.png" alt="buildingblocks.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="org66dd509">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="orga367298"></a><b>Roadmap</b><br />
+<div class="outline-text-6" id="text-3-1-1-7-4">
+
+<div id="org14dfd56" class="figure">
+<p><img src="../images/bytopic/welcome/roadmap.png" alt="roadmap.png" />
+</p>
+</div>
+
+<p>
+When you're just starting out, it can be hard to know what all
+you're going to be learning about. I have certainly read course
+descriptions and just thought to myself "I have no idea what
+any of that meant, but it's required for my degree, so I guess
+I'm taking it!"
+</p>
+
+<p>
+Here's kind of my mental map of how the courses I teach work:
+</p>
+
+<dl class="org-dl">
+<dt>CS 200: Concepts of Programming with C++</dt><dd>You're learning the language.
+Think of it like actually learning a human language; I'm teaching you words
+and the grammar, and at first you're just parroting what I say, but with
+practice you'll be able to build your own sentences.</dd>
+
+<dt>CS 235 Object-Oriented Programming with C++</dt><dd>You're learning more about
+software development practices, design, testing, as well as more advanced
+object oriented concepts.</dd>
+
+<dt>CS 250 Basic Data Structures with C++</dt><dd>You're learning about data, how to
+store data, how to assess how efficient algorithms are. Data data data.</dd>
+</dl>
+
+<p>
+In addition to learning about the language itself, I also try to sprinkle in
+other things I've learned from experience that I think you should know as a
+software developer (or someone who codes for whatever reason), like
+</p>
+
+<ul class="org-ul">
+<li>How do you validate that what you wrote <i>actually works?</i> (Spoilers: How to
+write tests, both manual and automated.)</li>
+<li>What tools can you use to make your programming life easier? (And are used
+in the professional world?)</li>
+<li>How do you design a solution given just some requirements?</li>
+<li>How do you network in the tech field?</li>
+<li>How do you find jobs?</li>
+<li>What are some issues facing tech fields today?</li>
+</ul>
+
+<p>
+Something to keep in mind is that, if you're studying <b>Computer Science</b> as a
+degree (e.g., my Bachelor's degree is in Computer Science), technically that
+field is about <i>"how do computers work?"</i>, not about <i>"how do I write software
+good?"</i> but I still find these topics important to go over.
+</p>
+
+
+
+<div id="org4099722" class="figure">
+<p><img src="../images/bytopic/welcome/search.png" alt="search.png" />
+</p>
+</div>
+
+<p>
+That's all I can really think of to write here. If you have any questions,
+let me know. Maybe I'll add on here.
+</p>
+
+<div class="LATEX" id="org19e2009">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</li>
+<li><a id="org4c9965e"></a><b>What is this weird "book"?</b><br />
+<div class="outline-text-6" id="text-3-1-1-7-5">
+<p>
+In the past I've had all my course content available on the web on separate
+webpages. However, maintaining the HTML, CSS, and JS for this over time is
+cumbersome. Throughout 2023 I've been adapting my course content to
+<i>emacs orgmode</i> documents, which allows me to export the course content to HTML
+and PDF files. I have a few goals with this:
+</p>
+
+<ol class="org-ol">
+<li>All course information is in one singular place</li>
+<li>At the end of the semester, you can download the entire course's "stuff" in
+a single PDF file for easy referencing later on</li>
+<li>Hopefully throughout this semester I'll get everything "moved over" to
+orgmode, and in Summer/Fall 2024 I can have a physical textbook printed for
+the courses, which students can use and take notes in so as to have most of
+their course stuff in one place as well</li>
+<li>It's important to me to make sure that you have access to the course content
+even once you're not my student anymore - this resource is available publicly
+online, whether you're in the course or not. You can always reference
+it later.</li>
+</ol>
+
+<p>
+I know a lot of text can be intimidating at first, but hopefully it will be less
+intimidating as the semester goes and we learn our way around this page.
+\newpage
+</p>
+</div>
+</li>
+</ol>
+</li>
+</ol>
+</div>
+<div id="outline-container-org000af2d" class="outline-4">
+<h4 id="org000af2d"><span class="section-number-4">3.1.2.</span> U01 Intro 2: High-level overview</h4>
+<div class="outline-text-4" id="text-3-1-2">
+<p>
+<a href="web/index.html">Home</a> &gt; <a href="web/unit01.html">Unit 01</a>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b></li>
+</ul>
+</div>
+<ol class="org-ol">
+<li><a id="org68af8ab"></a>About software development<br />
+<div class="outline-text-5" id="text-3-1-2-1">
+<p>
+Building software takes teams of people and organized processes, it usually
+isn't purely solo development (unless <i>maybe</i> you're a contractor - even then,
+you're going to need to talk to your client and translate their
+requirements into actionable tasks).
+</p>
+
+<p>
+In this part I'm going to highlight the average software development
+process, which you'd be likely to see if working at a company as a
+software developer.
+</p>
+</div>
+<ol class="org-ol">
+<li><a id="orgf6dc6fd"></a>Software development lifecycle<br /></li>
+
+
+
+<li><a id="orgc1617b3"></a>Roles in software development<br /></li>
+</ol>
+</li>
+<li><a id="org02aa0d0"></a>About programming<br />
+<div class="outline-text-5" id="text-3-1-2-2">
+<p>
+\newpage
+</p>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

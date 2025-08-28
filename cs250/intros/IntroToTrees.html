@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 22:58 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org2c32a31">1. <b>Intro to Trees</b></a>
+<ul>
+<li><a href="#org2893bbb">1.1. <b>Linear structures vs. tree structure</b></a></li>
+<li><a href="#org97e7807">1.2. <b>Basic terminology</b></a></li>
+<li><a href="#org93be2e2">1.3. <b>Types of trees</b></a>
+<ul>
+<li><a href="#org5b556df">1.3.1. Tree fullness, completeness, and balance</a></li>
+</ul>
+</li>
+<li><a href="#org71e98a9">1.4. <b>Binary tree traversals</b></a>
+<ul>
+<li><a href="#orga18791c">1.4.1. Preorder traversal</a></li>
+<li><a href="#orgd6ecba0">1.4.2. Inorder traversal</a></li>
+<li><a href="#org70c2a50">1.4.3. Postorder traversal</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org2c32a31" class="outline-2">
+<h2 id="org2c32a31"><span class="section-number-2">1.</span> <b>Intro to Trees</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="org37d1abf" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree.png" alt="tree.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-org2893bbb" class="outline-3">
+<h3 id="org2893bbb"><span class="section-number-3">1.1.</span> <b>Linear structures vs. tree structure</b></h3>
+<div class="outline-text-3" id="text-1-1">
+
+<div id="orga16559a" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/node-parade.png" alt="node-parade.png" />
+</p>
+</div>
+
+<p>
+Lists, Queues, and Stacks are all examples of linear structures. Now we will
+work with trees, which are hierarchical.
+</p>
+
+
+<div id="org39917c3" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-example2.png" alt="tree-example2.png" />
+</p>
+</div>
+
+<p>
+A tree structure could be used to model a filesystem, moves or progress in a
+game, a family tree. And with a binary search tree, you could store any kind of
+data and keep it organized as each new item is inserted.
+</p>
+</div>
+</div>
+<div id="outline-container-org97e7807" class="outline-3">
+<h3 id="org97e7807"><span class="section-number-3">1.2.</span> <b>Basic terminology</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+A tree is a type of graph that is completely connected and has no cycles. A
+tree is made up of <b>nodes/vertices</b> and <b>edges</b>.
+</p>
+
+<ul class="org-ul">
+<li><b>Node:</b> A <b>node</b> is a point in a tree; in the code, it will be a structure
+that   contains data.</li>
+
+<li><b>Edge:</b> An <b>edge</b> is a line that connects two nodes; in the code,   it will be the pointer from one node to another.</li>
+</ul>
+
+
+
+<div id="orgf644780" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-terminology.png" alt="tree-terminology.png" />
+</p>
+</div>
+
+
+<ul class="org-ul">
+<li><p>
+<b>Root:</b>  Each tree will have exactly <b>one root</b>,   which all other nodes
+branch out from. When drawing a tree,   we will generally make it the
+top-most node.   The root is the only node that has <b>no parent</b>, and every
+other node has <b>exactly one parent</b>.
+</p>
+
+<div id="org07b7547" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-terminology2.png" alt="tree-terminology2.png" />
+</p>
+</div></li>
+
+<li><b>Leaf:</b>  A leaf is a node with no children.</li>
+</ul>
+
+
+<ul class="org-ul">
+<li><p>
+<b>Parent:</b> In a tree, each node has <b>exactly one parent</b>, except for the
+root node, which has no parent. The parent of node \(n\) is the node directly
+"above" \(n\), on the path back towards the root.
+</p>
+
+
+<div id="orgb6e29cc" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-parent.png" alt="tree-parent.png" />
+</p>
+</div></li>
+
+<li><p>
+<b>Child:</b> A node in a tree can have any amount of children. A child of node
+\(n\) are the nodes directly under \(n\), branching off from it.
+</p>
+
+
+<div id="org770ff37" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-children.png" alt="tree-children.png" />
+</p>
+</div></li>
+
+<li><p>
+<b>Sibling:</b> Nodes that are children of the same parent node are siblings of
+each other.
+</p>
+
+
+<div id="org2d1ae20" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-siblings.png" alt="tree-siblings.png" />
+</p>
+</div></li>
+
+<li><b>Ancestors:</b> The <b>ancestor of node \(n\)</b> is any node   between \(n\) and the root (including the root).</li>
+
+<li><b>Descendants:</b> The <b>descendants of node \(n\)</b> is   any node derived from node \(n\), going all   the way down to the leaves.</li>
+</ul>
+
+
+<div id="org26708e1" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-descendants.png" alt="tree-descendants.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li><p>
+<b>Subtree:</b> The <b>subtree of node \(n\)</b> is a tree  with node \(n\) as the root,
+derived from an original tree that contains \(n\). Each node in a tree is
+essentially the root of its own subtree.
+</p>
+
+
+<div id="orge320035" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-subtree.png" alt="tree-subtree.png" />
+</p>
+</div></li>
+
+<li><b>Height of a node \(n\):</b> The height of some node \(n\) is the amount of edges
+on the <b>longest path</b> from that node \(n\) to any descendant leaf.</li>
+
+<li><b>Height of a tree:</b> The height of a tree is the number of edges on the
+<b>longest path</b> from the root to a leaf.</li>
+</ul>
+
+
+<div id="org0e4b604" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-height.png" alt="tree-height.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li><b>Depth of a node \(n\):</b> The length of the path (amount of edges) from that
+node \(n\) to the root of the tree.</li>
+</ul>
+
+
+<div id="orgf49eb1f" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-depth.png" alt="tree-depth.png" />
+</p>
+</div>
+
+<div class="LATEX" id="org12e3655">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org93be2e2" class="outline-3">
+<h3 id="org93be2e2"><span class="section-number-3">1.3.</span> <b>Types of trees</b></h3>
+<div class="outline-text-3" id="text-1-3">
+
+<div id="org382bcab" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-generic.png" alt="tree-generic.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li><b>General tree:</b> A general tree contains a root and subtrees that branch off
+from that root. There are no restrictions on the way it must be filled, or
+how many children each node can have.</li>
+
+<li><b>n-ary tree:</b> An <i>n</i>-ary tree is a type of tree where each node can have no
+more than \(n\) children.</li>
+
+<li id="Binary tree:">A tree where each node can have no more than 2 children.
+This means a node can have 0, 1, or 2 children.</li>
+</ul>
+
+
+<div id="orgc453ddf" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-binary.png" alt="tree-binary.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li><b>Binary search tree:</b>  A binary seach tree is a binary tree that is sorted.
+For any given node, its <b>left child</b>  has a lesser value, and its
+<b>right child</b> has a greater value.</li>
+</ul>
+
+
+<div id="org30f333a" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-binarysearchtree.png" alt="tree-binarysearchtree.png" />
+</p>
+</div>
+
+
+
+
+
+
+<div class="LATEX" id="org42f6365">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org5b556df" class="outline-4">
+<h4 id="org5b556df"><span class="section-number-4">1.3.1.</span> Tree fullness, completeness, and balance</h4>
+<div class="outline-text-4" id="text-1-3-1">
+<ul class="org-ul">
+<li><b>Full binary tree:</b> A full binary tree is one where <i>every node</i> either has
+0 children or 2 children.</li>
+</ul>
+
+
+<div id="org1055d9a" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-full.png" alt="tree-full.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li><b>Complete binary tree:</b>  A complete binary tree is one where all nodes have
+2 children, except possibly in the lowest level. Additionally:
+<ul class="org-ul">
+<li>In the 2nd-to-lowest level, if a node has children, then all its siblings to
+its left must have 2 children each.</li>
+<li>If a node in the 2nd-to-lowest level has only one node, it must be a left
+child.</li>
+<li>This mean the tree fills from left-to-right.</li>
+</ul></li>
+</ul>
+
+
+<div id="orgacb7e2f" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-complete.png" alt="tree-complete.png" />
+</p>
+</div>
+
+<ul class="org-ul">
+<li><b>Balanced binary tree:</b>  A binary tree is height balanced when, for each node
+of the tree, each node's <b>left subtree</b> and <b>right subtree</b> differ in height
+by no more than 1 level.</li>
+</ul>
+
+
+<div id="org1ba1d8e" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/tree-balanced.png" alt="tree-balanced.png" />
+</p>
+</div>
+
+
+
+<div class="LATEX" id="org061e8e3">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org71e98a9" class="outline-3">
+<h3 id="org71e98a9"><span class="section-number-3">1.4.</span> <b>Binary tree traversals</b></h3>
+<div class="outline-text-3" id="text-1-4">
+
+<div id="org7e0344f" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/traversal.png" alt="traversal.png" />
+</p>
+</div>
+
+<p>
+When working with a list, it's easy to just output all the contents from
+beginning-to-end and call it a day - simple! But how do you output the
+contents of a binary tree?
+</p>
+
+<div class="LATEX" id="org5fbcca5">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orga18791c" class="outline-4">
+<h4 id="orga18791c"><span class="section-number-4">1.4.1.</span> Preorder traversal</h4>
+<div class="outline-text-4" id="text-1-4-1">
+
+<div id="orgde64df9" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/traverse-preorder.png" alt="traverse-preorder.png" />
+</p>
+</div>
+
+<p>
+We begin at the <b>root node</b>. The algorithm here is:
+</p>
+
+<ol class="org-ol">
+<li>Display current node's value</li>
+<li>Traverse to the left subtree</li>
+<li>Traverse to the right subtree</li>
+</ol>
+
+<div class="LATEX" id="org0845ce6">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgd6ecba0" class="outline-4">
+<h4 id="orgd6ecba0"><span class="section-number-4">1.4.2.</span> Inorder traversal</h4>
+<div class="outline-text-4" id="text-1-4-2">
+
+<div id="org997a874" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/traverse-inorder.png" alt="traverse-inorder.png" />
+</p>
+</div>
+
+<p>
+We begin at the <b>root node</b>. The algorithm here is:
+</p>
+
+<ol class="org-ol">
+<li>Traverse to the left subtree</li>
+<li>Display current node's value</li>
+<li>Traverse to the right subtree</li>
+</ol>
+
+
+<div class="LATEX" id="org0049338">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org70c2a50" class="outline-4">
+<h4 id="org70c2a50"><span class="section-number-4">1.4.3.</span> Postorder traversal</h4>
+<div class="outline-text-4" id="text-1-4-3">
+
+<div id="org4dd882c" class="figure">
+<p><img src="../../images/bytopic/datastructures-trees/traverse-postorder.png" alt="traverse-postorder.png" />
+</p>
+</div>
+
+<p>
+We begin at the <b>root node</b>. The algorithm here is:
+</p>
+
+<ol class="org-ol">
+<li>Traverse to the left subtree</li>
+<li>Traverse to the right subtree</li>
+<li>Display current node's value</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 22:58</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

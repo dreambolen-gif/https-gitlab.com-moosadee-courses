@@ -1,0 +1,760 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Queues*
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-queue/queue.png]]
+
+** *What are Queues?*
+
+Queues are a type of structure that only allows new items to be added to the
+/end/ of the queue, and only allows items to be removed at the /beginning/ of
+the queue. It is commonly called *FIFO: First In First Out*. A queue is
+basically any line you have to stand in at a store.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructure-queue/groceryline.png]]
+
+Remember that a *data structure* will have functionality to *add*, *remove*,
+and *access* (and sometimes *search*) the structure, but some data structures
+are for special types of applications. A queue has add, remove, and access,
+but these are all restricted - you can't /insert/ in the middle or beginning
+of the queue, or /remove/ from the middle or end of the queue.
+
+A Queue, in and of itself, is just an idea. We can use our *dynamic array*
+structure or our *linked list* structure to build a Queue, and only allowing
+certain functions to be called and others to be unavailable. We could simply
+do this by writing a Queue class that inherits from or contains a =LinkedList=
+or =Vector=, and only providing access to certain methods.
+
+Since a Queue only has one place items can be added, we would only have a
+simple =Push= function instead of having a =PushFront= and =PushBack=, and
+same for the rest of the functions.
+
+*Available functionality:*
+
+| *Vector*    | *List*      | *Queue* | *Stack* |
+|-------------+-------------+---------+---------|
+| =PushFront= | =PushFront= | -       | -       |
+| =PushBack=  | =PushBack=  | =Push=  | =Push=  |
+| =PushAt=    | -           | -       | -       |
+|-------------+-------------+---------+---------|
+| =PopFront=  | =PopFront=  | =Pop=   | -       |
+| =PopBack=   | =PopBack=   | -       | =Pop=   |
+| =PopAt=     | -           | -       | -       |
+|-------------+-------------+---------+---------|
+| =GetFront=  | =GetFront=  | =Front= | -       |
+| =GetBack=   | =GetBack=   | -       | =Top=   |
+| =GetAt=     | -           | -       | -       |
+
+- The *Stack and Queue* only has a PushBack function, so we just call it
+  "Push" because it's the only one.
+- The *Queue* only removes items from the front, so it has PopFront...
+  but since it's the only Pop function we just say "Pop".
+- The *Stack* only removes itesm from the back, so it has PopBack...
+  but we just call it "Pop".
+- The *Queue* only allows us to access the front-most item...
+  Instead of being called "Get", this is usually labeled as "Front" or "GetFront".
+- The *Stack* only allows us to access the "top-most" item...
+  We usually label this as "Top".
+
+For the most part we've been visualizing our arrays and structures
+horizontally, from left to right:
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c | c | c | c |
+|--------+--------+--------+--------+---------+----------+----|
+| Value: | "Cats" | "Dogs" | "Mice" | "Birds" | "Snakes" | "" |
+|--------+--------+--------+--------+---------+----------+----|
+| Index: |      0 |      1 |      2 |       3 |        4 |  5 |
+|--------+--------+--------+--------+---------+----------+----|
+
+With a Stack, we think of it as having a Top and a Bottom. For the way we're
+working with Stacks in my class, "Front" will be "Bottom" and "Back" will
+be "Top".
+
+We will cover Stacks in another chapter, but it is a cousin of Queues -
+they also have restricted access, but they're *LIFO* (Last In First Out).
+
+[[file:../../images/bytopic/datastructure-queue/stackqueue.png]]
+
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
+** *Adding to a Queue (Push/Enqueue)*
+The Queue will add items using =PushBack= functionality, adding each item to
+the /end/ of the list. Let's say we're running the following commands in order:
+
+1. =Push("A");=
+2. =Push("B");=
+3. =Push("C");=
+4. =Push("D");=
+
+
+We start off with an empty Queue:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+---+---+---+------|
+|       |   |   |   |      |
+|-------+---+---+---+------|
+|     0 | 1 | 2 | 3 |    4 |
+|-------+---+---+---+------|
+| FRONT |   |   |   | BACK |
+|-------+---+---+---+------|
+
+After =Push("A");=, the item enters the BACK and makes its way to the first
+available spot closest to the front - in this case, the front itself:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+---+---+---+------|
+| ="A"= |   |   |   |      |
+|-------+---+---+---+------|
+| 0     | 1 | 2 | 3 |    4 |
+|-------+---+---+---+------|
+| FRONT |   |   |   | BACK |
+|-------+---+---+---+------|
+
+Next, =Push("B");=, which also enters from the BACK and goes to the next
+available spot:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+---+---+------|
+| ="A"= | ="B"= |   |   |      |
+|-------+-------+---+---+------|
+| 0     |     1 | 2 | 3 |    4 |
+|-------+-------+---+---+------|
+| FRONT |       |   |   | BACK |
+|-------+-------+---+---+------|
+
+With each item filling in from left-to-right:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+-------+---+------|
+| ="A"= | ="B"= | ="C"= |   |      |
+|-------+-------+-------+---+------|
+| 0     |     1 |     2 | 3 |    4 |
+|-------+-------+-------+---+------|
+| FRONT |       |       |   | BACK |
+|-------+-------+-------+---+------|
+
+And finally:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+-------+-------+------|
+| ="A"= | ="B"= | ="C"= | ="D"= |      |
+|-------+-------+-------+-------+------|
+| 0     |     1 |     2 |     3 |    4 |
+|-------+-------+-------+-------+------|
+| FRONT |       |       |       | BACK |
+|-------+-------+-------+-------+------|
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Removing from a Queue (Pop/Dequeue)*
+
+When we remove items from the Queue, the front item will be removed,
+and each item will be shifted one space toward the front.
+
+1. =Pop();=
+2. =Pop();=
+3. =Pop();=
+
+Let's say this is our starting Queue state:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+-------+-------+------|
+| ="A"= | ="B"= | ="C"= | ="D"= |      |
+|-------+-------+-------+-------+------|
+| 0     |     1 |     2 |     3 |    4 |
+|-------+-------+-------+-------+------|
+| FRONT |       |       |       | BACK |
+|-------+-------+-------+-------+------|
+
+After our first =Pop()= the item at the *front* of the Queue (="A"=) is
+removed and everybody else moves forward:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+-------+-------+------|
+| ="B"= | ="C"= | ="D"= |       |      |
+|-------+-------+-------+-------+------|
+| 0     |     1 |     2 |     3 |    4 |
+|-------+-------+-------+-------+------|
+| FRONT |       |       |       | BACK |
+|-------+-------+-------+-------+------|
+
+The second pop then removes ="B"=:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+---+---+------|
+| ="C"= | ="D"= |   |   |      |
+|-------+-------+---+---+------|
+| 0     |     1 | 2 | 3 |    4 |
+|-------+-------+---+---+------|
+| FRONT |       |   |   | BACK |
+|-------+-------+---+---+------|
+
+The the third pop removes ="C"=:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+---+---+---+------|
+| ="D"= |   |   |   |      |
+|-------+---+---+---+------|
+| 0     | 1 | 2 | 3 |    4 |
+|-------+---+---+---+------|
+| FRONT |   |   |   | BACK |
+|-------+---+---+---+------|
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Access with a Queue (Get/Peek)*
+
+When we call the function to access from a Queue, we can only access one item:
+the front-most item.
+
+1. =Front()=
+
+The Front function is our =GetFront()= equivalent. This is how we get the next
+item to work with in our program. If we were thinking of customers in a store
+line, while checking out the current customer, we would be using the
+"=queue.Front()=" to work with that customer until they're done. (Then they get
+removed with =Pop()=).
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|-------+-------+-------+-------+------|
+| ="A"= | ="B"= | ="C"= | ="D"= |      |
+|-------+-------+-------+-------+------|
+| 0     |     1 |     2 |     3 |    4 |
+|-------+-------+-------+-------+------|
+| FRONT |       |       |       | BACK |
+|-------+-------+-------+-------+------|
+
+For this queue, accessing =queue.Front()= would return ="A"=.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Use of a Queue in software*
+
+With this single-minded, "access the front item of the Queue, then discard that
+and access the next front item", what is a Queue structure used for?
+
+Similarly to in real life, it's a way to make items wait their turn for some
+form of processing. At the grocery store, there are limited resources (cash
+registers). At each register, people queue up, waiting for their time until
+they can go through the process of having their items rung up and paying for
+them. And, we wait in a "first come, first served" order (people will generally
+get angry if you try to enter at the /front/ of the line).
+
+The same is true of a Queue. Perhaps we have many different things we want to
+process, but a limited amount of resources. So, as these items come in, if we're
+busy processing something, everything else /queues up/ and waits its turn.
+
+ [[file:../../images/bytopic/datastructure-queue/boxqueue.png]]
+
+
+#+BEGIN_LATEX
+\vspace{!cm}
+#+END_LATEX
+
+** *Implementing a Queue*
+
+A Queue will be simplest to implement if you build the class on top of an
+existing structure. If your underlying *Array* or *List* has =PushBack=,
+=PopFront=, and =GetFront= functions, you can set it up like this:
+
+*Array version*
+
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+class ArrayQueue
+{
+public:
+  void Push(const T& newData );
+  void Pop();
+  T& Front();
+  int Size();
+  bool IsEmpty();
+
+private:
+  SmartDynamicArray<T> m_vector;
+};
+#+END_SRC
+
+This one contains =m_vector=.
+
+- The *Push* function will call =m_vector.PushBack( newData );=
+- The *Pop* function will call =m_vector.PopFront();=
+- The *Front* function will call =m_vector.GetFront();=
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Linked version*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+class LinkedQueue
+{
+public:
+  void Push(const T& newData );
+  void Pop();
+  T& Front();
+  int Size();
+  bool IsEmpty();
+
+private:
+  LinkedList<T> m_list;
+};
+#+END_SRC
+
+This one contains =m_list=.
+
+- The *Push* function will call =m_list.PushBack( newData );=
+- The *Pop* function will call =m_list.PopFront();=
+- The *Front* function will call =m_list.GetFront();=
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+* *Stacks*
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-stack/stack.png]]
+
+** *What are Stacks?*
+
+#+ATTR_LATEX: :width 0.2\textwidth
+[[file:../../images/bytopic/datastructure-stack/stackofchips.png]]
+
+
+Stacks are another type of restricted-access data structure. In a way, it's a
+cousin to a Queue, since they both only allow access to certain items stored
+within and are used for specialized operations.
+
+The Stack, however, is *LIFO: Last In First Out*. The stack can be visualized
+as a can of Pringles chips, where you only have access to whatever is on the
+top of the internal stack of chips.
+
+Of course, we don't usually think of *arrays* or *linked lists* in a vertical
+manner, so it might also help to see the stack structure like this:
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-stack/horizstack.png]]
+
+
+While similar to a Queue, which allows *add* data to the back and
+*accessing/removing* data from the front, a Stack only allows
+*adding, accessing, and removing* data all from the "top".
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Queue:*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructure-queue/queueA.png]]
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Stack:*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructure-stack/stackA.png]]
+
+Just like with a Queue, we can implement a Stack on top of an array or
+linked structure, taking advantage of code we've already previously written
+to create our new data structure, the Stack:
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Adding to a Stack (Push)*
+
+The Stack will add items using =PushBack= functionality, adding each item to
+the /top/ of the list. Let's say we're running the following commands in order:
+
+1. =Push("A");=
+2. =Push("B");=
+3. =Push("C");=
+4. =Push("D");=
+
+
+We start off with an empty Stack:
+
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c | c |
+|--------+---+---+---+-----|
+|        |   |   |   |     |
+|--------+---+---+---+-----|
+|      0 | 1 | 2 | 3 |   4 |
+|--------+---+---+---+-----|
+| BOTTOM |   |   |   | TOP |
+|--------+---+---+---+-----|
+
+After =Push("A");=, we insert the ="A"= at the "TOP" (or the "back"), and it
+"falls down" as far as it can to the "BOTTOM" (or "front"):
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+---+---+---+-----|
+| ="A"=  |   |   |   |     |
+|--------+---+---+---+-----|
+| 0      | 1 | 2 | 3 |   4 |
+|--------+---+---+---+-----|
+| BOTTOM |   |   |   | TOP |
+|--------+---+---+---+-----|
+
+Next, =Push("B")= will drop in ="B"= from the top, and it will land
+"on top of" ="A"=.
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+---+---+-----|
+| ="A"=  | ="B"= |   |   |     |
+|--------+-------+---+---+-----|
+| 0      |     1 | 2 | 3 |   4 |
+|--------+-------+---+---+-----|
+| BOTTOM |       |   |   | TOP |
+|--------+-------+---+---+-----|
+
+And so on, building a Stack of items:
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+---+-----|
+| ="A"=  | ="B"= | ="C"= |   |     |
+|--------+-------+-------+---+-----|
+| 0      |     1 |     2 | 3 |   4 |
+|--------+-------+-------+---+-----|
+| BOTTOM |       |       |   | TOP |
+|--------+-------+-------+---+-----|
+
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="A"=  | ="B"= | ="C"= | ="D"= |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Removing from a Stack (Pop)*
+
+When we remove items from the Stack, the top item will be removed.
+
+1. =Pop()=
+2. =Pop()=
+3. =Pop()=
+
+With the Pop function, we will only be able to access the "top-most" item in
+the stack. So, items are removed the same way they came in.
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+Starting Stack:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="A"=  | ="B"= | ="C"= | ="D"= |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+After first =Pop()=:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+---+-----|
+| ="A"=  | ="B"= | ="C"= |   |     |
+|--------+-------+-------+---+-----|
+| 0      |     1 |     2 | 3 |   4 |
+|--------+-------+-------+---+-----|
+| BOTTOM |       |       |   | TOP |
+|--------+-------+-------+---+-----|
+
+
+After second =Pop()=:
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+---+---+-----|
+| ="A"=  | ="B"= |   |   |     |
+|--------+-------+---+---+-----|
+| 0      |     1 | 2 | 3 |   4 |
+|--------+-------+---+---+-----|
+| BOTTOM |       |   |   | TOP |
+|--------+-------+---+---+-----|
+
+
+
+After third =Pop()=:
+
+#+ATTR_LATEX: :mode table :align | l | c | c | c | c |
+|--------+---+---+---+-----|
+| ="A"=  |   |   |   |     |
+|--------+---+---+---+-----|
+| 0      | 1 | 2 | 3 |   4 |
+|--------+---+---+---+-----|
+| BOTTOM |   |   |   | TOP |
+|--------+---+---+---+-----|
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Access with a Stack (Get/Peek)*
+
+When we call the function to access from a Stack, we can only access one item:
+the top-most item.
+
+1. =Top()=
+
+The Top function is our =GetBack()= equivalent. The next item we work with is
+going to be the one sitting at the top of the pile. This also happens to be the
+"newest" item in a Stack.
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="A"=  | ="B"= | ="C"= | ="D"= |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+For this Stack, accessing =stack.Top()= would return ="D"=.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
+** *Use of a Stack in software*
+
+Stacks are a handy instruction in computer science, allowing us to essentially
+"pause" where we're at with something when we *push* a new task to the top of
+the stack, and simply*pop* that task off and return directly to the previous
+item. But how, in particular, are they applied?
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- Screen navigation ::
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-stack/viewstack.png]]
+
+In a program that generally only displays one screen at a time - such as a
+video game, or a small computer device like a GPS - we can *Push* new view
+states onto a "view stack" any time we navigate to a new screen.
+
+Maybe the first screen of the program is the *main menu* (*Push(mainMenu);*).
+When the user clicks the "options" button, they go to the *options menu* (*Push(options);*). Then, they may click the "sound settings" tab, taking them
+to the *sound settings menu* (*Push(soundSettings);*).
+
+Once they're done adjusting the sound, they click the back button. Instead of
+having to write logic like "what comes before sound settings?" we simply
+*Pop()* the current view off the stack, which returns us to the *options menu*.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- Undo functionality ::
+
+Let's say you're typing some text, and behind-the-scenes, the computer is
+storing all the text you've typed in a buffer like this...
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="C"=  | ="a"= | ="r"= | ="s"= |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+
+But oops, you meant to type "Cats", not "Cars". The *backspace* button is
+essentially a *Pop()*, and each time you hit backspace, the "top-most"
+(i.e., most recent) keystroke is removed from the buffer. We hit backspace
+twice (=Pop(); Pop();=) and we have gone backwards twice:
+
+=Pop()=...
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="C"=  | ="a"= | ="r"= |       |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+
+=Pop()=...
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="C"=  | ="a"= |       |       |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+
+Now as we type in our correction, each new keystroke is a *Push()* onto the
+buffer stack. We fix our error (=Push("t"); Push("s");=)...
+
+=Push("t")=...
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="C"=  | ="a"= | ="t"= |       |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+
+=Push("s")=...
+
+
+#+ATTR_LATEX: :mode table :align | c | c | c | c | c |
+|--------+-------+-------+-------+-----|
+| ="C"=  | ="a"= | ="t"= | ="s"= |     |
+|--------+-------+-------+-------+-----|
+| 0      |     1 |     2 |     3 |   4 |
+|--------+-------+-------+-------+-----|
+| BOTTOM |       |       |       | TOP |
+|--------+-------+-------+-------+-----|
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
+- Call stack ::
+A stack is utilized any time we make a *function call*.
+
+When debugging, you should notice that there is a *Call Stack* pane, which
+lists all the functions that have been called, leading up to where the program
+is currently paused (when using breakpoints).
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-stack/callstack2.png]]
+
+The top-most item in the call stack is the most recently called function. The
+bottom-most is the first function called (such as =main()=.)
+
+
+When a function is called, it is *Pushed* onto the call stack. When the
+function ends,  it is *Popped* off of the call stack,
+returning us to whatever previous function was active before it.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Implementing a Stack*
+
+Same as with the Queue, we can also build a Stack on top of an Array or Linked
+List structure. In this case, we use =PushBack=, =PopBack=, and =GetBack= for
+these classes in order to implement our Stack's =Push=, =Pop=, and =Top=.
+
+Array version
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+class ArrayStack
+{
+public:
+  void Push(const T& newData );
+  void Pop();
+  T& Top();
+  int Size();
+  bool IsEmpty();
+
+private:
+  SmartDynamicArray<T> m_vector;
+};
+#+END_SRC
+
+
+This one contains =m_vector=.
+
+- The *Push* function will call =m_vector.PushBack( newData );=
+- The *Pop* function will call =m_vector.PopBack();=
+- The *Top* function will call =m_vector.GetBack);=
+
+
+
+Linked version
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+class LinkedStack
+{
+public:
+  void Push(const T& newData );
+  void Pop();
+  T& Top();
+  int Size();
+  bool IsEmpty();
+
+private:
+  LinkedList<T> m_list;
+};
+#+END_SRC
+
+
+This one contains =m_list=.
+
+- The *Push* function will call =m_list.PushBack( newData );=
+- The *Pop* function will call =m_list.PopBack();=
+- The *Top* function will call =m_list.GetBack();=

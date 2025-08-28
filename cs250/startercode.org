@@ -1,0 +1,178 @@
+\scriptsize
+
+* U02 Lab: CS 200 Review
+
+** U02P1
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*welcome.cpp*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice1_basics/welcome.cpp" src cpp
+#+END_mdframed
+
+** U02P2
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*battery.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice2_branching/battery.cpp" src cpp
+#+END_mdframed
+
+** U02P3
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*numguess.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice3_whileloops/numguess.cpp" src cpp
+#+END_mdframed
+
+** U02P4
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*forloops.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice4_forloops/forloops.cpp" src cpp
+#+END_mdframed
+
+** U02P5
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*stlvector.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice5_vectors/stlvector.cpp" src cpp
+#+END_mdframed
+
+** U02P6
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*funcprog.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice6_functions/funcprog.cpp" src cpp
+#+END_mdframed
+
+** U02P7
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*Ingredient.h:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice7_classes/Ingredient.h" src cpp
+#+END_mdframed
+
+*Ingredient.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice7_classes/Ingredient.cpp" src cpp
+#+END_mdframed
+
+*main.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice7_classes/main.cpp" src cpp
+#+END_mdframed
+
+** U02P8
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*saveload.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice8_fileio/saveload.cpp" src cpp
+#+END_mdframed
+
+** U02P9
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*Image.h:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice9_image/Image.h" src cpp
+#+END_mdframed
+\normalsize
+
+*Image.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice9_image/Image.cpp" src cpp
+#+END_mdframed
+
+*main.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/CS200Review/practice9_image/main.cpp" src cpp
+#+END_mdframed
+
+
+* U04 Lab: Templates and Friends
+
+** U04P1
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*main.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/TemplatesFriends/practice1_friends/main.cpp" src cpp
+#+END_mdframed
+
+** U04P2
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*Products.h:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/TemplatesFriends/practice2_templates/Products.h" src cpp
+#+END_mdframed
+
+*Products.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/TemplatesFriends/practice2_templates/Products.cpp" src cpp
+#+END_mdframed
+
+*Functions.h:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/TemplatesFriends/practice2_templates/Functions.h" src cpp
+#+END_mdframed
+
+*main.cpp:*
+
+#+BEGIN_mdframed
+#+INCLUDE: "../cs235/labs/TemplatesFriends/practice2_templates/main.cpp" src cpp
+#+END_mdframed
+
+
+
+
+
+
+
+\normalsize

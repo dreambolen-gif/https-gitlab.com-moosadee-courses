@@ -1,0 +1,184 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Pointers... to functions?!*
+
+In some designs it can be useful to set up a function to call
+/at runtime/, similar to how we might use /polymorphism/ to figure
+out an object's type at runtime, or pointers-to-variables to point
+to different sets of data at runtime. We can do the same thing
+with functions.
+
+** *The old-timey way (C-style)*
+
+In the C-style way of declaring a function-to-be-pointed-to,
+you would create their declarations in the normal way.
+
+#+BEGIN_SRC form
+  TYPE FUNCNAME(PARAM1TYPE, PARAM2TYPE, ...);
+#+END_SRC
+
+Within =main()=, or wherever you're going to use this function
+pointer, we need to then declare a *pointer* - to a function.
+This should match the same form as the function declaration(s)
+you may be pointing to, except with =*= prefixing the pointer name
+and parentheses around it:
+
+#+BEGIN_SRC form
+  TYPE (*PTRNAME)(PARAM1TYPE, PARAM2TYPE, ...);
+#+END_SRC
+
+You can then use your =PTRNAME= as a variable, and point it to
+the address of some function...
+
+#+BEGIN_SRC form
+  PTRNAME = &FUNCTIONNAME;
+#+END_SRC
+
+And, you can call that function via the pointer, passing in
+arguments and storing its result in a variable:
+
+#+BEGIN_SRC form
+VARIABLE = (*PTRNAME)( ARG1, ARG2 );
+#+END_SRC
+
+*** *Example: Math operations*
+
+So let's say we might do different math operations between two
+integers and want to return an integer result, we could define
+our two functions like this:
+
+#+BEGIN_SRC cpp
+int Add( int a, int b )
+{
+    int result = a + b;
+    cout << a << "+" << b << "=" << result << endl;
+    return result;
+}
+
+int Sub( int a, int b )
+{
+    int result = a + b;
+    cout << a << "-" << b << "=" << result << endl;
+    return result;
+}
+#+END_SRC
+
+Within =main()= is where we're going to decide which of these
+functions we want to call, and set up our function pointer.
+Let's say we have two integers =a= and =b= that we'll be using.
+
+First, we declare our function pointer:
+
+#+BEGIN_SRC cpp
+  int (*funcPtr)(int, int);
+#+END_SRC
+
+We can then point this pointer to one function or the other.
+Note that both functions have the same parameter list and return
+type so this function pointer can point to either.
+
+#+BEGIN_SRC cpp
+  // Point to the Add function
+  funcPtr = &Add;
+  // or
+  // Point to the Sub function
+  funcPtr = &Sub;
+#+END_SRC
+
+To call the function, we invoke the function pointer. We will need
+to *dereference* the function pointer, like =*funcPtr=, but this
+will have to be inside of parentheses because of the order of
+operations for dereferencing vs. function calls.
+
+#+BEGIN_SRC cpp
+  int result = (*funcPtr)( a, b );
+#+END_SRC
+
+At this point one function or the other has been called indirectly
+via the function pointer. We coudl reassign the function pointer
+elseware during the program runtime as needed.
+
+
+** *The more modern way (C++11-style)*
+
+Note that this way can only be used with versions of C++ since 2011.
+This may seem fine, but a lot of legacy software is written with
+the C++98 (1998) standard and a lot of modern features are not
+available. For a codebase using this old standard, you would have
+to use the C-style way.
+
+First you'll need to make sure to include the =functional= library:
+
+#+BEGIN_SRC form
+  #include <functional>
+#+END_SRC
+
+Your functions will be declared/defined as normal. Within =main()=
+(or wherever you're going to use the function pointers), you can
+declare a =function<>= variable. Within the angle brackets =< >=
+is where you specify the function-to-be-pointed-to's return
+type and parameter list:
+
+#+BEGIN_SRC form
+  function<RETURN(PARAM1TYPE, PARAM2TYPE, ...)> PTRNAME;
+#+END_SRC
+
+You can then point this =PTRNAME= function pointer to any functions
+whose return type and parameter list matches what we've specified:
+
+#+BEGIN_SRC form
+  PTRNAME = FUNCNAME;
+#+END_SRC
+
+And we can call the function via the function pointer:
+
+#+BEGIN_SRC form
+  VARIABLE = PTRNAME( ARG1, ARG2 );
+#+END_SRC
+
+*** *Math operations*
+
+Once again let's have the two math operation functions to work with:
+
+#+BEGIN_SRC cpp
+int Add( int a, int b )
+{
+    int result = a + b;
+    cout << a << "+" << b << "=" << result << endl;
+    return result;
+}
+
+int Sub( int a, int b )
+{
+    int result = a + b;
+    cout << a << "-" << b << "=" << result << endl;
+    return result;
+}
+#+END_SRC
+
+Within =main()=, we will declare our function pointer variable,
+specifying the return type and parameter list:
+
+#+BEGIN_SRC cpp
+  function<int(int, int)> funcPtr;
+#+END_SRC
+
+We can now point this function pointer to one function or the other,
+as long as the return type and parameter list matches:
+
+#+BEGIN_SRC cpp
+  // Point to the Add function
+  funcPtr = Add;
+  // or
+  // Point to the Sub function
+  funcPtr = Sub;
+#+END_SRC
+
+We can then call the function via the function pointer and it looks
+like a normal function call:
+
+#+BEGIN_SRC cpp
+  int result = funcPtr( a, b );
+#+END_SRC

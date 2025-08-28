@@ -3,12 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-26 Tue 16:26 -->
+<!-- 2025-08-27 Wed 15:37 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
+<meta name="author" content="RachelWil" />
 <meta name="generator" content="Org Mode" />
-<style>
+<style type="text/css">
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -192,9 +193,67 @@
     { background-color: #ffff00; color: #000000; font-weight: bold; }
   .org-svg { }
 </style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
 </head>
 <body>
 <div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orge47e628">1. <b>Friend function</b></a></li>
+<li><a href="#org4443b87">2. Friend function</a></li>
+<li><a href="#org167ff89">3. <b>Friend class</b></a></li>
+<li><a href="#org5e336d7">4. <b>Application of friends</b></a></li>
+</ul>
+</div>
+</div>
+<p>
+Remember that when member variables and functions of a class are set
+to <b>public</b> they can be accessed by anything and when they are set to <b>private</b>
+these members can <i>only</i> be accessed from within the class itself.
+</p>
+
+<p>
+We can make an exception to this rule by declaring some external function or
+other class as a <b>friend</b> of the class we're creating. A friend function or
+class has access to any private or protected members of the class.
+</p>
+<div id="outline-container-orge47e628" class="outline-2">
+<h2 id="orge47e628"><span class="section-number-2">1.</span> <b>Friend function</b></h2>
+<div class="outline-text-2" id="text-1">
 <p>
 Remember that when member variables and functions of a class are set
 to <b>public</b> they can be accessed by anything and when they are set to
@@ -210,25 +269,34 @@ members of the class.
 </p>
 
 <hr />
-<div id="outline-container-orgc11df93" class="outline-2">
-<h2 id="orgc11df93">Friend function:</h2>
-<div class="outline-text-2" id="text-orgc11df93">
+</div>
+</div>
+<div id="outline-container-org4443b87" class="outline-2">
+<h2 id="org4443b87"><span class="section-number-2">2.</span> Friend function</h2>
+<div class="outline-text-2" id="text-2">
 <p>
 The friend function will be declared within the class' declaration:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-cpp">class MyClass
-{
-  public:
-  void Hi();
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Hi</span><span style="color: #6c3163;">()</span>;
 
-  private:
-  int name;
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">name</span>;
 
-  friend void PrintMyClass( const MyClass&amp; item );
-};
+  <span style="color: #3a81c3; font-weight: bold;">friend</span> <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PrintMyClass</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>&amp; <span style="color: #715ab1;">item</span> <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>;
 </pre>
+</div>
+
+<div class="LATEX" id="org102bfc9">
+<p>
+\vspace{0.5cm}
+</p>
+
 </div>
 
 <p>
@@ -236,52 +304,63 @@ And then it can be defined in a source (.cpp) file elseware:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-cpp">void PrintMyClass( const MyClass&amp; item )
-{
-  // name is private, but this function can access it.
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">PrintMyClass</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">MyClass</span>&amp; <span style="color: #715ab1;">item</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">name is private, but this function can access it.</span>
   cout &lt;&lt; item.name &lt;&lt; endl;
-}
+<span style="color: #3a81c3;">}</span>
 </pre>
 </div>
-
-<hr />
 </div>
 </div>
-<div id="outline-container-orgc656a91" class="outline-2">
-<h2 id="orgc656a91">Friend class</h2>
-<div class="outline-text-2" id="text-orgc656a91">
+<div id="outline-container-org167ff89" class="outline-2">
+<h2 id="org167ff89"><span class="section-number-2">3.</span> <b>Friend class</b></h2>
+<div class="outline-text-2" id="text-3">
 <p>
-A friend class is the same sort of thing except that any member
-function of our friend class has access to any private members of
-the other class.
+A friend class is the same sort of thing except that any member function of our
+friend class has access to any private members of the other class.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-cpp">class ClassWithAFriend
-{
-  private:
-  int name;
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">ClassWithAFriend</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">name</span>;
 
-  friend class FriendlyClass;
-};
+  <span style="color: #3a81c3; font-weight: bold;">friend</span> <span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">FriendlyClass</span>;
+<span style="color: #3a81c3;">}</span>;
 </pre>
 </div>
 
+<div class="LATEX" id="orgf90cf37">
 <p>
-That other class would be declared elseware, and any functions it has
-can access our <code>ClassWithAFriend</code>'s members.
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+That other class would be declared elseware, and any functions it has can access
+our <code>ClassWithAFriend</code>'s members.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-cpp">class FriendlyClass
-{
-public:
-    void Display( const ClassWithAFriend&amp; myFriend )
-    {
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">FriendlyClass</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Display</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">ClassWithAFriend</span>&amp; <span style="color: #715ab1;">myFriend</span> <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
         cout &lt;&lt; myFriend.name &lt;&lt; endl;
-    }
-};
+    <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>;
 </pre>
+</div>
+
+<div class="LATEX" id="orgf2d33e6">
+<p>
+\vspace{0.5cm}
+</p>
+
 </div>
 
 <p>
@@ -289,24 +368,20 @@ public:
 </p>
 
 <p>
-Keep in mind that if <code>classA</code> declares that <code>classB</code> is its friend,
-this means that <code>classB</code> has access to <code>classA</code>'s members. However,
-this <b>does not</b> mean that <code>classA</code> has access to <code>classB</code>'s members -
-we would have to explicitly state "classA is a friend" within the
-classB class.
+Keep in mind that if <code>classA</code> declares that <code>classB</code> is its friend, this means
+that <code>classB</code> has access to <code>classA</code>'s members. However, this <b>does not</b> mean
+that <code>classA</code> has access to <code>classB</code>'s members - we would have to explicitly
+state "classA is a friend" within the classB class.
 </p>
-
-<hr />
 </div>
 </div>
-<div id="outline-container-org3227132" class="outline-2">
-<h2 id="org3227132">Application of friends</h2>
-<div class="outline-text-2" id="text-org3227132">
+<div id="outline-container-org5e336d7" class="outline-2">
+<h2 id="org5e336d7"><span class="section-number-2">4.</span> <b>Application of friends</b></h2>
+<div class="outline-text-2" id="text-4">
 <p>
-Usually the best design is to keep member variables private - no
-exceptions. By exposing member data externally, that means the data
-can be accessed or changed without error checks, and updates in the
-codebase will be more difficult.
+Usually the best design is to keep member variables private - no exceptions.
+By exposing member data externally, that means the data can be accessed or
+changed without error checks, and updates in the codebase will be more difficult.
 </p>
 
 <p>
@@ -314,19 +389,20 @@ I tend to ONLY use the <code>friend</code> feature for one of two things:
 </p>
 
 <ol class="org-ol">
-<li>A <b>tester</b> class that contains unit tests for a given class; the
-tester will have access to the private member variables to confirm
- that proper changes are made after a function call.</li>
-<li>A <b>manager</b> class that handles the class it is a friend of, so it
-can manage everything about that class. However, design-wise, a
- manager class can still be designed without "friend" status just
-  fine using the class' Get and Set functions.</li>
+<li>A <b>tester</b> class that contains unit tests for a given class; the tester will
+have access to the private member variables to confirm that proper changes
+are made after a function call.</li>
+<li>A <b>manager</b> class that handles the class it is a friend of, so it can manage
+everything about that class. However, design-wise, a manager class can still
+be designed without "friend" status just fine using the class' Get and
+Set functions.</li>
 </ol>
 </div>
 </div>
 </div>
 <div id="postamble" class="status">
-<p class="date">Created: 2025-08-26 Tue 16:26</p>
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 15:37</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

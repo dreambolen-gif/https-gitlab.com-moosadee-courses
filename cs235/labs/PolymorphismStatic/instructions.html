@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-02-26 Wed 18:53 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<style type='text/css'> h3:before { content:"💾 "; } h3:after { content: ""; }  </style>
+<style type='text/css'> h3 { background: rgba( 0, 255, 150, 0.5 ); }  </style>
+<style type='text/css'> h4:before { content:"🟣 "; } h4:after { content: ""; }  </style>
+<style type='text/css'> code { background: rgba( 190, 111, 255, 0.2 ); padding: 2px; }  </style>
+<style type='text/css'> .src-terminal { background: #201826; color: #e5d3f4; font-weight: bold; } .src-terminal:before { content: "TERMINAL"; }  </style>
+<style type='text/css'> .src-form { background: #bddfff; color: #001528; font-weight: bold; } .src-form:before { content: "FORM"; }  </style>
+<style type='text/css'> .outline-1, .outline-2, .outline-3 { margin-left: 10px; padding: 10px; border: outset 2px #c0c0c0; background: rgba( 0, 255, 150, 0.1 ); margin-bottom: 10px; } </style>
+<style type='text/css'> .outline-3 { margin-bottom: 50px; } </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/styles/tomorrow-night-blue.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.5.0/highlight.min.js"></script>
+<script>hljs.initHighlightingOnLoad();</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org7a43854">1. Assignment and policy info</a></li>
+<li><a href="#orgf92a09d">2. Included files:</a></li>
+<li><a href="#org3ab7b54">3. Practice programs</a>
+<ul>
+<li><a href="#org03e98f5">3.1. Practice 1 - Polymorphism</a>
+<ul>
+<li><a href="#org23e39b3">3.1.1. Reference</a></li>
+<li><a href="#org8d8910c">3.1.2. Example output</a></li>
+<li><a href="#org4b65a15">3.1.3. Instructions</a></li>
+</ul>
+</li>
+<li><a href="#org7313a82">3.2. Practice 2 - Static</a>
+<ul>
+<li><a href="#org835b6c5">3.2.1. Example output</a></li>
+<li><a href="#org4727c42">3.2.2. Instructions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orgb98c410">4. Practice 2 - Static manager</a>
+<ul>
+<li><a href="#orgd81d4a4">4.1. Instructions</a>
+<ul>
+<li><a href="#org5154e26">4.1.1. <code>void ProductManager::Display()</code></a></li>
+<li><a href="#orgb82f61f">4.1.2. Example output</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orga2af20d">5. Graded programs</a>
+<ul>
+<li><a href="#org76e9d31">5.1. Graded program</a>
+<ul>
+<li><a href="#orga86c98e">5.1.1. Example output</a></li>
+<li><a href="#orgf67475e">5.1.2. Instructions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<p>
+x^#+HTML<sub>HEAD</sub>: &lt;style type='text/css'&gt; body { font-family: sans-serif; } #content { width: 100%; max-width: 100%; } &lt;/style&gt;
+</p>
+<div id="outline-container-org7a43854" class="outline-2">
+<h2 id="org7a43854"><span class="section-number-2">1.</span> Assignment and policy info</h2>
+<div class="outline-text-2" id="text-1">
+<ul class="org-ul">
+<li>Assignment info:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/practice-graded.org?ref_type=heads">Practice and Graded programs</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/resubmit.org?ref_type=heads">Resubmission and regrading policy and procedure</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/duedates.org?ref_type=heads">Due dates and available until dates</a></li>
+</ul></li>
+<li>How To:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/ide_vscode_build_and_run.org?ref_type=heads">Build and Run your program in VS Code</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/policies/turnin-lab.org?ref_type=heads">Turn in your lab</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/vscode-git.org?ref_type=heads">Use Git and VS Code</a></li>
+</ul></li>
+<li>Quick reference:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/read/CS200review.org?ref_type=heads">CS 200 code reference</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/cpp_program_arguments.org?ref_type=heads">C++ program arguments</a></li>
+<li>Debugging with <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/gdb.org?ref_type=heads">gdb</a> / <a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/lldb.org?ref_type=heads">lldb</a></li>
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/reference/mac.org?ref_type=heads">Common issues on Mac</a></li>
+</ul></li>
+<li>Links:
+<ul class="org-ul">
+<li><a href="https://gitlab.com/moosadee/courses/-/blob/main/current/share/student-repo/wk06_PolymorphismStatic/instructions.org">Assignment direct link</a></li>
+<li><a href="https://moosadee.gitlab.io/courses/">R.W.'s courses homepage</a></li>
+</ul></li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgf92a09d" class="outline-2">
+<h2 id="orgf92a09d"><span class="section-number-2">2.</span> Included files:</h2>
+<div class="outline-text-2" id="text-2">
+<div class="org-src-container">
+<pre class="src src-nil">
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org3ab7b54" class="outline-2">
+<h2 id="org3ab7b54"><span class="section-number-2">3.</span> Practice programs</h2>
+<div class="outline-text-2" id="text-3">
+</div>
+<div id="outline-container-org03e98f5" class="outline-3">
+<h3 id="org03e98f5"><span class="section-number-3">3.1.</span> Practice 1 - Polymorphism</h3>
+<div class="outline-text-3" id="text-3-1">
+</div>
+<div id="outline-container-org23e39b3" class="outline-4">
+<h4 id="org23e39b3"><span class="section-number-4">3.1.1.</span> Reference</h4>
+<div class="outline-text-4" id="text-3-1-1">
+<div class="org-src-container">
+<pre class="src src-form">
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org8d8910c" class="outline-4">
+<h4 id="org8d8910c"><span class="section-number-4">3.1.2.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-1-2">
+<div class="org-src-container">
+<pre class="src src-terminal">--------------------------------------------------------------------------------
+ROUND 1
+Gorblin (11/11), AC: 14
+Dalfin (9/9), AC: 15
+
+### Gorblin's turn! ###
+Gorblin attacks with a Crossbow!
+Hit! Dalfin takes 7 points of damage!
+
+### Dalfin's turn! ###
+1. Attack with Rapier    2. Attack with Short Bow
+CHOICE: 1
+Dalfin attacks with a Rapier!
+Hit! Gorblin takes 5 points of damage!
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org4b65a15" class="outline-4">
+<h4 id="org4b65a15"><span class="section-number-4">3.1.3.</span> Instructions</h4>
+<div class="outline-text-4" id="text-3-1-3">
+<p>
+In the CharacterFamily.h there is a base <code>ICharacter</code> that contains common
+functionality for any game character. I've already created the
+<code>NonPlayerCharacter</code> inheriting from <code>ICharacter</code>.
+</p>
+
+<p>
+In this file, implement a <code>PlayerCharacter</code> class. You'll also need the two
+constructors, a virtual destructor, the virtual DecideAction function, and the
+two virtual Action functions.
+</p>
+
+<p>
+Within CharacterFamily.cpp, for the NPC functions, I used a random roll for the
+NPC to decide which action to take. I've also implemented the two different
+attack actions.
+</p>
+
+<p>
+You will implement the PlayerCharacter versions:
+</p>
+</div>
+<ol class="org-ol">
+<li><a id="org2470d34"></a><code>PlayerCharacter::PlayerCharacter()</code><br />
+<div class="outline-text-5" id="text-3-1-3-1">
+<p>
+You can leave the function body here empty.
+</p>
+</div>
+</li>
+<li><a id="org4529d4a"></a><code>PlayerCharacter::PlayerCharacter( string new_name, int new_armor, int new_hp )</code><br />
+<div class="outline-text-5" id="text-3-1-3-2">
+<p>
+The function body here can be empty, but you should call the <code>ICharacter</code>
+parent class' constructor:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">PlayerCharacter</span>::<span style="color: #ff00ff; font-weight: bold;">PlayerCharacter</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">new_name</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">new_armor</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">new_hp</span> <span style="color: #8c8c8c;">)</span>
+    : ICharacter<span style="color: #8c8c8c;">(</span> new_name, new_armor, new_hp <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</li>
+<li><a id="org7ea6fbc"></a><code>PlayerCharacter::~PlayerCharacter()</code><br />
+<div class="outline-text-5" id="text-3-1-3-3">
+<p>
+You can leave the function body here empty.
+</p>
+</div>
+</li>
+<li><a id="orgd4ae2c2"></a><code>void PlayerCharacter::DecideAction( int&amp; attack_roll, int&amp; damage_roll )</code><br />
+<div class="outline-text-5" id="text-3-1-3-4">
+<p>
+In this function display a simple numbered menu, such as:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">1. Attack with Rapier       2. Attack with Short Bow
+</pre>
+</div>
+
+<p>
+Ask the user to enter a choice and store it in an integer variable. Based on
+the player's selection call Action1 or Action2.
+</p>
+</div>
+</li>
+<li><a id="org7c6e76a"></a><code>void PlayerCharacter::Action1( int&amp; attack_roll, int&amp; damage_roll )</code><br />
+<div class="outline-text-5" id="text-3-1-3-5">
+<p>
+Display a message that the player attacks with the weapon (e.g., Rapier).
+</p>
+
+<p>
+You'll also set values for the <code>attack_roll</code> and <code>damage_roll</code>. You can use the
+<code>RollDie</code> function. Example:
+</p>
+
+<ul class="org-ul">
+<li>Attack roll: <code>RollDie( 20 ) + 3</code></li>
+<li>Damage roll: <code>RollDie( 8 ) + 3</code></li>
+</ul>
+</div>
+</li>
+<li><a id="org8adcebb"></a><code>void PlayerCharacter::Action2( int&amp; attack_roll, int&amp; damage_roll )</code><br />
+<div class="outline-text-5" id="text-3-1-3-6">
+<p>
+Display a message that the player attack with the weapon (e.g., Short Bow).
+Same thing as above.
+</p>
+
+<ul class="org-ul">
+<li>Attack roll: <code>RollDie( 20 ) + 4</code></li>
+<li>Damage roll: <code>RollDie( 6 ) + 3</code></li>
+</ul>
+</div>
+</li>
+<li><a id="org098efe1"></a>main()<br />
+<div class="outline-text-5" id="text-3-1-3-7">
+<p>
+Within the main function I've already created two NonPlayerCharacters:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">players.push_back<span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">NonPlayerCharacter</span><span style="color: #93a8c6;">(</span> <span style="color: #9400d3;">"Gorblin"</span>, <span style="color: #6a5acd;">14</span>, <span style="color: #6a5acd;">11</span> <span style="color: #93a8c6;">)</span> <span style="color: #8c8c8c;">)</span>;
+players.push_back<span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">NonPlayerCharacter</span><span style="color: #93a8c6;">(</span> <span style="color: #9400d3;">"Zeepboop"</span>, <span style="color: #6a5acd;">13</span>, <span style="color: #6a5acd;">14</span> <span style="color: #93a8c6;">)</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Go ahead and create a <code>PlayerCharacter</code> and push it into the <code>players</code> vector.
+</p>
+
+<p>
+I have the two NPCs targeting different indices:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">players<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span>-&gt;SetOpponentIndex<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>;
+players<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">1</span><span style="color: #8c8c8c;">]</span>-&gt;SetOpponentIndex<span style="color: #8c8c8c;">(</span> players.size<span style="color: #93a8c6;">()</span>-<span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Your player will be at <code>players[2]</code>, use the same function to set the Player's
+opponent to either 0 or 1.
+</p>
+
+<p>
+After that the rest of the game should work since we're utilizing polymorphism
+to treat all characters like an <code>ICharacter*</code> pointer.
+</p>
+
+<hr />
+</div>
+</li>
+</ol>
+</div>
+</div>
+<div id="outline-container-org7313a82" class="outline-3">
+<h3 id="org7313a82"><span class="section-number-3">3.2.</span> Practice 2 - Static</h3>
+<div class="outline-text-3" id="text-3-2">
+</div>
+<div id="outline-container-org835b6c5" class="outline-4">
+<h4 id="org835b6c5"><span class="section-number-4">3.2.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-3-2-1">
+<div class="org-src-container">
+<pre class="src src-terminal">Total students: 0
+Total students: 1
+Total students: 2
+Total students: 3
+Total students: 4
+Total students: 4
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-org4727c42" class="outline-4">
+<h4 id="org4727c42"><span class="section-number-4">3.2.2.</span> Instructions</h4>
+<div class="outline-text-4" id="text-3-2-2">
+</div>
+<ol class="org-ol">
+<li><a id="orgdd2501f"></a>Student.h file:<br />
+<div class="outline-text-5" id="text-3-2-2-1">
+<ul class="org-ul">
+<li>Add a class-level (static) variable to count how many students get
+instantiated.</li>
+<li>Declare a static <code>int</code> variable named <code>total_students</code>.</li>
+</ul>
+</div>
+</li>
+<li><a id="org76888a4"></a>Student.cpp file:<br />
+<div class="outline-text-5" id="text-3-2-2-2">
+<ul class="org-ul">
+<li>At the top of the file outside of all of the functions initialize the
+<code>Student::total_students</code> static variable. (See the reference section).</li>
+<li>In the <code>Student</code> constructor add a line of code that increments the
+<code>total_students</code> by 1. This counts up each time a new student object is
+created.</li>
+<li>Within the <code>GetTotalStudents</code> function return the <code>total_students</code> static
+variable.</li>
+</ul>
+
+<hr />
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="outline-container-orgb98c410" class="outline-2">
+<h2 id="orgb98c410"><span class="section-number-2">4.</span> Practice 2 - Static manager</h2>
+<div class="outline-text-2" id="text-4">
+</div>
+<div id="outline-container-orgd81d4a4" class="outline-3">
+<h3 id="orgd81d4a4"><span class="section-number-3">4.1.</span> Instructions</h3>
+<div class="outline-text-3" id="text-4-1">
+<p>
+Within Product.h the <code>Product</code> class is declared and <code>ProductManager</code> is also
+specified as a friend class. The Product class has three private member
+variables: <code>name</code>, <code>price</code>, and <code>year</code>. These normally wouldn't be accessible
+to functions or classes outside of itself but since <code>ProductManager</code> has
+been specified as a friend the manager class will be able to access these.
+</p>
+
+<p>
+Within ProductManager.h declare the <code>ProductManager</code> class with the following:
+</p>
+
+<ul class="org-ul">
+<li><code>AddProduct</code>, a static void function that takes in a <code>Product</code> as its
+parameter.</li>
+<li><code>AddProduct</code>, a static void function that takes in a <code>name</code>, <code>price</code>, and
+<code>year</code> as its parameters.</li>
+<li><code>Display</code>, a static void function.</li>
+<li><code>products</code>, a static vector of <code>Product</code> objects.</li>
+</ul>
+
+<p>
+Within ProductManager.cpp you will need to initialize the static member vector:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #8c8c8c;">&lt;</span>Product<span style="color: #8c8c8c;">&gt;</span> <span style="color: #6a5acd;">ProductManager</span>::<span style="color: #FF0779; font-weight: bold;">products</span>;
+</pre>
+</div>
+
+<p>
+And define each of its member functions:
+</p>
+</div>
+<ol class="org-ol">
+<li><a id="org068ec1e"></a><code>void ProductManager::AddProduct( Product new_product )</code><br />
+<div class="outline-text-5" id="text-4-1-0-1">
+<ul class="org-ul">
+<li>Push the <code>new_product</code> into the <code>products</code> vector.</li>
+</ul>
+</div>
+</li>
+<li><a id="orgf99f899"></a><code>void ProductManager::AddProduct( string name, float price, int year )</code><br />
+<div class="outline-text-5" id="text-4-1-0-2">
+<ul class="org-ul">
+<li>Create a new <code>Product</code> object, initialize it with the <code>name</code>, <code>price</code>, and
+<code>year</code>, and push this object into the <code>products</code> vector.</li>
+</ul>
+</div>
+</li>
+</ol>
+<div id="outline-container-org5154e26" class="outline-4">
+<h4 id="org5154e26"><span class="section-number-4">4.1.1.</span> <code>void ProductManager::Display()</code></h4>
+<div class="outline-text-4" id="text-4-1-1">
+<ul class="org-ul">
+<li><p>
+Use this code as the header:
+</p>
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; left &lt;&lt; fixed &lt;&lt; setprecision<span style="color: #8c8c8c;">(</span><span style="color: #6a5acd;">2</span><span style="color: #8c8c8c;">)</span>;
+cout &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">5</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #9400d3;">"ID"</span>
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">20</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #9400d3;">"NAME"</span>
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">10</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #9400d3;">"PRICE"</span>
+     &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">10</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #9400d3;">"YEAR"</span>
+     &lt;&lt; endl;
+cout &lt;&lt; string<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">80</span>, <span style="color: #9400d3;">'-'</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+then iterate through all of the <code>products</code> and display each item's index
+(<code>i</code>), name, price, and year.
+</p></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb82f61f" class="outline-4">
+<h4 id="orgb82f61f"><span class="section-number-4">4.1.2.</span> Example output</h4>
+<div class="outline-text-4" id="text-4-1-2">
+<div class="org-src-container">
+<pre class="src src-terminal">LAUNCH PRICES
+
+ID   NAME                PRICE     YEAR
+--------------------------------------------------------------------------------
+0    NES                 199.00    1985
+1    SNES                199.00    1991
+2    Nintendo 64         199.00    1996
+3    GameCube            199.00    2001
+4    Wii                 249.00    2006
+5    Wii U               299.00    2012
+6    Nintendo Switch     299.00    2017
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orga2af20d" class="outline-2">
+<h2 id="orga2af20d"><span class="section-number-2">5.</span> Graded programs</h2>
+<div class="outline-text-2" id="text-5">
+</div>
+<div id="outline-container-org76e9d31" class="outline-3">
+<h3 id="org76e9d31"><span class="section-number-3">5.1.</span> Graded program</h3>
+<div class="outline-text-3" id="text-5-1">
+</div>
+<div id="outline-container-orga86c98e" class="outline-4">
+<h4 id="orga86c98e"><span class="section-number-4">5.1.1.</span> Example output</h4>
+<div class="outline-text-4" id="text-5-1-1">
+<p>
+You can run the program with either the <code>run</code> argument or <code>test</code> argument. The
+test argument runs automated tests.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">./quiz.exe run
+--------------------------------------------------------------------------------
+True or false     - Pineapple belongs on pizza.
+1. TRUE          2. FALSE
+Your answer: 1
+Correct!
+
+--------------------------------------------------------------------------------
+True or false     - Salmon is a mammal.
+1. TRUE          2. FALSE
+Your answer: 1
+Wrong!
+
+--------------------------------------------------------------------------------
+Fill in the blank - Olathe is in which state?
+Your answer: Missouri
+Wrong!
+
+--------------------------------------------------------------------------------
+Fill in the blank - 2+2 = ?
+Your answer: 4
+Wrong!
+
+--------------------------------------------------------------------------------
+Multiple choice   - What is the Hindi word for cat?
+1. aap
+2. billee
+3. kutta
+4. kela
+Your answer: 2
+Correct!
+
+RESULTS:
+2 out of 5 correct
+</pre>
+</div>
+</div>
+</div>
+<div id="outline-container-orgf67475e" class="outline-4">
+<h4 id="orgf67475e"><span class="section-number-4">5.1.2.</span> Instructions</h4>
+<div class="outline-text-4" id="text-5-1-2">
+<ul class="org-ul">
+<li>Within <b>QuestionManager</b> files we will implement a static manager class
+that stores and handles the Question types.</li>
+<li>Within <b>QuestionFamily</b> files there is an <code>IQuestion</code> abstract interface
+class and child classes. I've implemented <code>IQuestion</code> and <code>TrueFalseQuestion</code>
+and you will implement an additional 2 types. We will utilize polymorphism
+to store all of the questions as a vector of <code>IQuestion*</code> pointers in the
+QuestionManager.</li>
+</ul>
+</div>
+<ol class="org-ol">
+<li><a id="orgba2fc48"></a>QuestionFamily.h<br />
+<div class="outline-text-5" id="text-5-1-2-1">
+<p>
+Within QuestionFamily.h I've already implemented <code>IQuestion</code>. Every type of
+quiz question has question text (<code>string question</code>), but different types of
+questions store their answers differently. I've already implemented
+<code>TrueFalseQuestion</code> - it stores <code>bool answer</code> to store the correct answer here.
+</p>
+
+<p>
+In the same file, create two more classes that inherit from <code>IQuestion</code>:
+</p>
+
+<ul class="org-ul">
+<li><code>FillInQuestion</code>
+<ul class="org-ul">
+<li>Protected member variable <code>answer</code> is a string.</li>
+<li>Your <code>IsCorrect</code> function should take in a <code>string guess</code> parameter.</li>
+<li>Also implement a parameterized constructor (takes in a string for the
+question and a string for the answer).</li>
+<li>The default constructor and destructors' function bodies can be left empty.</li>
+</ul></li>
+
+<li><code>MultipleChoiceQuestion</code>
+<ul class="org-ul">
+<li>Protected member variable <code>vector&lt;string&gt; options</code> for the multiple choices</li>
+<li>Protected member variable <code>int correct</code> to store the index of the correct
+answer.</li>
+<li>Your <code>IsCorrect</code> function should take in a <code>int guess</code> parameter.</li>
+<li>Also implement a parameterized constructor (takes in a string for the
+question, vector of strings for the options, and an integer for the
+ correct answer).</li>
+<li>The default constructor and destructors' function bodies can be left empty.</li>
+</ul></li>
+</ul>
+</div>
+</li>
+<li><a id="orgfb82d26"></a>QuestionFamily.cpp<br />
+<div class="outline-text-5" id="text-5-1-2-2">
+<p>
+Within QuestionFamily.cpp implement the function definitions. You can use
+the <code>TrueFalseQuestion</code> for reference.
+</p>
+</div>
+</li>
+<li><a id="org540fa7d"></a>QuestionManager.h<br />
+<div class="outline-text-5" id="text-5-1-2-3">
+<p>
+The QuestionManager has the following static functions:
+</p>
+
+<ul class="org-ul">
+<li><code>static void AddQuestion( IQuestion* newQuestion );</code></li>
+<li><code>static void RunQuiz();</code></li>
+</ul>
+
+<p>
+And the following static variable:
+</p>
+
+<ul class="org-ul">
+<li><code>static vector&lt;IQuestion*&gt; questions;</code></li>
+</ul>
+
+<p>
+You don't have to update anything in this file, just look at it to see that
+it's declared static functions/variables.
+</p>
+</div>
+</li>
+<li><a id="org1582aba"></a>QuestionManager.cpp<br />
+<div class="outline-text-5" id="text-5-1-2-4">
+<p>
+At the top of the file make sure to include this "definition" of the static
+variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">IQuestion</span>*<span style="color: #8c8c8c;">&gt;</span> <span style="color: #6a5acd;">QuestionManager</span>::<span style="color: #FF0779; font-weight: bold;">questions</span>;
+</pre>
+</div>
+
+<p>
+Within the <b>AddQuestion</b> function, push the <code>newQuestion</code> parameter into the
+<code>questions</code> vector.
+</p>
+
+<p>
+Within the <b>RunQuiz</b>, create a variable to keep track of the amount of
+questions answered correctly.
+</p>
+
+<p>
+Use a for loop to iterate over all of the question pointers in the <code>questions</code>
+vector. Within the for loop, call the question's <code>AskQuestion()</code> function.
+This function returns <code>true</code> if the user answered it correctly and <code>false</code>
+otherwise. If the user answered the question correctly, add 1 to the total
+correct counter.
+</p>
+
+<p>
+After the for loop, display the amount of questions answered correctly and the
+total amount of questions.
+</p>
+</div>
+</li>
+<li><a id="org70570ea"></a>main.cpp<br />
+<div class="outline-text-5" id="text-5-1-2-5">
+<p>
+Within main, create at least one of each type of question (not IQuestion), for
+example:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">QuestionManager</span>::AddQuestion<span style="color: #8c8c8c;">(</span>
+    <span style="color: #3a81c3; font-weight: bold;">new</span> <span style="color: #ba2f59; font-weight: bold;">TrueFalseQuestion</span><span style="color: #93a8c6;">(</span> <span style="color: #9400d3;">"Pineapple belongs on pizza."</span>,
+        <span style="color: #6a5acd;">true</span> <span style="color: #93a8c6;">)</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Afterwards, call the manager's <code>RunQuiz()</code> function.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">QuestionManager</span>::RunQuiz<span style="color: #8c8c8c;">()</span>;
+</pre>
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-02-26 Wed 18:53</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>
