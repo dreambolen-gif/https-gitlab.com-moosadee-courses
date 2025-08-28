@@ -1,0 +1,769 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Binary Search Trees*
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-binarysearchtree/binarysearchtree.png]]
+
+
+Binary search trees are a type of data structure that keep the data it contains
+*ordered*. The ordering process happens when a new piece of data is entered by
+finding a location for the data that adheres to the ordering rules. With a
+binary search tree, *smaller values* are stored to the left and *larger values*
+are stored to the right.
+
+This means that when we're searching for data, when we land at a node we can
+figure out whether to traverse *left* or *right* by comparing the node to what
+we're searching for.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Architecture of a Binary Search Tree*
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-binarysearchtree/linkedlistdiagram.png]]
+
+With a *Linked List*, we need to implement a Node structure and a LinkedList
+class, where the Node stores the data and the LinkedList provides an interface
+for users to add, remove, and search for data and stores a pointer to the
+*first* and *last* elements.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-binarysearchtree/binarysearchtreeB.png]]
+
+Similarly for a *Binary Search Tree*, we need another type of Node to store the
+data, as well as the BinarySearchTree structure that acts as an interface and
+keeps a pointer to the *root node*.
+
+We might also think of a Binary Search Tree as being ordered based on the data's
+*key* - some sort of unique identifier we assign to each node - and then
+containing additional data (a value) within the node.
+
+For example, if we create our Node with two templated types like this:
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/bytopic/datastructure-binarysearchtree/bstnode.png]]
+
+our *key* could be a unique lookup (e.g., "employee ID"), and the *data*/value
+could be another structure that stores more employee data (name, department,
+etc.).
+
+[[file:../../images/bytopic/datastructure-binarysearchtree/bst-employees.png]]
+
+What's the significance of the hierarchy in this tree? Nothing, really - the
+point of a binary search tree is that we're assuming the *keys* we will be
+pushing into the tree will be in a somewhat *random order*, and using the BST
+structure will help keep things ordered and somewhat faster to search through.
+
+We could use a Binary Search Tree in another application where the order of the
+keys *does* have some significance, but that's all a design decision.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*BinarySearchTreeNode in C++:*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+class Node
+{
+public:
+  Node()
+  {
+    ptrLeft = nullptr;
+    ptrRight = nullptr;
+  }
+
+  Node( TK newKey, TD newData )
+  {
+    key = newKey;
+    data = newData;
+    ptrLeft = nullptr;
+    ptrRight = nullptr;
+  }
+
+  ~Node()
+  {
+    if ( ptrLeft != nullptr  ) { delete ptrLeft; }
+    if ( ptrRight != nullptr ) { delete ptrRight; }
+  }
+
+  Node<TK, TD>* ptrLeft;
+  Node<TK, TD>* ptrRight;
+
+  TD data;
+  TK key;
+};
+#+END_SRC
+
+The node I've written here contains a *key*, which nodes will be ordered by,
+and *data*, which can contain more information.
+
+As with any structure utilizing *pointers*, the pointers should be initialized
+to =nullptr= in any constructors.
+
+The *destructor* here will trigger the deletion of any child nodes, creating a
+chain reaction to clean up the entire tree if the root node is deleted.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+
+*BinarySearchTree in C++:*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+class BinarySearchTree
+{
+public:
+    BinarySearchTree();
+    ~BinarySearchTree();
+
+    // Basic functionality
+    void Push( const TK& newKey, const TD& newData );
+    bool Contains( const TK& key );
+    TD& GetData( const TK& key );
+    void Delete( const TK& key );
+
+    // Traversal functions
+    string GetInOrder();
+    string GetPreOrder();
+    string GetPostOrder();
+
+    // Additional functionality
+    TK& GetMinKey();
+    TK& GetMaxKey();
+    int GetCount();
+    int GetHeight();
+
+private:
+    // (more here)
+
+private:
+    Node<TK, TD>* m_ptrRoot;
+    int m_nodeCount;
+};
+#+END_SRC
+
+A Binary Search Tree, just like other data structures, can store more
+functionality than this, or less if needed.
+
+There are additional *private methods* that would be implemented. This
+declaration is just showing the *public (interface) methods* and the
+*private member variables*. I will talk about the private helper methods
+in depth later.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Efficiency of a Binary Search Tree*
+
+The Binary Search Tree ends up being a good compromise between choosing
+*faster random access but slow search/insert/delete* (like with a dynamic array)
+and *faster inserts/deletes but slow search/access* (like with a linked list).
+
+The Binary Search Tree ends up being slower than $O(1)$ (instant) but faster
+than $O(N)$ (going through the entire list, where $N$ is the number of nodes
+in the tree).
+
+| *Structure*          | *Random access* | *Search*    | *Insert*    | *Delete*    |
+|----------------------+-----------------+-------------+-------------+-------------|
+| *Dynamic array*      | $O(1)$          | $O(n)$      | $O(n)$      | $O(n)$      |
+| *Linked list*        | $O(n)$          | $O(n)$      | $O(1)$      | $O(1)$      |
+| *Binary search tree* | $O(log(n))$     | $O(log(n))$ | $O(log(n))$ | $O(log(n))$ |
+
+Why is this? By the nature of its tree structure, as we traverse the tree we're
+essentially *cutting out half the tree* each time we choose to go /left/ or
+/right/. Halfing the nodes to search /each cycle/ means we have the opposite
+of exponential growth: A logarithmic function.
+
+[[file:../../images/bytopic/datastructure-binarysearchtree/growthdiagrams.png]]
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *The Binary Search Tree and Recursion*
+
+Many of the BinarySearchTree functions will be *recursive*, starting at the
+root node and recursing down. Because of this, the Push function (and many
+others) that would actually do the work would look like this:
+
+#+BEGIN_SRC cpp :class cpp
+void RecursivePush(
+  TK newKey,
+  TD newData,
+  Node<TK, TD>* ptrCurrent );
+#+END_SRC
+
+However, we don't want the user /outside of the BinarySearchTree/ to have to
+call Push and pass in the tree's node. They shouldn't even have access to
+any =Node= objects...
+
+#+BEGIN_SRC cpp :class cpp
+myTree.Push( 'a', "apple", ???? ); // What do I pass in?
+#+END_SRC
+
+That's why we have the *public Push function*...
+
+#+BEGIN_SRC cpp :class cpp
+void Push( TK newKey, TD newData );
+#+END_SRC
+
+And a *private RecursivePush function*...
+
+#+BEGIN_SRC cpp :class cpp
+void RecursivePush( TK newKey, TD newData, Node<TK, TD>* ptrCurrent );
+#+END_SRC
+
+Where the user calls the *public Push* and that function makes the first call
+to *RecursivePush*, passing in the *root node* to begin operations on.
+
+#+BEGIN_SRC cpp :class cpp
+void Push( TK newKey, TD newData )
+{
+  RecursivePush( newKey, newData, m_ptrRoot );
+}
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Functionality of a Binary Search Tree*
+
+*** *The Constructor:*
+
+#+BEGIN_SRC cpp :class cpp
+emplate <typename TK, typename TD>
+BinarySearchTree<TK,TD>::BinarySearchTree()
+{
+  m_ptrRoot = nullptr;
+  m_nodeCount = 0;
+}
+#+END_SRC
+
+The constructor of the BinarySearchTree should set the =m_ptrRoot= pointer to
+=nullptr= and initialize the =m_nodeCount= to 0.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *The Destructor:*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+BinarySearchTree<TK,TD>::~BinarySearchTree()
+{
+  if ( m_ptrRoot != nullptr )
+  {
+    delete m_ptrRoot;
+  }
+}
+#+END_SRC
+
+The destructor of the BinarySearchTree will check to see if =m_ptrRoot= is not
+null - if it's not null, we will free that memory with the =delete= command.
+Since our =BinarySearchTreeNode= destructor deletes its left and right children,
+we don't have to do anything special to clear out the whole tree - that will
+happen automatically.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Push:*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+void BinarySearchTree<TK,TD>::Push( const TK& newKey, const TD& newData )
+{
+  if ( Contains( newKey ) )
+  {
+    throw runtime_error( "Key is not unique!" );
+  }
+  else
+  {
+    RecursivePush( newKey, newData, m_ptrRoot );
+  }
+}
+#+END_SRC
+
+Remember that the *Push* function is just a public-facing starting point that
+will begin the recursive process by calling the =RecursivePush= function,
+starting at the root node.
+
+First, before starting the recursion, use the =Contains= method to see if the
+tree /already contains/ the =newKey passed in.
+
+If this key is already in the tree, we'll have to decide how to handle that.
+In our example, we will just throw a =runtime_error= exception, because for
+this design we're assuming that each key is a /unique identifier/.
+
+If the key is /not/ already in the tree, then we are going to call the
+=RecursivePush= function to get started. =RecursivePush= takes in the key,
+data, and a node, so we pass on the =newKey= and =newData= parameters and we
+start at =m_ptrRoot=.
+
+
+If the root is already storing some data, then we call =RecursivePush=, passing
+forward the =newKey=, =newData=, and the =m_ptrRoot= as the starting point.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursivePush:*
+
+Within the RecursivePush function, we are looking for a position to place our
+new node at. While we haven't found an appropriate position, we will continue
+recursing left or right to ensure our keys are sorted.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Terminating cases:*
+  - If =ptrCurrent= is nullptr, then the node can be created here.
+#+BEGIN_SRC cpp :class cpp
+ptrCurrent = new Node<TK,TD>(newKey, newData);
+m_nodeCount++;
+#+END_SRC
+
+  - If =newKey= is less than =ptrCurrent='s key, AND if =ptrCurrent= DOES NOT
+    HAVE a left child, then we can create the new node to the left of
+    =ptrCurrent=.
+#+BEGIN_SRC cpp :class cpp
+ptrCurrent->ptrLeft = new Node<TK,TD>(newKey, newData);
+m_nodeCount++;
+#+END_SRC
+
+  - If =newKey= is greater than =ptrCurrent='s key, AND
+    if =ptrCurrent= DOES NOT HAVE a right child, then we can
+    create the new node to the right of =ptrCurrent=.
+#+BEGIN_SRC cpp :class cpp
+ptrCurrent->ptrRight = new Node<TK,TD>(newKey, newData);
+m_nodeCount++;
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - If the =newKey= is less than =ptrCurrent='s key, AND =ptrCurrent= HAS a
+    left child, then we *recurse* to the left.
+#+BEGIN_SRC cpp :class cpp
+// Recurse left
+RecursivePush(newKey, newData, ptrCurrent->ptrLeft);
+#+END_SRC
+
+  - If the =newKey= is greater than =ptrCurrent='s key, AND =ptrCurrent= HAS a
+    right child, then we *recurse* to the right.
+#+BEGIN_SRC cpp :class cpp
+// Recurse right
+RecursivePush(newKey, newData, ptrCurrent->ptrRight);
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *Contains*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+bool BinarySearchTree<TK,TD>::Contains( const TK& key )
+{
+  return RecursiveContains( key, m_ptrRoot );
+}
+#+END_SRC
+
+The =Contains= method also is a public entry-point that will start the
+=RecursiveContains= method at the =m_ptrRoot=.
+
+*RecursiveContains:*
+=RecursiveContains= will look at the current node =ptrCurrent=. If the
+=ptrCurrent='s key matches the =key= we're searching for, then we'll return
+*true*. Otherwise, we will recurse left or right searching for the key. If
+we run out of nodes to search, then the key is not found and we return *false*.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Terminating cases:*
+  - If =ptrCurrent= is nullptr, then we've run out of nodes to search -
+    return false.
+  - If =ptrCurrent='s key matches the =key= parameter, then we've found the
+    key we're looking for - return true.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - If =key= is less than =ptrCurrent='s key, then *recurse* left.
+#+BEGIN_SRC cpp :class cpp
+return RecursiveContains(key, ptrCurrent->ptrLeft);
+#+END_SRC
+
+  - If =key= is greater than =ptrCurrent='s key, then *recurse* right.
+#+BEGIN_SRC cpp :class cpp
+return RecursiveContains(key, ptrCurrent->ptrRight);
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *GetData*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+TD& BinarySearchTree<TK,TD>::GetData( const TK& key )
+{
+  Node<TK, TD>* node = FindNode( key );
+  if ( node == nullptr ) { throw runtime_error( "Key not found!" ); }
+  return &(node->data);
+}
+#+END_SRC
+
+The =GetData= function takes in a =key= and returns the data for the given node.
+If that node does not exist in the tree, then an exception will be thrown.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+***  *FindNode*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+Node<TK, TD>* BinarySearchTree<TK,TD>::FindNode( const TK& key )
+{
+  return RecursiveFindNode( key, m_ptrRoot );
+}
+#+END_SRC
+
+The =FindNode= function is the starting point that will begin the
+=RecursiveFindNode= at the =m_ptrRoot=.
+
+
+*RecursiveFindNode:*
+=RecursiveFindNode= will search the tree for the =key= given, stopping only
+once found or once there are no more nodes to search.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Terminating cases:*
+  - If =ptrCurrent= is nullptr, then we've run out of nodes to search -
+     return =nullptr=.
+  - If =ptrCurrent='s key matches the =key= parameter, then we've found the
+     key we're looking for - return the =ptrCurrent=.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - If =key= is less than =ptrCurrent='s key, then *recurse* left.
+#+BEGIN_SRC cpp :class cpp
+return RecursiveFindNode(key, ptrCurrent->ptrLeft);
+#+END_SRC
+
+  - If =key= is greater than =ptrCurrent='s key, then *recurse* right.
+#+BEGIN_SRC cpp :class cpp
+return RecursiveFindNode(key, ptrCurrent->ptrRight);
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+***  *GetMinKey*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+TK& BinarySearchTree<TK,TD>::GetMinKey()
+{
+  return RecursiveGetMin( m_ptrRoot );
+}
+#+END_SRC
+
+The =GetMinKey= function starts the recursive search for the minimum key,
+starting at =m_ptrRoot=.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursiveGetMin:*
+
+- *Terminating cases:*
+  - If =ptrCurrent= is nullptr, throw a =runtime_error=.
+  - If =ptrCurrent= has no left children, then we're at the min node.
+    Return =ptrCurrent='s key.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - Recurse to the left.
+#+BEGIN_SRC cpp :class cpp
+return RecursiveGetMin(ptrCurrent->ptrLeft);
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *GetMaxKey*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+TK& BinarySearchTree<TK,TD>::GetMaxKey()
+{
+  return RecursiveGetMax( m_ptrRoot );
+}
+#+END_SRC
+
+The =GetMaxKey= function starts the recursive search for the maximum key,
+starting at =m_ptrRoot=.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursiveGetMax:*
+
+- *Terminating cases:*
+  - If =ptrCurrent= is nullptr, throw a =runtime_error=.
+  - If =ptrCurrent= has no right children, then we're at the max node. Return
+     =ptrCurrent='s key.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - Recurse to the right.
+#+BEGIN_SRC cpp :class cpp
+return RecursiveGetMax(ptrCurrent->ptrRight);
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *GetHeight*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+int BinarySearchTree<TK,TD>::GetHeight()
+{
+  if ( m_ptrRoot == nullptr ) { return 0; }
+  return RecursiveGetHeight( m_ptrRoot );
+}
+#+END_SRC
+
+The =GetHeight= function starts recursively analyzing the heights of each
+left-subtree vs. each right-subtree in order to find the maximum height of
+the tree.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursiveGetHeight:*
+
+Execute the commands in the following order:
+
+1. If =ptrCurrent= is nullptr, return 0.
+2. Create two integer variables, =leftHeight= and =rightHeight=, and initialize
+    them to 0.
+3. If =ptrCurrent= has a left child, then recurse to the left. Store the result
+    in =leftHeight=, and add +1.
+#+BEGIN_SRC cpp :class cpp
+leftHeight = RecursiveGetHeight(ptrCurrent->ptrLeft)+1;
+#+END_SRC
+4. If =ptrCurrent= has a right child, then recurse to the right. Store the
+   result in =rightHeight=, and add +1.
+#+BEGIN_SRC cpp :class cpp
+rightHeight = RecursiveGetHeight(ptrCurrent->ptrRight)+1;
+#+END_SRC
+5. If =leftHeight= is greater than =rightHeight=, then return the =leftHeight=.
+6. Otherwise, return the =rightHeight=.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *GetInOrder*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+string BinarySearchTree<TK,TD>::GetInOrder()
+{
+  stringstream stream;
+  RecursiveGetInOrder( m_ptrRoot, stream );
+  return stream.str();
+}
+#+END_SRC
+
+The =GetInOrder= function starts recursively building a stream of nodes of the
+tree, ordered in-order.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursiveGetInOrder:*
+
+- *Terminating case:*
+  - If =ptrCurrent= is nullptr, just return.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - Recurse to the left child.
+#+BEGIN_SRC cpp :class cpp
+RecursiveGetInOrder(ptrCurrent->ptrLeft, stream);
+#+END_SRC
+
+  - Add the =ptrCurrent='s key to the stream.
+#+BEGIN_SRC cpp :class cpp
+stream << ptrCurrent->key;
+#+END_SRC
+
+  - Recurse to the right child.
+#+BEGIN_SRC cpp :class cpp
+RecursiveGetInOrder(ptrCurrent->ptrRight, stream);
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *GetPreOrder*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+string BinarySearchTree<TK,TD>::GetPreOrder()
+{
+  stringstream stream;
+  RecursiveGetPreOrder( m_ptrRoot, stream );
+  return stream.str();
+}
+#+END_SRC
+
+The =GetPreOrder= function starts recursively building a stream of nodes of the
+tree, ordered pre-order.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursiveGetPreOrder:*
+
+- *Terminating case:*
+  - If =ptrCurrent= is nullptr, just return.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - Add the =ptrCurrent='s key to the stream.
+#+BEGIN_SRC cpp :class cpp
+stream << ptrCurrent->key;
+#+END_SRC
+
+  - Recurse to the left child.
+#+BEGIN_SRC cpp :class cpp
+RecursiveGetPreOrder(ptrCurrent->ptrLeft, stream);
+#+END_SRC
+
+  - Recurse to the right child.
+#+BEGIN_SRC cpp :class cpp
+RecursiveGetPreOrder(ptrCurrent->ptrRight, stream);
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** *GetPostOrder*
+
+#+BEGIN_SRC cpp :class cpp
+template <typename TK, typename TD>
+string BinarySearchTree<TK,TD>::GetPostOrder()
+{
+  stringstream stream;
+  RecursiveGetPostOrder( m_ptrRoot, stream );
+  return stream.str();
+}
+#+END_SRC
+
+The =GetPostOrder= function starts recursively building a stream of nodes of the
+tree, ordered post-order.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*RecursiveGetPostOrder:*
+
+- *Terminating case:*
+  - If =ptrCurrent= is nullptr, just return.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- *Recursive cases:*
+  - Recurse to the left child.
+
+#+BEGIN_SRC cpp :class cpp
+RecursiveGetPostOrder(ptrCurrent->ptrLeft, stream);
+#+END_SRC
+
+  - Recurse to the right child.
+#+BEGIN_SRC cpp :class cpp
+RecursiveGetPostOrder(ptrCurrent->ptrRight, stream);
+#+END_SRC
+
+  - Add the =ptrCurrent='s key to the stream.
+#+BEGIN_SRC cpp :class cpp
+stream << ptrCurrent->key;
+#+END_SRC

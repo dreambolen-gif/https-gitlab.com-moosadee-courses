@@ -283,7 +283,7 @@ time, then its growth rate would be /less than linear/: as /(log(n))/.
 ** *Quadratic time, $O(n^2)$*
 
 #+ATTR_LATEX: :width 0.3\textwidth
-[[file:../../images/bytopic/algorithm-efficiency/_quadraticB.png]]
+[[file:../../images/bytopic/algorithm-efficiency/quadraticB.png]]
 
 Quadratic time comes into play when you have one loop iterating /n/
 times nested within an other loop that also iterates /n/ times. For

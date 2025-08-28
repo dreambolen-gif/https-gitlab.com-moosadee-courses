@@ -1,0 +1,2272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 23:05 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org08787f3">1. <b>Queues</b></a>
+<ul>
+<li><a href="#org5f6d679">1.1. <b>What are Queues?</b></a></li>
+<li><a href="#org58b83a0">1.2. <b>Adding to a Queue (Push/Enqueue)</b></a></li>
+<li><a href="#org7347012">1.3. <b>Removing from a Queue (Pop/Dequeue)</b></a></li>
+<li><a href="#orgef86b01">1.4. <b>Access with a Queue (Get/Peek)</b></a></li>
+<li><a href="#org784132f">1.5. <b>Use of a Queue in software</b></a></li>
+<li><a href="#org21a3334">1.6. <b>Implementing a Queue</b></a></li>
+</ul>
+</li>
+<li><a href="#orgdaedf02">2. <b>Stacks</b></a>
+<ul>
+<li><a href="#orged5e0d7">2.1. <b>What are Stacks?</b></a></li>
+<li><a href="#org87fb553">2.2. <b>Adding to a Stack (Push)</b></a></li>
+<li><a href="#orgdf39c15">2.3. <b>Removing from a Stack (Pop)</b></a></li>
+<li><a href="#orgb52a712">2.4. <b>Access with a Stack (Get/Peek)</b></a></li>
+<li><a href="#org08fa4e3">2.5. <b>Use of a Stack in software</b></a></li>
+<li><a href="#org98dc0f3">2.6. <b>Implementing a Stack</b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org08787f3" class="outline-2">
+<h2 id="org08787f3"><span class="section-number-2">1.</span> <b>Queues</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="orgca95e5d" class="figure">
+<p><img src="../../images/bytopic/datastructure-queue/_queue.png" alt="_queue.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-org5f6d679" class="outline-3">
+<h3 id="org5f6d679"><span class="section-number-3">1.1.</span> <b>What are Queues?</b></h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+Queues are a type of structure that only allows new items to be added to the
+<i>end</i> of the queue, and only allows items to be removed at the <i>beginning</i> of
+the queue. It is commonly called <b>FIFO: First In First Out</b>. A queue is
+basically any line you have to stand in at a store.
+</p>
+
+
+<div id="orgfa92936" class="figure">
+<p><img src="../../images/bytopic/datastructure-queue/groceryline.png" alt="groceryline.png" />
+</p>
+</div>
+
+<p>
+Remember that a <b>data structure</b> will have functionality to <b>add</b>, <b>remove</b>,
+and <b>access</b> (and sometimes <b>search</b>) the structure, but some data structures
+are for special types of applications. A queue has add, remove, and access,
+but these are all restricted - you can't <i>insert</i> in the middle or beginning
+of the queue, or <i>remove</i> from the middle or end of the queue.
+</p>
+
+<p>
+A Queue, in and of itself, is just an idea. We can use our <b>dynamic array</b>
+structure or our <b>linked list</b> structure to build a Queue, and only allowing
+certain functions to be called and others to be unavailable. We could simply
+do this by writing a Queue class that inherits from or contains a <code>LinkedList</code>
+or <code>Vector</code>, and only providing access to certain methods.
+</p>
+
+<p>
+Since a Queue only has one place items can be added, we would only have a
+simple <code>Push</code> function instead of having a <code>PushFront</code> and <code>PushBack</code>, and
+same for the rest of the functions.
+</p>
+
+<p>
+<b>Available functionality:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Vector</b></th>
+<th scope="col" class="org-left"><b>List</b></th>
+<th scope="col" class="org-left"><b>Queue</b></th>
+<th scope="col" class="org-left"><b>Stack</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><code>PushFront</code></td>
+<td class="org-left"><code>PushFront</code></td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>PushBack</code></td>
+<td class="org-left"><code>PushBack</code></td>
+<td class="org-left"><code>Push</code></td>
+<td class="org-left"><code>Push</code></td>
+</tr>
+
+<tr>
+<td class="org-left"><code>PushAt</code></td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left"><code>PopFront</code></td>
+<td class="org-left"><code>PopFront</code></td>
+<td class="org-left"><code>Pop</code></td>
+<td class="org-left">-</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>PopBack</code></td>
+<td class="org-left"><code>PopBack</code></td>
+<td class="org-left">-</td>
+<td class="org-left"><code>Pop</code></td>
+</tr>
+
+<tr>
+<td class="org-left"><code>PopAt</code></td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left"><code>GetFront</code></td>
+<td class="org-left"><code>GetFront</code></td>
+<td class="org-left"><code>Front</code></td>
+<td class="org-left">-</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>GetBack</code></td>
+<td class="org-left"><code>GetBack</code></td>
+<td class="org-left">-</td>
+<td class="org-left"><code>Top</code></td>
+</tr>
+
+<tr>
+<td class="org-left"><code>GetAt</code></td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+<td class="org-left">-</td>
+</tr>
+</tbody>
+</table>
+
+<ul class="org-ul">
+<li>The <b>Stack and Queue</b> only has a PushBack function, so we just call it
+"Push" because it's the only one.</li>
+<li>The <b>Queue</b> only removes items from the front, so it has PopFront&#x2026;
+but since it's the only Pop function we just say "Pop".</li>
+<li>The <b>Stack</b> only removes itesm from the back, so it has PopBack&#x2026;
+but we just call it "Pop".</li>
+<li>The <b>Queue</b> only allows us to access the front-most item&#x2026;
+Instead of being called "Get", this is usually labeled as "Front" or "GetFront".</li>
+<li>The <b>Stack</b> only allows us to access the "top-most" item&#x2026;
+We usually label this as "Top".</li>
+</ul>
+
+<p>
+For the most part we've been visualizing our arrays and structures
+horizontally, from left to right:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Value:</th>
+<th scope="col" class="org-right">"Cats"</th>
+<th scope="col" class="org-right">"Dogs"</th>
+<th scope="col" class="org-right">"Mice"</th>
+<th scope="col" class="org-right">"Birds"</th>
+<th scope="col" class="org-right">"Snakes"</th>
+<th scope="col" class="org-right">""</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+With a Stack, we think of it as having a Top and a Bottom. For the way we're
+working with Stacks in my class, "Front" will be "Bottom" and "Back" will
+be "Top".
+</p>
+
+<p>
+We will cover Stacks in another chapter, but it is a cousin of Queues -
+they also have restricted access, but they're <b>LIFO</b> (Last In First Out).
+</p>
+
+
+<div id="orgf397993" class="figure">
+<p><img src="../../images/bytopic/datastructure-queue/stackqueue.png" alt="stackqueue.png" />
+</p>
+</div>
+
+
+
+
+<div class="LATEX" id="org0233fbb">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org58b83a0" class="outline-3">
+<h3 id="org58b83a0"><span class="section-number-3">1.2.</span> <b>Adding to a Queue (Push/Enqueue)</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+The Queue will add items using <code>PushBack</code> functionality, adding each item to
+the <i>end</i> of the list. Let's say we're running the following commands in order:
+</p>
+
+<ol class="org-ol">
+<li><code>Push("A");</code></li>
+<li><code>Push("B");</code></li>
+<li><code>Push("C");</code></li>
+<li><code>Push("D");</code></li>
+</ol>
+
+
+<p>
+We start off with an empty Queue:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+After <code>Push("A");</code>, the item enters the BACK and makes its way to the first
+available spot closest to the front - in this case, the front itself:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Next, <code>Push("B");</code>, which also enters from the BACK and goes to the next
+available spot:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+With each item filling in from left-to-right:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+And finally:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgf06f1b5">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org7347012" class="outline-3">
+<h3 id="org7347012"><span class="section-number-3">1.3.</span> <b>Removing from a Queue (Pop/Dequeue)</b></h3>
+<div class="outline-text-3" id="text-1-3">
+<p>
+When we remove items from the Queue, the front item will be removed,
+and each item will be shifted one space toward the front.
+</p>
+
+<ol class="org-ol">
+<li><code>Pop();</code></li>
+<li><code>Pop();</code></li>
+<li><code>Pop();</code></li>
+</ol>
+
+<p>
+Let's say this is our starting Queue state:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+After our first <code>Pop()</code> the item at the <b>front</b> of the Queue (<code>"A"</code>) is
+removed and everybody else moves forward:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The second pop then removes <code>"B"</code>:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The the third pop removes <code>"C"</code>:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"D"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<div class="LATEX" id="org0484b4f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgef86b01" class="outline-3">
+<h3 id="orgef86b01"><span class="section-number-3">1.4.</span> <b>Access with a Queue (Get/Peek)</b></h3>
+<div class="outline-text-3" id="text-1-4">
+<p>
+When we call the function to access from a Queue, we can only access one item:
+the front-most item.
+</p>
+
+<ol class="org-ol">
+<li><code>Front()</code></li>
+</ol>
+
+<p>
+The Front function is our <code>GetFront()</code> equivalent. This is how we get the next
+item to work with in our program. If we were thinking of customers in a store
+line, while checking out the current customer, we would be using the
+"<code>queue.Front()</code>" to work with that customer until they're done. (Then they get
+removed with <code>Pop()</code>).
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">FRONT</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">BACK</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+For this queue, accessing <code>queue.Front()</code> would return <code>"A"</code>.
+</p>
+
+<div class="LATEX" id="orgeb06599">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org784132f" class="outline-3">
+<h3 id="org784132f"><span class="section-number-3">1.5.</span> <b>Use of a Queue in software</b></h3>
+<div class="outline-text-3" id="text-1-5">
+<p>
+With this single-minded, "access the front item of the Queue, then discard that
+and access the next front item", what is a Queue structure used for?
+</p>
+
+<p>
+Similarly to in real life, it's a way to make items wait their turn for some
+form of processing. At the grocery store, there are limited resources (cash
+registers). At each register, people queue up, waiting for their time until
+they can go through the process of having their items rung up and paying for
+them. And, we wait in a "first come, first served" order (people will generally
+get angry if you try to enter at the <i>front</i> of the line).
+</p>
+
+<p>
+The same is true of a Queue. Perhaps we have many different things we want to
+process, but a limited amount of resources. So, as these items come in, if we're
+busy processing something, everything else <i>queues up</i> and waits its turn.
+</p>
+
+
+<div id="org355acc0" class="figure">
+<p><img src="../../images/bytopic/datastructure-queue/boxqueue.png" alt="boxqueue.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="orgf6797db">
+<p>
+\vspace{!cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org21a3334" class="outline-3">
+<h3 id="org21a3334"><span class="section-number-3">1.6.</span> <b>Implementing a Queue</b></h3>
+<div class="outline-text-3" id="text-1-6">
+<p>
+A Queue will be simplest to implement if you build the class on top of an
+existing structure. If your underlying <b>Array</b> or <b>List</b> has <code>PushBack</code>,
+<code>PopFront</code>, and <code>GetFront</code> functions, you can set it up like this:
+</p>
+
+<p>
+<b>Array version</b>
+</p>
+
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">ArrayQueue</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #6c3163;">(</span><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Pop</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">Front</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #6c3163;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">SmartDynamicArray</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">m_vector</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+This one contains <code>m_vector</code>.
+</p>
+
+<ul class="org-ul">
+<li>The <b>Push</b> function will call <code>m_vector.PushBack( newData );</code></li>
+<li>The <b>Pop</b> function will call <code>m_vector.PopFront();</code></li>
+<li>The <b>Front</b> function will call <code>m_vector.GetFront();</code></li>
+</ul>
+
+<div class="LATEX" id="orgbe6039e">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Linked version</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">LinkedQueue</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #6c3163;">(</span><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Pop</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">Front</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #6c3163;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">LinkedList</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">m_list</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+This one contains <code>m_list</code>.
+</p>
+
+<ul class="org-ul">
+<li>The <b>Push</b> function will call <code>m_list.PushBack( newData );</code></li>
+<li>The <b>Pop</b> function will call <code>m_list.PopFront();</code></li>
+<li>The <b>Front</b> function will call <code>m_list.GetFront();</code></li>
+</ul>
+
+<div class="LATEX" id="org2e84d37">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgdaedf02" class="outline-2">
+<h2 id="orgdaedf02"><span class="section-number-2">2.</span> <b>Stacks</b></h2>
+<div class="outline-text-2" id="text-2">
+
+<div id="org0dd2feb" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/stack.png" alt="stack.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-orged5e0d7" class="outline-3">
+<h3 id="orged5e0d7"><span class="section-number-3">2.1.</span> <b>What are Stacks?</b></h3>
+<div class="outline-text-3" id="text-2-1">
+
+<div id="orgdb0d5bb" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/stackofchips.png" alt="stackofchips.png" />
+</p>
+</div>
+
+
+<p>
+Stacks are another type of restricted-access data structure. In a way, it's a
+cousin to a Queue, since they both only allow access to certain items stored
+within and are used for specialized operations.
+</p>
+
+<p>
+The Stack, however, is <b>LIFO: Last In First Out</b>. The stack can be visualized
+as a can of Pringles chips, where you only have access to whatever is on the
+top of the internal stack of chips.
+</p>
+
+<p>
+Of course, we don't usually think of <b>arrays</b> or <b>linked lists</b> in a vertical
+manner, so it might also help to see the stack structure like this:
+</p>
+
+
+<div id="org407e80c" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/horizstack.png" alt="horizstack.png" />
+</p>
+</div>
+
+
+<p>
+While similar to a Queue, which allows <b>add</b> data to the back and
+<b>accessing/removing</b> data from the front, a Stack only allows
+<b>adding, accessing, and removing</b> data all from the "top".
+</p>
+
+<div class="LATEX" id="orgc6aa8bc">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Queue:</b>
+</p>
+
+
+<div id="orgd906c29" class="figure">
+<p><img src="../../images/bytopic/datastructure-queue/queueA.png" alt="queueA.png" />
+</p>
+</div>
+
+<div class="LATEX" id="orgcff9da7">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>Stack:</b>
+</p>
+
+
+<div id="org17072f4" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/stackA.png" alt="stackA.png" />
+</p>
+</div>
+
+<p>
+Just like with a Queue, we can implement a Stack on top of an array or
+linked structure, taking advantage of code we've already previously written
+to create our new data structure, the Stack:
+</p>
+
+
+<div class="LATEX" id="orgef0172e">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org87fb553" class="outline-3">
+<h3 id="org87fb553"><span class="section-number-3">2.2.</span> <b>Adding to a Stack (Push)</b></h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+The Stack will add items using <code>PushBack</code> functionality, adding each item to
+the <i>top</i> of the list. Let's say we're running the following commands in order:
+</p>
+
+<ol class="org-ol">
+<li><code>Push("A");</code></li>
+<li><code>Push("B");</code></li>
+<li><code>Push("C");</code></li>
+<li><code>Push("D");</code></li>
+</ol>
+
+
+<p>
+We start off with an empty Stack:
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+After <code>Push("A");</code>, we insert the <code>"A"</code> at the "TOP" (or the "back"), and it
+"falls down" as far as it can to the "BOTTOM" (or "front"):
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Next, <code>Push("B")</code> will drop in <code>"B"</code> from the top, and it will land
+"on top of" <code>"A"</code>.
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+And so on, building a Stack of items:
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<div class="LATEX" id="orgdeb1382">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgdf39c15" class="outline-3">
+<h3 id="orgdf39c15"><span class="section-number-3">2.3.</span> <b>Removing from a Stack (Pop)</b></h3>
+<div class="outline-text-3" id="text-2-3">
+<p>
+When we remove items from the Stack, the top item will be removed.
+</p>
+
+<ol class="org-ol">
+<li><code>Pop()</code></li>
+<li><code>Pop()</code></li>
+<li><code>Pop()</code></li>
+</ol>
+
+<p>
+With the Pop function, we will only be able to access the "top-most" item in
+the stack. So, items are removed the same way they came in.
+</p>
+
+
+<div class="LATEX" id="org2d06ae3">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+<p>
+Starting Stack:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+After first <code>Pop()</code>:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+After second <code>Pop()</code>:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+
+<p>
+After third <code>Pop()</code>:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<div class="LATEX" id="org71fbd7f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgb52a712" class="outline-3">
+<h3 id="orgb52a712"><span class="section-number-3">2.4.</span> <b>Access with a Stack (Get/Peek)</b></h3>
+<div class="outline-text-3" id="text-2-4">
+<p>
+When we call the function to access from a Stack, we can only access one item:
+the top-most item.
+</p>
+
+<ol class="org-ol">
+<li><code>Top()</code></li>
+</ol>
+
+<p>
+The Top function is our <code>GetBack()</code> equivalent. The next item we work with is
+going to be the one sitting at the top of the pile. This also happens to be the
+"newest" item in a Stack.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"A"</code></th>
+<th scope="col" class="org-right"><code>"B"</code></th>
+<th scope="col" class="org-right"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"D"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+For this Stack, accessing <code>stack.Top()</code> would return <code>"D"</code>.
+</p>
+
+
+<div class="LATEX" id="orga8553ae">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org08fa4e3" class="outline-3">
+<h3 id="org08fa4e3"><span class="section-number-3">2.5.</span> <b>Use of a Stack in software</b></h3>
+<div class="outline-text-3" id="text-2-5">
+<p>
+Stacks are a handy instruction in computer science, allowing us to essentially
+"pause" where we're at with something when we <b>push</b> a new task to the top of
+the stack, and simply*pop* that task off and return directly to the previous
+item. But how, in particular, are they applied?
+</p>
+
+
+
+<div class="LATEX" id="orgaa5b3f6">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<dl class="org-dl">
+<dt>Screen navigation</dt><dd></dd>
+</dl>
+
+
+<div id="org35e1baf" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/viewstack.png" alt="viewstack.png" />
+</p>
+</div>
+
+<p>
+In a program that generally only displays one screen at a time - such as a
+video game, or a small computer device like a GPS - we can <b>Push</b> new view
+states onto a "view stack" any time we navigate to a new screen.
+</p>
+
+<p>
+Maybe the first screen of the program is the <b>main menu</b> (<b>Push(mainMenu);</b>).
+When the user clicks the "options" button, they go to the <b>options menu</b> (<b>Push(options);</b>). Then, they may click the "sound settings" tab, taking them
+to the <b>sound settings menu</b> (<b>Push(soundSettings);</b>).
+</p>
+
+<p>
+Once they're done adjusting the sound, they click the back button. Instead of
+having to write logic like "what comes before sound settings?" we simply
+<b>Pop()</b> the current view off the stack, which returns us to the <b>options menu</b>.
+</p>
+
+
+<div class="LATEX" id="org7e43ac6">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<dl class="org-dl">
+<dt>Undo functionality</dt><dd></dd>
+</dl>
+
+<p>
+Let's say you're typing some text, and behind-the-scenes, the computer is
+storing all the text you've typed in a buffer like this&#x2026;
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"a"</code></th>
+<th scope="col" class="org-right"><code>"r"</code></th>
+<th scope="col" class="org-right"><code>"s"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+But oops, you meant to type "Cats", not "Cars". The <b>backspace</b> button is
+essentially a <b>Pop()</b>, and each time you hit backspace, the "top-most"
+(i.e., most recent) keystroke is removed from the buffer. We hit backspace
+twice (<code>Pop(); Pop();</code>) and we have gone backwards twice:
+</p>
+
+<p>
+<code>Pop()</code>&#x2026;
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"a"</code></th>
+<th scope="col" class="org-right"><code>"r"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+<code>Pop()</code>&#x2026;
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"a"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+Now as we type in our correction, each new keystroke is a <b>Push()</b> onto the
+buffer stack. We fix our error (<code>Push("t"); Push("s");</code>)&#x2026;
+</p>
+
+<p>
+<code>Push("t")</code>&#x2026;
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"a"</code></th>
+<th scope="col" class="org-right"><code>"t"</code></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+<code>Push("s")</code>&#x2026;
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><code>"C"</code></th>
+<th scope="col" class="org-right"><code>"a"</code></th>
+<th scope="col" class="org-right"><code>"t"</code></th>
+<th scope="col" class="org-right"><code>"s"</code></th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">BOTTOM</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">TOP</td>
+</tr>
+</tbody>
+</table>
+
+
+<div class="LATEX" id="orgee336ac">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+
+<dl class="org-dl">
+<dt>Call stack</dt><dd></dd>
+</dl>
+<p>
+A stack is utilized any time we make a <b>function call</b>.
+</p>
+
+<p>
+When debugging, you should notice that there is a <b>Call Stack</b> pane, which
+lists all the functions that have been called, leading up to where the program
+is currently paused (when using breakpoints).
+</p>
+
+
+<div id="org29fa03a" class="figure">
+<p><img src="../../images/bytopic/datastructure-stack/callstack2.png" alt="callstack2.png" />
+</p>
+</div>
+
+<p>
+The top-most item in the call stack is the most recently called function. The
+bottom-most is the first function called (such as <code>main()</code>.)
+</p>
+
+
+<p>
+When a function is called, it is <b>Pushed</b> onto the call stack. When the
+function ends,  it is <b>Popped</b> off of the call stack,
+returning us to whatever previous function was active before it.
+</p>
+
+<div class="LATEX" id="org0ae2472">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org98dc0f3" class="outline-3">
+<h3 id="org98dc0f3"><span class="section-number-3">2.6.</span> <b>Implementing a Stack</b></h3>
+<div class="outline-text-3" id="text-2-6">
+<p>
+Same as with the Queue, we can also build a Stack on top of an Array or Linked
+List structure. In this case, we use <code>PushBack</code>, <code>PopBack</code>, and <code>GetBack</code> for
+these classes in order to implement our Stack's <code>Push</code>, <code>Pop</code>, and <code>Top</code>.
+</p>
+
+<p>
+Array version
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">ArrayStack</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #6c3163;">(</span><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Pop</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">Top</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #6c3163;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">SmartDynamicArray</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">m_vector</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+
+<p>
+This one contains <code>m_vector</code>.
+</p>
+
+<ul class="org-ul">
+<li>The <b>Push</b> function will call <code>m_vector.PushBack( newData );</code></li>
+<li>The <b>Pop</b> function will call <code>m_vector.PopBack();</code></li>
+<li>The <b>Top</b> function will call <code>m_vector.GetBack);</code></li>
+</ul>
+
+
+
+<p>
+Linked version
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">LinkedStack</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #6c3163;">(</span><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Pop</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">T</span>&amp; <span style="color: #6c3163; font-weight: bold;">Top</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">Size</span><span style="color: #6c3163;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">IsEmpty</span><span style="color: #6c3163;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">LinkedList</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #6c3163;">&gt;</span> <span style="color: #715ab1;">m_list</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+
+<p>
+This one contains <code>m_list</code>.
+</p>
+
+<ul class="org-ul">
+<li>The <b>Push</b> function will call <code>m_list.PushBack( newData );</code></li>
+<li>The <b>Pop</b> function will call <code>m_list.PopBack();</code></li>
+<li>The <b>Top</b> function will call <code>m_list.GetBack();</code></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 23:05</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

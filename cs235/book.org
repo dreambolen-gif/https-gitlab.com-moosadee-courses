@@ -38,7 +38,6 @@
 #+LATEX_HEADER: \newcommand{\icoFON}{\includegraphics[width=16px]{../images/icons/phone.png}\ }
 #+LATEX_HEADER: \newcommand{\icoHUH}{\includegraphics[width=16px]{../images/icons/question.png}\ }
 
-
 ------------------------------------------------------------------------------
 - Rachel Wil Sha Singh's Object Oriented Programming Course
   © 2025 by Rachel Wil Sha Singh
@@ -61,7 +60,10 @@
 
 ** Navigating the course and this book
 #+INCLUDE: "../share/course-nav.org"
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 
 ** Syllabus
 [[https://canvas.jccc.edu/courses/81108/assignments/syllabus]]
@@ -73,7 +75,9 @@
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 * Weekly directory
 
 ** Week 01 (AUG 26) Unit 01: Welcome, Unit 02: Tools setup, CS 200 review
@@ -84,68 +88,73 @@ The red "Canvas" text links to the website,
 the blue "Textbook" text links to locations within the book.
 You can also view the Table of Contents to quickly find items.
 
-\dirsection{Before class}
+*Before class*
 
 #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
 |-----------------+-----------------------------------------|
 | [[*Syllabus][Textbook jump]]   | Syllabus                                |
 |-----------------+-----------------------------------------|
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094620][Canvas - HyFlex]] | \icoNEW U01 Intro 1 Welcome to CS 235!  |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094620][Canvas - HyFlex]] | U01 Intro 1 Welcome to CS 235!   |
 | [[https://canvas.jccc.edu/courses/81108/assignments/2094618][Canvas - Online]] |                                         |
 |-----------------+-----------------------------------------|
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094597][Canvas]]          | \icoHYA U01 Discussion 1 Introductions! |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094597][Canvas]]          | U01 Discussion 1 Introductions!  |
 |-----------------+-----------------------------------------|
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094603][Canvas]]          | \icoSET U01 Setup Gitlab username       |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094603][Canvas]]          | U01 Setup Gitlab username        |
 |-----------------+-----------------------------------------|
 
 
-\dirsection{Tuesday class}
+*Tuesday class*
 
 I will upload the class video after class ( Tuesday nights) for the Online section to also watch.
 
 #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-|-------------------+-------------------------------------------------------------------|
-|                   | *COURSE OVERVIEW*                                                 |
-| [[https://jccc.yuja.com/V/Video?v=13766675&amp;node=60036324&amp;a=75097895][Yuja]]              | \icoCAM Week 1 lecture - Welcome, course policies (26 minutes)    |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094600][Canvas]]            | \icoTLD U01 Discussion 2 Study skills and course success overview |
-|-------------------+-------------------------------------------------------------------|
-|                   | *TOOLS SETUP*                                                     |
-| [[https://jccc.yuja.com/V/Video?v=13766669&amp;node=60036256&amp;a=10992380][Yuja]]              | \icoCAM Week 1 lecture - Tools setup (15 minutes)                 |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094731][Canvas - Windows]]  | \icoSET U02 Setup 1 IDE, Source Control, and Dev Tools            |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094732][Canvas - Mac]]      |                                                                   |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094733][Canvas - Linux]]    |                                                                   |
-|-------------------+-------------------------------------------------------------------|
-|                   | *CS 200 REVIEW*                                                   |
-| [[https://jccc.yuja.com/V/Video?v=13766660&amp;node=60036125&amp;a=198395809][Yuja]]              | \icoCAM Week 1 lecture - CS 200 review (20 minutes)               |
-| [[https://www.youtube.com/playlist?list=PL9Kj-MdBMaPA76u1XbQCWOV3iuAU7VryX][YouTube playlist]]  | \icoFON C++ Core Concepts - Short-form videos                     |
-| [[*C++ quick reference][Textbook]]          | \icoHUH C++ quick reference document                              |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2105796][Canvas]] / Textbook | \icoLAB U02 Lab CS 200 review                                     |
-|-------------------+-------------------------------------------------------------------|
-|                   | *PROJECT SETUP*                                                   |
-| [[https://jccc.yuja.com/V/Video?v=13766650&amp;node=60035915&amp;a=206441590][Yuja]]              | \icoCAM Week 1 lecture - GitLab project tasks (14 minutes)        |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2094735][Canvas]]            | \icoSET U02 Setup 2 Git and GitLab                                |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2106106][Canvas]] / Textbook | \icoPRJ U02 Project Getting set up (CS235)                        |
-|-------------------+-------------------------------------------------------------------|
+| Links             | Item                                                      |
+|-------------------+-----------------------------------------------------------|
+|                   | *COURSE OVERVIEW*                                         |
+| [[https://jccc.yuja.com/V/Video?v=13766675&amp;node=60036324&amp;a=75097895][Yuja]]              | Week 1 lecture - Welcome, course policies (26 minutes)    |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094600][Canvas]]            | U01 Discussion 2 Study skills and course success overview |
+|-------------------+-----------------------------------------------------------|
+|                   | *TOOLS SETUP*                                             |
+| [[https://jccc.yuja.com/V/Video?v=13766669&amp;node=60036256&amp;a=10992380][Yuja]]              | Week 1 lecture - Tools setup (15 minutes)                 |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094731][Canvas - Windows]]  | U02 Setup 1 IDE, Source Control, and Dev Tools            |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094732][Canvas - Mac]]      |                                                           |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094733][Canvas - Linux]]    |                                                           |
+|-------------------+-----------------------------------------------------------|
+|                   | *CS 200 REVIEW*                                           |
+| [[https://jccc.yuja.com/V/Video?v=13766660&amp;node=60036125&amp;a=198395809][Yuja]]              | Week 1 lecture - CS 200 review (20 minutes)               |
+| [[https://www.youtube.com/playlist?list=PL9Kj-MdBMaPA76u1XbQCWOV3iuAU7VryX][YouTube playlist]]  | C++ Core Concepts - Short-form videos                     |
+| [[*C++ quick reference][Textbook]]          | C++ quick reference document                              |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2105796][Canvas]] / Textbook | U02 Lab CS 200 review                                     |
+|-------------------+-----------------------------------------------------------|
+|                   | *PROJECT SETUP*                                           |
+| [[https://jccc.yuja.com/V/Video?v=13766650&amp;node=60035915&amp;a=206441590][Yuja]]              | Week 1 lecture - GitLab project tasks (14 minutes)        |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094735][Canvas]]            | U02 Setup 2 Git and GitLab                                |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2106106][Canvas]] / Textbook | U02 Project Getting set up (CS235)                        |
+|-------------------+-----------------------------------------------------------|
 
-\dirsection{End of the week}
+*End of the week*
 
 #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-|--------+-----------------------------------------------|
-| [[https://canvas.jccc.edu/courses/81108/assignments/2106441][Canvas]] | \icoSUP Status Update: Setup / starting class |
-|--------+-----------------------------------------------|
+| Links  | Item                                  |
+|--------+---------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2106441][Canvas]] | Status Update: Setup / starting class |
+|--------+---------------------------------------|
 
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 ** Week 02 (SEP 02) Unit 03: Templates, Unit 04: Friends
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -156,14 +165,14 @@ I will upload the class video after class ( Tuesday nights) for the Online secti
 
 ** Week 03 (SEP 09) Unit 05: Standard Template Library, Unit 06: Exceptions
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -176,14 +185,14 @@ I will upload the class video after class ( Tuesday nights) for the Online secti
 
 \workinprogress
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -192,14 +201,14 @@ I will upload the class video after class ( Tuesday nights) for the Online secti
 
 ** Week 05 (SEP 23) Unit 09: Pointers and dynamic arrays review
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -213,14 +222,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 07 (OCT 07) Unit 10: Polymorphism, Unit 11: Static
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -231,14 +240,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 08 (OCT 14) Unit 12: Smart pointers
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -249,14 +258,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 09 (OCT 21) Unit 13: Algorithm efficiency
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -267,14 +276,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 10 (OCT 28) Unit 14: Overloading
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -285,14 +294,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 11 (NOV 04) Unit 15: Recursion
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -303,14 +312,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 12 (NOV 11) Unit 16: Anonymous functions
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -321,14 +330,14 @@ I'll still be in class, but no new topics and nothing due this week.
 
 ** Week 13 (NOV 18) Unit 17: Linking libraries
 
-# ... # \dirsection{Before class}
+# ... # *Before class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
 # ... # | a | b |
 # ... # |---+---|
 # ... # 
-# ... # \dirsection{Tuesday class}
+# ... # *Tuesday class*
 # ... # 
 # ... # #+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
 # ... # |---+---|
@@ -518,7 +527,10 @@ Starter code:
 *** U17 Lab: Linking libraries
 
 
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # ---------------------------------------------------------------- Tech literacy
 ** *Tech literacy*
 
@@ -538,7 +550,10 @@ Starter code:
 
 \workinprogress
 
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # ------------------------------------------------------------------ Project
 ** *Semester project*
 
@@ -560,7 +575,9 @@ Project homepages:
 
 \workinprogress
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # ------------------------------------------------------------------ Project
 ** *About the exams*
 *** Core Concepts
@@ -571,13 +588,14 @@ Project homepages:
 
 \workinprogress
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # ------------------------------------------------------------------ Additional
 * Appendix A: Additional resources
 
 # ------------------------------------------------------------------ Reference
 ** C++ quick reference
-
 #+INCLUDE: "../reference/cpp/quick_reference.org"
 
 ** VS Code
@@ -629,7 +647,9 @@ Project homepages:
 
 
 
-# ------------------------------------------------------------------ Appendix
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
+# ------------------------------------------------------------------ Appendix
 * Appendix B: Lab starter code
 #+INCLUDE: "startercode.org"

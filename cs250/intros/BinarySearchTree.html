@@ -1,0 +1,1474 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 22:53 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org23e415e">1. <b>Binary Search Trees</b></a>
+<ul>
+<li><a href="#orgd1ef046">1.1. <b>Architecture of a Binary Search Tree</b></a></li>
+<li><a href="#org7c5f9a9">1.2. <b>Efficiency of a Binary Search Tree</b></a></li>
+<li><a href="#org3f80f48">1.3. <b>The Binary Search Tree and Recursion</b></a></li>
+<li><a href="#orge7603c5">1.4. <b>Functionality of a Binary Search Tree</b></a>
+<ul>
+<li><a href="#org0be9932">1.4.1. <b>The Constructor:</b></a></li>
+<li><a href="#orged7b326">1.4.2. <b>The Destructor:</b></a></li>
+<li><a href="#org82aef85">1.4.3. <b>Push:</b></a></li>
+<li><a href="#org9289831">1.4.4. <b>Contains</b></a></li>
+<li><a href="#org9e4bc74">1.4.5. <b>GetData</b></a></li>
+<li><a href="#org7d160f9">1.4.6. <b>FindNode</b></a></li>
+<li><a href="#orgda9a5d6">1.4.7. <b>GetMinKey</b></a></li>
+<li><a href="#orgbf31ced">1.4.8. <b>GetMaxKey</b></a></li>
+<li><a href="#orga2a8208">1.4.9. <b>GetHeight</b></a></li>
+<li><a href="#orge54af16">1.4.10. <b>GetInOrder</b></a></li>
+<li><a href="#orgdfb6abd">1.4.11. <b>GetPreOrder</b></a></li>
+<li><a href="#orgfa29e9a">1.4.12. <b>GetPostOrder</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org23e415e" class="outline-2">
+<h2 id="org23e415e"><span class="section-number-2">1.</span> <b>Binary Search Trees</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="org9b3de02" class="figure">
+<p><img src="../../images/bytopic/datastructure-binarysearchtree/binarysearchtree.png" alt="binarysearchtree.png" />
+</p>
+</div>
+
+
+<p>
+Binary search trees are a type of data structure that keep the data it contains
+<b>ordered</b>. The ordering process happens when a new piece of data is entered by
+finding a location for the data that adheres to the ordering rules. With a
+binary search tree, <b>smaller values</b> are stored to the left and <b>larger values</b>
+are stored to the right.
+</p>
+
+<p>
+This means that when we're searching for data, when we land at a node we can
+figure out whether to traverse <b>left</b> or <b>right</b> by comparing the node to what
+we're searching for.
+</p>
+
+<div class="LATEX" id="org141d39b">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgd1ef046" class="outline-3">
+<h3 id="orgd1ef046"><span class="section-number-3">1.1.</span> <b>Architecture of a Binary Search Tree</b></h3>
+<div class="outline-text-3" id="text-1-1">
+
+<div id="orgae5158a" class="figure">
+<p><img src="../../images/bytopic/datastructure-binarysearchtree/linkedlistdiagram.png" alt="linkedlistdiagram.png" />
+</p>
+</div>
+
+<p>
+With a <b>Linked List</b>, we need to implement a Node structure and a LinkedList
+class, where the Node stores the data and the LinkedList provides an interface
+for users to add, remove, and search for data and stores a pointer to the
+<b>first</b> and <b>last</b> elements.
+</p>
+
+
+<div id="orgdcde9eb" class="figure">
+<p><img src="../../images/bytopic/datastructure-binarysearchtree/binarysearchtreeB.png" alt="binarysearchtreeB.png" />
+</p>
+</div>
+
+<p>
+Similarly for a <b>Binary Search Tree</b>, we need another type of Node to store the
+data, as well as the BinarySearchTree structure that acts as an interface and
+keeps a pointer to the <b>root node</b>.
+</p>
+
+<p>
+We might also think of a Binary Search Tree as being ordered based on the data's
+<b>key</b> - some sort of unique identifier we assign to each node - and then
+containing additional data (a value) within the node.
+</p>
+
+<p>
+For example, if we create our Node with two templated types like this:
+</p>
+
+
+<div id="org13e6669" class="figure">
+<p><img src="../../images/bytopic/datastructure-binarysearchtree/bstnode.png" alt="bstnode.png" />
+</p>
+</div>
+
+<p>
+our <b>key</b> could be a unique lookup (e.g., "employee ID"), and the *data*/value
+could be another structure that stores more employee data (name, department,
+etc.).
+</p>
+
+
+<div id="orga582400" class="figure">
+<p><img src="../../images/bytopic/datastructure-binarysearchtree/bst-employees.png" alt="bst-employees.png" />
+</p>
+</div>
+
+<p>
+What's the significance of the hierarchy in this tree? Nothing, really - the
+point of a binary search tree is that we're assuming the <b>keys</b> we will be
+pushing into the tree will be in a somewhat <b>random order</b>, and using the BST
+structure will help keep things ordered and somewhat faster to search through.
+</p>
+
+<p>
+We could use a Binary Search Tree in another application where the order of the
+keys <b>does</b> have some significance, but that's all a design decision.
+</p>
+
+<div class="LATEX" id="org2c26a99">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>BinarySearchTreeNode in C++:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Node</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #6c3163; font-weight: bold;">Node</span><span style="color: #6c3163;">()</span>
+  <span style="color: #6c3163;">{</span>
+    ptrLeft = <span style="color: #4e3163;">nullptr</span>;
+    ptrRight = <span style="color: #4e3163;">nullptr</span>;
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #6c3163; font-weight: bold;">Node</span><span style="color: #6c3163;">(</span> <span style="color: #ba2f59; font-weight: bold;">TK</span> <span style="color: #715ab1;">newKey</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span> <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    key = newKey;
+    data = newData;
+    ptrLeft = <span style="color: #4e3163;">nullptr</span>;
+    ptrRight = <span style="color: #4e3163;">nullptr</span>;
+  <span style="color: #6c3163;">}</span>
+
+  ~<span style="color: #6c3163; font-weight: bold;">Node</span><span style="color: #6c3163;">()</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> ptrLeft != <span style="color: #4e3163;">nullptr</span>  <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span> <span style="color: #3a81c3; font-weight: bold;">delete</span> ptrLeft; <span style="color: #2d9574;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #2d9574;">(</span> ptrRight != <span style="color: #4e3163;">nullptr</span> <span style="color: #2d9574;">)</span> <span style="color: #2d9574;">{</span> <span style="color: #3a81c3; font-weight: bold;">delete</span> ptrRight; <span style="color: #2d9574;">}</span>
+  <span style="color: #6c3163;">}</span>
+
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrLeft</span>;
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrRight</span>;
+
+  <span style="color: #ba2f59; font-weight: bold;">TD</span> <span style="color: #715ab1;">data</span>;
+  <span style="color: #ba2f59; font-weight: bold;">TK</span> <span style="color: #715ab1;">key</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+The node I've written here contains a <b>key</b>, which nodes will be ordered by,
+and <b>data</b>, which can contain more information.
+</p>
+
+<p>
+As with any structure utilizing <b>pointers</b>, the pointers should be initialized
+to <code>nullptr</code> in any constructors.
+</p>
+
+<p>
+The <b>destructor</b> here will trigger the deletion of any child nodes, creating a
+chain reaction to clean up the entire tree if the root node is deleted.
+</p>
+
+<div class="LATEX" id="orgc9b698e">
+<p>
+\vspace{1cm}
+</p>
+
+</div>
+
+
+<p>
+<b>BinarySearchTree in C++:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">BinarySearchTree</span>
+<span style="color: #3a81c3;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+    <span style="color: #6c3163; font-weight: bold;">BinarySearchTree</span><span style="color: #6c3163;">()</span>;
+    ~<span style="color: #6c3163; font-weight: bold;">BinarySearchTree</span><span style="color: #6c3163;">()</span>;
+
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Basic functionality</span>
+    <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">newKey</span>, <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TD</span>&amp; <span style="color: #715ab1;">newData</span> <span style="color: #6c3163;">)</span>;
+    <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #6c3163; font-weight: bold;">Contains</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #6c3163;">)</span>;
+    <span style="color: #ba2f59; font-weight: bold;">TD</span>&amp; <span style="color: #6c3163; font-weight: bold;">GetData</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #6c3163;">)</span>;
+    <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Delete</span><span style="color: #6c3163;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #6c3163;">)</span>;
+
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Traversal functions</span>
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #6c3163; font-weight: bold;">GetInOrder</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #6c3163; font-weight: bold;">GetPreOrder</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #6c3163; font-weight: bold;">GetPostOrder</span><span style="color: #6c3163;">()</span>;
+
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Additional functionality</span>
+    <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #6c3163; font-weight: bold;">GetMinKey</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #6c3163; font-weight: bold;">GetMaxKey</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">GetCount</span><span style="color: #6c3163;">()</span>;
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #6c3163; font-weight: bold;">GetHeight</span><span style="color: #6c3163;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+    <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">(more here)</span>
+
+<span style="color: #3a81c3; font-weight: bold;">private</span>:
+    <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">m_ptrRoot</span>;
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">m_nodeCount</span>;
+<span style="color: #3a81c3;">}</span>;
+</pre>
+</div>
+
+<p>
+A Binary Search Tree, just like other data structures, can store more
+functionality than this, or less if needed.
+</p>
+
+<p>
+There are additional <b>private methods</b> that would be implemented. This
+declaration is just showing the <b>public (interface) methods</b> and the
+<b>private member variables</b>. I will talk about the private helper methods
+in depth later.
+</p>
+
+
+<div class="LATEX" id="org16b07b0">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org7c5f9a9" class="outline-3">
+<h3 id="org7c5f9a9"><span class="section-number-3">1.2.</span> <b>Efficiency of a Binary Search Tree</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+The Binary Search Tree ends up being a good compromise between choosing
+<b>faster random access but slow search/insert/delete</b> (like with a dynamic array)
+and <b>faster inserts/deletes but slow search/access</b> (like with a linked list).
+</p>
+
+<p>
+The Binary Search Tree ends up being slower than \(O(1)\) (instant) but faster
+than \(O(N)\) (going through the entire list, where \(N\) is the number of nodes
+in the tree).
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Structure</b></th>
+<th scope="col" class="org-left"><b>Random access</b></th>
+<th scope="col" class="org-left"><b>Search</b></th>
+<th scope="col" class="org-left"><b>Insert</b></th>
+<th scope="col" class="org-left"><b>Delete</b></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>Dynamic array</b></td>
+<td class="org-left">\(O(1)\)</td>
+<td class="org-left">\(O(n)\)</td>
+<td class="org-left">\(O(n)\)</td>
+<td class="org-left">\(O(n)\)</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>Linked list</b></td>
+<td class="org-left">\(O(n)\)</td>
+<td class="org-left">\(O(n)\)</td>
+<td class="org-left">\(O(1)\)</td>
+<td class="org-left">\(O(1)\)</td>
+</tr>
+
+<tr>
+<td class="org-left"><b>Binary search tree</b></td>
+<td class="org-left">\(O(log(n))\)</td>
+<td class="org-left">\(O(log(n))\)</td>
+<td class="org-left">\(O(log(n))\)</td>
+<td class="org-left">\(O(log(n))\)</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Why is this? By the nature of its tree structure, as we traverse the tree we're
+essentially <b>cutting out half the tree</b> each time we choose to go <i>left</i> or
+<i>right</i>. Halfing the nodes to search <i>each cycle</i> means we have the opposite
+of exponential growth: A logarithmic function.
+</p>
+
+
+<div id="orgd001805" class="figure">
+<p><img src="../../images/bytopic/datastructure-binarysearchtree/growthdiagrams.png" alt="growthdiagrams.png" />
+</p>
+</div>
+
+
+<div class="LATEX" id="orgc868cfb">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org3f80f48" class="outline-3">
+<h3 id="org3f80f48"><span class="section-number-3">1.3.</span> <b>The Binary Search Tree and Recursion</b></h3>
+<div class="outline-text-3" id="text-1-3">
+<p>
+Many of the BinarySearchTree functions will be <b>recursive</b>, starting at the
+root node and recursing down. Because of this, the Push function (and many
+others) that would actually do the work would look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">RecursivePush</span><span style="color: #3a81c3;">(</span>
+  <span style="color: #ba2f59; font-weight: bold;">TK</span> <span style="color: #715ab1;">newKey</span>,
+  <span style="color: #ba2f59; font-weight: bold;">TD</span> <span style="color: #715ab1;">newData</span>,
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrCurrent</span> <span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<p>
+However, we don't want the user <i>outside of the BinarySearchTree</i> to have to
+call Push and pass in the tree's node. They shouldn't even have access to
+any <code>Node</code> objects&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">myTree.Push<span style="color: #3a81c3;">(</span> <span style="color: #2d9574;">'a'</span>, <span style="color: #2d9574;">"apple"</span>, ???? <span style="color: #3a81c3;">)</span>; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">What do I pass in?</span>
+</pre>
+</div>
+
+<p>
+That's why we have the <b>public Push function</b>&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">TK</span> <span style="color: #715ab1;">newKey</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span> <span style="color: #715ab1;">newData</span> <span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<p>
+And a <b>private RecursivePush function</b>&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">RecursivePush</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">TK</span> <span style="color: #715ab1;">newKey</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span> <span style="color: #715ab1;">newData</span>, <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">ptrCurrent</span> <span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<p>
+Where the user calls the <b>public Push</b> and that function makes the first call
+to <b>RecursivePush</b>, passing in the <b>root node</b> to begin operations on.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">TK</span> <span style="color: #715ab1;">newKey</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span> <span style="color: #715ab1;">newData</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  RecursivePush<span style="color: #6c3163;">(</span> newKey, newData, m_ptrRoot <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="orgeba3236">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge7603c5" class="outline-3">
+<h3 id="orge7603c5"><span class="section-number-3">1.4.</span> <b>Functionality of a Binary Search Tree</b></h3>
+<div class="outline-text-3" id="text-1-4">
+</div>
+<div id="outline-container-org0be9932" class="outline-4">
+<h4 id="org0be9932"><span class="section-number-4">1.4.1.</span> <b>The Constructor:</b></h4>
+<div class="outline-text-4" id="text-1-4-1">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">emplate</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">BinarySearchTree</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  m_ptrRoot = <span style="color: #4e3163;">nullptr</span>;
+  m_nodeCount = <span style="color: #4e3163;">0</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The constructor of the BinarySearchTree should set the <code>m_ptrRoot</code> pointer to
+<code>nullptr</code> and initialize the <code>m_nodeCount</code> to 0.
+</p>
+
+
+<div class="LATEX" id="orgbbd40be">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orged7b326" class="outline-4">
+<h4 id="orged7b326"><span class="section-number-4">1.4.2.</span> <b>The Destructor:</b></h4>
+<div class="outline-text-4" id="text-1-4-2">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::~<span style="color: #6c3163; font-weight: bold;">BinarySearchTree</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> m_ptrRoot != <span style="color: #4e3163;">nullptr</span> <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">delete</span> m_ptrRoot;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The destructor of the BinarySearchTree will check to see if <code>m_ptrRoot</code> is not
+null - if it's not null, we will free that memory with the <code>delete</code> command.
+Since our <code>BinarySearchTreeNode</code> destructor deletes its left and right children,
+we don't have to do anything special to clear out the whole tree - that will
+happen automatically.
+</p>
+
+<div class="LATEX" id="org26f8b79">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org82aef85" class="outline-4">
+<h4 id="org82aef85"><span class="section-number-4">1.4.3.</span> <b>Push:</b></h4>
+<div class="outline-text-4" id="text-1-4-3">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">Push</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">newKey</span>, <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TD</span>&amp; <span style="color: #715ab1;">newData</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> Contains<span style="color: #2d9574;">(</span> newKey <span style="color: #2d9574;">)</span> <span style="color: #6c3163;">)</span>
+  <span style="color: #6c3163;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">throw</span> runtime_error<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Key is not unique!"</span> <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span>
+  <span style="color: #6c3163;">{</span>
+    RecursivePush<span style="color: #2d9574;">(</span> newKey, newData, m_ptrRoot <span style="color: #2d9574;">)</span>;
+  <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+Remember that the <b>Push</b> function is just a public-facing starting point that
+will begin the recursive process by calling the <code>RecursivePush</code> function,
+starting at the root node.
+</p>
+
+<p>
+First, before starting the recursion, use the <code>Contains</code> method to see if the
+tree <i>already contains</i> the =newKey passed in.
+</p>
+
+<p>
+If this key is already in the tree, we'll have to decide how to handle that.
+In our example, we will just throw a <code>runtime_error</code> exception, because for
+this design we're assuming that each key is a <i>unique identifier</i>.
+</p>
+
+<p>
+If the key is <i>not</i> already in the tree, then we are going to call the
+<code>RecursivePush</code> function to get started. <code>RecursivePush</code> takes in the key,
+data, and a node, so we pass on the <code>newKey</code> and <code>newData</code> parameters and we
+start at <code>m_ptrRoot</code>.
+</p>
+
+
+<p>
+If the root is already storing some data, then we call <code>RecursivePush</code>, passing
+forward the <code>newKey</code>, <code>newData</code>, and the <code>m_ptrRoot</code> as the starting point.
+</p>
+
+<div class="LATEX" id="org1071520">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursivePush:</b>
+</p>
+
+<p>
+Within the RecursivePush function, we are looking for a position to place our
+new node at. While we haven't found an appropriate position, we will continue
+recursing left or right to ensure our keys are sorted.
+</p>
+
+<div class="LATEX" id="org620e724">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Terminating cases:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, then the node can be created here.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">ptrCurrent = <span style="color: #3a81c3; font-weight: bold;">new</span> Node<span style="color: #3a81c3;">&lt;</span>TK,TD<span style="color: #3a81c3;">&gt;(</span>newKey, newData<span style="color: #3a81c3;">)</span>;
+m_nodeCount++;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>If <code>newKey</code> is less than <code>ptrCurrent</code>'s key, AND if <code>ptrCurrent</code> DOES NOT
+HAVE a left child, then we can create the new node to the left of
+<code>ptrCurrent</code>.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">ptrCurrent-&gt;ptrLeft = <span style="color: #3a81c3; font-weight: bold;">new</span> Node<span style="color: #3a81c3;">&lt;</span>TK,TD<span style="color: #3a81c3;">&gt;(</span>newKey, newData<span style="color: #3a81c3;">)</span>;
+m_nodeCount++;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>If <code>newKey</code> is greater than <code>ptrCurrent</code>'s key, AND
+if <code>ptrCurrent</code> DOES NOT HAVE a right child, then we can
+create the new node to the right of <code>ptrCurrent</code>.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">ptrCurrent-&gt;ptrRight = <span style="color: #3a81c3; font-weight: bold;">new</span> Node<span style="color: #3a81c3;">&lt;</span>TK,TD<span style="color: #3a81c3;">&gt;(</span>newKey, newData<span style="color: #3a81c3;">)</span>;
+m_nodeCount++;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org0d7aea8">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>If the <code>newKey</code> is less than <code>ptrCurrent</code>'s key, AND <code>ptrCurrent</code> HAS a
+left child, then we <b>recurse</b> to the left.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Recurse left</span>
+RecursivePush<span style="color: #3a81c3;">(</span>newKey, newData, ptrCurrent-&gt;ptrLeft<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>If the <code>newKey</code> is greater than <code>ptrCurrent</code>'s key, AND <code>ptrCurrent</code> HAS a
+right child, then we <b>recurse</b> to the right.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Recurse right</span>
+RecursivePush<span style="color: #3a81c3;">(</span>newKey, newData, ptrCurrent-&gt;ptrRight<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org15aeb8a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9289831" class="outline-4">
+<h4 id="org9289831"><span class="section-number-4">1.4.4.</span> <b>Contains</b></h4>
+<div class="outline-text-4" id="text-1-4-4">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">Contains</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveContains<span style="color: #6c3163;">(</span> key, m_ptrRoot <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>Contains</code> method also is a public entry-point that will start the
+<code>RecursiveContains</code> method at the <code>m_ptrRoot</code>.
+</p>
+
+<p>
+<b>RecursiveContains:</b>
+<code>RecursiveContains</code> will look at the current node <code>ptrCurrent</code>. If the
+<code>ptrCurrent</code>'s key matches the <code>key</code> we're searching for, then we'll return
+<b>true</b>. Otherwise, we will recurse left or right searching for the key. If
+we run out of nodes to search, then the key is not found and we return <b>false</b>.
+</p>
+
+
+<div class="LATEX" id="org030d3e7">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Terminating cases:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, then we've run out of nodes to search -
+return false.</li>
+<li>If <code>ptrCurrent</code>'s key matches the <code>key</code> parameter, then we've found the
+key we're looking for - return true.</li>
+</ul></li>
+</ul>
+
+
+<div class="LATEX" id="org7e2111b">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>If <code>key</code> is less than <code>ptrCurrent</code>'s key, then <b>recurse</b> left.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveContains<span style="color: #3a81c3;">(</span>key, ptrCurrent-&gt;ptrLeft<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>If <code>key</code> is greater than <code>ptrCurrent</code>'s key, then <b>recurse</b> right.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveContains<span style="color: #3a81c3;">(</span>key, ptrCurrent-&gt;ptrRight<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org37bc843">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9e4bc74" class="outline-4">
+<h4 id="org9e4bc74"><span class="section-number-4">1.4.5.</span> <b>GetData</b></h4>
+<div class="outline-text-4" id="text-1-4-5">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">TD</span>&amp; <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetData</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #6c3163;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #6c3163;">&gt;</span>* <span style="color: #715ab1;">node</span> = FindNode<span style="color: #6c3163;">(</span> key <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> node == <span style="color: #4e3163;">nullptr</span> <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span> <span style="color: #3a81c3; font-weight: bold;">throw</span> runtime_error<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Key not found!"</span> <span style="color: #2d9574;">)</span>; <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> &amp;<span style="color: #6c3163;">(</span>node-&gt;data<span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetData</code> function takes in a <code>key</code> and returns the data for the given node.
+If that node does not exist in the tree, then an exception will be thrown.
+</p>
+
+
+<div class="LATEX" id="orgac0308f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org7d160f9" class="outline-4">
+<h4 id="org7d160f9"><span class="section-number-4">1.4.6.</span> <b>FindNode</b></h4>
+<div class="outline-text-4" id="text-1-4-6">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">Node</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>* <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">FindNode</span><span style="color: #3a81c3;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #715ab1;">key</span> <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveFindNode<span style="color: #6c3163;">(</span> key, m_ptrRoot <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>FindNode</code> function is the starting point that will begin the
+<code>RecursiveFindNode</code> at the <code>m_ptrRoot</code>.
+</p>
+
+
+<p>
+<b>RecursiveFindNode:</b>
+<code>RecursiveFindNode</code> will search the tree for the <code>key</code> given, stopping only
+once found or once there are no more nodes to search.
+</p>
+
+
+<div class="LATEX" id="org9cb128a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Terminating cases:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, then we've run out of nodes to search -
+return <code>nullptr</code>.</li>
+<li>If <code>ptrCurrent</code>'s key matches the <code>key</code> parameter, then we've found the
+key we're looking for - return the <code>ptrCurrent</code>.</li>
+</ul></li>
+</ul>
+
+
+<div class="LATEX" id="org4a7f2ae">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>If <code>key</code> is less than <code>ptrCurrent</code>'s key, then <b>recurse</b> left.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveFindNode<span style="color: #3a81c3;">(</span>key, ptrCurrent-&gt;ptrLeft<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>If <code>key</code> is greater than <code>ptrCurrent</code>'s key, then <b>recurse</b> right.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveFindNode<span style="color: #3a81c3;">(</span>key, ptrCurrent-&gt;ptrRight<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgdbddb9a">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgda9a5d6" class="outline-4">
+<h4 id="orgda9a5d6"><span class="section-number-4">1.4.7.</span> <b>GetMinKey</b></h4>
+<div class="outline-text-4" id="text-1-4-7">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetMinKey</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveGetMin<span style="color: #6c3163;">(</span> m_ptrRoot <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetMinKey</code> function starts the recursive search for the minimum key,
+starting at <code>m_ptrRoot</code>.
+</p>
+
+
+<div class="LATEX" id="org98b2072">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursiveGetMin:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terminating cases:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, throw a <code>runtime_error</code>.</li>
+<li>If <code>ptrCurrent</code> has no left children, then we're at the min node.
+Return <code>ptrCurrent</code>'s key.</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="orgf98a0f9">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>Recurse to the left.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveGetMin<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrLeft<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org15c99bb">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgbf31ced" class="outline-4">
+<h4 id="orgbf31ced"><span class="section-number-4">1.4.8.</span> <b>GetMaxKey</b></h4>
+<div class="outline-text-4" id="text-1-4-8">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">TK</span>&amp; <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetMaxKey</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveGetMax<span style="color: #6c3163;">(</span> m_ptrRoot <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetMaxKey</code> function starts the recursive search for the maximum key,
+starting at <code>m_ptrRoot</code>.
+</p>
+
+
+<div class="LATEX" id="orgfaf50c2">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursiveGetMax:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terminating cases:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, throw a <code>runtime_error</code>.</li>
+<li>If <code>ptrCurrent</code> has no right children, then we're at the max node. Return
+<code>ptrCurrent</code>'s key.</li>
+</ul></li>
+</ul>
+
+
+<div class="LATEX" id="org857d93d">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>Recurse to the right.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveGetMax<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrRight<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org3a1799c">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orga2a8208" class="outline-4">
+<h4 id="orga2a8208"><span class="section-number-4">1.4.9.</span> <b>GetHeight</b></h4>
+<div class="outline-text-4" id="text-1-4-9">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetHeight</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> m_ptrRoot == <span style="color: #4e3163;">nullptr</span> <span style="color: #6c3163;">)</span> <span style="color: #6c3163;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #4e3163;">0</span>; <span style="color: #6c3163;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> RecursiveGetHeight<span style="color: #6c3163;">(</span> m_ptrRoot <span style="color: #6c3163;">)</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetHeight</code> function starts recursively analyzing the heights of each
+left-subtree vs. each right-subtree in order to find the maximum height of
+the tree.
+</p>
+
+
+<div class="LATEX" id="org1e268da">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursiveGetHeight:</b>
+</p>
+
+<p>
+Execute the commands in the following order:
+</p>
+
+<ol class="org-ol">
+<li>If <code>ptrCurrent</code> is nullptr, return 0.</li>
+<li>Create two integer variables, <code>leftHeight</code> and <code>rightHeight</code>, and initialize
+them to 0.</li>
+<li>If <code>ptrCurrent</code> has a left child, then recurse to the left. Store the result
+in <code>leftHeight</code>, and add +1.</li>
+</ol>
+<div class="org-src-container">
+<pre class="src src-cpp">leftHeight = RecursiveGetHeight<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrLeft<span style="color: #3a81c3;">)</span>+<span style="color: #4e3163;">1</span>;
+</pre>
+</div>
+<ol class="org-ol">
+<li>If <code>ptrCurrent</code> has a right child, then recurse to the right. Store the
+result in <code>rightHeight</code>, and add +1.</li>
+</ol>
+<div class="org-src-container">
+<pre class="src src-cpp">rightHeight = RecursiveGetHeight<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrRight<span style="color: #3a81c3;">)</span>+<span style="color: #4e3163;">1</span>;
+</pre>
+</div>
+<ol class="org-ol">
+<li>If <code>leftHeight</code> is greater than <code>rightHeight</code>, then return the <code>leftHeight</code>.</li>
+<li>Otherwise, return the <code>rightHeight</code>.</li>
+</ol>
+
+<div class="LATEX" id="org06cf846">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge54af16" class="outline-4">
+<h4 id="orge54af16"><span class="section-number-4">1.4.10.</span> <b>GetInOrder</b></h4>
+<div class="outline-text-4" id="text-1-4-10">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetInOrder</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">stringstream</span> <span style="color: #715ab1;">stream</span>;
+  RecursiveGetInOrder<span style="color: #6c3163;">(</span> m_ptrRoot, stream <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">return</span> stream.str<span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetInOrder</code> function starts recursively building a stream of nodes of the
+tree, ordered in-order.
+</p>
+
+<div class="LATEX" id="org309b7ce">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursiveGetInOrder:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terminating case:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, just return.</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="orgc92bfca">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>Recurse to the left child.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">RecursiveGetInOrder<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrLeft, stream<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Add the <code>ptrCurrent</code>'s key to the stream.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">stream &lt;&lt; ptrCurrent-&gt;key;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Recurse to the right child.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">RecursiveGetInOrder<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrRight, stream<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgdec8a63">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgdfb6abd" class="outline-4">
+<h4 id="orgdfb6abd"><span class="section-number-4">1.4.11.</span> <b>GetPreOrder</b></h4>
+<div class="outline-text-4" id="text-1-4-11">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetPreOrder</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">stringstream</span> <span style="color: #715ab1;">stream</span>;
+  RecursiveGetPreOrder<span style="color: #6c3163;">(</span> m_ptrRoot, stream <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">return</span> stream.str<span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetPreOrder</code> function starts recursively building a stream of nodes of the
+tree, ordered pre-order.
+</p>
+
+<div class="LATEX" id="orgfccf5c7">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursiveGetPreOrder:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terminating case:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, just return.</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="orgddff4ef">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>Add the <code>ptrCurrent</code>'s key to the stream.</li>
+</ul></li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">stream &lt;&lt; ptrCurrent-&gt;key;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Recurse to the left child.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">RecursiveGetPreOrder<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrLeft, stream<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Recurse to the right child.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">RecursiveGetPreOrder<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrRight, stream<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="orgcc816d4">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgfa29e9a" class="outline-4">
+<h4 id="orgfa29e9a"><span class="section-number-4">1.4.12.</span> <b>GetPostOrder</b></h4>
+<div class="outline-text-4" id="text-1-4-12">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #3a81c3;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TK</span>, <span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #4e3163;">BinarySearchTree</span><span style="color: #3a81c3;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">TK</span>,<span style="color: #ba2f59; font-weight: bold;">TD</span><span style="color: #3a81c3;">&gt;</span>::<span style="color: #6c3163; font-weight: bold;">GetPostOrder</span><span style="color: #3a81c3;">()</span>
+<span style="color: #3a81c3;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">stringstream</span> <span style="color: #715ab1;">stream</span>;
+  RecursiveGetPostOrder<span style="color: #6c3163;">(</span> m_ptrRoot, stream <span style="color: #6c3163;">)</span>;
+  <span style="color: #3a81c3; font-weight: bold;">return</span> stream.str<span style="color: #6c3163;">()</span>;
+<span style="color: #3a81c3;">}</span>
+</pre>
+</div>
+
+<p>
+The <code>GetPostOrder</code> function starts recursively building a stream of nodes of the
+tree, ordered post-order.
+</p>
+
+<div class="LATEX" id="org1696cdd">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+<b>RecursiveGetPostOrder:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terminating case:</b>
+<ul class="org-ul">
+<li>If <code>ptrCurrent</code> is nullptr, just return.</li>
+</ul></li>
+</ul>
+
+<div class="LATEX" id="org4db7b64">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<ul class="org-ul">
+<li><b>Recursive cases:</b>
+<ul class="org-ul">
+<li>Recurse to the left child.</li>
+</ul></li>
+</ul>
+
+<div class="org-src-container">
+<pre class="src src-cpp">RecursiveGetPostOrder<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrLeft, stream<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Recurse to the right child.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">RecursiveGetPostOrder<span style="color: #3a81c3;">(</span>ptrCurrent-&gt;ptrRight, stream<span style="color: #3a81c3;">)</span>;
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>Add the <code>ptrCurrent</code>'s key to the stream.</li>
+</ul>
+<div class="org-src-container">
+<pre class="src src-cpp">stream &lt;&lt; ptrCurrent-&gt;key;
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 22:53</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

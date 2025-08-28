@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-27 Wed 22:33 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgccc5e53">1. <b>What are data structures?</b></a></li>
+<li><a href="#orgbbea9c1">2. <b>What is algorithm analysis?</b></a></li>
+<li><a href="#orgca4be20">3. <b>The point of a Data Structures class</b></a></li>
+</ul>
+</div>
+</div>
+
+<div id="orge113f09" class="figure">
+<p><img src="../../images/bytopic/datastructures/structures.png" alt="structures.png" />
+</p>
+</div>
+<div id="outline-container-orgccc5e53" class="outline-2">
+<h2 id="orgccc5e53"><span class="section-number-2">1.</span> <b>What are data structures?</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+A <b>data structure</b> is an object (a class, a struct - some type of
+<b>structured</b> thing) that holds <b>data</b>. In particular, the entire job
+of a data structure object is to store data and provide an interface
+for <b>adding, removing,</b> and <b>accessing</b> that data.
+</p>
+
+<p>
+<b>"Don't all the classes we write hold data? How is this different
+from other objects I've defined?"</b>
+</p>
+
+<p>
+In the past, you may have written classes to represent objects, like
+perhaps a book. A book could have member variables like its title,
+isbn, and year published, and some methods that help us interface
+with a book.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides" class="uml">
+
+
+<colgroup>
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Book</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- title : string</td>
+</tr>
+
+<tr>
+<td class="org-left">- isbn : string</td>
+</tr>
+
+<tr>
+<td class="org-left">- year : int</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ Setup() : void</td>
+</tr>
+
+<tr>
+<td class="org-left">+ Display() : void</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+However - this is not a data structure. We <i>could</i>, however, use a
+data structure to <i>store</i> a list of books.
+</p>
+
+<p>
+A data structure will store a series of some sort of data. Often, it
+will use an <b>array</b> or a <b>linked list</b> as a base structure and
+functionality will be built on top.
+</p>
+
+<p>
+Ideally, the user doesn't care about <i>how</i> the data structure works,
+they just care that they can <b>add, remove,</b> and <b>access</b> data they
+want to store.
+</p>
+
+<p>
+Ideally, when we are writing a data structure, it should be:
+</p>
+
+<ul class="org-ul">
+<li>Generic, so you could store <b>any data type</b> in it.</li>
+<li>Reusable, so that the data structure can be used in many different programs.</li>
+<li>Robust, offering exception handling to prevent the program from
+crashing when something goes wrong with it.</li>
+<li>Encapsulated, handling the inner-workings of dealing with the
+data, without the user (or other programmers working outside the
+data structure) having to write special code to perform certain
+operations.</li>
+</ul>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides" class="uml">
+
+
+<colgroup>
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">SmartBookArray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- bookArray : <code>Book[]</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- arraySize : <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- bookCount : <code>int</code></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ AddBook( newBook : Book ) : <code>void</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ RemoveBook( index : int ) : <code>void</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ RemoveBook( title : string ) : <code>void</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ GetBook( index : int ) : <code>Book&amp;</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ FindBookIndex( title : string ) : <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ DisplayAll() : <code>void</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ Size() : <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ IsEmpty() : <code>bool</code></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The way I try to conceptualize the work I'm doing on a data
+structure is to pretend that I'm a developer that is going to create
+and sell a C++ library of data structures that <i>other developers at
+other companies</i> can use in their own, completely separate, software
+projects. If I'm selling my data structures package to other
+businesses, my code should be dependable, stable, efficient, and
+relatively easy to use.
+</p>
+
+
+<div id="orgee163cf" class="figure">
+<p><img src="../../images/bytopic/datastructures/structures_ad.png" alt="structures_ad.png" />
+</p>
+</div>
+
+<p>
+~
+</p>
+</div>
+</div>
+<div id="outline-container-orgbbea9c1" class="outline-2">
+<h2 id="orgbbea9c1"><span class="section-number-2">2.</span> <b>What is algorithm analysis?</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+Algorithm Analysis is the process of figuring out how <b>efficient</b> a
+function is and how it scales over time, given more and more data to
+operate on.
+</p>
+
+
+<div id="orgc76b68c" class="figure">
+<p><img src="../../images/bytopic/datastructures/structures_complexity.png" alt="structures_complexity.png" />
+</p>
+</div>
+
+<p>
+This is another important part of dealing with data structures, as
+different structures will offer different trade offs when it comes
+to the efficiency of <b>data access</b> functions, <b>data searching</b>
+functions, <b>data adding</b> functions, and <b>data removal</b> functions.
+Every operation takes a little bit of processing time, and as you
+iterate over data, that processing time is multiplied by the amount
+of times you go through a loop.
+</p>
+
+<dl class="org-dl">
+<dt>Example: Scalability</dt><dd></dd>
+</dl>
+<p>
+Let's say we have a sorting algorithm that, for every \(n\) records,
+it takes \(n^2\) program units to find an object. If we had 100
+records, then it would take \(100^2 = 10,000\) time-units to sort the
+set of data.
+</p>
+
+<p>
+What the time-units are could vary - an older machine might take
+longer to execute one instruction, and a newer computer might
+process an instruction much more quickly, but we think of algorithm
+complexity in this sort of generic form.
+</p>
+
+
+<div id="org097cc33" class="figure">
+<p><img src="../../images/bytopic/datastructures/structures_ad2.png" alt="structures_ad2.png" />
+</p>
+</div>
+
+
+<dl class="org-dl">
+<dt>Example: Efficiency of an array-based structure</dt><dd></dd>
+</dl>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">value:</td>
+<td class="org-right">kansas</td>
+<td class="org-right">missouri</td>
+<td class="org-right">arkansas</td>
+<td class="org-right">ohio</td>
+<td class="org-right">oklahoma</td>
+</tr>
+
+<tr>
+<td class="org-left">index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+In an array-based structure, we have a series of <b>elements</b> in a
+row, and each element is accessible via its <b>index</b> (its position in
+the array). Arrays allow for random-access, so <b>accessing</b> element
+#2 is instant:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; arr<span style="color: #3a81c3;">[</span><span style="color: #4e3163;">2</span><span style="color: #3a81c3;">]</span>;
+</pre>
+</div>
+
+<p>
+No matter how many elements there are (\(n\)), we can access the
+element at index 2 without doing any looping. We state that this is
+\(O(1)\) ("Big-O of 1") time complexity for an <b>access</b> operation on
+an <b>array</b>.
+</p>
+
+<p>
+However, if we were <b>searching</b> through the unsorted array for an
+item, we would have to start at the beginning and look at each item,
+one at a time, until we either found what we're looking for, or hit
+the end of the array:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #3a81c3;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">i</span> = <span style="color: #4e3163;">0</span>; i &lt; ARR_SIZE; i++ <span style="color: #3a81c3;">)</span>
+<span style="color: #3a81c3;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #6c3163;">(</span> arr<span style="color: #2d9574;">[</span>i<span style="color: #2d9574;">]</span> == searchTerm <span style="color: #6c3163;">)</span>
+    <span style="color: #6c3163;">{</span>
+            <span style="color: #3a81c3; font-weight: bold;">return</span> i; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">found at this position</span>
+    <span style="color: #6c3163;">}</span>
+<span style="color: #3a81c3;">}</span>
+<span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #4e3163;">1</span>;      <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">not found</span>
+</pre>
+</div>
+
+<p>
+For <b>search</b>, the <i>worst-case scenario</i> is having to look at <i>all
+elements of the array</i> to ensure what we're looking for isn't there.
+Given \(n\) items in the array, we have to iterate through the loop
+\(n\) times. This would end up being \(O(n)\) ("Big-O of \(n\)") time
+complexity for a <b>search</b> operation on an <b>array</b>.
+</p>
+
+<p>
+We can build our data structures on top of an array, but there is
+also a type of structure called a <b>linked</b> structure, which offers
+its own pros and cons to go with it. We will learn more about
+algorithm analysis and types of structures later on.
+</p>
+</div>
+</div>
+<div id="outline-container-orgca4be20" class="outline-2">
+<h2 id="orgca4be20"><span class="section-number-2">3.</span> <b>The point of a Data Structures class</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Of course, plenty of data structures have already been written and
+are available out there for you to use. C++ even has the <b>Standard
+Template Library</b> full of structures already built and optimized!
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">vector</td>
+<td class="org-left"><a href="http://www.cplusplus.com/reference/vector/vector/">http://www.cplusplus.com/reference/vector/vector/</a></td>
+</tr>
+
+<tr>
+<td class="org-left">list</td>
+<td class="org-left"><a href="http://www.cplusplus.com/reference/list/list/">http://www.cplusplus.com/reference/list/list/</a></td>
+</tr>
+
+<tr>
+<td class="org-left">map</td>
+<td class="org-left"><a href="http://www.cplusplus.com/reference/map/map/">http://www.cplusplus.com/reference/map/map/</a></td>
+</tr>
+
+<tr>
+<td class="org-left">stack</td>
+<td class="org-left"><a href="https://cplusplus.com/reference/stack/stack/">https://cplusplus.com/reference/stack/stack/</a></td>
+</tr>
+
+<tr>
+<td class="org-left">queue</td>
+<td class="org-left"><a href="https://cplusplus.com/reference/queue/queue/">https://cplusplus.com/reference/queue/queue/</a></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b>"So why are we learning to write data structures if they've already
+been written for us?"</b>
+</p>
+
+<p>
+While you generally <i>won't</i> be rolling your own linked list for
+projects or on the job, it <i>is</i> important to know how the
+inner-workings of these structures operate. Knowing how each
+structure works, its tradeoffs in efficiency, and how it structures
+its data will help you <b>choose</b> what structures to use when faced
+with a <b>design decision</b> for your software.
+</p>
+
+
+<div id="org9a35b73" class="figure">
+<p><img src="../../images/bytopic/datastructures/which-structure.png" alt="which-structure.png" />
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-27 Wed 22:33</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

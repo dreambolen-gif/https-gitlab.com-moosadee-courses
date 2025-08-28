@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 15:24 -->
+<!-- 2025-08-27 Wed 23:23 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,42 +233,42 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org9d5d3a2">1. <b>Reviewing classes and pointers</b></a>
+<li><a href="#orgd0b4adf">1. <b>Reviewing classes and pointers</b></a>
 <ul>
-<li><a href="#orgb10377a">1.1. <b>Review: Class inheritance and function overriding</b></a></li>
-<li><a href="#org9be289d">1.2. <b>Review: Pointers to class objects</b></a></li>
+<li><a href="#org283da49">1.1. <b>Review: Class inheritance and function overriding</b></a></li>
+<li><a href="#orgc430473">1.2. <b>Review: Pointers to class objects</b></a></li>
 </ul>
 </li>
-<li><a href="#org5999e2a">2. <b>Design and polymorphism</b></a>
+<li><a href="#org5a66aae">2. <b>Design and polymorphism</b></a>
 <ul>
-<li><a href="#orgce1d981">2.1. <b>Example: Quizzer and multiple question types</b></a></li>
+<li><a href="#orgacd1073">2.1. <b>Example: Quizzer and multiple question types</b></a></li>
 </ul>
 </li>
-<li><a href="#orgaa05754">3. <b>Which version of the method is called?</b></a>
+<li><a href="#org1274d83">3. <b>Which version of the method is called?</b></a>
 <ul>
-<li><a href="#org47be3e1">3.1. <b>No virtual methods - Which <code>AskQuestion()</code> is called?</b></a></li>
-<li><a href="#org0f4d1cf">3.2. <b>Virtual methods - Which <code>AskQuestion()</code> is called?</b></a></li>
+<li><a href="#org074baf3">3.1. <b>No virtual methods - Which <code>AskQuestion()</code> is called?</b></a></li>
+<li><a href="#orgf38ac49">3.2. <b>Virtual methods - Which <code>AskQuestion()</code> is called?</b></a></li>
 </ul>
 </li>
-<li><a href="#org1d06fcd">4. <b>Virtual methods, late binding, and the Virtual Table</b></a>
+<li><a href="#org137ec3a">4. <b>Virtual methods, late binding, and the Virtual Table</b></a>
 <ul>
-<li><a href="#org3e4cae7">4.1. <b>When should we use <code>virtual</code>?</b></a></li>
-<li><a href="#orgcda3316">4.2. <b>Designing interfaces with pure virtual functions and abstract classes</b></a></li>
+<li><a href="#org3010027">4.1. <b>When should we use <code>virtual</code>?</b></a></li>
+<li><a href="#orgce58381">4.2. <b>Designing interfaces with pure virtual functions and abstract classes</b></a></li>
 </ul>
 </li>
-<li><a href="#org2d6b873">5. <b>Example usage: Game objects</b></a></li>
+<li><a href="#org01cdeed">5. <b>Example usage: Game objects</b></a></li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org9d5d3a2" class="outline-2">
-<h2 id="org9d5d3a2"><span class="section-number-2">1.</span> <b>Reviewing classes and pointers</b></h2>
+<div id="outline-container-orgd0b4adf" class="outline-2">
+<h2 id="orgd0b4adf"><span class="section-number-2">1.</span> <b>Reviewing classes and pointers</b></h2>
 <div class="outline-text-2" id="text-1">
 </div>
-<div id="outline-container-orgb10377a" class="outline-3">
-<h3 id="orgb10377a"><span class="section-number-3">1.1.</span> <b>Review: Class inheritance and function overriding</b></h3>
+<div id="outline-container-org283da49" class="outline-3">
+<h3 id="org283da49"><span class="section-number-3">1.1.</span> <b>Review: Class inheritance and function overriding</b></h3>
 <div class="outline-text-3" id="text-1-1">
 
-<div id="org9de6b3d" class="figure">
+<div id="orgadc042f" class="figure">
 <p><img src="../../images/bytopic/polymorphism/questioninherit.png" alt="questioninherit.png" />
 </p>
 </div>
@@ -292,7 +292,7 @@ parent's version of that function. (e.g., <code>DisplayQuestion()</code>).</li>
 </ul>
 
 
-<div class="LATEX" id="org0fd65ea">
+<div class="LATEX" id="orgde41203">
 <p>
 \vspace{1cm}
 </p>
@@ -300,8 +300,8 @@ parent's version of that function. (e.g., <code>DisplayQuestion()</code>).</li>
 </div>
 </div>
 </div>
-<div id="outline-container-org9be289d" class="outline-3">
-<h3 id="org9be289d"><span class="section-number-3">1.2.</span> <b>Review: Pointers to class objects</b></h3>
+<div id="outline-container-orgc430473" class="outline-3">
+<h3 id="orgc430473"><span class="section-number-3">1.2.</span> <b>Review: Pointers to class objects</b></h3>
 <div class="outline-text-3" id="text-1-2">
 <p>
 You can declare a pointer to point to the address of an existing
@@ -350,7 +350,7 @@ Dereference and access:
 </ul>
 
 
-<div class="LATEX" id="orgd236045">
+<div class="LATEX" id="org420c575">
 <p>
 \vspace{1cm}
 </p>
@@ -359,8 +359,8 @@ Dereference and access:
 </div>
 </div>
 </div>
-<div id="outline-container-org5999e2a" class="outline-2">
-<h2 id="org5999e2a"><span class="section-number-2">2.</span> <b>Design and polymorphism</b></h2>
+<div id="outline-container-org5a66aae" class="outline-2">
+<h2 id="org5a66aae"><span class="section-number-2">2.</span> <b>Design and polymorphism</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 So much of the design tricks and features we utilize in C++ and
@@ -371,7 +371,7 @@ the program so that we only need to write that code once.
 </p>
 
 
-<div id="org0739c14" class="figure">
+<div id="org8ae734f" class="figure">
 <p><img src="../../images/bytopic/polymorphism/family.png" alt="family.png" />
 </p>
 </div>
@@ -401,15 +401,15 @@ myPtr-&gt;Display<span style="color: #3a81c3;">()</span>;
 </pre>
 </div>
 
-<div class="LATEX" id="org3701ce1">
+<div class="LATEX" id="org126eae5">
 <p>
 \vspace{1cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-orgce1d981" class="outline-3">
-<h3 id="orgce1d981"><span class="section-number-3">2.1.</span> <b>Example: Quizzer and multiple question types</b></h3>
+<div id="outline-container-orgacd1073" class="outline-3">
+<h3 id="orgacd1073"><span class="section-number-3">2.1.</span> <b>Example: Quizzer and multiple question types</b></h3>
 <div class="outline-text-3" id="text-2-1">
 <p>
 Let's say we are writing a quiz program and there are different
@@ -418,7 +418,7 @@ fill-in-the-blank. They all have a common question string, but how
 they store their answers is different&#x2026;
 </p>
 
-<div class="LATEX" id="orgdfbb3e5">
+<div class="LATEX" id="org89eba90">
 <p>
 \vspace{0.5cm}
 </p>
@@ -550,7 +550,7 @@ vectors for each Question type
 </pre>
 </div>
 
-<div class="LATEX" id="orgfe7dcf3">
+<div class="LATEX" id="orgf878b77">
 <p>
 \vspace{0.5cm}
 </p>
@@ -603,7 +603,7 @@ make sure to <code>delete</code> these items at the end of the program:
 </pre>
 </div>
 
-<div class="LATEX" id="orgecf85f8">
+<div class="LATEX" id="orgabf01eb">
 <p>
 \vspace{0.5cm}
 </p>
@@ -640,7 +640,7 @@ of the Question family tree
 </pre>
 </div>
 
-<div class="LATEX" id="org766a4d5">
+<div class="LATEX" id="orgf2870c2">
 <p>
 \vspace{0.5cm}
 </p>
@@ -666,7 +666,7 @@ family - just one of the subclasses
 </pre>
 </div>
 
-<div class="LATEX" id="org325f103">
+<div class="LATEX" id="orgdbbcca3">
 <p>
 \vspace{0.5cm}
 </p>
@@ -694,7 +694,7 @@ function
 </pre>
 </div>
 
-<div class="LATEX" id="org6c57086">
+<div class="LATEX" id="org35a9d84">
 <p>
 \vspace{0.5cm}
 </p>
@@ -706,7 +706,7 @@ Still fuzzy? That's OK, this is just an overview; we're going to
 step into how all this works more in-depth next.
 </p>
 
-<div class="LATEX" id="orgcc547c5">
+<div class="LATEX" id="orgee212b8">
 <p>
 \vspace{1cm}
 </p>
@@ -715,8 +715,8 @@ step into how all this works more in-depth next.
 </div>
 </div>
 </div>
-<div id="outline-container-orgaa05754" class="outline-2">
-<h2 id="orgaa05754"><span class="section-number-2">3.</span> <b>Which version of the method is called?</b></h2>
+<div id="outline-container-org1274d83" class="outline-2">
+<h2 id="org1274d83"><span class="section-number-2">3.</span> <b>Which version of the method is called?</b></h2>
 <div class="outline-text-2" id="text-3">
 <p>
 Let's say we have several objects already declared:
@@ -732,7 +732,7 @@ Let's say we have several objects already declared:
 </pre>
 </div>
 
-<div class="LATEX" id="org61237c5">
+<div class="LATEX" id="org2fa5670">
 <p>
 \vspace{0.5cm}
 </p>
@@ -752,7 +752,7 @@ ptr = &amp;mc1; <span style="color: #2aa1ae; background-color: #ecf3ec;">// </sp
 </div>
 
 
-<div id="org8860c81" class="figure">
+<div id="orga023499" class="figure">
 <p><img src="../../images/bytopic/polymorphism/questioninherit.png" alt="questioninherit.png" />
 </p>
 </div>
@@ -768,7 +768,7 @@ ptr-&gt;DisplayQuestion<span style="color: #3a81c3;">()</span>;
 </pre>
 </div>
 
-<div class="LATEX" id="orgf48bf44">
+<div class="LATEX" id="org2dd6f88">
 <p>
 \vspace{0.5cm}
 </p>
@@ -792,7 +792,7 @@ So which is called - <code>Question::AskQuestion()</code>, or
 <code>MultipleChoiceQuestion::AskQuestion()</code>?
 </p>
 
-<div class="LATEX" id="org686a814">
+<div class="LATEX" id="org27b159c">
 <p>
 \vspace{0.5cm}
 </p>
@@ -800,27 +800,27 @@ So which is called - <code>Question::AskQuestion()</code>, or
 </div>
 
 
-<div id="org2c522b5" class="figure">
+<div id="orgf9f4e14" class="figure">
 <p><img src="../../images/bytopic/polymorphism/whichone.png" alt="whichone.png" />
 </p>
 </div>
 
 
-<div class="LATEX" id="orgfe6ef52">
+<div class="LATEX" id="org5f53a9a">
 <p>
 \vspace{1cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org47be3e1" class="outline-3">
-<h3 id="org47be3e1"><span class="section-number-3">3.1.</span> <b>No virtual methods - Which <code>AskQuestion()</code> is called?</b></h3>
+<div id="outline-container-org074baf3" class="outline-3">
+<h3 id="org074baf3"><span class="section-number-3">3.1.</span> <b>No virtual methods - Which <code>AskQuestion()</code> is called?</b></h3>
 <div class="outline-text-3" id="text-3-1">
 <p>
 Let's say our class declarations look like this:
 </p>
 
-<div class="LATEX" id="org07f0b6b">
+<div class="LATEX" id="org8cd1434">
 <p>
 \vspace{0.5cm}
 </p>
@@ -841,7 +841,7 @@ Let's say our class declarations look like this:
 </pre>
 </div>
 
-<div class="LATEX" id="org2e3370a">
+<div class="LATEX" id="orgc89a25d">
 <p>
 \vspace{0.5cm}
 </p>
@@ -862,7 +862,7 @@ Let's say our class declarations look like this:
 </pre>
 </div>
 
-<div class="LATEX" id="orgf4690bf">
+<div class="LATEX" id="org4bffe5f">
 <p>
 \vspace{0.5cm}
 </p>
@@ -873,7 +873,7 @@ Let's say our class declarations look like this:
 Here are the outputs we could have from using pointers in different ways:
 </p>
 
-<div class="LATEX" id="orge1e3358">
+<div class="LATEX" id="org11e39f2">
 <p>
 \vspace{0.5cm}
 </p>
@@ -919,7 +919,7 @@ us to call <b>any child's version of the method</b> from a pointer of the
 parent type&#x2026;
 </p>
 
-<div class="LATEX" id="org1334acf">
+<div class="LATEX" id="orgaf03bf0">
 <p>
 \vspace{1cm}
 </p>
@@ -927,14 +927,14 @@ parent type&#x2026;
 </div>
 </div>
 </div>
-<div id="outline-container-org0f4d1cf" class="outline-3">
-<h3 id="org0f4d1cf"><span class="section-number-3">3.2.</span> <b>Virtual methods - Which <code>AskQuestion()</code> is called?</b></h3>
+<div id="outline-container-orgf38ac49" class="outline-3">
+<h3 id="orgf38ac49"><span class="section-number-3">3.2.</span> <b>Virtual methods - Which <code>AskQuestion()</code> is called?</b></h3>
 <div class="outline-text-3" id="text-3-2">
 <p>
 Instead, let's mark our method with the <b>virtual</b> keyword:
 </p>
 
-<div class="LATEX" id="org0721a71">
+<div class="LATEX" id="org2fbed50">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1007,7 +1007,7 @@ Here are the outputs we could have from using pointers in different ways:
 With this, we can now store a list of <code>Question*</code> objects, and each question can be a different child class, but we can write one set of code to interact with each one of them.
 </p>
 
-<div class="LATEX" id="orgd9f824d">
+<div class="LATEX" id="org45deb86">
 <p>
 \vspace{1cm}
 </p>
@@ -1016,8 +1016,8 @@ With this, we can now store a list of <code>Question*</code> objects, and each q
 </div>
 </div>
 </div>
-<div id="outline-container-org1d06fcd" class="outline-2">
-<h2 id="org1d06fcd"><span class="section-number-2">4.</span> <b>Virtual methods, late binding, and the Virtual Table</b></h2>
+<div id="outline-container-org137ec3a" class="outline-2">
+<h2 id="org137ec3a"><span class="section-number-2">4.</span> <b>Virtual methods, late binding, and the Virtual Table</b></h2>
 <div class="outline-text-2" id="text-4">
 <p>
 By using the <b>virtual</b> keyword, something happens with our
@@ -1042,7 +1042,7 @@ contains <i>at least one virtual function</i>, then it will have its own vtable.
 </p>
 
 
-<div id="orgf64e3fb" class="figure">
+<div id="org9f775a2" class="figure">
 <p><img src="../../images/bytopic/polymorphism/vtables1.png" alt="vtables1.png" />
 </p>
 </div>
@@ -1055,7 +1055,7 @@ overrides <b>AskQuestion()</b>.
 </p>
 
 
-<div id="org2a18835" class="figure">
+<div id="orgfde3e10" class="figure">
 <p><img src="../../images/bytopic/polymorphism/vtables2.png" alt="vtables2.png" />
 </p>
 </div>
@@ -1067,15 +1067,15 @@ Doing this is called <b>late binding</b> or <b>dynamic binding</b>.
 </p>
 
 
-<div class="LATEX" id="org8270522">
+<div class="LATEX" id="orgbe71162">
 <p>
 \vspace{1cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org3e4cae7" class="outline-3">
-<h3 id="org3e4cae7"><span class="section-number-3">4.1.</span> <b>When should we use <code>virtual</code>?</b></h3>
+<div id="outline-container-org3010027" class="outline-3">
+<h3 id="org3010027"><span class="section-number-3">4.1.</span> <b>When should we use <code>virtual</code>?</b></h3>
 <div class="outline-text-3" id="text-4-1">
 <dl class="org-dl">
 <dt>Destructors should always be virtual.</dt><dd></dd>
@@ -1111,7 +1111,7 @@ that method in the child class anyway.
 </p>
 
 
-<div class="LATEX" id="org34bac45">
+<div class="LATEX" id="org2f04743">
 <p>
 \vspace{1cm}
 </p>
@@ -1119,8 +1119,8 @@ that method in the child class anyway.
 </div>
 </div>
 </div>
-<div id="outline-container-orgcda3316" class="outline-3">
-<h3 id="orgcda3316"><span class="section-number-3">4.2.</span> <b>Designing interfaces with pure virtual functions and abstract classes</b></h3>
+<div id="outline-container-orgce58381" class="outline-3">
+<h3 id="orgce58381"><span class="section-number-3">4.2.</span> <b>Designing interfaces with pure virtual functions and abstract classes</b></h3>
 <div class="outline-text-3" id="text-4-2">
 <p>
 Polymorphism works best if you're designing a family of classes
@@ -1155,7 +1155,7 @@ interface (in the form of the class' <b>public methods</b>) as how the
 </p>
 
 
-<div id="org15fbda8" class="figure">
+<div id="orgc326e82" class="figure">
 <p><img src="../../images/bytopic/polymorphism/questionmanager.png" alt="questionmanager.png" />
 </p>
 </div>
@@ -1184,7 +1184,7 @@ thinking about an interface:
 </p>
 
 
-<div id="orgf1fc578" class="figure">
+<div id="orgc82b5d0" class="figure">
 <p><img src="../../images/bytopic/polymorphism/questionfamily.png" alt="questionfamily.png" />
 </p>
 </div>
@@ -1292,7 +1292,7 @@ A function that contains pure virtual methods is called an
 </pre>
 </div>
 
-<div class="LATEX" id="orgfb234ff">
+<div class="LATEX" id="org41bd867">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1331,7 +1331,7 @@ program around these classes later we can call all of them the
 same way.</dd>
 </dl>
 
-<div class="LATEX" id="org2c55bc5">
+<div class="LATEX" id="org3dce7d0">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1442,7 +1442,7 @@ And, utilizing this interface, we could then store a
 subclass without any duplicate code.
 </p>
 
-<div class="LATEX" id="orgeaf250d">
+<div class="LATEX" id="org98f4d31">
 <p>
 \vspace{1cm}
 </p>
@@ -1451,8 +1451,8 @@ subclass without any duplicate code.
 </div>
 </div>
 </div>
-<div id="outline-container-org2d6b873" class="outline-2">
-<h2 id="org2d6b873"><span class="section-number-2">5.</span> <b>Example usage: Game objects</b></h2>
+<div id="outline-container-org01cdeed" class="outline-2">
+<h2 id="org01cdeed"><span class="section-number-2">5.</span> <b>Example usage: Game objects</b></h2>
 <div class="outline-text-2" id="text-5">
 <p>
 Let's say we have created a family tree of game objects, starting at
@@ -1519,7 +1519,7 @@ dimensions:
 </tbody>
 </table>
 
-<div class="LATEX" id="org7d350f5">
+<div class="LATEX" id="orgd71624c">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1564,7 +1564,7 @@ the ability to pick it up, or heal a character.
 </tbody>
 </table>
 
-<div class="LATEX" id="org03f316d">
+<div class="LATEX" id="org8fc0666">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1623,7 +1623,7 @@ and the ability to move with keyboard input or rudimentary AI:
 </tbody>
 </table>
 
-<div class="LATEX" id="orgc054da3">
+<div class="LATEX" id="org37315dd">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1646,7 +1646,7 @@ their own vector:h
 </pre>
 </div>
 
-<div class="LATEX" id="org11a83fd">
+<div class="LATEX" id="orga297127">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1685,7 +1685,7 @@ m_entities.push_back<span style="color: #3a81c3;">(</span> newItem <span style="
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 15:24</p>
+<p class="date">Created: 2025-08-27 Wed 23:23</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

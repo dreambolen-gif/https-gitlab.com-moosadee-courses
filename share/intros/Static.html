@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 15:31 -->
+<!-- 2025-08-27 Wed 23:22 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,19 +233,19 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org4208fd6">1. <b>Member variables belong to separate instances</b></a></li>
-<li><a href="#orgb5e5107">2. <b>Static methods (functions)</b></a></li>
-<li><a href="#org234d734">3. <b>Static Variables and Functions</b></a>
+<li><a href="#orgd68ef19">1. <b>Member variables belong to separate instances</b></a></li>
+<li><a href="#org04f0ecf">2. <b>Static methods (functions)</b></a></li>
+<li><a href="#org042dcb8">3. <b>Static Variables and Functions</b></a>
 <ul>
-<li><a href="#org5e5c38c">3.1. <b>Example usage: Manager class</b></a></li>
-<li><a href="#orgbe95da4">3.2. <b>Example usage: Singleton pattern</b></a></li>
+<li><a href="#org6cd83f0">3.1. <b>Example usage: Manager class</b></a></li>
+<li><a href="#org92a5328">3.2. <b>Example usage: Singleton pattern</b></a></li>
 </ul>
 </li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org4208fd6" class="outline-2">
-<h2 id="org4208fd6"><span class="section-number-2">1.</span> <b>Member variables belong to separate instances</b></h2>
+<div id="outline-container-orgd68ef19" class="outline-2">
+<h2 id="orgd68ef19"><span class="section-number-2">1.</span> <b>Member variables belong to separate instances</b></h2>
 <div class="outline-text-2" id="text-1">
 <p>
 In the context of classes and their variables, the variables we've
@@ -275,8 +275,8 @@ static variables.
 </p>
 </div>
 </div>
-<div id="outline-container-orgb5e5107" class="outline-2">
-<h2 id="orgb5e5107"><span class="section-number-2">2.</span> <b>Static methods (functions)</b></h2>
+<div id="outline-container-org04f0ecf" class="outline-2">
+<h2 id="org04f0ecf"><span class="section-number-2">2.</span> <b>Static methods (functions)</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 When a class has a function declared as static, then that function
@@ -328,8 +328,8 @@ e.Display<span style="color: #3a81c3;">()</span>;
 </div>
 </div>
 </div>
-<div id="outline-container-org234d734" class="outline-2">
-<h2 id="org234d734"><span class="section-number-2">3.</span> <b>Static Variables and Functions</b></h2>
+<div id="outline-container-org042dcb8" class="outline-2">
+<h2 id="org042dcb8"><span class="section-number-2">3.</span> <b>Static Variables and Functions</b></h2>
 <div class="outline-text-2" id="text-3">
 <p>
 Static variables are a special type of variable in a class where
@@ -383,7 +383,7 @@ of Cat.cpp
 </pre>
 </div>
 
-<div class="LATEX" id="orgd7f8830">
+<div class="LATEX" id="org73f47b4">
 <p>
 \vspace{0.5cm}
 </p>
@@ -417,7 +417,7 @@ catB, catC) or the class (Cat)
 </pre>
 </div>
 
-<div class="LATEX" id="org52fffe2">
+<div class="LATEX" id="org9d0a538">
 <p>
 \vspace{0.5cm}
 </p>
@@ -430,15 +430,15 @@ Beyond accessing a static method or member directly through an
 the class name itself, like this: <code>cout &lt;&lt; Cat::GetCount() &lt;&lt; endl;</code>
 </p>
 
-<div class="LATEX" id="org158b4bc">
+<div class="LATEX" id="orgd92036f">
 <p>
 \vspace{1cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org5e5c38c" class="outline-3">
-<h3 id="org5e5c38c"><span class="section-number-3">3.1.</span> <b>Example usage: Manager class</b></h3>
+<div id="outline-container-org6cd83f0" class="outline-3">
+<h3 id="org6cd83f0"><span class="section-number-3">3.1.</span> <b>Example usage: Manager class</b></h3>
 <div class="outline-text-3" id="text-3-1">
 <p>
 In my game engine I use static member variables and functions for my
@@ -450,7 +450,7 @@ are <code>static</code>, I can use this class across the entire project
 directly.
 </p>
 
-<div class="LATEX" id="orgf37d458">
+<div class="LATEX" id="org73ff1d9">
 <p>
 \vspace{0.5cm}
 </p>
@@ -512,7 +512,8 @@ directly.
     <span style="color: #6c3163;">{</span>
       <span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Not found</span>
       cerr &lt;&lt; <span style="color: #2d9574;">"Could not find texture with key "</span> &lt;&lt; key &lt;&lt; endl;
-      <span style="color: #3a81c3; font-weight: bold;">throw</span> <span style="color: #4e3163;">std</span>::runtime_error<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Could not find texture with key "</span> + key + <span style="color: #2d9574;">" - TextureManager::Get"</span> <span style="color: #2d9574;">)</span>;
+      <span style="color: #3a81c3; font-weight: bold;">throw</span> <span style="color: #4e3163;">std</span>::runtime_error<span style="color: #2d9574;">(</span> <span style="color: #2d9574;">"Could not find texture with key "</span> + key
+                                + <span style="color: #2d9574;">" - TextureManager::Get"</span> <span style="color: #2d9574;">)</span>;
     <span style="color: #6c3163;">}</span>
 
   <span style="color: #3a81c3; font-weight: bold;">return</span> m_assets<span style="color: #6c3163;">[</span> <span style="color: #4e3163;">Helper</span>::ToLower<span style="color: #2d9574;">(</span> key <span style="color: #2d9574;">)</span> <span style="color: #6c3163;">]</span>;
@@ -533,7 +534,7 @@ m_player.setTexture<span style="color: #3a81c3;">(</span> <span style="color: #4
 </pre>
 </div>
 
-<div class="LATEX" id="org1051940">
+<div class="LATEX" id="orgc5c4abb">
 <p>
 \vspace{1cm}
 </p>
@@ -541,8 +542,8 @@ m_player.setTexture<span style="color: #3a81c3;">(</span> <span style="color: #4
 </div>
 </div>
 </div>
-<div id="outline-container-orgbe95da4" class="outline-3">
-<h3 id="orgbe95da4"><span class="section-number-3">3.2.</span> <b>Example usage: Singleton pattern</b></h3>
+<div id="outline-container-org92a5328" class="outline-3">
+<h3 id="org92a5328"><span class="section-number-3">3.2.</span> <b>Example usage: Singleton pattern</b></h3>
 <div class="outline-text-3" id="text-3-2">
 <p>
 Further, we can use the <b>Singleton pattern</b> to create a class that
@@ -563,7 +564,7 @@ can learn more about Design Patterns here:
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 15:31</p>
+<p class="date">Created: 2025-08-27 Wed 23:22</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

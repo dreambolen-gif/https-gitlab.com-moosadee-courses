@@ -186,30 +186,31 @@ std::map<std::string, sf::Texture> TextureManager::m_assets;
 *Example:* Function definitions look the same:
 
 #+BEGIN_SRC cpp :class cpp
-void TextureManager::Add( const std::string& key, const std::string& path )
-{
-  sf::Texture texture;
-  if ( !texture.loadFromFile( path ) )
-    {
-      // Error
-      cerr << "Unable to load texture at path \"" << path << "\"", << endl;
-      return;
-    }
+  void TextureManager::Add( const std::string& key, const std::string& path )
+  {
+    sf::Texture texture;
+    if ( !texture.loadFromFile( path ) )
+      {
+        // Error
+        cerr << "Unable to load texture at path \"" << path << "\"", << endl;
+        return;
+      }
 
-  m_assets[ Helper::ToLower( key ) ] = texture;
-}
+    m_assets[ Helper::ToLower( key ) ] = texture;
+  }
 
-const sf::Texture& TextureManager::Get( const std::string& key )
-{
-  if ( m_assets.find( Helper::ToLower( key ) ) == m_assets.end() )
-    {
-      // Not found
-      cerr << "Could not find texture with key " << key << endl;
-      throw std::runtime_error( "Could not find texture with key " + key + " - TextureManager::Get" );
-    }
+  const sf::Texture& TextureManager::Get( const std::string& key )
+  {
+    if ( m_assets.find( Helper::ToLower( key ) ) == m_assets.end() )
+      {
+        // Not found
+        cerr << "Could not find texture with key " << key << endl;
+        throw std::runtime_error( "Could not find texture with key " + key
+  																+ " - TextureManager::Get" );
+      }
 
-  return m_assets[ Helper::ToLower( key ) ];
-}
+    return m_assets[ Helper::ToLower( key ) ];
+  }
 #+END_SRC
 
 *Example:* Calling the TextureManager functions:

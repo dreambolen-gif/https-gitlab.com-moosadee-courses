@@ -1,0 +1,883 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+
+#+ATTR_LATEX: :width 0.6\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/linked-list.png]]
+
+* *Coming from arrays...*
+
+Before taking a Data Structures course, you've probably only managed data in
+your program via *arrays*.
+
+When we declare an array in C++, we must give it a size (whether we're making a
+dynamic array or a vanilla array). This ensures that memory can be allocated so
+that each element of the array is side-by-side with other elements.
+
+** *Investigating arrays and memory addresses:*
+
+Let's write a simple program to look at how arrays are stored in memory, in case
+you don't remember.
+
+First, how big is one element? We can use the =sizeof= function to find out how
+big, in bytes, a given data type is:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "The size of a int is: "
+     << sizeof( int ) << " bytes." << endl;
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+#+BEGIN_SRC
+The size of a int is: 4 bytes.
+#+END_SRC
+
+One integer is 4 bytes. Next, we can declare an array of integers and look at
+how many bytes that takes up:
+
+#+BEGIN_SRC cpp :class cpp
+const int SIZE = 10;
+int intArr[SIZE];
+cout << "Size of a int array with "
+     << SIZE << " elements: "
+     << sizeof( intArr ) << " bytes." << endl;
+#+END_SRC
+
+#+BEGIN_SRC
+Size of a int array with 10 elements: 40 bytes.
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Now, let's look at the memory addresses of each element:
+
+#+BEGIN_SRC cpp :class cpp
+cout << "Memory addresses for the int array:" << endl;
+for ( int i = 0; i < SIZE; i++ )
+{
+    cout << "Element " << i << ": " << &(intArr[i]) << endl;
+}
+#+END_SRC
+
+
+#+BEGIN_SRC
+Memory addresses for the int array:
+Element 0: 0x7ffff9867d00
+Element 1: 0x7ffff9867d04
+Element 2: 0x7ffff9867d08
+Element 3: 0x7ffff9867d0c
+Element 4: 0x7ffff9867d10
+Element 5: 0x7ffff9867d14
+Element 6: 0x7ffff9867d18
+Element 7: 0x7ffff9867d1c
+Element 8: 0x7ffff9867d20
+Element 9: 0x7ffff9867d24
+#+END_SRC
+
+
+Each time this program runs, we will have different memory addresses for the
+*intArr*, but those addresses
+*will always be contiguous in memory, 4 bytes apart.*
+
+#+ATTR_LATEX: :width 0.6\textwidth
+[[file:../../images/bytopic/datastructure-array/contiguousarray.png]]
+
+- Sidenote 1: Hexadecimal ::
+    When we write in hexadecimal, we want each number to only
+    take up one character space. So, we have 0-9 to be 0 through 9,
+    but then 10 is A, 11 is B, 12 is C, 13 is D, 14 is E, and 15 is F.
+
+
+
+- Sidenote 2: Address of the beginning of the array ::
+    The address of =intArr=  is the same as the address of =intArr[0]=.
+
+[[file:../../images/bytopic/datastructure-array/arrays.png]]
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Pros and Cons of arrays for storing data:*
+
+- Pros: ::
+    - *Random access is instant:* This means, we can access an element at
+      /any arbitrary index/ instantaneously. How? Well, we have the address of
+      the 0th element, and to get an item at position $i$, we just have to
+      add =i * sizeof(int)=. A simple math operation is virtually instant.
+      =AddressOf( i ) = AddressOf( 0 ) + i * sizeof( dataType )=
+
+
+- Cons: ::
+    -  *Resizing a dynamic array is costly:* Any time our array is full, to
+      resize it we have to allocate memory for a /new array/ of a bigger size.
+      Then, we have to copy each element from the old array to the new array.
+      This takes time any time resize occurs.
+    -  *We have to over-estimate the array size:* We don't want to have to
+      resize the entire array every time a new item is inserted, so we generally
+      will resize it by some quantity each time (not just adding 1 to the size
+      of the array). This means we're allocating more space than we're
+      /actually using/ if the array isn't full.
+
+
+The study of Data Structures is all about the trade-offs between different data
+types: Some are faster to access data but slower to insert new data and vice
+versa. Instead of storing data in an *array-based structure*, we can make a
+tradeoff of *less memory used, instant insertion of new data* in exchange for
+*slower access* using a *linked structure*.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+A dynamic array:
+
+[[file:../../images/bytopic/datastructure-array/dynamicarray.png]]
+
+A linked list:
+
+[[file:../../images/bytopic/datastructure-linkedlist/linkedlist.png]]
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+* Building a Linked List
+** Anatomy of a Node class
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/nodes.png]]
+
+The *Node* is one of the two structures we build when implementing a linked list
+or other linked type structure. The node is responsible for storing the data
+itself, and storing one or more pointers.
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+- Singly-linked List's Nodes ::
+
+[[file:../../images/bytopic/datastructure-linkedlist/singly-linked-nodes.png]]
+
+With a *singly-linked list*, the nodes only point to the *next Node* after them.
+These nodes don't know what comes before each of themselves.
+
+#+ATTR_LATEX: :mode table :align | l | l |
+|------------------+-------------|
+| SinglyLinkedNode |             |
+|------------------+-------------|
+| - =data=         | : TYPE      |
+| - =ptrNext=      | Node<TYPE>* |
+|------------------+-------------|
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+struct Node {
+public:
+  Node();
+  Node<T>* ptrNext;
+  T data;
+};
+#+END_SRC
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+- Doubly-linked List's Nodes ::
+
+[[file:../../images/bytopic/datastructure-linkedlist/doubly-linked-nodes.png]]
+
+With a *doubly-linked list*, the nodes point to both the *next Node* and the
+*previous Node*.
+
+
+#+ATTR_LATEX: :mode table :align | l | l |
+|------------------+-------------|
+| DoublyLinkedNode |             |
+|------------------+-------------|
+| - =data=         | : TYPE      |
+| - =ptrPrev=      | Node<TYPE>* |
+| - =ptrNext=      | Node<TYPE>* |
+|------------------+-------------|
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+struct Node {
+public:
+  Node();
+  Node<T>* ptrNext;
+  Node<T>* ptrPrev;
+  T data;
+};
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Warning!* Remember that any class with pointers in it should be setting
+those pointers to =nullptr= in its constructor!
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+A Node is simple enough that you could implement it as a *struct* instead of a
+*class*, but it's up to you. A Node is only used by the List (or linked
+structure) itself, the user wouldn't be accessing the Node or know about it.
+
+*Single vs. Double?*
+
+I generally prefer to teach how to implement a doubly-linked list first, because
+the functionality is easier to implement when each Node is aware of what comes
+before itself.
+
+Once you understand how a doubly-linked list works, you can figure out a
+singly-linked list; it just means having to iterate through the list more often.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Anatomy of a List class*
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/list-and-node.png]]
+
+The List class itself is what handles interfacing with the "user" (or other
+programmers using your List). Data Structures generally will have *Access*,
+*Add*, *Remove*, and *Search* functionality, and those functions (and helper
+functions) are stored in our List.
+
+The List will also keep track of the *first Node* in the list, and often also
+the *last Node* by storing =Node*= pointers. (You could get by without the last
+Node pointer, but it's just easier, dude.)
+
+The list is also responsible for the *memory management* - it will allocate
+memory for a new =Node= when it's needed, and free the memory of a =Node= when
+it's to be removed.
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/delete-node.png]]
+
+Generally, a List will have functionality like:
+
+
+#+ATTR_LATEX: :mode table :align | l | l |
+|--------------------------------------+---------------|
+| *DoublyLinkedList*                   |               |
+|--------------------------------------+---------------|
+| - =ptrFirst=                         | : Node<TYPE>* |
+| - =ptrLast=                          | : Node<TYPE>* |
+| - =itemCount=                        | : int         |
+|--------------------------------------+---------------|
+| + =DoublyLinkedList()=               |               |
+| + =~DoublyLinkedList()=              |               |
+|                                      |               |
+| + =PushFront( newData: T )=          | : void        |
+| + =PopFront()=                       | : void        |
+| + =GetFront()=                       | : TYPE&       |
+|                                      |               |
+| + =PushBack( newData: T )=           | : void        |
+| + =PopBack()=                        | : void        |
+| + =GetBack()=                        | : TYPE&       |
+|                                      |               |
+| + =PushAt( index: int, newData: T )= | : void        |
+| + =PopAt( index: int )=              | : void        |
+| + =GetAt( index: int )=              | : TYPE&       |
+|--------------------------------------+---------------|
+
+The *Push* functions are to add new items. There are three varieties: Add to
+the /start/ of the list (PushFront), Add to the =end= of the list (PushBack),
+and Add to *somewhere in the middle* of the list (PushAtIndex).
+
+The *Pop* functions are to remove items.
+
+And the *Get* functions are to access data stored in Nodes.
+
+Depending on the design of the List, sometimes the "AtIndex" functions won't
+be implemented.
+
+
+- Example Linked List declaration: ::
+
+#+BEGIN_SRC cpp :class cpp
+template <typename T>
+class LinkedList
+{
+private:
+  Node<T>* ptrFirst;
+  Node<T>* ptrLast;
+  int itemCount;
+
+public:
+  LinkedList();
+  ~LinkedList();
+
+  void PushFront( T newData );
+  void PushBack( T newData );
+  void PushAtIndex( int index, T newData );
+
+  void PopFront() noexcept;
+  void PopBack() noexcept;
+  void PopAtIndex( int index );
+
+  T& GetFront();
+  T& GetBack();
+  T& GetAtIndex( int index );
+
+  void Clear();
+  bool IsEmpty();
+  int Size();
+};
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Functionality of a Doubly-Linked List*
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/list-juggle.png]]
+
+
+We're going to look at the way functions work, assuming we're using
+doubly-linked Nodes. This is because it's more straightforward, and once you
+understand how doubly-linked lists work, you can figure out how a singly-linked
+list works (it just means more traversing).
+
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** *Constructor and destructor*
+
+**** *Constructor*
+
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/emptylist.png]]
+
+When a new LinkedList is created, it is empty. This means setup includes:
+- Set your pointer to the first node (=ptrFirst=) and the last node (=ptrLast=)
+  each to =nullptr=!
+- Set the amount of items stored in the list (=m_itemCount=) to 0.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+**** *Destructor*
+
+The destructor should make sure that all memory is freed when the LinkedList is
+destroyed. I've moved this functionality into the =Clear()= function, so just
+make sure to call =Clear()= within the destructor.
+
+
+
+
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+
+*** *Helper functions*
+
+**** *Clear*
+
+#+BEGIN_SRC cpp
+void Clear();
+#+END_SRC
+
+The Clear function will be responsible to freeing the memory of all the nodes.
+You can implement this function by writing a while loop that continues looping
+while there are still items in the list, calling a Pop function until it is
+finally empty.
+
+#+BEGIN_SRC cpp :class cpp
+while ( !IsEmpty() )
+{
+    PopFront();
+}
+#+END_SRC
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+**** *IsEmpty*
+
+#+BEGIN_SRC cpp :class cpp
+bool IsEmpty();
+#+END_SRC
+
+This should simply return =true= if =itemCount= is 0. Otherwise, return =false=.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+**** *Size*
+
+#+BEGIN_SRC cpp :class cpp
+int Size();
+#+END_SRC
+
+Return the value of =itemCount=.
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+
+*** *Walking the list*
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+The STL List only allows you to access items at the /front/ and /back/ of the
+list, but with our list we are going to also be able to work with the /middle/ -
+but to do so, we need to add some logic to *walk the list*. All of the "At"
+functions below will use this functionality to get to a certain *index*.
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/walker.png]]
+
+First, we need to create a Node pointer. We aren't going to allocate space for
+this pointer, we will just use it to point at each item we're currently
+investigating.
+
+When we want to get /to/ somewhere, we will have an *index* position. This will
+be our goal location.
+
+We will need to create a *counter* variable as well to count how many steps
+we've taken to that position.
+
+#+BEGIN_SRC cpp :class cpp
+// Point to list's first item
+Node<TYPE>* walker = this->ptrFirst;
+int counter = 0;
+#+END_SRC
+
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/walkA.png]]
+
+We begin by pointing our /walker/ Node pointer to wherever the list's =ptrFirst=
+is pointing to, and we set our *counter* to 0.
+
+/while counter is not the index we want/... walk forward. To walk forward, we
+set our /walker/ node to point to the current location's =ptrNext=.
+
+#+BEGIN_SRC cpp :class cpp
+while ( counter != index )
+{
+  walker = walker->ptrNext;
+}
+#+END_SRC
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/walkB.png]]
+
+We keep moving forward...
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/walkC.png]]
+
+...And once our loop ends, we have arrived at the index desired.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+Keep this functionality in mind as we continue, it will be needed for the
+"PushAt", "PopAt", and "GetAt" functions.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+
+*** *Accessing data*
+
+# -----------------------------------------------------------------------------
+**** *GetFront - Retrieving the data at the beginning of the list*
+
+Return the data stored in the =ptrFirst= node.
+
+# -----------------------------------------------------------------------------
+**** *GetBack - Retrieving the data at the end of the list*
+
+Return the data stored in the =ptrLast= node.
+
+# -----------------------------------------------------------------------------
+**** *GetAt - Retrieving the data in the middle of the list*
+
+Use a *walker* to get to a certain index, and return the data at the =walker=
+node.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
+
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+
+*** *Adding data*
+
+The *Push* functions are to add data to our list. We will be passing in some
+data and it will be added at the /front/, /back/, or maybe in the /middle/.
+
+We're going to have slightly different instructions to follow based on whether
+our list is starting out *empty*, or if we already have some items stored in it,
+so make sure to take notice of the *multiple scenarios*.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *Adding data to an EMPTY LIST*
+
+An empty list is one that has its =ptrFirst= and =ptrLast= both pointing to
+=nullptr=.
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/emptylist.png]]
+
+First, we allocate space for a *new Node* and set its data:
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/newnode.png]]
+
+Then, we update the LinkedList's pointers - the new node is now our new *first*
+and *last* item:
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/newnode2.png]]
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *PushFront - Add a new item to the beginning of the list*
+
+*Scenario 1:* If the list is currently empty, then follow the "Adding data to
+an EMPTY LIST" steps above.
+
+*Scenario 2:* If the list contains at least one item, then follow this.
+
+First, the list begins in a state with nodes already stored:
+
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+Next, we create a new node and set its data:
+
+#+BEGIN_SRC cpp :class cpp
+Node<TYPE>* newNode = new Node<TYPE>;
+newNode->data = data_from_parameter;
+#+END_SRC
+
+Then we update the pointers:
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/pushfront.png]]
+
+- The =newNode='s =ptrNext= is the list's current =ptrFirst=.
+- The list's current =ptrFirst='s new =ptrPrev= is the =newNode=.
+- The list's new =ptrFirst= is the =newNode=.
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *PushBack - Add a new item to the end of the list*
+
+*Scenario 1:* If the list is currently empty, then follow the "Adding data to
+an EMPTY LIST" steps above.
+
+*Scenario 2:* If the list contains at least one item, then follow this.
+
+First, the list begins in a state with nodes already stored:
+
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+Next, we create a new node and set its data:
+
+#+BEGIN_SRC cpp :class cpp
+Node<TYPE>* newNode = new Node<TYPE>;
+newNode->data = data_from_parameter;
+#+END_SRC
+
+Then we update the pointers:
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/pushback.png]]
+
+- The =newNode='s =ptrPrev= is the list's current =ptrLast=.
+- The list's current =ptrLast='s new =ptrNext= is the =newNode=.
+- The list's new =ptrLast= is the =newNode=.
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *PushAt - Add a new item to the /middle/ of the list*
+
+*Scenario 1:* If the list is currently empty, then follow the "Adding data to
+an EMPTY LIST" steps above.
+
+*Scenario 2:* If the list contains at least one item, then follow this.
+
+First, the list begins in a state with nodes already stored:
+
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+Next, we create a new node and set its data:
+
+#+BEGIN_SRC cpp :class cpp
+Node<TYPE>* newNode = new Node<TYPE>;
+newNode->data = data_from_parameter;
+#+END_SRC
+
+Now we need to *walk the list* to find the proper location:
+
+[[file:../../images/bytopic/datastructure-linkedlist/pushat2.png]]
+
+Then we update the pointers:
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/pushat.png]]
+
+The walker node will be pointing at the item that will go /before/ the
+=newNode=, so we can use it to adjust pointers. I also like to make some
+temporary pointers to "previous" and "next" to keep the code clean.
+
+#+BEGIN_SRC cpp :class cpp
+Node<TYPE>* previous = walker;
+Node<TYPE>* next = walker->ptrNext;
+
+newNode->ptrPrev = previous;
+newNode->ptrNext = next;
+
+next->ptrPrev = newNode;
+previous->ptrNext = newNode;
+#+END_SRC
+
+If you didn't create these "aliases" for the previous/next nodes, it would look
+like this instead:
+
+#+BEGIN_SRC cpp :class cpp
+newNode->ptrPrev = walker;
+newNode->ptrNext = walker->ptrNext;
+
+walker->ptrNext->ptrPrev = newNode;
+walker->ptrNext = newNode;
+#+END_SRC
+
+
+
+[[file:../../images/bytopic/datastructure-linkedlist/node-parade.png]]
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
+
+
+
+
+
+
+
+# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+
+*** *Removing data*
+
+We will also be able to remove data from the /front/, /back/, or in the /middle/
+of our list. We will again have two scenarios: If we're removing the last item
+in the list, or if there is more than one item in the list.
+
+We will need an error check as well: If the list is empty, we can't remove any
+data!
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *Removing the LAST ITEM in the list*
+
+A list with 1 item remaining in it means that its =ptrFirst= and =ptrLast= are
+both pointing at the same node.
+
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/lastitem.png]]
+
+In this case, we delete the node via one of these pointers:
+
+#+BEGIN_SRC
+\begin{lstlisting}[style=cpp]
+delete this->ptrFirst;
+\end{lstlisting}
+#+END_SRC
+
+And then we reset the list's =ptrFirst= and =ptrLast= to point to =nullptr=.
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/emptylist.png]]
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *PopFront - Remove the item at the front of the list*
+
+*Scenario 1:* If there's only 1 item in the list, then follow the "Removing the
+LAST ITEM in the list" steps above.
+
+*Scenario 2:* If the list has more than 1 item in it, then follow this.
+
+First, the list begins in a state with nodes already stored:
+
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+We want to assign a new =ptrFirst= - whatever node is after the first one
+becomes the new first:
+
+#+BEGIN_SRC cpp :class cpp
+this->ptrFirst = this->ptrFirst->ptrNext;
+#+END_SRC
+
+Then we can delete the "old first" item, and set the "new first"'s =ptrPrev=
+to nullptr:
+
+#+BEGIN_SRC cpp :class cpp
+delete this->ptrFirst->ptrPrev;
+this->ptrFirst->ptrPrev = nullptr;
+#+END_SRC
+
+[[file:../../images/bytopic/datastructure-linkedlist/popfront.png]]
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+# -----------------------------------------------------------------------------
+**** *PopBack - Remove the item at the end of the list*
+
+*Scenario 1:* If there's only 1 item in the list, then follow the "Removing the
+LAST ITEM in the list" steps above.
+
+*Scenario 2:* If the list has more than 1 item in it, then follow this.
+
+First, the list begins in a state with nodes already stored:
+
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+We want to assign a new =ptrLast= - whatever node is before the last one becomes
+the new last:
+
+#+BEGIN_SRC cpp :class cpp
+this->ptrLast = this->ptrLast->ptrPrev;
+#+END_SRC
+
+Then we can delete the "old last" item, and set the "new last"'s =ptrNext= to
+nullptr:
+
+#+BEGIN_SRC cpp :class cpp
+delete this->ptrLast->ptrNext;
+this->ptrLast->ptrNext = nullptr;
+#+END_SRC
+
+[[file:../../images/bytopic/datastructure-linkedlist/popback.png]]
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+**** *PopAt - Remove an item from the middle of the list*
+
+*Scenario 1:* If there's only 1 item in the list, then follow the "Removing the
+LAST ITEM in the list" steps above.
+
+*Scenario 2:* If the list has more than 1 item in it, then follow this.
+
+First, the list begins in a state with nodes already stored:
+
+[[file:../../images/bytopic/datastructure-linkedlist/initiallist.png]]
+
+We need to use a *walker* to get to the index that we want to remove. Then, we
+can update the item /before/ and /after/ the =walker= to point to each other.
+
+
+With aliases:
+
+#+BEGIN_SRC cpp :class cpp
+Node<T>* before = walker->ptrPrev;
+Node<T>* after = walker->ptrNext;
+before->ptrNext = after;
+after->ptrPrev = before;
+#+END_SRC
+
+Without aliases:
+
+#+BEGIN_SRC cpp :class cpp
+walker->ptrPrev->ptrNext = walker->ptrNext;
+walker->ptrNext->ptrPrev = walker->ptrPrev;
+#+END_SRC
+
+We then delete the Node at the =walker= location and we're done.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/popat.png]]
+
+#+ATTR_LATEX: :width 0.1\textwidth
+[[file:../../images/bytopic/datastructure-linkedlist/new-node2.png]]

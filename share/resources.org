@@ -1,5 +1,8 @@
 
 * *How do I get accommodations? - Access Services*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/student-resources/access-services/
 
@@ -10,6 +13,9 @@ services, audiobooks/alternative text and assistive technology.
 
 
 * *What if I'm having trouble making ends meet in my personal life? - Student Basic Needs Center*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/student-resources/basic-needs-center/
 
@@ -22,6 +28,9 @@ stop by COM 319 and visit with our helpful staff.
 
 
 * *Is there someone I can talk to for my degree plan? - Academic Advising*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/student-resources/academic-counseling/
 
@@ -37,6 +46,9 @@ JCCC has advisors to help you with:
   probation or suspension, you are required to meet with a counselor.
 
 * *Is there someone I can talk to for emotional support? - Personal Counseling*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/student-resources/personal-counseling/
 
@@ -47,6 +59,9 @@ agencies when needed.
 
 
 * *How do I get a tutor? - The Academic Achievement Center*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/student-resources/academic-resource-center/academic-achievement-center/
 
@@ -59,6 +74,9 @@ up for workshops to get off to a Smart Start in your semester
 or analyze your exam scores!
 
 * *What job resources are there? - The Career Development Center*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 [[https://www.jccc.edu/student-resources/career-development/]]
 
@@ -66,6 +84,9 @@ The CDC can help with reviewing resumes, doing mock interviews, checking out
 job and internship postings, connecting to companies and more.
 
 * *How can I report ethical concerns? - Ethics Report Line*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/about/leadership-governance/administration/audit-advisory/ethics-line/
 
@@ -74,5 +95,8 @@ to JCCC via the EthicsPoint line.
 
 
 * *What other student resources are there? - Student Resources Directory*
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
 
 https://www.jccc.edu/student-resources/

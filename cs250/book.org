@@ -4,8 +4,6 @@
 #+AUTHOR: Rachel Wil Sha "Moose" Singh
 
 #+OPTIONS: toc:3
-# (only include two levels in TOC)
-# #+OPTIONS: num:nil
 
 #+LaTeX_CLASS_OPTIONS: [a4paper,twoside]
 #+LATEX_HEADER: \usepackage{../latex/rwlatex}
@@ -36,55 +34,12 @@
 #+LATEX_HEADER: \newcommand{\icoPRJ}{\includegraphics[width=16px]{../images/icons/project.png}\ }
 #+LATEX_HEADER: \newcommand{\icoLAB}{\includegraphics[width=16px]{../images/icons/lab.png}\ }
 #+LATEX_HEADER: \newcommand{\icoHYA}{\includegraphics[width=16px]{../images/icons/wave.png}\ }
-
-# --------------------------------------------------------------------
-# VARIABLES - CS 250 on Mondays
-
-#+LATEX_HEADER: \def\weekI{\texttt{AUG 25}}
-#+LATEX_HEADER: \def\weekII{\texttt{SEP 01}}
-#+LATEX_HEADER: \def\weekIII{\texttt{SEP 08}}
-#+LATEX_HEADER: \def\weekIV{\texttt{SEP 15}}
-#+LATEX_HEADER: \def\weekV{\texttt{SEP 22}}
-#+LATEX_HEADER: \def\weekVI{\texttt{SEP 29}}
-#+LATEX_HEADER: \def\weekVII{\texttt{OCT 06}}
-#+LATEX_HEADER: \def\weekVIII{\texttt{OCT 13}}
-#+LATEX_HEADER: \def\weekIX{\texttt{OCT 20}}
-#+LATEX_HEADER: \def\weekX{\texttt{OCT 27}}
-#+LATEX_HEADER: \def\weekXI{\texttt{NOV 03}}
-#+LATEX_HEADER: \def\weekXII{\texttt{NOV 10}}
-#+LATEX_HEADER: \def\weekXIII{\texttt{NOV 17}}
-#+LATEX_HEADER: \def\weekXIV{\texttt{NOV 24}}
-#+LATEX_HEADER: \def\weekXV{\texttt{DEC 01}}
-#+LATEX_HEADER: \def\weekXVI{\texttt{DEC 08}}
-
-#+LATEX_HEADER: \def\unitA{Unit A: Welcome}
-#+LATEX_HEADER: \def\unitB{Unit B: Setup, CS 200 review}
-#+LATEX_HEADER: \def\unitC{Unit C: Templates}
-#+LATEX_HEADER: \def\unitD{Unit D: Friends}
-#+LATEX_HEADER: \def\unitE{Unit E: Standard Template Library}
-#+LATEX_HEADER: \def\unitF{Unit F: Exception handling}
-#+LATEX_HEADER: \def\unitG{Unit G: Testing}
-#+LATEX_HEADER: \def\unitH{Unit H: Debugging}
-#+LATEX_HEADER: \def\unitI{Unit I: Hash Table data structure}
-#+LATEX_HEADER: \def\unitJ{Unit J: Polymorphism}
-#+LATEX_HEADER: \def\unitK{Unit K: Static}
-#+LATEX_HEADER: \def\unitL{Unit L: Linked List, Stack, and Queue data structures}
-#+LATEX_HEADER: \def\unitM{Unit M: Overloading}
-#+LATEX_HEADER: \def\unitN{Unit N: Algorithm efficiency}
-#+LATEX_HEADER: \def\unitO{Unit O: Recursive algorithms}
-#+LATEX_HEADER: \def\unitP{Unit P: Search and sort algorithms}
-#+LATEX_HEADER: \def\unitQ{Unit Q: Binary Search Tree data structure}
-#+LATEX_HEADER: \def\unitR{Unit R: Heap and Priority Queue data structures}
-
-# -----------------------------------------------------------------------------
-# ASSIGNMENT LINKS
-
-#+LATEX_HEADER: \def\CANVAS{asdf}
-
-
+#+LATEX_HEADER: \newcommand{\icoCAM}{\includegraphics[width=16px]{../images/icons/camera.png}\ }
+#+LATEX_HEADER: \newcommand{\icoFON}{\includegraphics[width=16px]{../images/icons/phone.png}\ }
+#+LATEX_HEADER: \newcommand{\icoHUH}{\includegraphics[width=16px]{../images/icons/question.png}\ }
 
 ------------------------------------------------------------------------------
-- Rachel Wil Sha Singh's Data Structures Course
+- Rachel Wil Sha Singh's Object Oriented Programming Course
   © 2025 by Rachel Wil Sha Singh
   is licensed under CC BY 4.0. To view a copy of this license,
   visit http://creativecommons.org/licenses/by/4.0/
@@ -107,14 +62,9 @@
 #+INCLUDE: "../share/course-nav.org"
 \newpage
 
-** Tentative schedule
-#+INCLUDE: "schedule.org"
-\newpage
-
 ** Syllabus
-# #+INCLUDE: "syllabus.org"
+[[https://canvas.jccc.edu/courses/81119/assignments/syllabus]]
 
-\newpage
 ** JCCC resources for students
 #+INCLUDE: "../share/resources.org"
 
@@ -125,240 +75,118 @@
 \newpage
 * Weekly directory
 
-** Week 01 (\weekI) \unitA ,  \unitB
+** Week 01 (AUG 25) Unit 01: Welcome, Unit 02: Tools setup, CS 200 review
 
-#+ATTR_LATEX: :mode table :align l p{0.7\textwidth}
-| \includegraphics[width=50px]{../images/rw/greet.png}  | Welcome to CS 200! This "Weekly directory" section is meant to be where we come to each week to find the contents and assignments. |
-
+Welcome to CS 200! This "Weekly directory" section is meant to be where we come
+to each week to find the contents and assignments.
 The red "Canvas" text links to the website,
 the blue "Textbook" text links to locations within the book.
 You can also view the Table of Contents to quickly find items.
 
-\dirsection{Before class}
 
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
+*Before class*
 
-\dirsection{Monday class}
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+| [[*Syllabus][Textbook jump]]   | Syllabus                                |
+|-----------------+-----------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094620][Canvas - HyFlex]] | \icoNEW U01 Intro 1 Welcome to CS 235!  |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094618][Canvas - Online]] |                                         |
+|-----------------+-----------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094597][Canvas]]          | \icoHYA U01 Discussion 1 Introductions! |
+|-----------------+-----------------------------------------|
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094603][Canvas]]          | \icoSET U01 Setup Gitlab username       |
+|-----------------+-----------------------------------------|
 
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
 
+*Monday class*
+
+I will upload the class video after class ( Tuesday nights) for the Online section to also watch.
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links                  | Item                                                      |
+|------------------------+-----------------------------------------------------------|
+|                        | *COURSE OVERVIEW*                                         |
+| [[https://jccc.yuja.com/V/Video?v=13766675&amp;node=60036324&amp;a=75097895][Yuja]]                   | Week 1 lecture - Welcome, course policies (26 minutes)    |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2094600][Canvas]]                 | U01 Discussion 2 Study skills and course success overview |
+|------------------------+-----------------------------------------------------------|
+|                        | *TOOLS SETUP*                                             |
+| [[https://jccc.yuja.com/V/Video?v=13766669&amp;node=60036256&amp;a=10992380][Yuja]]                   | Week 1 lecture - Tools setup (15 minutes)                 |
+| [[][Canvas - Windows]  | U02 Setup 1 IDE, Source Control, and Dev Tools            |
+| [[][Canvas - Mac]      |                                                           |
+| [[][Canvas - Linux]    |                                                           |
+|------------------------+-----------------------------------------------------------|
+|                        | *CS 200 REVIEW*                                           |
+| [[https://jccc.yuja.com/V/Video?v=13766660&amp;node=60036125&amp;a=198395809][Yuja]]                   | Week 1 lecture - CS 200 review (20 minutes)               |
+| [[https://www.youtube.com/playlist?list=PL9Kj-MdBMaPA76u1XbQCWOV3iuAU7VryX][YouTube playlist]]       | C++ Core Concepts - Short-form videos                     |
+| [[*C++ quick reference][Textbook]]               | C++ quick reference document                              |
+| [[][Canvas] / Textbook | U02 Lab CS 200 review                                     |
+|------------------------+-----------------------------------------------------------|
+|                        | *PROJECT SETUP*                                           |
+| [[https://jccc.yuja.com/V/Video?v=13766650&amp;node=60035915&amp;a=206441590][Yuja]]                   | Week 1 lecture - GitLab project tasks (14 minutes)        |
+| [[][Canvas]            | U02 Setup 2 Git and GitLab                                |
+| [[][Canvas] / Textbook | U02 Project Getting set up (CS235)                        |
+|------------------------+-----------------------------------------------------------|
+
+*End of the week*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links  | Item                                          |
+|--------+-----------------------------------------------|
+| [[][Canvas]  | Status Update: Setup / starting class  |
+|--------+-----------------------------------------------|
+
+#+BEGIN_LATEX
 \newpage
-** Week 02 (\weekII) \unitC , \unitD
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+#+END_LATEX
+** Week 02 (SEP 01) Unit 03: Templates, Unit 04: Friends
 \workinprogress
 
-** Week 03 (\weekIII) \unitE , \unitF
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 03 (SEP 08) Unit 05: Standard Template Library, Unit 06: Exceptions
 \workinprogress
 
-** Week 04 (\weekIV) \unitG , \unitH
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 04 (SEP 15) Unit 07: Testing, Unit 08: Debugging
 \workinprogress
 
-** Week 05 (\weekV) \unitI
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 05 (SEP 22) Unit 09: Hash Table structure
 \workinprogress
 
-** Week 06 (\weekVI) Break week :)
+** Week 06 (SEP 29) Break week :)
+I'll still be in class, but no new topics and nothing due this week.
 
-** Week 07 (\weekVII) \unitJ , \unitK
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 07 (OCT 06) Unit 10: Polymorphism, Unit 11: Static
 \workinprogress
 
-** Week 08 (\weekVIII) \unitL
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 08 (OCT 13) Unit 12: Linked List, Stack, and Queue structures
 \workinprogress
 
-** Week 09 (\weekIX) \unitM , \unitN
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 09 (OCT 20) Unit 13: Algorithm efficiency
 \workinprogress
 
-** Week 10 (\weekX) \unitO
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 10 (OCT 27) Unit 14: Overloading
 \workinprogress
 
-** Week 11 (\weekXI) \unitP
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 11 (NOV 03) Unit 15: Recurisve, searching, and sorting algorithms
 \workinprogress
 
-** Week 12 (\weekXII) \unitQ
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 12 (NOV 10) Unit 16: Binary Search Tree structure
 \workinprogress
 
-** Week 13 (\weekXIII) \unitR
-
-\dirsection{Before class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
-\dirsection{Monday class}
-
-|---------+--------+---------|
-| *Links* | *Item* | *About* |
-|---------+--------+---------|
-|         |        |         |
-
+** Week 13 (NOV 17) Unit 17: Heap and Priority Queue structures
 \workinprogress
 
-** Week 14 (\weekXIV) Thanksgiving week
-
-** Week 15 (\weekXV) Exam week
-
-** Week 16 (\weekXVI) FINALS WEEK
+** Week 14 (NOV 25) Thanksgiving week
+I'll still be in class, but no new topics and nothing due this week.
 
 
+** Week 15, 16 (DEC 01 - DEC 12) Exams
 
 
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
@@ -367,15 +195,86 @@ You can also view the Table of Contents to quickly find items.
 
 # ------------------------------------------------------------------ Intros
 ** *Concept introductions*
+*** Intro to Data Structures
+#+INCLUDE: "intros/IntroDataStructures.org"
+#+INCLUDE: "intros/ExploringData.org"
 
-*** uA Intro 1: Welcome to CS 200!
-# Link: \href{\uAINTROAwelcome}{\uAINTROAwelcome}
-# #+INCLUDE:"../share/intros/RWCourse.org"
+*** Smart Fixed-length Array structure
+#+INCLUDE: "intros/FixedArray.org"
+
+*** Smart Dynamic Array structure
+#+INCLUDE: "intros/DynamicArray.org"
+
+*** U03 Intro - Templates
+#+INCLUDE: "../share/intros/Templates.org"
+
+*** U04 Intro - Friends
+#+INCLUDE: "../share/intros/Friends.org"
+
+*** U05 Intro - Standard Template Library
+#+INCLUDE: "../share/intros/STL.org"
+
+*** U06 Intro - Exceptions
+#+INCLUDE: "../share/intros/Exceptions.org"
+
+*** U07 Intro - Testing
+#+INCLUDE: "../share/intros/Testing.org"
+
+*** U08 Intro - Debugging
+#+INCLUDE: "../share/intros/Debugging.org"
+
+*** U09 Intro - Hash Table structure
+#+INCLUDE: "intros/HashTable.org"
+
+*** U10 Intro - Polymorphism
+#+INCLUDE: "../share/intros/Polymorphism.org"
+
+*** U11 Intro - Static
+#+INCLUDE: "../share/intros/Static.org"
+
+*** U12 Intro - Linked List, Stack, and Queue structures
+
+**** *Linked Lists*
+#+INCLUDE: "intros/LinkedList.org"
+
+**** *Stacks and Queues*
+#+INCLUDE: "intros/StackAndQueue.org"
+
+*** U13 Intro - Algorithm efficiency
+#+INCLUDE: "../share/intros/AlgorithmEfficiency.org"
+
+*** U14 Intro - Overloading
+#+INCLUDE: "../share/intros/OverloadFunctions.org"
+#+INCLUDE: "../share/intros/OverloadOperators.org"
+
+*** U15 Intro - Recursive, Searching, and Sorting algorithms
+
+**** *Recursive algorithm: Backtracking*
+#+INCLUDE: "intros/RecursiveAlgorithms_Backtracking.org"
+
+**** *Recursive algorithm: Divide and Conquer*
+#+INCLUDE: "intros/RecursiveAlgorithms_DivideAndConquer.org"
+
+**** *Searching and sorting algorithms*
+#+INCLUDE: "../share/intros/SearchSort.org"
+
+*** U16 Intro - Binary Search Tree structure
+
+#+INCLUDE: "intros/IntroToTrees.org"
+
+#+INCLUDE: "intros/BinarySearchTree.org"
+
+*** U17 Intro - Heap and Priority Queue structures
+\workinprogress
+
+*** Function Pointers
+#+INCLUDE: "intros/FunctionPointers.org"
+
+
+
+#+BEGIN_LATEX
 \newpage
-
-
-
-\newpage
+#+END_LATEX
 # ------------------------------------------------------------------ Labs
 ** *Lab instructions*
 
@@ -383,18 +282,28 @@ You can also view the Table of Contents to quickly find items.
   The solutions for each practice program are included in the
   "SOLUTIONS" subfolder that comes with the starter code.
 
-- Turning in on Canvas: :: Submit the source code files - DO NOT ZIP THEM!
+- Turning in on Canvas: :: Submit the source code files - you can zip 'em if you want.
 
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
 
+*Opening a lab practice program:*
 
-\dirsection{Opening a lab practice program:}
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../images/reference/vscode/vscode_open1b.png]]
 
-| \includegraphics[width=0.3\textwidth]{../images/reference/vscode/vscode_open1b.png} | \includegraphics[width=0.6\textwidth]{../images/reference/vscode/vscode_openfolder.png} |
+#+ATTR_LATEX: :width 0.6\textwidth
+[[file:../images/reference/vscode/vscode_openfolder.png]]
 
 Use *File -> Open Folder* and go INSIDE the lab folder and OPEN a *practice*
 program folder.
 
-\dirsection{Building your source code into a program:}
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Building your source code into a program:*
 
 In VS Codium/Code, open the *Terminal* by going to *View -> Terminal*.
 Use the =g++= program to compile the source code:
@@ -408,49 +317,123 @@ If no =-o= flag is set, the default program name will be =a.exe= (Windows) or
 If there are syntax errors they will be reported after this command. If nothing
 is displayed then that means the build was successful.
 
-\dirsection{Running your program:}
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*Running your program:*
 
 Run your program in the terminal with:
 
 | *No arguments* | =./PROGRAM.exe=                |
 | *Arguments*    | =./PROGRAM.exe arg1 arg2 arg3= |
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 
-*** uB Lab: Programs and Variables
-# - Link: \href{\uBLABprogvar}{\uBLABprogvar}
-# #+INCLUDE: "labs/uB_ProgramsAndVariables/instructions.org"
-\newpage
+*** U02 Lab: CS 200 Review
 
+Starter code:
+[[*U02 Lab: CS 200 Review][Textbook]]
+/ [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/CS200Review/?ref_type=heads][Web]]
+
+Instructions are in the code.
+
+# .. # #+INCLUDE: "labs/CS200Review/instructions.org"
+
+*** U04 Lab: Templates and Friends
+
+Starter code:
+[[* U04 Lab: Templates and Friends][Textbook]]
+/ [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/TemplatesFriends/?ref_type=heads][Web]]
+
+*** U05 Lab: Standard Template Library
+\workinprogress
+
+*** U06 Lab: Exceptions
+\workinprogress
+
+*** U07 Lab: Testing
+\workinprogress
+
+*** U08 Lab: Debugging
+\workinprogress
+
+*** U09 Lab: Hash Table structure
+\workinprogress
+
+*** U10 Lab: Polymorphism
+\workinprogress
+
+*** U11 Lab: Static
+\workinprogress
+
+*** U12 Lab: Linked List, Stack, and Queue structures
+\workinprogress
+
+*** U13 Lab: Algorithm efficiency
+\workinprogress
+
+*** U14 Lab: Overloading
+\workinprogress
+
+*** U15 Lab: Recursive, searching, and sorting algorithms
+\workinprogress
+
+*** U16 Lab: Binary Search Tree structure
+\workinprogress
+
+*** U17 Lab: Heap and Priority Queue structures
+\workinprogress
+
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # ---------------------------------------------------------------- Tech literacy
 ** *Tech literacy*
-
-*** uA Discussion: Study skills and course success overview
-# Link: \href{\uADISCUSSstudy}{\uADISCUSSstudy}
-# - [ ] TODO: Discussion: Study skills and course success overview
 \workinprogress
-# \newpage
 
+
+
+
+
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 # ------------------------------------------------------------------ Project
 ** *Semester project*
-
-# - Project homepage: [[https://gitlab.com/rachels-courses/facebase-2025-08]]
-
-*** uA Project: Design models
-# Link: \href{\uAPROJECT}{\uAPROJECT}
-# #+INCLUDE: "projects/milestone01.org"
-# - [ ] TODO: uA Project: Design models
 \workinprogress
-\newpage
 
 
-# # ------------------------------------------------------------------ Additional
+
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
+# ------------------------------------------------------------------ Project
+** *About the exams*
+*** *Core Concepts*
+
+*** *Coding and Analysis*
+
+*** *Mock Interview*
+\workinprogress
+
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+# ------------------------------------------------------------------ Additional
 * Appendix A: Additional resources
 
 # ------------------------------------------------------------------ Reference
+** C++ quick reference
+#+INCLUDE: "../reference/cpp/quick_reference.org"
+
 ** VS Code
 *** How to open your project
 #+INCLUDE: "../reference/ide_vscode/vscode-openproject.org"
@@ -498,10 +481,14 @@ Run your program in the terminal with:
 # ** Common errors
 # #+INCLUDE: "../reference/errors_common.org"
 
-# ------------------------------------------------------------------ Appendix
+
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
+# ------------------------------------------------------------------ Appendix
 * Appendix B: Lab starter code
-# #+INCLUDE: "startercode.org"
+#+INCLUDE: "startercode.org"
 
 
 

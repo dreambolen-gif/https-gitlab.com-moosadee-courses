@@ -8,7 +8,7 @@
 
 ** *Review: Class inheritance and function overriding*
 
-#+ATTR_LATEX: :width 0.4\textwidth
+#+ATTR_LATEX: :width 0.3\textwidth
 [[file:../../images/bytopic/polymorphism/questioninherit.png]]
 
 Some things to remember about inheritance with classes:
@@ -72,7 +72,7 @@ concept of "do not repeat yourself". If you're writing the same set
 of code in multiple places, there is a chance that we could design
 the program so that we only need to write that code once.
 
-#+ATTR_LATEX: :width 0.5\textwidth
+#+ATTR_LATEX: :width 0.3\textwidth
 [[file:../../images/bytopic/polymorphism/family.png]]
 
 Polymorphism is a way that we can utilize pointers and something
@@ -563,7 +563,7 @@ Here is a blank diagram with just the member variables defined, but
 not yet any functionality, so that we can begin to step through
 thinking about an interface:
 
-#+ATTR_LATEX: :width \textwidth
+#+ATTR_LATEX: :width 0.8\textwidth
 [[file:../../images/bytopic/polymorphism/questionfamily.png]]
 
 Thinking in terms of implementing a program that could *edit

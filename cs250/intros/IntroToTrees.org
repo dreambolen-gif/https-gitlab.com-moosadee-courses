@@ -1,0 +1,224 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+* *Intro to Trees*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/tree.png]]
+
+** *Linear structures vs. tree structure*
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/bytopic/datastructures-trees/node-parade.png]]
+
+Lists, Queues, and Stacks are all examples of linear structures. Now we will
+work with trees, which are hierarchical.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/bytopic/datastructures-trees/tree-example2.png]]
+
+A tree structure could be used to model a filesystem, moves or progress in a
+game, a family tree. And with a binary search tree, you could store any kind of
+data and keep it organized as each new item is inserted.
+
+
+** *Basic terminology*
+
+A tree is a type of graph that is completely connected and has no cycles. A
+tree is made up of *nodes/vertices* and *edges*.
+
+- *Node:* A *node* is a point in a tree; in the code, it will be a structure
+  that   contains data.
+
+- *Edge:* An *edge* is a line that connects two nodes; in the code,   it will be the pointer from one node to another.
+
+
+#+ATTR_LATEX: :width 0.3\textwidth
+[[file:../../images/bytopic/datastructures-trees/tree-terminology.png]]
+
+
+- *Root:*  Each tree will have exactly *one root*,   which all other nodes
+  branch out from. When drawing a tree,   we will generally make it the
+  top-most node.   The root is the only node that has *no parent*, and every
+  other node has *exactly one parent*.
+  #+ATTR_LATEX: :width 0.4\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-terminology2.png]]
+
+- *Leaf:*  A leaf is a node with no children.
+
+
+- *Parent:* In a tree, each node has *exactly one parent*, except for the
+  root node, which has no parent. The parent of node $n$ is the node directly
+  "above" $n$, on the path back towards the root.
+
+  #+ATTR_LATEX: :width 0.4\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-parent.png]]
+
+- *Child:* A node in a tree can have any amount of children. A child of node
+  $n$ are the nodes directly under $n$, branching off from it.
+
+  #+ATTR_LATEX: :width 0.4\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-children.png]]
+
+- *Sibling:* Nodes that are children of the same parent node are siblings of
+  each other.
+
+  #+ATTR_LATEX: :width 0.4\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-siblings.png]]
+
+- *Ancestors:* The *ancestor of node $n$* is any node   between $n$ and the root (including the root).
+
+- *Descendants:* The *descendants of node $n$* is   any node derived from node $n$, going all   the way down to the leaves.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/tree-descendants.png]]
+
+- *Subtree:* The *subtree of node $n$* is a tree  with node $n$ as the root,
+  derived from an original tree that contains $n$. Each node in a tree is
+  essentially the root of its own subtree.
+
+  #+ATTR_LATEX: :width 0.8\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-subtree.png]]
+
+- *Height of a node $n$:* The height of some node $n$ is the amount of edges
+  on the *longest path* from that node $n$ to any descendant leaf.
+
+- *Height of a tree:* The height of a tree is the number of edges on the
+  *longest path* from the root to a leaf.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/tree-height.png]]
+
+- *Depth of a node $n$:* The length of the path (amount of edges) from that
+  node $n$ to the root of the tree.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-depth.png]]
+
+#+BEGIN_LATEX
+\vspace{2cm}
+#+END_LATEX
+
+** *Types of trees*
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/tree-generic.png]]
+
+- *General tree:* A general tree contains a root and subtrees that branch off
+  from that root. There are no restrictions on the way it must be filled, or
+  how many children each node can have.
+
+- *n-ary tree:* An /n/-ary tree is a type of tree where each node can have no
+   more than $n$ children.
+
+- Binary tree: ::  A tree where each node can have no more than 2 children.
+  This means a node can have 0, 1, or 2 children.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-binary.png]]
+
+- *Binary search tree:*  A binary seach tree is a binary tree that is sorted.
+  For any given node, its *left child*  has a lesser value, and its
+  *right child* has a greater value.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-binarysearchtree.png]]
+
+
+
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** Tree fullness, completeness, and balance
+
+- *Full binary tree:* A full binary tree is one where /every node/ either has
+  0 children or 2 children.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-full.png]]
+
+- *Complete binary tree:*  A complete binary tree is one where all nodes have
+  2 children, except possibly in the lowest level. Additionally:
+ - In the 2nd-to-lowest level, if a node has children, then all its siblings to
+   its left must have 2 children each.
+ - If a node in the 2nd-to-lowest level has only one node, it must be a left
+   child.
+ - This mean the tree fills from left-to-right.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-complete.png]]
+
+- *Balanced binary tree:*  A binary tree is height balanced when, for each node
+  of the tree, each node's *left subtree* and *right subtree* differ in height
+  by no more than 1 level.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+  [[file:../../images/bytopic/datastructures-trees/tree-balanced.png]]
+
+
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+** *Binary tree traversals*
+
+[[file:../../images/bytopic/datastructures-trees/traversal.png]]
+
+When working with a list, it's easy to just output all the contents from
+beginning-to-end and call it a day - simple! But how do you output the
+contents of a binary tree?
+
+#+BEGIN_LATEX
+\vspace{1cm}
+#+END_LATEX
+
+*** Preorder traversal
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/traverse-preorder.png]]
+
+We begin at the *root node*. The algorithm here is:
+
+1. Display current node's value
+2. Traverse to the left subtree
+3. Traverse to the right subtree
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+*** Inorder traversal
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/traverse-inorder.png]]
+
+We begin at the *root node*. The algorithm here is:
+
+1. Traverse to the left subtree
+2. Display current node's value
+3. Traverse to the right subtree
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** Postorder traversal
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/bytopic/datastructures-trees/traverse-postorder.png]]
+
+We begin at the *root node*. The algorithm here is:
+
+1. Traverse to the left subtree
+2. Traverse to the right subtree
+3. Display current node's value
+
+
+
