@@ -4,49 +4,6 @@
 
    Run program:
    ./program.exe
-
-
-Within the Products.h file there are three structs declared:
-=FoodProduct=, =SongProduct=, and =BookProduct=. They have some variables in
-common, but other variables that are not shared:
-
-|             | name | price | quantity | calories | minutes | author | year |
-|-------------+------+-------+----------+----------+---------+--------+------|
-| FoodProduct | y    | y     | y        | y        |         |        |      |
-| SongProduct | y    | y     | y        |          | y       |        |      |
-| BookProduct | y    | y     | y        |          |         | y      | y    |
-
-Each struct also contains *Constructors*, a `Setup` function, and a
-`Display` function.
-
-Within *Functions.h* you'll implement two templated functions:
-
-
-A. float TotalValue( vector<T>& arr )
-
-This function will iterate through all of the elements of =arr= and add
-the worth of each item (=price=) multiplied by the amount of that item
-in stock (=quantity=). At the end of the function return the sum.
-
-
-B. void Display( const vector<T>& arr )
-
-Within this function, use a loop to iterate over all of the elements
-of =arr= and call each item's `Display()` function.
-
-
-Updates to `main()`
-
-Within main, do the following:
-
-1. Create vectors and initialize data:
-   - Create a vector of FoodProduct, a vector of SongProduct,
-   and a vector of BookProduct.
-   - Initialize each one with at least 2 products each.
-2. Call the =TotalValue= function on each of your 3 vectors, displaying
-   the result for each one.
-3. After the table header given later in `main()`, call the `Display` function
-   on each of the three vectors.
  */
 
 #include <iostream>

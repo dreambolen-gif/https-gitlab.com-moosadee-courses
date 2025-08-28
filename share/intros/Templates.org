@@ -33,6 +33,11 @@ on... (Don't you wish you were programming in C?)
 #+ATTR_LATEX: :width 0.5\textwidth
 [[file:../../images/bytopic/templates/ogl.png]]
 
+#+BEGIN_QUESTION
+Templates are a strategy we can use to cut down on...
+A. Duplicate code / B. Easy-to-read code / C. Fanatical C programmers reading our code
+#+END_QUESTION
+
 
 * *What are Templates?*
 
@@ -113,6 +118,16 @@ int main()
 alpha + bet = alphabet
 #+END_SRC
 
+
+
+#+BEGIN_QUESTION
+A templated standalone function that uses the template placeholder
+=type T= as a parameter looks like...?
+#+END_QUESTION
+
+
+
+
 #+BEGIN_LATEX
 \vspace{0.5cm}
 #+END_LATEX
@@ -128,7 +143,6 @@ When creating our templated class, there are a few things to keep in mind:
 
 1. We need to use =template <typename T>= at the beginning  of the
    class declaration.
-
 
 2. Method definitions *must be in the header file* -    in this
    case, we won't be putting the method definitions in a separate
@@ -186,6 +200,18 @@ have the =template <typename T>= specified above the class name.
 Some templated classes may have member variables with =T= as their
 data types, but this isn't a requirement.
 
+#+BEGIN_QUESTION
+Templated function *declarations* go in which file type? .h / .cpp
+
+Templated function *definitions* go in which file type? .h / .cpp
+
+The declaration of a templated class looks like...?
+
+The definition of a templated class' member function looks like...?
+#+END_QUESTION
+
+
+
 #+BEGIN_LATEX
 \vspace{0.5cm}
 #+END_LATEX
@@ -229,4 +255,9 @@ int main()
 When declaring an object variable whose data type is a templated
 class you need to specify the *data type* to fill into the =T=
 placeholder. This part goes within angle brackets =< >=.
+
+
+#+BEGIN_QUESTION
+Declaring an object whose data type is a templated class will look like...?
+#+END_QUESTION
 

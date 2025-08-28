@@ -4,17 +4,6 @@
 
   Run program:
   ./program.exe
-
-  Below the `class Pet` declaration and before the `int main` function,
-  declare a function `void Display` that takes in a `const Pet& pet`
-  parameter, and has a void return type.
-  Within the function, use a =cout= statement to display the pet's
-  name, animal, personality, and age.
-
-  But - it won't build! - So within the class declaration (anywhere),
-  put `friend void Display( const Pet& pet );`
-  and afterwards the function will have no problem accessing
-  private member variables.
 **/
 
 #include <iostream>
