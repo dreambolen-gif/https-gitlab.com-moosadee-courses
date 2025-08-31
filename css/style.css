@@ -11,6 +11,10 @@
     --question: #CCFFCC;
 }
 
+img {
+    max-width: 100%;
+}
+
 .LATEX
 {
     display:none;
