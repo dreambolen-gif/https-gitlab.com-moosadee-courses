@@ -129,7 +129,7 @@ I will upload the class video after class ( Tuesday nights) for the Online secti
 | [[https://jccc.yuja.com/V/Video?v=13766660&amp;node=60036125&amp;a=198395809][Yuja]]              | Week 1 lecture - CS 200 review (20 minutes)               |
 | [[https://www.youtube.com/playlist?list=PL9Kj-MdBMaPA76u1XbQCWOV3iuAU7VryX][YouTube playlist]]  | C++ Core Concepts - Short-form videos                     |
 | [[*C++ quick reference][Textbook]]          | C++ quick reference document                              |
-| [[https://canvas.jccc.edu/courses/81108/assignments/2105796][Canvas]] / Textbook | U02 Lab CS 200 review                                     |
+| [[https://canvas.jccc.edu/courses/81108/assignments/2105796][Canvas]] / [[*U02 Lab: CS 200 Review][Textbook]] | U02 Lab CS 200 review                                     |
 |-------------------+-----------------------------------------------------------|
 |                   | *PROJECT SETUP*                                           |
 | [[https://jccc.yuja.com/V/Video?v=13766650&amp;node=60035915&amp;a=206441590][Yuja]]              | Week 1 lecture - GitLab project tasks (14 minutes)        |
@@ -494,41 +494,49 @@ Starter code:
 
 Instructions are in the code.
 
-# .. # #+INCLUDE: "labs/CS200Review/instructions.org"
-
 *** U04 Lab: Templates and Friends
 
 Starter code:
 [[* U04 Lab: Templates and Friends][Textbook]]
 / [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/TemplatesFriends/?ref_type=heads][Web]]
 
+#+INCLUDE: "labs/TemplatesFriends/instructions.org"
 
+*** U06 Lab: Standard Template Library and Exceptions
 
-*** U05 Lab: Standard Template Library
+#+INCLUDE: "labs/STLandExceptions/instructions.org"
 
-*** U06 Lab: Exceptions
-
-*** U07 Lab: Testing
-
-*** U08 Lab: Debugging
+*** U08 Lab: Testing and Debugging
 
 *** U09 Lab: Pointers and dynamic arrays
 
-*** U10 Lab: Polymorphism
+#+INCLUDE: "labs/Pointers/instructions.org"
 
-*** U11 Lab: Static
+*** U11 Lab: Polymorphism and Static
+
+#+INCLUDE: "labs/PolymorphismStatic/instructions.org"
 
 *** U12 Lab: Smart pointers
+
+#+INCLUDE: "labs/SmartPointers/instructions.org"
 
 *** U13 Lab: Algorithm efficiency
 
 *** U14 Lab: Overloading
 
+#+INCLUDE: "labs/Overloading/instructions.org"
+
 *** U15 Lab: Recursion
+
+#+INCLUDE: "labs/Recursion/instructions.org"
 
 *** U16 Lab: Anonymous functions
 
+#+INCLUDE: "labs/AnonymousFunctions/instructions.org"
+
 *** U17 Lab: Linking libraries
+
+#+INCLUDE: "labs/Libraries/instructions.org"
 
 
 

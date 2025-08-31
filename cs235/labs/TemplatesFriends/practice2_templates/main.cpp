@@ -1,3 +1,11 @@
+/**
+   Build program:
+   g++ *.h *.cpp -o program.exe
+
+   Run program:
+   ./program.exe
+ */
+
 #include <iostream>
 #include <iomanip>
 #include <fstream>

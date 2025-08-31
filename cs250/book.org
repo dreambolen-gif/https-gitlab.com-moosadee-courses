@@ -357,43 +357,55 @@ Starter code:
 [[* U04 Lab: Templates and Friends][Textbook]]
 / [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/TemplatesFriends/?ref_type=heads][Web]]
 
-*** U05 Lab: Standard Template Library
-\workinprogress
+*** U06 Lab: Standard Template Library and Exceptions
 
-*** U06 Lab: Exceptions
-\workinprogress
+Starter code: Textbook / Web
+
+#+INCLUDE: "labs/STLandExceptions/instructions.org"
 
 *** U07 Lab: Testing
+Starter code: Textbook / Web
 \workinprogress
 
 *** U08 Lab: Debugging
+Starter code: Textbook / Web
 \workinprogress
 
 *** U09 Lab: Hash Table structure
+Starter code: Textbook / Web
 \workinprogress
 
 *** U10 Lab: Polymorphism
+Starter code: Textbook / Web
 \workinprogress
 
 *** U11 Lab: Static
+Starter code: Textbook / Web
 \workinprogress
 
 *** U12 Lab: Linked List, Stack, and Queue structures
+Starter code: Textbook / Web
 \workinprogress
 
 *** U13 Lab: Algorithm efficiency
+Starter code: Textbook / Web
 \workinprogress
 
 *** U14 Lab: Overloading
-\workinprogress
+Starter code: Textbook / Web
+
+#+INCLUDE: "labs/Overloading/instructions.org"
 
 *** U15 Lab: Recursive, searching, and sorting algorithms
+Starter code: Textbook / Web
 \workinprogress
 
 *** U16 Lab: Binary Search Tree structure
+Starter code: Textbook / Web
 \workinprogress
 
 *** U17 Lab: Heap and Priority Queue structures
+Starter code: Textbook / Web
 \workinprogress
 
 

@@ -32,7 +32,7 @@
 --------------------------------------------------------------------------------
 \newpage
 
-* *uB Lab Practice 1 - Greetings*
+* *U02 Lab Practice 1 - Greetings*
 
 \begin{lstlisting}[style=terminal]
 $ ./Greet.exe
@@ -65,7 +65,7 @@ int year;
 \newpage
 --------------------------------------------------------------------------------
 
-* *uB Lab Practice 2 - Sum*
+* *U02 Lab Practice 2 - Sum*
 
 \begin{lstlisting}[style=terminal]
 $ ./Sum.exe
@@ -122,7 +122,7 @@ store the result in the =result= variable.
 \newpage
 --------------------------------------------------------------------------------
 
-* *uB Lab Practice 3 - Order*
+* *U02 Lab Practice 3 - Order*
 
 \begin{lstlisting}[style=terminal]
 $ ./Order.exe
@@ -155,7 +155,7 @@ Afterwards, use =cout= statements to display each of the following items:
 #+INCLUDE: "../../../latex/new-paragraph.org"
 --------------------------------------------------------------------------------
 
-* *uB Lab Practice 4 - Console input with >>*
+* *U02 Lab Practice 4 - Console input with >>*
 
 \begin{lstlisting}[style=terminal]
 ./Recipe.exe
@@ -182,7 +182,7 @@ Choice: 0.5
 \newpage
 --------------------------------------------------------------------------------
 
-* *uB Lab Practice 5 - Console input with getline*
+* *U02 Lab Practice 5 - Console input with getline*
 
 \begin{lstlisting}[style=terminal]
 ./Address.exe

@@ -1,3 +1,11 @@
+/*
+  Build program:
+  g++ main.cpp -o program.exe
+
+  Run program:
+  ./program.exe
+**/
+
 #include <iostream>
 #include <string>
 using namespace std;

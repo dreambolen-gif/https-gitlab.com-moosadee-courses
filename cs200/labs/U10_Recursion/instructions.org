@@ -1,0 +1,80 @@
+--------------------------------------------------------------------------------
+# * *Reference* - Answer these questions to help you complete the lab!
+#    :PROPERTIES:
+#    :UNNUMBERED: notoc
+#    :END:
+#
+# \newpage
+# --------------------------------------------------------------------------------
+
+* *uJ Lab Practice 1 - Alphabet*
+
+\begin{lstlisting}[style=terminal]
+./abc.exe a g
+Start at 'a' end at 'g'
+ITERATIVE: abcdefg
+RECURSIVE: abcdefg
+
+./abc/exe L P
+Start at 'L' end at 'P'
+ITERATIVE: LMNOP
+RECURSIVE: LMNOP
+\end{lstlisting}
+
+*Test cases:*
+
+\begin{lstlisting}[style=file]
+TEST    INPUTS         OUTPUTS        PASSED?
+1.      a g            abcdefg
+2.      L P            LMNOP
+\end{lstlisting}
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type* | *Description*                     |
+|-------------+--------+-----------------------------------|
+| start       | char   | The letter to begin the string at |
+| end         | char   | The letter to end the string at   |
+
+The function generates a string from the =start= character to the =end=
+character, inclusive. Currently, the function contains the /iterative/
+solution - you will change it to a /recursive/ solution.
+
+- Terminating case hint - When is =start= past the =end=...?
+- Recursive case hint - Recursive call should call the Alphabet function
+   but with slightly different arguments.
+  We can keep the =end= as-is, how can we adjust the =start=...?
+
+\newpage
+--------------------------------------------------------------------
+
+* *uJ Lab Practice 2 - Factorial*
+
+\begin{lstlisting}[style=terminal]
+./fac.exe 5
+ITERATIVE: 120
+RECURSIVE: 120
+\end{lstlisting}
+
+*Test cases:*
+
+\begin{lstlisting}[style=file]
+TEST    INPUTS         OUTPUTS        PASSED?
+1.      5              120
+2.      4              24
+\end{lstlisting}
+
+#+ATTR_LATEX: :mode table :align l l p{0.4\textwidth}
+| *Parameter* | *Type* | *Description*                     |
+|-------------+--------+-----------------------------------|
+| n           | int    | The n value for /n!/ to calculate |
+
+The =Factorial= function takes in one parameter: =n=. The function will
+return the product of all numbers from =n= to =1=, for example:
+
+$$ 5! = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 $$
+$$ n! = n \cdot (n-1) \cdot ... \cdot 2 \cdot 1 $$
+
+- Terminating case hint - When are we done with the "loop"? What value(s)
+  do we have a concrete value of /n!/ for?
+- Recursive case hint - How do you write /n!/ recursively? It's /n/ times
+  what...?
