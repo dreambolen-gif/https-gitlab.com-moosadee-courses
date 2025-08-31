@@ -1,5 +1,5 @@
 
-* uB Lab starter code: Programs and Variables
+* U02 Lab starter code: Programs and Variables
 
 ** Starter code
    :PROPERTIES:
@@ -9,35 +9,35 @@
 *** practice 1 - greetings
 **** greetings.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uB_ProgramsAndVariables/practice1_greetings/greetings.cpp" src cpp
+#+INCLUDE: "labs/U02_ProgramsAndVariables/practice1_greetings/greetings.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - sum
 **** sum.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uB_ProgramsAndVariables/practice2_sum/sum.cpp" src cpp
+#+INCLUDE: "labs/U02_ProgramsAndVariables/practice2_sum/sum.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 - order
 **** sum.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uB_ProgramsAndVariables/practice3_order/order.cpp" src cpp
+#+INCLUDE: "labs/U02_ProgramsAndVariables/practice3_order/order.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 - cinwords
 **** cin.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uB_ProgramsAndVariables/practice4_cinwords/cin.cpp" src cpp
+#+INCLUDE: "labs/U02_ProgramsAndVariables/practice4_cinwords/cin.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - cinlines
 **** getline.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uB_ProgramsAndVariables/practice5_cinlines/getline.cpp" src cpp
+#+INCLUDE: "labs/U02_ProgramsAndVariables/practice5_cinlines/getline.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uC Lab starter code: Control Flow
+* U03 Lab starter code: Control Flow
 
 ** Starter code
    :PROPERTIES:
@@ -48,61 +48,61 @@
 
 **** bank.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice1_if/bank.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice1_if/bank.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - if/else
 
 **** isneg.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice2_ifelse/isneg.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice2_ifelse/isneg.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 - if/else if
 
 **** grade.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice3_ifelseif/grade.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice3_ifelseif/grade.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 - switch
 
 **** trans.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice4_switch/trans.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice4_switch/trans.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - compound
 
 **** shop.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice5_compound/shop.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice5_compound/shop.cpp" src cpp
 #+END_FRAMED
 
 *** practice 6 - program loop
 
 **** programloop.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice6_programloop/programloop.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice6_programloop/programloop.cpp" src cpp
 #+END_FRAMED
 
 *** practice 7 - validation
 
 **** invalidinput.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice7_validation/invalidinput.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice7_validation/invalidinput.cpp" src cpp
 #+END_FRAMED
 
 *** practice 8 - count
 
 **** countup.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uC_ControlFlow/practice8_count/countup.cpp" src cpp
+#+INCLUDE: "labs/U03_ControlFlow/practice8_count/countup.cpp" src cpp
 #+END_FRAMED
 
 
 --------------------------------------------------------------------------------
-* uD Lab starter code: Structs
+* U04 Lab starter code: Structs
 
 ** Starter code
    :PROPERTIES:
@@ -113,17 +113,17 @@
 **** bus.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uD_Structs/practice1_struct/bus.cpp" src cpp
+#+INCLUDE: "labs/U04_Structs/practice1_struct/bus.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - struct 2
 **** recipe.cpp
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uD_Structs/practice2_struct2/recipe.cpp" src cpp
+#+INCLUDE: "labs/U04_Structs/practice2_struct2/recipe.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uE Lab starter code: Strings and file I/O
+* U05 Lab starter code: Strings and file I/O
 
 ** Starter code
    :PROPERTIES:
@@ -134,46 +134,46 @@
 **** outfile.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uE_StringsAndFileIO/practice1_outfile/outfile.cpp" src cpp
+#+INCLUDE: "labs/U05_StringsAndFileIO/practice1_outfile/outfile.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - infile words
 **** readwords.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uE_StringsAndFileIO/practice2_infilewords/readwords.cpp" src cpp
+#+INCLUDE: "labs/U05_StringsAndFileIO/practice2_infilewords/readwords.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 - infile lines
 **** readlines.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uE_StringsAndFileIO/practice3_infilelines/readlines.cpp" src cpp
+#+INCLUDE: "labs/U05_StringsAndFileIO/practice3_infilelines/readlines.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 - read entire file
 **** readwhole.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uE_StringsAndFileIO/practice4_readentirefile/readwhole.cpp" src cpp
+#+INCLUDE: "labs/U05_StringsAndFileIO/practice4_readentirefile/readwhole.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - string concatenate
 **** prepend.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uE_StringsAndFileIO/practice5_stringconcat/prepend.cpp" src cpp
+#+INCLUDE: "labs/U05_StringsAndFileIO/practice5_stringconcat/prepend.cpp" src cpp
 #+END_FRAMED
 
 *** practice 6 - string compare
 **** strcompare.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uE_StringsAndFileIO/practice6_stringcompare/strcompare.cpp" src cpp
+#+INCLUDE: "labs/U05_StringsAndFileIO/practice6_stringcompare/strcompare.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uF Lab starter code: Arrays and vectors
+* U06 Lab starter code: Arrays and vectors
 
 ** Starter code
    :PROPERTIES:
@@ -184,39 +184,39 @@
 **** oldarray.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice1_oldArray/oldarray.cpp" src cpp
+#+INCLUDE: "labs/U06_ArraysVectors/practice1_oldArray/oldarray.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - vector
 **** stlvector.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice2_vector/stlvector.cpp" src cpp
+#+INCLUDE: "labs/U06_ArraysVectors/practice2_vector/stlvector.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 - variable index
 **** shop.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice3_variableindex/shop.cpp" src cpp
+#+INCLUDE: "labs/U06_ArraysVectors/practice3_variableindex/shop.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 - structures and arrays
 **** employees.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice4_structureArray/employees.cpp" src cpp
+#+INCLUDE: "labs/U06_ArraysVectors/practice4_structureArray/employees.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - 2d array
 **** draw.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uF_ArraysVectors/practice5_2darray/draw.cpp" src cpp
+#+INCLUDE: "labs/U06_ArraysVectors/practice5_2darray/draw.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uG Lab starter code: Pointers
+* U07 Lab starter code: Pointers
 
 ** Starter code
    :PROPERTIES:
@@ -227,46 +227,46 @@
 **** sizes.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uG_Pointers/practice1_sizes/sizes.cpp" src cpp
+#+INCLUDE: "labs/U07_Pointers/practice1_sizes/sizes.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - addresses
 **** addresses.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uG_Pointers/practice2_addresses/addresses.cpp" src cpp
+#+INCLUDE: "labs/U07_Pointers/practice2_addresses/addresses.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 - pointers
 **** pointers.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uG_Pointers/practice3_pointers/pointers.cpp" src cpp
+#+INCLUDE: "labs/U07_Pointers/practice3_pointers/pointers.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 - dereferencing
 **** dereferencing.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uG_Pointers/practice4_dereferencing/dereference.cpp" src cpp
+#+INCLUDE: "labs/U07_Pointers/practice4_dereferencing/dereference.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - classptr
 **** classes.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uG_Pointers/practice5_classptr/classes.cpp" src cpp
+#+INCLUDE: "labs/U07_Pointers/practice5_classptr/classes.cpp" src cpp
 #+END_FRAMED
 
 *** practice 6 - dynamic array
 **** ptrarray.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uG_Pointers/practice6_dynamicArray/ptrarray.cpp" src cpp
+#+INCLUDE: "labs/U07_Pointers/practice6_dynamicArray/ptrarray.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uH Lab starter code: Functions
+* U08 Lab starter code: Functions
 
 ** Starter code
    :PROPERTIES:
@@ -277,57 +277,57 @@
 **** menu.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice1_NoInNoOut/menu.cpp" src cpp
+#+INCLUDE: "labs/U08_Functions/practice1_NoInNoOut/menu.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - Yes in / No out
 **** total.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice2_YesInNoOut/total.cpp" src cpp
+#+INCLUDE: "labs/U08_Functions/practice2_YesInNoOut/total.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 - No in / Yes out
 **** tax.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice3_NoInYesOut/tax.cpp" src cpp
+#+INCLUDE: "labs/U08_Functions/practice3_NoInYesOut/tax.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 - Yes in / Yes out
 **** priceplustax.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice4_YesInYesOut/priceplustax.cpp" src cpp
+#+INCLUDE: "labs/U08_Functions/practice4_YesInYesOut/priceplustax.cpp" src cpp
 #+END_FRAMED
 
 *** practice 5 - Pass-by-reference
 **** bank.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice5_PassByReference/bank.cpp" src cpp
+#+INCLUDE: "labs/U08_Functions/practice5_PassByReference/bank.cpp" src cpp
 #+END_FRAMED
 
 **** BankAccount.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice5_PassByReference/BankAccount.h" src cpp
+#+INCLUDE: "labs/U08_Functions/practice5_PassByReference/BankAccount.h" src cpp
 #+END_FRAMED
 
 **** Functions.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice5_PassByReference/Functions.h" src cpp
+#+INCLUDE: "labs/U08_Functions/practice5_PassByReference/Functions.h" src cpp
 #+END_FRAMED
 
 **** Functions.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uH_Functions/practice5_PassByReference/Functions.cpp" src cpp
+#+INCLUDE: "labs/U08_Functions/practice5_PassByReference/Functions.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uI Lab starter code: Classes
+* U09 Lab starter code: Classes
 
 ** Starter code
    :PROPERTIES:
@@ -338,145 +338,80 @@
 **** main.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice1_pet/main.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice1_pet/main.cpp" src cpp
 #+END_FRAMED
 
 **** Pet.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice1_pet/Pet.h" src cpp
+#+INCLUDE: "labs/U09_Classes/practice1_pet/Pet.h" src cpp
 #+END_FRAMED
 
 **** Pet.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice1_pet/Pet.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice1_pet/Pet.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 -  Ingredient
 **** main.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice2_ingredient/main.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice2_ingredient/main.cpp" src cpp
 #+END_FRAMED
 
 **** Ingredient.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice2_ingredient/Ingredient.h" src cpp
+#+INCLUDE: "labs/U09_Classes/practice2_ingredient/Ingredient.h" src cpp
 #+END_FRAMED
 
 **** Ingredient.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice2_ingredient/Ingredient.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice2_ingredient/Ingredient.cpp" src cpp
 #+END_FRAMED
 
 *** practice 3 -  Constructors
 **** filemanager.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice3_constructors/filemanager.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice3_constructors/filemanager.cpp" src cpp
 #+END_FRAMED
 
 **** File.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice3_constructors/File.h" src cpp
+#+INCLUDE: "labs/U09_Classes/practice3_constructors/File.h" src cpp
 #+END_FRAMED
 
 **** File.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice3_constructors/File.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice3_constructors/File.cpp" src cpp
 #+END_FRAMED
 
 *** practice 4 -  Destructors
 **** program.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice4_destructor/program.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice4_destructor/program.cpp" src cpp
 #+END_FRAMED
 
 **** SmartFile.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice4_destructor/SmartFile.h" src cpp
+#+INCLUDE: "labs/U09_Classes/practice4_destructor/SmartFile.h" src cpp
 #+END_FRAMED
 
 **** SmartFile.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uI_Classes/practice4_destructor/SmartFile.cpp" src cpp
+#+INCLUDE: "labs/U09_Classes/practice4_destructor/SmartFile.cpp" src cpp
 #+END_FRAMED
 
 --------------------------------------------------------------------------------
-* uJ Lab starter code: Recursion basics
-
-** Starter code
-   :PROPERTIES:
-   :UNNUMBERED: notoc
-   :END:
-
-*** practice 1 -  ABC
-**** abc.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uJ_Recursion/practice1_abc/abc.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 -  Factorial
-**** factorial.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uJ_Recursion/practice2_factorial/factorial.cpp" src cpp
-#+END_FRAMED
-
---------------------------------------------------------------------------------
-* uK Lab starter code: Searching and sorting algorithms
-
-** Starter code
-   :PROPERTIES:
-   :UNNUMBERED: notoc
-   :END:
-
-*** practice 1 -  Linear search
-**** linearsearch.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uK_SearchingSorting/practice1_linearsearch/linearsearch.cpp" src cpp
-#+END_FRAMED
-
-*** practice 2 - Binary search
-**** binarysearch.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uK_SearchingSorting/practice2_binarysearch/binarysearch.cpp" src cpp
-#+END_FRAMED
-
-*** practice 3 - Bubble sort
-**** bsort.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uK_SearchingSorting/practice3_bubblesort/bsort.cpp" src cpp
-#+END_FRAMED
-
-*** practice 4 - Insertion sort
-**** isort.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uK_SearchingSorting/practice4_insertionsort/isort.cpp" src cpp
-#+END_FRAMED
-
-*** practice 5 - Selection sort
-**** ssort.cpp
-
-#+BEGIN_FRAMED
-#+INCLUDE: "labs/uK_SearchingSorting/practice5_selectionsort/ssort.cpp" src cpp
-#+END_FRAMED
-
---------------------------------------------------------------------------------
-* uL Lab starter code: Composition and inheritance
+* U10 Lab starter code: Composition and inheritance
 
 ** Starter code
    :PROPERTIES:
@@ -487,54 +422,122 @@
 **** store.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice1_inheritance/store.cpp" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice1_inheritance/store.cpp" src cpp
 #+END_FRAMED
 
 **** People.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice1_inheritance/People.h" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice1_inheritance/People.h" src cpp
 #+END_FRAMED
 
 **** People.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice1_inheritance/People.cpp" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice1_inheritance/People.cpp" src cpp
 #+END_FRAMED
 
 *** practice 2 - Composition
 **** main.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice2_composition/main.cpp" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice2_composition/main.cpp" src cpp
 #+END_FRAMED
 
 **** Ingredient.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice2_composition/Ingredient.h" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice2_composition/Ingredient.h" src cpp
 #+END_FRAMED
 
 **** Ingredient.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice2_composition/Ingredient.cpp" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice2_composition/Ingredient.cpp" src cpp
 #+END_FRAMED
 
 **** Recipe.h
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice2_composition/Recipe.h" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice2_composition/Recipe.h" src cpp
 #+END_FRAMED
 
 **** Recipe.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice2_composition/Recipe.cpp" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice2_composition/Recipe.cpp" src cpp
 #+END_FRAMED
 
 **** main.cpp
 
 #+BEGIN_FRAMED
-#+INCLUDE: "labs/uL_CompositionInheritance/practice2_composition/main.cpp" src cpp
+#+INCLUDE: "labs/U10_CompositionInheritance/practice2_composition/main.cpp" src cpp
 #+END_FRAMED
+
+* U11 Lab starter code: Searching and sorting algorithms
+
+** Starter code
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*** practice 1 -  Linear search
+**** linearsearch.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U11_SearchingSorting/practice1_linearsearch/linearsearch.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 - Binary search
+**** binarysearch.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U11_SearchingSorting/practice2_binarysearch/binarysearch.cpp" src cpp
+#+END_FRAMED
+
+*** practice 3 - Bubble sort
+**** bsort.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U11_SearchingSorting/practice3_bubblesort/bsort.cpp" src cpp
+#+END_FRAMED
+
+*** practice 4 - Insertion sort
+**** isort.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U11_SearchingSorting/practice4_insertionsort/isort.cpp" src cpp
+#+END_FRAMED
+
+*** practice 5 - Selection sort
+**** ssort.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U11_SearchingSorting/practice5_selectionsort/ssort.cpp" src cpp
+#+END_FRAMED
+
+--------------------------------------------------------------------------------
+
+
+* U12 Lab starter code: Recursion basics
+
+** Starter code
+   :PROPERTIES:
+   :UNNUMBERED: notoc
+   :END:
+
+*** practice 1 -  ABC
+**** abc.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U12_Recursion/practice1_abc/abc.cpp" src cpp
+#+END_FRAMED
+
+*** practice 2 -  Factorial
+**** factorial.cpp
+
+#+BEGIN_FRAMED
+#+INCLUDE: "labs/U12_Recursion/practice2_factorial/factorial.cpp" src cpp
+#+END_FRAMED
+
+--------------------------------------------------------------------------------

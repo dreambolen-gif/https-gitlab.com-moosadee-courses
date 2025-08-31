@@ -424,11 +424,11 @@ I'll still be in class, but no new topics and nothing due this week.
 
 
 # #+INCLUDE:"../share/intros/RWCourse.org"
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 
-
-
-\newpage
 # ------------------------------------------------------------------ Labs
 ** *Lab instructions*
 
