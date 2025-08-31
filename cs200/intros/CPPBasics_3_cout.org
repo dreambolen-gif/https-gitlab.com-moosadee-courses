@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:* output stream operator, escape sequences, tab,
@@ -255,7 +257,7 @@ Price: $10.90
 #+END_SRC
 
 #+INCLUDE: "../../latex/new-paragraph.org"
-*** Tables and columns
+*** *Tables and columns*
 
 #+CAPTION: A simple table in a command line C++ program. There are three columns: ID, Student, and GPA, with the column headers shown on top.
 #+ATTR_LATEX: :width 0.4\textwidth

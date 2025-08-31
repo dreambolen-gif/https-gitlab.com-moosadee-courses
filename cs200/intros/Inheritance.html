@@ -1,0 +1,1278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:28 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org1240aca">1. <b>What is inheritance?</b></a>
+<ul>
+<li><a href="#org41e81f8">1.1. <b>Reusing functionality</b></a></li>
+<li><a href="#org9feccd2">1.2. <b>Example: The iostream and fstream family</b></a></li>
+<li><a href="#orgebd4b3c">1.3. <b>Inheritance (Is-A) vs. Composition (Has-A)</b></a></li>
+<li><a href="#org5d279e3">1.4. <b>Example: Game objects</b></a>
+<ul>
+<li><a href="#orgc35e847">1.4.1. <b>BaseObject</b></a></li>
+<li><a href="#orge30d36f">1.4.2. <b>Tile</b></a></li>
+<li><a href="#org15774c2">1.4.3. <b>Character</b></a></li>
+<li><a href="#orgd857e6c">1.4.4. <b>Player</b></a></li>
+<li><a href="#org46049c8">1.4.5. <b>NonPlayerCharacter</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#orgd74f33c">2. <b>Implementing inheritance</b></a>
+<ul>
+<li><a href="#org0587126">2.1. <b>Inheriting from one parent</b></a></li>
+<li><a href="#org2513cff">2.2. <b>Inheriting from multiple parents</b></a></li>
+</ul>
+</li>
+<li><a href="#org12a2d77">3. <b>Accessibility - Private, Public, and Protected</b></a></li>
+<li><a href="#orgcc0fab9">4. <b>Function overriding</b></a></li>
+<li><a href="#orgb0b63ed">5. <b>Calling the parents' version of a method</b></a></li>
+<li><a href="#org66334b5">6. <b>Constructors and Destructors in the family</b></a></li>
+</ul>
+</div>
+</div>
+<p>
+<b>Overview:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b> Inheritance, composition, protected accessibility,
+function overriding</li>
+<li><b>Concepts:</b>
+<ul class="org-ul">
+<li>How to have one class inherit from another.</li>
+<li>How to have one class compose another.</li>
+</ul></li>
+</ul>
+
+<hr />
+<div id="outline-container-org1240aca" class="outline-2">
+<h2 id="org1240aca"><span class="section-number-2">1.</span> <b>What is inheritance?</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="org297b876" class="figure">
+<p><img src="../../images/bytopic/inheritance/inherit-filetypes.png" alt="inherit-filetypes.png" />
+</p>
+</div>
+
+<p>
+Inheritance is where one class inherits some or all member variables
+and functions from some parent class. Certain "traits" are passed on,
+and the child class can have additional member variables and
+functions defined, making it a more <i>specialized</i> version of the
+parent class.
+</p>
+
+<div class="LATEX" id="orgbd0a919">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org41e81f8" class="outline-3">
+<h3 id="org41e81f8"><span class="section-number-3">1.1.</span> <b>Reusing functionality</b></h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+Let's say we're designing an operating system that will store files.
+We can think about what <b>all files</b> have in common, and we can
+figure out what is different between different types of files. Any
+commonality could go in a <b>base class</b> (aka <b>parent class</b>).
+</p>
+
+<p>
+So, a generic <b>File</b> class might have contain variables and
+functions like:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">File</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>m_filename</code></td>
+<td class="org-left">: <code>string</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_extension</code></td>
+<td class="org-left">: <code>string</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_fileSize</code></td>
+<td class="org-left">: <code>size_t</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_creationDate</code></td>
+<td class="org-left">: <code>DateTime</code></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>CreateFile(...)</code></td>
+<td class="org-left">: <code>void</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>RenameFile(...)</code></td>
+<td class="org-left">: <code>void</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetSize()</code></td>
+<td class="org-left">: <code>size_t</code></td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>GetPath()</code></td>
+<td class="org-left">: <code>string</code></td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Then we could have specialized file classes that inherit from the
+original File, such as TextFile, ImageFile, SoundFile, and so on.
+These would <b>inherit</b> all the common attributes of its parent (File),
+but each would have additional variables and methods that are suited
+specifically to its own specialization.
+</p>
+
+<ul class="org-ul">
+<li><b>TextFile:</b> <code>m_textContent</code>, <code>Print()</code></li>
+<li><b>ImageFile:</b> <code>m_pixels[][]</code>, <code>Draw()</code>, <code>EditPixel( x, y )</code></li>
+<li><b>SoundFile:</b> <code>m_audioSample</code>, <code>m_length</code>, <code>Play()</code>, <code>Pause()</code>, <code>Stop()</code></li>
+</ul>
+
+<div class="LATEX" id="orgef3b959">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9feccd2" class="outline-3">
+<h3 id="org9feccd2"><span class="section-number-3">1.2.</span> <b>Example: The iostream and fstream family</b></h3>
+<div class="outline-text-3" id="text-1-2">
+
+<div id="org0cc5cf9" class="figure">
+<p><img src="../../images/bytopic/inheritance/iosfam.png" alt="iosfam.png" />
+</p>
+</div>
+
+<p>
+Part of the ios family. You can see the full library's family tree
+at
+<a href="http://www.cplusplus.com/reference/ios/">http://www.cplusplus.com/reference/ios/</a>
+</p>
+
+<p>
+One family we've already been using are our console input/output
+streams, <code>cin</code> and <code>cout</code>, and our file input/output streams,
+<code>ifstream</code> and <code>ofstream</code>. Working with each of these works largely
+the same way.
+</p>
+
+<p>
+When we overload the <code>&lt;&lt;</code> and <code>&gt;&gt;</code> stream operators, we use a base
+type of <code>istream</code> and <code>ostream</code> so that our class can handle <code>cin</code>
+/ <code>cout</code> AND <code>ifstream</code> / <code>ofstream</code>, as well as any other streams
+in that family tree.
+</p>
+
+
+<div class="LATEX" id="org10c7fb9">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgebd4b3c" class="outline-3">
+<h3 id="orgebd4b3c"><span class="section-number-3">1.3.</span> <b>Inheritance (Is-A) vs. Composition (Has-A)</b></h3>
+<div class="outline-text-3" id="text-1-3">
+<p>
+Another way we think about inheritance is that one class "is-a"
+type of other class.
+</p>
+
+<div class="LATEX" id="org373ae77">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Car <i>is-a</i> vehicle:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Car</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Vehicle</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">etc.</span>
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+Whereas Composition, where one class <i>contains</i> another class as a
+member variable object, is known as a "has-a" relationship.
+</p>
+
+<div class="LATEX" id="orge3cb5dd">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Car <i>has-an</i> engine:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Car</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">private</span>:
+  <span style="color: #ba2f59; font-weight: bold;">Engine</span> <span style="color: #FF0779; font-weight: bold;">engine</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+When is composition more appropriate than inheritance? This is a
+design question and it can really depend on how the designer feels
+about each one.
+</p>
+
+
+<div class="LATEX" id="org6cf4ef8">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org5d279e3" class="outline-3">
+<h3 id="org5d279e3"><span class="section-number-3">1.4.</span> <b>Example: Game objects</b></h3>
+<div class="outline-text-3" id="text-1-4">
+<p>
+For example, when writing a game, I find <i>inheritance</i> handy for
+creating game objects. A <b>BaseObject</b> can contain everything that's
+in common between all objects (characters, items, tiles, etc.), such as:
+</p>
+
+
+
+<div class="LATEX" id="orgcbc42e8">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgc35e847" class="outline-4">
+<h4 id="orgc35e847"><span class="section-number-4">1.4.1.</span> <b>BaseObject</b></h4>
+<div class="outline-text-4" id="text-1-4-1">
+
+<div id="orgd0e0fa9" class="figure">
+<p><img src="../../images/bytopic/inheritance/gameobj-baseobj.png" alt="gameobj-baseobj.png" width="360px" />
+</p>
+</div>
+
+<p>
+Any items that don't animate, don't move, and just sit there in the
+level could be instantiated as a simple BaseObject and it would
+be fine.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">BaseObject</th>
+<th scope="col" class="org-left">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"># <code>m_position</code></td>
+<td class="org-left">: <code>Coordinate</code></td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_sprite</code></td>
+<td class="org-left">: <code>Sprite</code></td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_name</code></td>
+<td class="org-left">: <code>string</code></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>Setup(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>SetTexture(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Update(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>SetPosition(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Draw(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Then, let's say we want to build a 2D game level and each level is
+made up of a 2D array of tiles. Tiles will be very similar to
+objects, but maybe we want more information stored in a tile. We
+could then <i>inherit</i> from the BaseObject&#x2026;
+</p>
+
+<div class="LATEX" id="org683b18f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge30d36f" class="outline-4">
+<h4 id="orge30d36f"><span class="section-number-4">1.4.2.</span> <b>Tile</b></h4>
+<div class="outline-text-4" id="text-1-4-2">
+
+<div id="orgee8d3c2" class="figure">
+<p><img src="../../images/bytopic/inheritance/gameobj-tile.png" alt="gameobj-tile.png" width="480px" />
+</p>
+</div>
+
+<p>
+The <b>Tile</b> class would have all the <b>public</b> and <b>protected</b> members
+from its parent, plus any new member variables and methods we declare
+within this class.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Tile</th>
+<th scope="col" class="org-left">Inherits from BaseObject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>m_isSolid</code></td>
+<td class="org-left">: <code>bool</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_doesDamage</code></td>
+<td class="org-left">: <code>bool</code></td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org6fb7314">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org15774c2" class="outline-4">
+<h4 id="org15774c2"><span class="section-number-4">1.4.3.</span> <b>Character</b></h4>
+<div class="outline-text-4" id="text-1-4-3">
+<p>
+For the game characters, there would be two different types usually:
+characters that the players control and characters that the computer
+controls. <b>Character</b> could be its own base-class as well,
+implementing anything a character can do, with a <b>Player</b> and <b>NPC</b>
+(non-player-character) classes inheriting from <b>Character</b>.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Character</th>
+<th scope="col" class="org-left">Inherits from BaseObject</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"># <code>m_speed</code></td>
+<td class="org-left">: <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_direction</code></td>
+<td class="org-left">: <code>Direction</code></td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_animFrame</code></td>
+<td class="org-left">: <code>float</code></td>
+</tr>
+
+<tr>
+<td class="org-left"># <code>m_maxFrames</code></td>
+<td class="org-left">: <code>float</code></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>Move(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>Animate(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org073480b">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgd857e6c" class="outline-4">
+<h4 id="orgd857e6c"><span class="section-number-4">1.4.4.</span> <b>Player</b></h4>
+<div class="outline-text-4" id="text-1-4-4">
+
+<div id="org7ab27b9" class="figure">
+<p><img src="../../images/bytopic/inheritance/gameobj-player.png" alt="gameobj-player.png" width="296px" />
+</p>
+</div>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Player</th>
+<th scope="col" class="org-left">Inherits from Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>m_score</code></td>
+<td class="org-left">: <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_experience</code></td>
+<td class="org-left">: <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_level</code></td>
+<td class="org-left">: <code>int</code></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>HandleKeyboard(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>LevelUp(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+The <b>Player</b> class would be a specialized type of Character that can
+be controlled via the keyboard (or some other input device), as well
+as have information that a non-player-character generally has, such
+as a score or a level.
+</p>
+
+<div class="LATEX" id="orga764e83">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org46049c8" class="outline-4">
+<h4 id="org46049c8"><span class="section-number-4">1.4.5.</span> <b>NonPlayerCharacter</b></h4>
+<div class="outline-text-4" id="text-1-4-5">
+
+<div id="org107153b" class="figure">
+<p><img src="../../images/bytopic/inheritance/gameobj-npc.png" alt="gameobj-npc.png" width="302px" />
+</p>
+</div>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">NPC</th>
+<th scope="col" class="org-left">Inherits from Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">- <code>m_difficulty</code></td>
+<td class="org-left">: <code>int</code></td>
+</tr>
+
+<tr>
+<td class="org-left">- <code>m_isFriendly</code></td>
+<td class="org-left">: <code>bool</code></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">+ <code>SetGoal(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">+ <code>DecideNextAction(...)</code></td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Likewise, the <b>NPC</b> class is a specialization of Character as well,
+but with special functionality and attributes of a character in the
+game controlled by the computer itself. This could include some form
+of AI to help the NPC decide how to behave.
+</p>
+
+<div class="LATEX" id="orgb5da158">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Game object family:</b>
+</p>
+
+
+<div id="org9dc2523" class="figure">
+<p><img src="../../images/bytopic/inheritance/gameobj-famtree.png" alt="gameobj-famtree.png" />
+</p>
+</div>
+
+<p>
+With this family of game objects, we could also write functions that
+work on <i>all</i> types of game objects, such as checking if there's a
+collision between items, because they all have a common parent.
+</p>
+
+
+<div id="org4a9f8b3" class="figure">
+<p><img src="../../images/bytopic/inheritance/gameobj-screenshot.png" alt="gameobj-screenshot.png" />
+</p>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgd74f33c" class="outline-2">
+<h2 id="orgd74f33c"><span class="section-number-2">2.</span> <b>Implementing inheritance</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+In C++ a class can inherit from one or more other classes. Note that
+Java and C# do not support multiple inheritance directly, if you end
+up switching to those languages. Design-wise, however, it can be
+messy to inherit from more than one parent and as an alternative,
+you might find a <i>composition (has-a)</i> approach a better design.
+</p>
+
+<div class="LATEX" id="org013c052">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org0587126" class="outline-3">
+<h3 id="org0587126"><span class="section-number-3">2.1.</span> <b>Inheriting from one parent</b></h3>
+<div class="outline-text-3" id="text-2-1">
+<p>
+To inherit from one other class in C++, all you need to do is add
+"<code>: public OTHERCLASS</code>" after the "<code>class CLASSNAME</code>" at the
+beginning of your class declaration. With a <b>public inheritance</b>
+(the most common kind), the child class will inherit all <b>public and
+protected members</b> of the parent class.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">File is the parent</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">File</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">extension</span>;
+  <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">filesize</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">TextDocument is the child</span>
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">TextDocument</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">File</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">textContents</span>;
+  <span style="color: #b25de4; font-style: italic;">/* </span><span style="color: #b25de4; font-style: italic;">Also inherits these members from File:</span>
+<span style="color: #b25de4; font-style: italic;">     string name;</span>
+<span style="color: #b25de4; font-style: italic;">     string extension;</span>
+<span style="color: #b25de4; font-style: italic;">     size_t filesize;</span>
+<span style="color: #b25de4; font-style: italic;">  */</span>
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+<b>Context:</b> The <b>Parent Class</b> is often known as the <b>superclass</b> and
+the <b>Child Class</b> is often known as the <b>subclass</b>, particularly
+from the Java perspective.
+</p>
+
+<div class="LATEX" id="org37fc5c2">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org2513cff" class="outline-3">
+<h3 id="org2513cff"><span class="section-number-3">2.2.</span> <b>Inheriting from multiple parents</b></h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+You can also have a class inherit from multiple parents, bringing in
+public/protected members from all parent classes, but again this can muddle
+your program's design somewhat and is generally pretty uncommon.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">AnimationObject</span>  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Parent A</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Animate</span><span style="color: #93a8c6;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">totalFrames</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">currentFrame</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">PhysicsObject</span>  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Parent B</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Fall</span><span style="color: #93a8c6;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Accelerate</span><span style="color: #93a8c6;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">velocity</span>;
+  <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">acceleration</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">PlayerCharacter</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">AnimationObject</span>,
+                        <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">PhysicsObject</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">HandleKeyboard</span><span style="color: #93a8c6;">()</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org12a2d77" class="outline-2">
+<h2 id="org12a2d77"><span class="section-number-2">3.</span> <b>Accessibility - Private, Public, and Protected</b></h2>
+<div class="outline-text-2" id="text-3">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Child</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Parent</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">A public inheritance</span>
+<span style="color: #8c8c8c;">{</span>
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+Remember that we can declare our member variables and methods as
+<b>private</b> and <b>public</b>, but we can also make items <b>protected</b>.
+Protected members are similar to private, except that protected
+members will be inherited by child classes - private members
+<i>do not</i> get inherited.
+</p>
+
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Access</th>
+<th scope="col" class="org-left">Class' methods</th>
+<th scope="col" class="org-left">Childrens' methods</th>
+<th scope="col" class="org-left">Outside functions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">public</td>
+<td class="org-left">Accessible</td>
+<td class="org-left">Accessible</td>
+<td class="org-left">Accessible</td>
+</tr>
+
+<tr>
+<td class="org-left">protected</td>
+<td class="org-left">Accessible</td>
+<td class="org-left">Accessible</td>
+<td class="org-left">Not accessible</td>
+</tr>
+
+<tr>
+<td class="org-left">private</td>
+<td class="org-left">Accessible</td>
+<td class="org-left">Not accessible</td>
+<td class="org-left">Not accessible</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b>Inheritance style</b>
+</p>
+
+<p>
+You can also use public, protected, and private when inheriting
+other classes. You probably won't need to ever do a protected or
+private inheritance.
+</p>
+<ul class="org-ul">
+<li><b>public inheritance:</b>   Child class inherits <b>public and</b>
+<b>protected members</b> from the parent.</li>
+<li><b>protected inheritance:</b> Child class inherits
+<b>public and protected members</b> and turns them into protected
+members.</li>
+<li><b>private inheritance:</b> class inherits <b>public and protected</b>
+<b>members</b> and turns them into private members.</li>
+</ul>
+
+<p>
+This could be used if, for some reason, you want a child class to
+inherit certain members but don't want "grandchildren" to have
+access to those members as well.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgcc0fab9" class="outline-2">
+<h2 id="orgcc0fab9"><span class="section-number-2">4.</span> <b>Function overriding</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+When a child class inherits from a parent class, the parent class'
+public and protected methods are passed down to the child and these
+functions are still callable for objects of the child type.
+If we would like, the child class can also <b>override</b> any methods
+from the parent. This means that we write a new version of the
+function with the same return type and parameter list, and when that
+function is called from the child class, the child class' version
+will be called instead of the parents'.
+</p>
+
+<p>
+\vspace{0.5cm}
+</p>
+
+<p>
+Let's say we're writing a quizzer program that will support
+different question types. We can write a base "Question" class with
+whatever would be in common
+between all Questions:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">QuestionInterface</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  Question<span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">newQuestion</span> <span style="color: #93a8c6;">)</span> ;
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">DisplayQuestion</span><span style="color: #93a8c6;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #ff00ff; font-weight: bold;">AskQuestion</span><span style="color: #93a8c6;">()</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">question</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+We can then inherit from our Question class to make different types
+of quiz questions: Multiple choice, true/false, and so on. Adding
+additional functionality means that we might want to rewrite how
+<code>AskQuestion()</code> works - so we can.
+This also means that everything in our Question family has a similar
+interface  &#x2013; create a question, set it up, and then call
+<code>AskQuestion()</code> no matter what kind of question it is.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">MultipleChoiceQuestion</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">QuestionInterface</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ff00ff; font-weight: bold;">MultipleChoiceQuestion</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">newAnswers</span><span style="color: #b0b1a3;">[</span><span style="color: #6a5acd;">4</span><span style="color: #b0b1a3;">]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">newCorrect</span> <span style="color: #93a8c6;">)</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #ff00ff; font-weight: bold;">AskQuestion</span><span style="color: #93a8c6;">()</span>;
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Also inherits DisplayQuestion from parent</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">answerChoices</span><span style="color: #93a8c6;">[</span><span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">]</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">correctIndex</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+The MultipleChoiceQuestion has an array of answers to choose from,
+but other question types might use different member variables -
+a true/false question could store <code>bool correctAnswer</code>, a fill in
+the blank question could store <code>string correctAnswer</code>, and so on.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgb0b63ed" class="outline-2">
+<h2 id="orgb0b63ed"><span class="section-number-2">5.</span> <b>Calling the parents' version of a method</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+In some cases, perhaps the parent version of a method has some common
+functionality we will need no matter what version in the family we're
+using, but the child versions of the methods add on to that
+functionality. We can directly call the parent's version of some
+method from within a child's method by explicitly calling the method
+with the parent class name and the <b>scope resolution operator ::</b>.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Lion</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Activities</span><span style="color: #93a8c6;">()</span>
+  <span style="color: #93a8c6;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Hunt"</span> &lt;&lt; endl;
+    cout &lt;&lt; <span style="color: #ff6347;">"Eat"</span> &lt;&lt; endl;
+    cout &lt;&lt; <span style="color: #ff6347;">"Sleep"</span> &lt;&lt; endl;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">HouseCat</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Lion</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Activities</span><span style="color: #93a8c6;">()</span>
+  <span style="color: #93a8c6;">{</span>
+    <span style="color: #6a5acd;">Lion</span>::Activities<span style="color: #b0b1a3;">()</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">CALL PARENT VERSION</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Talk to human"</span> &lt;&lt; endl;
+    cout &lt;&lt; <span style="color: #ff6347;">"Use catbox"</span> &lt;&lt; endl;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+For this example, the HouseCat does everything the Lion does and
+adds a few activities to the list. We don't have to re-write the same
+Activities from Lion - we can just call the parent's version of the
+method directly with <code>Lion::Activities();</code>.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org66334b5" class="outline-2">
+<h2 id="org66334b5"><span class="section-number-2">6.</span> <b>Constructors and Destructors in the family</b></h2>
+<div class="outline-text-2" id="text-6">
+<p>
+We often use constructors to initialize member variables for a class,
+and when a child is inheriting its parents' member variables, we
+want to make sure we're not forgetting to still initialize those
+variables.
+</p>
+
+<p>
+We can call the parent's constructor from the child's constructor as
+well, but we do it via the <b>initializer list</b> of a constructor - a
+little bit of code after the constructor's function header that can
+be used to initialize variables and call the parent constructor.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Person</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ff00ff; font-weight: bold;">Person</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    m_name = name;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">m_name</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Student</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Person</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ff00ff; font-weight: bold;">Student</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>, <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">major</span> <span style="color: #93a8c6;">)</span>
+    : Person<span style="color: #93a8c6;">(</span> name <span style="color: #93a8c6;">)</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Calling the parent's constructor</span>
+  <span style="color: #93a8c6;">{</span>
+    m_major = major;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">m_major</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+We can also initialize variables through the initializer list as well:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">class</span> <span style="color: #ba2f59; font-weight: bold;">Student</span> : <span style="color: #3a81c3; font-weight: bold;">public</span> <span style="color: #ba2f59; font-weight: bold;">Person</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">public</span>:
+  <span style="color: #ff00ff; font-weight: bold;">Student</span><span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>, <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">major</span> <span style="color: #93a8c6;">)</span>
+    : Person<span style="color: #93a8c6;">(</span> name <span style="color: #93a8c6;">)</span>, m_major<span style="color: #93a8c6;">(</span> major <span style="color: #93a8c6;">)</span> <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Initializer</span>
+  <span style="color: #93a8c6;">{</span>
+    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">nothing else to do now!</span>
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">protected</span>:
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">m_major</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:28</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

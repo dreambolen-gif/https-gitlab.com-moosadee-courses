@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:* logic operators, relational operators, true, false,
@@ -269,7 +271,7 @@ then what does this imply? If $a > 20$ is false, then $a \leq 20$ is true...
 notice that the opposite of "greater than" is "less than OR equal to"!
 
 #+INCLUDE: "../../latex/new-paragraph.org"
-*** Opposite of =a && b=
+*** *Opposite of =a && b=*
 
 #+ATTR_LATEX: :align center
 | =a= | =b= | =a && b= | =!( a && b )= | =!a ‖ !b= |
@@ -299,7 +301,7 @@ If $a$ is false, or $b$ is false, or both are false, then the
 result of =a && b= is false.
 
 #+INCLUDE: "../../latex/new-paragraph.org"
-*** Opposite of =a ‖ b=:
+*** *Opposite of =a ‖ b=:*
 
 #+ATTR_LATEX: :align center
 | =a= | =b= | =a ‖ b= | =!( a ‖ b )= | =!a && !b= |

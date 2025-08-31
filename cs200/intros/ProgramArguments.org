@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:*
@@ -14,6 +16,7 @@
 
 ----------------------------------------------------------------------
 
+* *What are program arguments?*
 Some command line programs take in arguments when you run them. For
 example: =ping yahoo.com= . The =ping= program takes in a URL as an
 argument, then the program will launch and attempt to send packets
@@ -36,7 +39,7 @@ arguments were passed into the program. If the user doesn't pass
 in enough arguments, we could display an error message and what we
 expect the arguments to be.
 
-** Converting arguments to different types
+* *Converting arguments to different types*
 
 We can convert the arguments to different data types. The following
 code snippet shows examples:

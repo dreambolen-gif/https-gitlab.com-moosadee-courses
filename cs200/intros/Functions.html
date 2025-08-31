@@ -1,0 +1,1879 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:28 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org0ee1725">1. <b>Program Structure</b></a></li>
+<li><a href="#orgc263c80">2. <b>What is a function?</b></a>
+<ul>
+<li><a href="#orgeb96d94">2.1. <b>Program flow and functions</b></a></li>
+</ul>
+</li>
+<li><a href="#orga9a1c0f">3. <b>Uses of functions</b></a>
+<ul>
+<li><a href="#org89d202b">3.1. <b>Functions for formulas</b></a></li>
+<li><a href="#orgb0c3d06">3.2. <b>Functions to validate</b></a></li>
+<li><a href="#orge80751e">3.3. <b>Functions to get input</b></a></li>
+<li><a href="#org5ebd4ce">3.4. <b>Functions to output</b></a></li>
+<li><a href="#orgc12a4af">3.5. <b>Other uses</b></a></li>
+</ul>
+</li>
+<li><a href="#orgbe7dc18">4. <b>Function syntax overview</b></a>
+<ul>
+<li><a href="#orgcf36de9">4.1. <b>The function signature</b></a></li>
+<li><a href="#org217928e">4.2. <b>Creating a function</b></a>
+<ul>
+<li><a href="#org238cb0c">4.2.1. <b>Declaration in the header (.h) file</b></a></li>
+<li><a href="#org3fa2bfc">4.2.2. <b>Definition in the source (.cpp) file</b></a></li>
+</ul>
+</li>
+<li><a href="#org0b20412">4.3. <b>Calling functions</b></a></li>
+<li><a href="#org5531756">4.4. <b>Arguments vs. parameters</b></a>
+<ul>
+<li><a href="#org32a95a4">4.4.1. <b>Pass-by-value</b></a></li>
+<li><a href="#org57f2df0">4.4.2. <b>Pass-by-reference</b></a></li>
+<li><a href="#orgff55f12">4.4.3. <b>Passing arrays</b></a></li>
+<li><a href="#org73a4f75">4.4.4. <b>Passing pointers</b></a></li>
+<li><a href="#orgb62c023">4.4.5. <b>Summary: Ways to pass data to/from functions</b></a></li>
+</ul>
+</li>
+<li><a href="#org3e4d98b">4.5. <b>Scope</b></a></li>
+</ul>
+</li>
+<li><a href="#org06bffde">5. <b>Common function errors:</b></a></li>
+<li><a href="#org242fb5d">6. <b>Advanced function usage</b></a>
+<ul>
+<li><a href="#org742fd65">6.1. <b>Default parameters</b></a></li>
+<li><a href="#orgfaaf34e">6.2. <b>Function Overloading</b></a></li>
+</ul>
+</li>
+<li><a href="#org1fe94d9">7. <b>Functions and structs</b></a></li>
+<li><a href="#orgcf3d420">8. <b>Functions and arrays</b></a></li>
+</ul>
+</div>
+</div>
+<p>
+<b>Overview:</b>
+</p>
+<ul class="org-ul">
+<li><b>Terms to know:</b> Function declaration, function definition,
+function call, function header/signature, variable scope,
+parameters, arguments, pass-by-value, pass-by-reference</li>
+<li><b>Concepts:</b>
+<ul class="org-ul">
+<li>What does pass-by-value mean?</li>
+<li>What does pass-by-reference mean?</li>
+<li>How are array parameters passed?</li>
+<li>What is function overloading?</li>
+<li>How do you use default parameters?</li>
+</ul></li>
+<li><b>New code:</b>
+<ul class="org-ul">
+<li>Function header: <code>RETURNTYPE FUNCNAME( PARAM1TYPE PARAM1NAME, ... )</code></li>
+<li>Function declaration is the header with a semicolon at the end.</li>
+<li>Function definition is the function header plus a body within
+curly braces <code>{ }</code></li>
+<li>Function call: <code>TYPE VAR = FUNCNAME( VALUE1, VALUE2, ...);</code></li>
+</ul></li>
+<li><b>Common errors:</b>
+<ul class="org-ul">
+<li><b>Don't</b> specify data types for arguments in a function call.</li>
+<li><b>Function calls</b> must have () even if there are no arguments.</li>
+<li><b>Don't forget</b></li>
+</ul></li>
+</ul>
+
+<hr />
+<div id="outline-container-org0ee1725" class="outline-2">
+<h2 id="org0ee1725"><span class="section-number-2">1.</span> <b>Program Structure</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="orgfc3d8f7" class="figure">
+<p><img src="../../images/general/error-in-main.png" alt="error-in-main.png" />
+</p>
+</div>
+
+<p>
+As programs become more sophisticated and offer more features, the size of the
+program increases. At some point, it becomes too complicated to keep your
+entire program just within <code>main()</code>. (You could certainly do it, but
+maintaining it would be a nightmare!)
+</p>
+
+<p>
+One of the tools we use to build <b>modular</b>, <b>easier-to-read</b> code is
+<b>functions</b>. By using functions, we can delegate tasks out to other portions
+of the program, passing <b>inputs</b> as data to the function, and receiving some
+kind of <b>output</b> as a result.
+</p>
+
+<div class="LATEX" id="org7aff895">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+As a basic example, let's say we need to calculate square footage of a room in
+multiple places in a program. By making a
+<code>float GetArea( float width, float length )</code> function. Then, we only have to
+implement the formula <b>once</b> and can use the function in every part of the
+program. Then, we wouldn't be copy-and-pasting the same formula over and over
+again in the code - which also means less likelihood of errors, and easier to
+update later as needed.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgc263c80" class="outline-2">
+<h2 id="orgc263c80"><span class="section-number-2">2.</span> <b>What is a function?</b></h2>
+<div class="outline-text-2" id="text-2">
+
+<div id="org95c88a3" class="figure">
+<p><img src="../../images/bytopic/functions/function.png" alt="function.png" />
+</p>
+</div>
+
+<p>
+Functions are a handy way for us to split out some code from our main()
+function, giving that code a name (the function name) to identify it. When we
+do this, we make very modular programs where it is easier to maintain because
+everything is broken up into distinct, discrete steps.
+In math, a function looks like this:
+</p>
+
+<div class="LATEX" id="org8b07df5">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<div class="org-center">
+<p>
+<i>f(x) = 2x+1</i>
+</p>
+</div>
+
+<div class="LATEX" id="orgdebd67a">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+Where <i>f</i> is the function name, <i>x</i> is the input, and whatever is computed on
+the right-hand-side of the equal sign is the return output.
+</p>
+
+<p>
+It's the same in programming: Our functions can have inputs, process some data,
+and return some outputs. And, because they're defined elseware in the program,
+we can call them as many times as we want.
+</p>
+
+<div class="LATEX" id="org421438d">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgeb96d94" class="outline-3">
+<h3 id="orgeb96d94"><span class="section-number-3">2.1.</span> <b>Program flow and functions</b></h3>
+<div class="outline-text-3" id="text-2-1">
+
+<div id="org35e3e48" class="figure">
+<p><img src="../../images/bytopic/functions/functioncall.png" alt="functioncall.png" />
+</p>
+</div>
+
+<p>
+Whenever a function is <b>called</b>, the program flow is redirected into that
+function, running from top-to-bottom as normal (with branching and loops
+changing that flow). Once the function has completed, it can <b>return</b> some
+data, which is received by the <b>call</b> location.
+</p>
+
+
+<p>
+From a design standpoint, this means we can break out different parts of
+programs into their own sections. Each function has a name, which should be
+used to label what the purpose of its code is.
+</p>
+
+
+<div id="org17f6e2e" class="figure">
+<p><img src="../../images/bytopic/functions/programbreakout.png" alt="programbreakout.png" />
+</p>
+</div>
+
+<div class="LATEX" id="org03b54f4">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orga9a1c0f" class="outline-2">
+<h2 id="orga9a1c0f"><span class="section-number-2">3.</span> <b>Uses of functions</b></h2>
+<div class="outline-text-2" id="text-3">
+</div>
+<div id="outline-container-org89d202b" class="outline-3">
+<h3 id="org89d202b"><span class="section-number-3">3.1.</span> <b>Functions for formulas</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+In algebra, you've seen functions like this:
+</p>
+
+<p>
+\[ f(x) = 2x + 3 \]
+</p>
+
+<p>
+If you were like me in algebra, you might have thought to yourself, "That's the
+same as \(y = 2x + 3\), why did we replace \(y\) with \(f(x)\)?"
+The reason is that we want to write a function in terms of its <b>input</b>, \(x\),
+and its <b>output</b> \(f(x)\). The equation \(2x + 3\) is the <b>function body</b>, which
+specifies how we get some output given some input.
+</p>
+
+<p>
+We can use functions in programming like with math as well - defining formulas
+that we might need a lot - but there's more to functions than just making
+computations.
+</p>
+
+<p>
+Let's say we want to make our "GetArea" function in math. We would need two
+inputs: Width and Length, and the output would end up being the area, so maybe
+we would name the function \(A\). It might look like this:
+</p>
+
+<p>
+\[ A( w, l ) = w \cdot l \]
+</p>
+
+<p>
+In C++, it would look like this:
+</p>
+
+<div class="LATEX" id="orgda359dd">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #ff00ff; font-weight: bold;">Area</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">width</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">length</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> width * length;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+(Luckily we don't have to restrict ourselves to single-letter variable and
+function names in C++ :)
+</p>
+
+<div class="LATEX" id="org4af7561">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgb0c3d06" class="outline-3">
+<h3 id="orgb0c3d06"><span class="section-number-3">3.2.</span> <b>Functions to validate</b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+Functions can also be handy in validating data and user input, putting the
+validation in one place instead of having to re-implement the same checks over
+and over. Let's say we want to keep some variable percentage in our program
+between 0% and 100% - no negative values, nothing over 100%. We could implement
+a function that takes the percentage as an <b>input</b>, and either returns the same
+percentage, or 0%, or 100% as <b>output</b>&#x2026;
+</p>
+
+<div class="LATEX" id="orgb381603">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Function definition:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">BoundPercent</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">originalPercent</span> <span style="color: #8c8c8c;">)</span> <span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> originalPercent &lt; <span style="color: #6a5acd;">0</span> <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+  <span style="color: #93a8c6;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> originalPercent &gt; <span style="color: #6a5acd;">100</span> <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">100</span>;
+  <span style="color: #93a8c6;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #93a8c6;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">return</span> originalPercent;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Then, <b>anywhere in the program</b>, we could use this function to make sure
+our percentages are in the right range&#x2026;
+</p>
+
+<p>
+<b>Within main()&#x2026;</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">hungerPercent       = BoundPercent<span style="color: #8c8c8c;">(</span> hungerPercent <span style="color: #8c8c8c;">)</span>;
+healthPercent       = BoundPercent<span style="color: #8c8c8c;">(</span> healthPercent <span style="color: #8c8c8c;">)</span>;
+happinessPercent    = BoundPercent<span style="color: #8c8c8c;">(</span> happinessPercent <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+
+<div id="orgf8e1aaf" class="figure">
+<p><img src="../../images/general/nocomp.png" alt="nocomp.png" />
+</p>
+</div>
+
+<div class="LATEX" id="orge567159">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orge80751e" class="outline-3">
+<h3 id="orge80751e"><span class="section-number-3">3.3.</span> <b>Functions to get input</b></h3>
+<div class="outline-text-3" id="text-3-3">
+<p>
+Getting user input is a common part of writing software, and we will usually
+need to validate what the user is entering <i>prior</i> to doing any operations on
+it. Let's say your program is full of numbered menus and you want to validate
+the user's menu choices easily. You can use a function with a while loop in it:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">GetUserInput</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">min</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">max</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">choice</span>;
+  cout &lt;&lt; <span style="color: #ff6347;">"Choice: "</span>;
+  cin &gt;&gt; choice;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">choice</span> <span style="color: #b0b1a3;">&lt;</span> min || choice <span style="color: #b0b1a3;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">max</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Invalid choice, try again: "</span>;
+    cin &gt;&gt; choice;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> choice;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+You write this function once and then you can reuse it in your entire program
+for all menus&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"1. Deposit money"</span> &lt;&lt; endl
+     &lt;&lt; <span style="color: #ff6347;">"2. Withdraw money"</span> &lt;&lt; endl
+     &lt;&lt; <span style="color: #ff6347;">"3. View balance"</span> &lt;&lt; endl;
+
+choice = GetUserInput<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">3</span> <span style="color: #8c8c8c;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">1, 2, or 3</span>
+
+<span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #8c8c8c;">(</span> choice == <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"1. Checking account"</span> &lt;&lt; endl
+       &lt;&lt; <span style="color: #ff6347;">"2. Savings account"</span> &lt;&lt; endl;
+  choice = GetUserInput<span style="color: #93a8c6;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">2</span> <span style="color: #93a8c6;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">1 or 2</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org65e2359">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org5ebd4ce" class="outline-3">
+<h3 id="org5ebd4ce"><span class="section-number-3">3.4.</span> <b>Functions to output</b></h3>
+<div class="outline-text-3" id="text-3-4">
+<p>
+Functions aren't required to return data. Sometimes, you just want a function
+that is responsible for formatting <b>output</b> or displaying a menu. In this case,
+a function's return type can be <code>void</code>.
+</p>
+
+<div class="LATEX" id="orgd22a2a1">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">DisplayStudentInfo</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">gpa</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Name:   "</span> &lt;&lt; name
+       &lt;&lt; <span style="color: #ff6347;">"GPA:    "</span> &lt;&lt; gpa &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+You also aren't required to pass <b>input</b> to functions. In this case, the
+parameter list between ( ) remains empty, but the () is always required
+for functions:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">DisplayMainMenu</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"1. Deposit"</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"2. Withdraw"</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"3. View Balance"</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"4. Log Out"</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orga1eab96">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgc12a4af" class="outline-3">
+<h3 id="orgc12a4af"><span class="section-number-3">3.5.</span> <b>Other uses</b></h3>
+<div class="outline-text-3" id="text-3-5">
+<p>
+These are just some examples of why you might use functions in your programs.
+Anything you write in <code>main()</code> can go inside of a different function as well -
+it's just another tool for designing <b>clean</b>, <b>maintanable</b>, and
+<b>readable</b> code.
+</p>
+
+
+<div id="orga8fb5ba" class="figure">
+<p><img src="../../images/general/badcode.png" alt="badcode.png" />
+</p>
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgbe7dc18" class="outline-2">
+<h2 id="orgbe7dc18"><span class="section-number-2">4.</span> <b>Function syntax overview</b></h2>
+<div class="outline-text-2" id="text-4">
+
+<div id="orgfb172c8" class="figure">
+<p><img src="../../images/bytopic/functions/cat.png" alt="cat.png" />
+</p>
+</div>
+</div>
+<div id="outline-container-orgcf36de9" class="outline-3">
+<h3 id="orgcf36de9"><span class="section-number-3">4.1.</span> <b>The function signature</b></h3>
+<div class="outline-text-3" id="text-4-1">
+<p>
+A function signature in C++ is required as part of both the function
+declaration and the definition. The signature is how you tell functions apart -
+what makes them unique&#x2026; their signature.
+</p>
+
+<p>
+The function signature takes this form:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">RETURN_TYPE FUNCTION_NAME( PARAM1TYPE PARAM1NAME, PARAM2TYPE PARAM2NAME, ... )
+</pre>
+</div>
+
+<p>
+So for instance, a GetArea function signature could look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #ff00ff; font-weight: bold;">GetArea</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">width</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">length</span> <span style="color: #8c8c8c;">)</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="org17162e6">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org217928e" class="outline-3">
+<h3 id="org217928e"><span class="section-number-3">4.2.</span> <b>Creating a function</b></h3>
+<div class="outline-text-3" id="text-4-2">
+<p>
+When we want to create a function we need to write a function
+declaration and a function definition.
+</p>
+
+<p>
+The function declaration is the function signature and a ; at the
+end. Declarations should go in header (.h) files.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">int Func( int a, int b );
+</pre>
+</div>
+
+<p>
+The definition includes the function signature but also a code
+block - denoted by opening and closing curly braces { }. Within this
+code block is where we define what the function does.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">int Func( int a, int b )
+{
+  return a * b + 1;
+}
+</pre>
+</div>
+
+<div class="LATEX" id="org619a33e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org238cb0c" class="outline-4">
+<h4 id="org238cb0c"><span class="section-number-4">4.2.1.</span> <b>Declaration in the header (.h) file</b></h4>
+<div class="outline-text-4" id="text-4-2-1">
+<p>
+When we create a header file, it should end with .h, though sometimes
+ends with .hpp (depending on the programmer's style.)
+</p>
+
+<p>
+The header must contain file guards:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _MY_FILE_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_MY_FILE_H</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">put code in here</span>
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+<p>
+You can use any label to replace <code>"_MY_FILE_H"</code>, but it should be unique for
+each file. The file guard prevents the compiler from reading the same code
+multiple times, and essentially thinking that you've written a bunch of
+duplicate code.
+</p>
+
+<p>
+Within the header file we put our function declarations:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _MY_FILE_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_MY_FILE_H</span>
+
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #ff00ff; font-weight: bold;">GetState</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">zipcode</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #ff00ff; font-weight: bold;">GetCurrencyType</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">country</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #ff00ff; font-weight: bold;">Quadratic1</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">b</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">c</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #ff00ff; font-weight: bold;">Quadratic2</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">b</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">c</span> <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+
+<p>
+If any of our function signatures have special data types like string we need
+to make sure to also include the appropriate library in the file as well.
+</p>
+
+
+<div class="LATEX" id="org151d024">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org3fa2bfc" class="outline-4">
+<h4 id="org3fa2bfc"><span class="section-number-4">4.2.2.</span> <b>Definition in the source (.cpp) file</b></h4>
+<div class="outline-text-4" id="text-4-2-2">
+<p>
+Function definitions should go in source files (.cpp files). Usually, there
+should be one source file for main(), and a separate source file for function
+definitions, based on some grouping.
+</p>
+
+<p>
+If you were splitting out reusable functions for doing math, you could create
+something like "Math.h" and "Math.cpp" to store those functions' declarations
+and definitions.
+</p>
+
+<p>
+The .cpp files don't need file guards, but you do need to include the
+corresponding header file that contains the functions' declarations. In
+Math.cpp you'd need:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #ff6347;">"Math.h"</span>
+</pre>
+</div>
+
+<p>
+As a program grows, you might have many different sets of files, so it's good
+to group things by similar functionality. Within the .cpp file,
+you <b>define</b> the functions.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #ff6347;">"Functions.h"</span>
+
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #ff00ff; font-weight: bold;">GetState</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">zipcode</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">if</span>      <span style="color: #93a8c6;">(</span> zipcode == <span style="color: #6a5acd;">64063</span> <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #ff6347;">"Lee's Summit"</span>; <span style="color: #93a8c6;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> zipcode == <span style="color: #6a5acd;">64138</span> <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #ff6347;">"Raytown"</span>; <span style="color: #93a8c6;">}</span>
+  <span style="color: #3a81c3; font-weight: bold;">else</span>                         <span style="color: #93a8c6;">{</span> <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #ff6347;">"UNKNOWN"</span>; <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">...etc...</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgdf29a76">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org0b20412" class="outline-3">
+<h3 id="org0b20412"><span class="section-number-3">4.3.</span> <b>Calling functions</b></h3>
+<div class="outline-text-3" id="text-4-3">
+<p>
+The third piece is the function call, when we are actually putting it into use
+in our code. The function call occurs from outside of the function, such as
+within main() (or, one function can call another function!)
+</p>
+
+<p>
+The function call is of this form:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">FunctionName( arg1, arg2, arg3 );
+</pre>
+</div>
+
+<p>
+Or, if the function returns data, we need to make sure to put the result
+somewhere. The data type of the variable you use to store the result should
+match the function's return type:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">result</span> = Sum<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">4</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+We can pass hard-coded literals in as the input, or we can pass in existing
+variables as the inputs.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">num1</span> = <span style="color: #6a5acd;">3</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">num2</span> = <span style="color: #6a5acd;">5</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">result</span> = Sum<span style="color: #8c8c8c;">(</span> num1, num2 <span style="color: #8c8c8c;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Two variables</span>
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">result2</span> = Sum<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">3</span> <span style="color: #8c8c8c;">)</span>;      <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Two int literals</span>
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">result3</span> = Sum<span style="color: #8c8c8c;">(</span> num1, <span style="color: #6a5acd;">3</span> <span style="color: #8c8c8c;">)</span>;   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">A variable and a literal</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org21cce21">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org5531756" class="outline-3">
+<h3 id="org5531756"><span class="section-number-3">4.4.</span> <b>Arguments vs. parameters</b></h3>
+<div class="outline-text-3" id="text-4-4">
+<p>
+Another key piece of terminology is parameters versus arguments.
+</p>
+
+<p>
+When we're declaring or defining a function and we have input variables in the
+signature, like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #ff00ff; font-weight: bold;">Sum</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">b</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Those two input variables a and b are known as parameters. When we're creating
+the function, we define the input parameters.
+</p>
+
+<p>
+When we're calling the function and passing in data - whether as a literal or a
+variable's data, like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">result</span> = Sum<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">result</span> = Sum<span style="color: #8c8c8c;">(</span> myNum1, myNum2 <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+The data being passed as input are called arguments.
+</p>
+
+<div class="LATEX" id="org8644a32">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org32a95a4" class="outline-4">
+<h4 id="org32a95a4"><span class="section-number-4">4.4.1.</span> <b>Pass-by-value</b></h4>
+<div class="outline-text-4" id="text-4-4-1">
+<p>
+When we create a parameter in our function and declare it as a normal variable,
+that parameter is <b>pass-by-value</b>. This means that a <b>copy</b> of the argument
+is made, and any changes to the parameter <i>within</i> the function will only
+exist within that function&#x2026; back out at the caller, the original argument
+will not have any changes.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">PassByValue</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">num</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Before assignment: "</span> &lt;&lt; num &lt;&lt; endl;
+    num = <span style="color: #6a5acd;">10</span>;
+    cout &lt;&lt; <span style="color: #ff6347;">"After assignment: "</span> &lt;&lt; num &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">number</span> = <span style="color: #6a5acd;">100</span>;
+
+    cout &lt;&lt; <span style="color: #ff6347;">"Before function: "</span> &lt;&lt; number &lt;&lt; endl;
+    PassByValue<span style="color: #93a8c6;">(</span> number <span style="color: #93a8c6;">)</span>;
+    cout &lt;&lt; <span style="color: #ff6347;">"After function: "</span> &lt;&lt; number &lt;&lt; endl;
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Within <code>main()</code>, the <code>number</code> variable will always be 100. In the function,
+<code>num</code> will start off with 100, but then be changed to 10. This change isn't
+preserved back out in <code>main()</code>.
+</p>
+
+<div class="LATEX" id="org554a168">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org57f2df0" class="outline-4">
+<h4 id="org57f2df0"><span class="section-number-4">4.4.2.</span> <b>Pass-by-reference</b></h4>
+<div class="outline-text-4" id="text-4-4-2">
+<p>
+We can also pass our arguments by-reference. To do this, in our function
+signature we mark the parameter's type with an ampersand, this marks it as
+"pass-by-reference":
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">PassByReference</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span>&amp; <span style="color: #FF0779; font-weight: bold;">num</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Before assignment: "</span> &lt;&lt; num &lt;&lt; endl;
+    num = <span style="color: #6a5acd;">10</span>;
+    cout &lt;&lt; <span style="color: #ff6347;">"After assignment: "</span> &lt;&lt; num &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+The function call from <code>main()</code> will look the same, but now any changes made
+to <code>num</code> within the function will be applied to <code>number</code> back out in
+<code>main()</code>.
+</p>
+
+<div class="LATEX" id="org716ede1">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgff55f12" class="outline-4">
+<h4 id="orgff55f12"><span class="section-number-4">4.4.3.</span> <b>Passing arrays</b></h4>
+<div class="outline-text-4" id="text-4-4-3">
+<p>
+When traditional arrays are passed to functions, they are automatically
+passed as a pointer. Any change made to the array <i>within the function</i> will
+be reflected back out at the caller level.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Setup</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">names</span><span style="color: #93a8c6;">[]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">size</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; size; i++ <span style="color: #93a8c6;">)</span>
+    <span style="color: #93a8c6;">{</span>
+        cout &lt;&lt; <span style="color: #ff6347;">"Enter name "</span> &lt;&lt; i &lt;&lt; <span style="color: #ff6347;">": "</span>;
+        getline<span style="color: #b0b1a3;">(</span> cin, names<span style="color: #97b098;">[</span>i<span style="color: #97b098;">]</span> <span style="color: #b0b1a3;">)</span>;
+    <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">names</span><span style="color: #93a8c6;">[</span><span style="color: #6a5acd;">3</span><span style="color: #93a8c6;">]</span>;
+    Setup<span style="color: #93a8c6;">(</span> names, <span style="color: #6a5acd;">3</span> <span style="color: #93a8c6;">)</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgd070770">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org73a4f75" class="outline-4">
+<h4 id="org73a4f75"><span class="section-number-4">4.4.4.</span> <b>Passing pointers</b></h4>
+<div class="outline-text-4" id="text-4-4-4">
+<p>
+We can also mark a parameter as a pointer-variable. This gives the parameter
+access to the <i>address</i> of the argument, so we can also change the original
+argument's value.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">PassPointer</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span>* <span style="color: #FF0779; font-weight: bold;">ptrNum</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Before assignment: "</span> &lt;&lt; *ptrNum &lt;&lt; endl;
+    *ptrNum = <span style="color: #6a5acd;">10</span>;
+    cout &lt;&lt; <span style="color: #ff6347;">"After assignment: "</span> &lt;&lt; *ptrNum &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">number</span> = <span style="color: #6a5acd;">100</span>;
+
+    cout &lt;&lt; <span style="color: #ff6347;">"Before function: "</span> &lt;&lt; number &lt;&lt; endl;
+    PassPointer<span style="color: #93a8c6;">(</span> &amp;number <span style="color: #93a8c6;">)</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Pass the address</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"After function: "</span> &lt;&lt; number &lt;&lt; endl;
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgb36aff6">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgb62c023" class="outline-4">
+<h4 id="orgb62c023"><span class="section-number-4">4.4.5.</span> <b>Summary: Ways to pass data to/from functions</b></h4>
+<div class="outline-text-4" id="text-4-4-5">
+<p>
+The following table illustrates different ways we can define our parameters,
+and what the goal is. "RT" means "Return Type", "T" is the "Type" of
+the parameter.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-left">Function</th>
+<th scope="col" class="org-left">Read</th>
+<th scope="col" class="org-left">Return</th>
+<th scope="col" class="org-left">Info</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">1.</td>
+<td class="org-left"><code>RT func( T X )</code></td>
+<td class="org-left">yes</td>
+<td class="org-left">no</td>
+<td class="org-left">Pass-by-value <code>X</code></td>
+</tr>
+
+<tr>
+<td class="org-right">2.</td>
+<td class="org-left"><code>RT func( const T&amp; X )</code></td>
+<td class="org-left">yes</td>
+<td class="org-left">no</td>
+<td class="org-left">Const pass-by-reference <code>X</code></td>
+</tr>
+
+<tr>
+<td class="org-right">3.</td>
+<td class="org-left"><code>RT func( T&amp; X )</code></td>
+<td class="org-left">yes</td>
+<td class="org-left">yes</td>
+<td class="org-left">Pass-by-reference <code>X</code></td>
+</tr>
+</tbody>
+</table>
+
+<ol class="org-ol">
+<li><code>X</code> is pass-by-value, which is fine for primitive data types like ints,
+floats, chars, and bools.</li>
+<li><code>X</code> is passed by const-reference because <code>X</code> is a mose sophisticated data
+type like a string or other class-based object. (Longer time to copy if
+passed by value.)</li>
+<li>The function can read from <code>X</code> but also overwrite its value and the change
+will be reflected back to the argument being passed to the function call.</li>
+</ol>
+
+
+<div class="LATEX" id="org93ab02a">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org3e4d98b" class="outline-3">
+<h3 id="org3e4d98b"><span class="section-number-3">4.5.</span> <b>Scope</b></h3>
+<div class="outline-text-3" id="text-4-5">
+<p>
+Variables have different life times. Where they exist in the program is known
+as its scope. A variable lives within the code block { } it is declared within,
+and does not exist outside of it.
+</p>
+
+<div class="LATEX" id="orgfebea48">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+For example, this variable <code>totalCats</code> will exist all throughout main():
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">totalCats</span> = <span style="color: #6a5acd;">10</span>;
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">...</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org69cfef5">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+And the variable quotient only exists within this if statement:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">num</span> = <span style="color: #6a5acd;">3</span>, <span style="color: #FF0779; font-weight: bold;">denom</span> = <span style="color: #6a5acd;">4</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> denom != <span style="color: #6a5acd;">0</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">quotient</span> = num / denom;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">...</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org328ee4f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+Variables can be used within code blocks that are inside their own code block
+and beneath where the variable is declared. Here, a can be used anywhere in
+main(), including in the if statement. b, however, can only be used within
+main() anywhere after its declaration. c can only be used inside the if
+statement it was declared within:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">a</span> = <span style="color: #6a5acd;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> a &lt; <span style="color: #6a5acd;">0</span> <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">c</span> = -a;
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">b</span> = <span style="color: #6a5acd;">2</span>;
+  cout &lt;&lt; b &lt;&lt; endl;
+
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">...</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgef273c2">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+Just like how a variable declared at the top of main() will exist throughout
+main(), the same is true for functions. If we declare a variable at the top,
+we can use it throughout the entire function - and, we can use the function's
+parameters anywhere within the function.
+</p>
+
+<p>
+But variables don't exist between functions. Something declared in one function
+cannot be used in another function. Variable names can, however, be reused in
+different scopes.
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org06bffde" class="outline-2">
+<h2 id="org06bffde"><span class="section-number-2">5.</span> <b>Common function errors:</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+When you're <b>declaring/defining</b> a function you specify data types - the return
+type and the parameters' data types. When you're <b>calling</b> a function,
+<b>you do not include data types!</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Works</td>
+<td class="org-left"><code>sqft = GetArea( room_width, room_length );</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Doesn't work</td>
+<td class="org-left"><code>sqft = GetArea( float room_width, float room_length );</code></td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgb49b50d">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+Functions <b>must have parentheses</b> <code>()</code>! If you're missing the parentheses,
+your program isn't going to call the function!
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Works</td>
+<td class="org-left"><code>DisplayMenu();</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Doesn't work</td>
+<td class="org-left"><code>DisplayMenu;</code></td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="org2395f61">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+If a function contains a <code>return</code> statement, then <b>you must store the returned
+data in a variable!</b> If you don't assign the return anywhere, it will be lost!
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">Works</td>
+<td class="org-left"><code>sqft = GetArea( room_width, room_length );</code></td>
+</tr>
+
+<tr>
+<td class="org-left">Doesn't work</td>
+<td class="org-left"><code>GetArea( room_width, room_length );</code></td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org242fb5d" class="outline-2">
+<h2 id="org242fb5d"><span class="section-number-2">6.</span> <b>Advanced function usage</b></h2>
+<div class="outline-text-2" id="text-6">
+</div>
+<div id="outline-container-org742fd65" class="outline-3">
+<h3 id="org742fd65"><span class="section-number-3">6.1.</span> <b>Default parameters</b></h3>
+<div class="outline-text-3" id="text-6-1">
+<p>
+When declaring a function, you can also set <b>default parameters</b>. These are
+the default values assigned to the parameters if the user doesn't pass anything
+in. The default parameters are <b>only specified in a function declaration</b> -
+NOT the definition!
+</p>
+
+<p>
+In this example, it could be a function that displays ingredients for a recipe,
+and by default the batch is set to 1.0 (one batch).
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">OutputIngredients</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">eggs</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">sugar</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">flour</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">batch</span> = <span style="color: #6a5acd;">1.0</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org065eaf1">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+The function could be called without passing in a batch:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Ingredients:"</span> &lt;&lt; endl;
+OutputIngredients<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">2.0</span>, <span style="color: #6a5acd;">3.5</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org596c723">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+Or they could pass a batch amount explicitly:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Ingredients:"</span> &lt;&lt; endl;
+OutputIngredients<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">2.0</span>, <span style="color: #6a5acd;">3.5</span>, <span style="color: #6a5acd;">0.5</span> <span style="color: #8c8c8c;">)</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">half batch</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org65fdfce">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+You can have multiple <b>default parameters</b> specified in your function
+declaration - but all variables with default values must go <i>after</i> any
+variables <i>without default values</i>.
+</p>
+
+<div class="LATEX" id="org74ea33e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgfaaf34e" class="outline-3">
+<h3 id="orgfaaf34e"><span class="section-number-3">6.2.</span> <b>Function Overloading</b></h3>
+<div class="outline-text-3" id="text-6-2">
+<p>
+In C++, you can also write multiple functions that have the <b>same name</b>, but a
+different <b>parameter list</b>. This is known as <b>function overloading</b>.
+</p>
+
+
+<p>
+Let's say you want to be able to sum numbers, and you make a version for floats
+and a version for integers:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">Sum</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">b</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> a + b;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #ff00ff; font-weight: bold;">Sum</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">a</span>, <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">b</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> a + b;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgc88995a">
+<p>
+\vspace{2cm}
+</p>
+
+</div>
+
+<p>
+You can write as many versions of the function as you like, so long as the
+function headers are <b>uniquely identifiable</b> to the compiler, which means:
+</p>
+
+<ul class="org-ul">
+<li>The functions have a different <b>amount</b> of parameters, or</li>
+<li>The <b>data types</b> of the parameters are different, or</li>
+<li>The parameters are in a <b>different order</b> (when mixing data types).</li>
+</ul>
+
+<p>
+These will become much more useful once we cover classes and objects.
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org1fe94d9" class="outline-2">
+<h2 id="org1fe94d9"><span class="section-number-2">7.</span> <b>Functions and structs</b></h2>
+<div class="outline-text-2" id="text-7">
+<p>
+Structs can also be passed to functions and returned from functions. Let's say
+we have a product struct:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Product</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+  <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">price</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">inStock</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+And we want some helper functions. Here are some example declarations:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Load1</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">Product</span>&amp; <span style="color: #FF0779; font-weight: bold;">prod</span>, <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">filename</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #ff00ff; font-weight: bold;">Load2</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">filename</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #FF0779; font-weight: bold;">prod</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+The first Load function takes a Product item as a pass-by-reference parameter,
+loads data from a text file, and updates that product parameter:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Load1</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">Product</span>&amp; <span style="color: #FF0779; font-weight: bold;">prod</span>, <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">filename</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span><span style="color: #93a8c6;">(</span> filename <span style="color: #93a8c6;">)</span>;
+  getline<span style="color: #93a8c6;">(</span> input, prod.name <span style="color: #93a8c6;">)</span>;
+  input &gt;&gt; prod.price;
+  input &gt;&gt; prod.inStock;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+In main(), we create a Product and then pass it in to that function:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #FF0779; font-weight: bold;">product1</span>;
+Load1<span style="color: #8c8c8c;">(</span> product1, <span style="color: #ff6347;">"product1.txt"</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+We pass this struct as "pass-by-reference" (denoted by the ampersand next to
+the parameter data type: <code>Product&amp;</code>) so that any changes we make to the
+object <i>within the function</i> will also be preserved <i>outside of the function</i>.
+If we didn't do this, the function would only have a <i>copy</i> of the object and
+not be making changes to the original item.
+</p>
+
+<div class="LATEX" id="org3ee9d45">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+The second load function doesn't take in a Product parameter but instead has a
+Product as its return type. It still loads data from a file but a Product is
+created within the function itself, and then returned with the return keyword:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #ff00ff; font-weight: bold;">Load2</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">filename</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #FF0779; font-weight: bold;">newProd</span>;
+  <span style="color: #ba2f59; font-weight: bold;">ifstream</span> <span style="color: #FF0779; font-weight: bold;">input</span><span style="color: #93a8c6;">(</span> filename <span style="color: #93a8c6;">)</span>;
+  getline<span style="color: #93a8c6;">(</span> input, newProd.name <span style="color: #93a8c6;">)</span>;
+  input &gt;&gt; newProd.price;
+  input &gt;&gt; newProd.inStock;
+  <span style="color: #3a81c3; font-weight: bold;">return</span> newProd;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+This time when we call the function, we need to call the function and assign its return value to our Product in main():
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #FF0779; font-weight: bold;">product2</span>;
+product2 = Load2<span style="color: #8c8c8c;">(</span> <span style="color: #ff6347;">"product2.txt"</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org52af6fb">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+The Display function takes in a pass-by-value Product and will display its
+contents to the screen in a clean way:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Display</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">Product</span> <span style="color: #FF0779; font-weight: bold;">prod</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; setw<span style="color: #93a8c6;">(</span> <span style="color: #6a5acd;">10</span> <span style="color: #93a8c6;">)</span> &lt;&lt; prod.name
+    &lt;&lt; setw<span style="color: #93a8c6;">(</span> <span style="color: #6a5acd;">1</span> <span style="color: #93a8c6;">)</span> &lt;&lt; <span style="color: #ff6347;">"$"</span>
+    &lt;&lt; setw<span style="color: #93a8c6;">(</span> <span style="color: #6a5acd;">9</span> <span style="color: #93a8c6;">)</span> &lt;&lt; prod.price
+    &lt;&lt; setw<span style="color: #93a8c6;">(</span> <span style="color: #6a5acd;">10</span> <span style="color: #93a8c6;">)</span> &lt;&lt; prod.inStock &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+The function can be called with any Product variables we've created:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">Display<span style="color: #8c8c8c;">(</span> product1 <span style="color: #8c8c8c;">)</span>;
+Display<span style="color: #8c8c8c;">(</span> product2 <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+With a function that is only meant to display contents to the screen, any
+reasonable person would assume that the "display" function isn't going to
+<i>also alter the data</i>. In this case, we can pass the Product item either as
+pass-by-value (make a copy) with <code>Product prod</code>, or we could pass it by
+const-reference, which would be the most efficient: <code>const Product&amp; prod</code>.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgcf3d420" class="outline-2">
+<h2 id="orgcf3d420"><span class="section-number-2">8.</span> <b>Functions and arrays</b></h2>
+<div class="outline-text-2" id="text-8">
+<p>
+Arrays can be passed into functions as well, and this can be useful for
+initializing array content, displaying array contents, or other operations.
+</p>
+
+<p>
+We can pass both traditional arrays and std::array objects to functions, and the
+parameter will look like a normal array declaration:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Function1</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">arr</span><span style="color: #93a8c6;">[</span><span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">size</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Function2</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">arr</span> <span style="color: #8c8c8c;">)</span>;
+<span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Function3</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">&gt;</span>&amp; <span style="color: #FF0779; font-weight: bold;">arr</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+When we call these functions and want to pass the array data, we just use the
+array name - no other information:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">testArray1</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">]</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">}</span>;
+Function1<span style="color: #8c8c8c;">(</span> testArray1, <span style="color: #6a5acd;">4</span> <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">testArray2</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">}</span>;
+Function2<span style="color: #8c8c8c;">(</span> testArray2 <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">testArray3</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">3</span> <span style="color: #8c8c8c;">}</span>;
+Function3<span style="color: #8c8c8c;">(</span> testArray3 <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org3a82932">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+<b>FUNCTION TEST 1:</b> In the example code for test 1, we create a traditional
+array and pass it into Function1:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">testArray1</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">]</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">1</span>, <span style="color: #6a5acd;">1</span> <span style="color: #8c8c8c;">}</span>;
+Function1<span style="color: #8c8c8c;">(</span> testArray1, <span style="color: #6a5acd;">4</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Function1 iterates through all the elements of the array and replaces each item:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Function1</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">arr</span><span style="color: #93a8c6;">[</span><span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">size</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; size; i++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    arr<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span> = i;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orge58335c">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+<b>FUNCTION TEST 2:</b> In the example code for test 2, we create a traditional
+array and pass it into Function2:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">testArray2</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">2</span>, <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">}</span>;
+Function2<span style="color: #8c8c8c;">(</span> testArray2 <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Function2 iterates through all the elements of the array and replaces each item:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Function2</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">arr</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; arr.size<span style="color: #b0b1a3;">()</span>; i++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    arr<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span> = i;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org5ed0d3e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<p>
+<b>FUNCTION TEST 3:</b> In the example code for test 3, we create a traditional
+array and pass it into Function3:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #8c8c8c;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">testArray3</span> = <span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">3</span>, <span style="color: #6a5acd;">3</span> <span style="color: #8c8c8c;">}</span>;
+Function3<span style="color: #8c8c8c;">(</span> testArray3 <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Function3 receives the array as pass-by-reference and iterates through all the
+elements of the array and replaces each item:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Function3</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">array</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">int</span>, <span style="color: #6a5acd;">4</span><span style="color: #93a8c6;">&gt;</span>&amp; <span style="color: #FF0779; font-weight: bold;">arr</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">size_t</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; arr.size<span style="color: #b0b1a3;">()</span>; i++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    arr<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span> = i;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:28</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

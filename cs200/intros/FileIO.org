@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:* Input file stream, output file stream, stream operator
@@ -29,10 +31,10 @@
 
 ----------------------------------------------------------------------
 
+* *Output streams*
+
 #+ATTR_LATEX: :width 0.3\textwidth
 [[file:../../images/bytopic/fstream/fileio.png]]
-
-* *Output streams*
 
 Saving data from our program and out to an external file is an
 important part of software. While we'll mostly be working with very

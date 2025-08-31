@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-23 Sat 16:03 -->
+<!-- 2025-08-30 Sat 21:28 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>CS200 - Intro - C++ programs</title>
@@ -195,16 +195,339 @@
 </style>
 <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 <link rel="icon" type="image/png" href="http://rachel.likespizza.com/web-assets/images/favicon-moose.png">
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
 </head>
 <body>
 <div id="content" class="content">
 <h1 class="title">CS200 - Intro - C++ programs</h1>
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org4f8c46e">1. <b>Computers and binary, humans and C++</b></a></li>
+<li><a href="#org3a2738a">2. <b>Contents of a starter C++ program</b></a></li>
+<li><a href="#org165a3ba">3. <b>Creating a program: Building source code into a program</b></a></li>
+<li><a href="#org66cad55">4. <b>Displaying text to the screen</b></a></li>
+<li><a href="#orgb275f04">5. <b>Programs with arguments</b></a></li>
+</ul>
+</div>
+</div>
 <p>
-<b>Overview:</b></p>
+<b>Overview:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b> Source code, codeblock, main() function, compile/build,
+standard library, cout, iostream, stream operator, arguments</li>
+<li><b>Terminal commands:</b>
+<ul class="org-ul">
+<li>Compile a source file: <code>g++ FILE.cpp -o PROGNAME.exe</code></li>
+<li>Run a compiled source file: <code>./PROGNAME.exe</code></li>
+<li>Run a compiled source file (with arguments): <code>./PROGNAME.exe arg1 arg2</code></li>
+</ul></li>
+<li><b>New code:</b>
+<ul class="org-ul">
+<li>Include a library: <code>#include &lt;LIBRARY&gt;</code></li>
+<li>Display text: <code>cout &lt;&lt; "Hello!" &lt;&lt; endl;</code></li>
+</ul></li>
+</ul>
+
+<hr />
+<div id="outline-container-org4f8c46e" class="outline-2">
+<h2 id="org4f8c46e"><span class="section-number-2">1.</span> <b>Computers and binary, humans and C++</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+Our computer's <b>CPU</b> only understand commands given to it as
+<b>binary codes</b> - strings of 1's and 0's, like this: Early programmers
+had to write their software using this machine code, though over time
+programming languages evolved.
+When we write <b>source code</b> these days, we write in a human-made,
+somewhat human-readable text, with specific grammars and rules to it.
+These source code files are <b>plaintext</b> - they're just simple text
+that can be opened in a text editor. We will be using VS Code as the
+editor where we will write our C++ source code.
+</p>
+
+
+<div id="orgacb068c" class="figure">
+<p><img src="../../images/reference/vscode-simpleprogram.png" alt="vscode-simpleprogram.png" />
+</p>
+</div>
+
+<p>
+Files on a computer use an <b>extention</b> to identify what <i>kind</i> of
+file it is, such as a <code>.jpg</code> for jpeg format images, <code>.mp3</code> for audio
+files, <code>.html</code> for website layouts.
+At minimum, a C++ program requires one file - a <code>.cpp</code> source file.
+Usually programs are bigger and contain multiple files, like .h
+header files as well as other .cpp source files. The file that
+contains the program starting point is usually named <code>main.cpp</code>,
+though this name is not required.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org3a2738a" class="outline-2">
+<h2 id="org3a2738a"><span class="section-number-2">2.</span> <b>Contents of a starter C++ program</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+The bare-minimum C++ program looks like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Code goes here</span>
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Every C++ program begins at a <code>main()</code> function.
+</p>
+
+<p>
+For now you can take this code for granted but you will understand
+it more as the class continues. But, some basic info:
+</p>
+
+<ul class="org-ul">
+<li>The <code>int main()</code> is the <b>function</b> that starts our program.</li>
+<li>The contents of the program must be between the opening curly
+brace <code>{</code> and
+the closing curly brace <code>}</code>. This region is known as <code>main()</code>'s
+<b>codeblock</b>.
+We will see more codeblocks (with { }) later in the class.</li>
+<li>The <code>return 0;</code> is where the program ends. 0 is returned for
+0 errors.</li>
+<li>Code we add will go after the <code>{</code> and before the return 0;.</li>
+</ul>
+
+<p>
+Additionally, C++ is case sensitive, so capitalization matters. Make
+sure you write <code>main()</code> in all lower case - <code>Main()</code> and <code>MAIN()</code> won't work!
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org165a3ba" class="outline-2">
+<h2 id="org165a3ba"><span class="section-number-2">3.</span> <b>Creating a program: Building source code into a program</b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+Remember that your computer <b>expects to read binary 1010101010</b>, and
+does not understand English or other human languages. When we're ready
+to run our C++ program, we need to run it through a program called a
+<b>compiler</b>.
+</p>
+
+<p>
+A <b>compiler</b> goes through your source code, generating binary code
+based on what you wrote. The end result is an <b>executable file</b>, also
+known as a <b>binary file</b>. This is the type of program where, if you
+double-click it on your computer, it will <i>run</i>.
+</p>
+
+<p>
+The compiler program we are using in class is called <code>g++</code> (or
+<code>MinGW</code>, which is a Windows port of g++). When we're ready to test
+out our code, we can open up a <b>terminal</b> in VS Code and enter the
+command:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">g++ main.cpp
+</pre>
+</div>
+
+<p>
+\vspace{0.5cm}
+</p>
+
+<p>
+We're telling the <code>g++</code> compiler program to convert our <code>main.cpp</code>
+source code file into an executable. By default, it will either
+generate <code>a.exe</code> (on Windows) or <code>a.out</code> (on Linux/Mac), but we can
+always rename our program, or we can tell g++ what to name our
+program in the same step:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">g++ main.cpp -o MyProgram.exe
+</pre>
+</div>
+
+<p>
+\vspace{0.5cm}
+</p>
+
+<p>
+Once we're ready to run our program, we would then launch it from
+the terminal like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">./MyProgram.exe
+</pre>
+</div>
+
+<p>
+\vspace{0.5cm}
+</p>
+
+<p>
+Though at the moment, this program does nothing except exit! :
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org66cad55" class="outline-2">
+<h2 id="org66cad55"><span class="section-number-2">4.</span> <b>Displaying text to the screen</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+In order to display text to the screen with our program, we need to
+include a library. A library is a set of pre-written code that can be
+used across multiple programs. C++ contains a standard library of
+pre-written code we can use. To gain access to the cout
+(<a href="https://www.stroustrup.com/bs_faq2.html#cout">character-output</a>) statement, we need to add this at the top of our
+C++ program file:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>
+</pre>
+</div>
+
+<p>
+After that, we can use the cout command to display text like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">std</span>::cout &lt;&lt; <span style="color: #ff6347;">"Hello!"</span>;
+</pre>
+</div>
+
+<p>
+The <code>std::</code> prefix stands for "STandarD", as in the C++ standard
+library. This command will display "Hello!" to the screen when the
+program is built and run.
+</p>
+
+<p>
+You can also add empty lines to the program using the endl (end-line)
+command:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">std</span>::cout &lt;&lt; <span style="color: #6a5acd;">std</span>::endl;
+</pre>
+</div>
+
+<p>
+And these commands can be chained together:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">std</span>::cout &lt;&lt; <span style="color: #ff6347;">"Hello!"</span> &lt;&lt; <span style="color: #6a5acd;">std</span>::endl &lt;&lt; <span style="color: #ff6347;">"World!"</span> &lt;&lt; <span style="color: #6a5acd;">std</span>::endl;
+</pre>
+</div>
+
+<p>
+The <code>&lt;&lt;</code> sign is known as the <b>output stream operator.</b>
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgb275f04" class="outline-2">
+<h2 id="orgb275f04"><span class="section-number-2">5.</span> <b>Programs with arguments</b></h2>
+<div class="outline-text-2" id="text-5">
+
+<div id="org91bac87" class="figure">
+<p><img src="../../images/reference/vscode-simpleargs.png" alt="vscode-simpleargs.png" />
+</p>
+<p><span class="figure-number">Figure 1: </span>The VS Code IDE with a code file on top and the terminal with the program running on the bottom, showing the order of the arguments.</p>
+</div>
+
+<p>
+Traditional command line programs may also take in program arguments
+as additional data to work with. We can also add program arguments to
+our programs. To do that, we need to add some additional information
+within main()'s parentheses - the parameter list:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">argCount</span>, <span style="color: #ba2f59; font-weight: bold;">char</span>* <span style="color: #FF0779; font-weight: bold;">arguments</span><span style="color: #93a8c6;">[]</span> <span style="color: #8c8c8c;">)</span>
+</pre>
+</div>
+
+<p>
+(Note: We can change the name of <code>argCount</code> and arguments to anything,
+so many programs use "<code>argc</code>" to stand for argument count and "<code>argv</code>"
+for the actual list of arguments.)
+</p>
+
+<p>
+For the time being, don't worry about "int", "char*", or "[ ]", but
+we will learn about these later. The arguments item is essentially a
+list of input items passed to the program. argCount will also contain
+the amount of arguments passed in. So, if a program is run like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">./program ONE two THREE
+</pre>
+</div>
+
+<p>
+Then it would have 4 total arguments (the program name counts as one),
+with "ONE" being argument #1, "two" being argument #2, and "THREE"
+being argument #3.
+</p>
+
+<p>
+We'll look at this more a little later after we cover variables.
+</p>
+</div>
+</div>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: Rachel Wil Sha "Moose" Singh</p>
-<p class="date">Created: 2025-08-23 Sat 16:03</p>
+<p class="date">Created: 2025-08-30 Sat 21:28</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

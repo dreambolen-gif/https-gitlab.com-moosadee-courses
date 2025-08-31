@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 * *Linear search*
 
 When we're searching for items in an */unsorted/ linear structure* there's not

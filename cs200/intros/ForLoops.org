@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:* Initialization, condition, update action
@@ -33,7 +35,7 @@ for ( int counter = 0; counter < 10; counter++ )
 }
 #+END_SRC
 
-** *Form of a for loop*
+* *Form of a for loop*
 The for loop takes this form:
 
 #+BEGIN_SRC form

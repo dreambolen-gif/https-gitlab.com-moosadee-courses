@@ -1,0 +1,1291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:27 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org17a2e32">1. <b>Storing data in variables</b></a></li>
+<li><a href="#orge0f4666">2. <b>Data types</b></a></li>
+<li><a href="#orgcefb877">3. <b>Declaring variables and assigning values to variables</b></a>
+<ul>
+<li><a href="#org9d34609">3.1. <b>Variable declaration</b></a></li>
+<li><a href="#orgc8b7713">3.2. <b>Variable assignment</b></a></li>
+<li><a href="#orgcb77c25">3.3. <b>Variable copying</b></a></li>
+<li><a href="#org0839924">3.4. <b>Variable initialization</b></a></li>
+<li><a href="#org1b4b723">3.5. <b>Additional information: Garbage!</b></a></li>
+<li><a href="#org6dc81d9">3.6. <b>Named constants</b></a></li>
+<li><a href="#org5005005">3.7. <b>Naming conventions</b></a></li>
+</ul>
+</li>
+<li><a href="#orgdfb2d25">4. <b>Basic operations on variables</b></a>
+<ul>
+<li><a href="#orgcd34911">4.1. <b>Outputting variable values</b></a></li>
+<li><a href="#org03818c9">4.2. <b>Inputting variable values</b></a></li>
+<li><a href="#org1d39628">4.3. <b>Math operations</b></a></li>
+<li><a href="#org4661164">4.4. <b>Compound operations</b></a></li>
+<li><a href="#org5b9b016">4.5. <b>String operations</b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<p>
+<b>Overview:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b> Variables, integers, floats, chars, booleans,
+strings, variable declaration, assignment, initialization,
+named constants, garbage data, arithmetic operators,
+compound operations, string concatenation, LHS, RHS, unsigned
+data types, literal, auto, unsigned, case sensitivity</li>
+<li><b>New code:</b>
+<ul class="org-ul">
+<li>Variable declaration: <code>TYPE VARNAME;</code></li>
+<li>Variable declaration and initialization: <code>TYPE VARNAME = VALUE;</code></li>
+<li>Variable assignment (after declaration): <code>VARNAME = VALUE;</code></li>
+<li>Variable assignment with math expression: <code>VARNAME = NUM1 + NUM2;</code></li>
+<li>Named constant declaration: <code>const TYPE NAME = VALUE;</code></li>
+<li>string literals must be written in double quotes "",
+char literals must be written in single quotes ''.</li>
+</ul></li>
+<li><b>Common errors:</b>
+<ul class="org-ul">
+<li>If you don't initialize a variable with a value, then it will
+contain <b>garbage</b> by default.</li>
+</ul></li>
+</ul>
+
+
+<hr />
+<div id="outline-container-org17a2e32" class="outline-2">
+<h2 id="org17a2e32"><span class="section-number-2">1.</span> <b>Storing data in variables</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="orgcc83223" class="figure">
+<p><img src="../../images/bytopic/variables/variables.png" alt="variables.png" />
+</p>
+</div>
+
+<p>
+<b>Variables</b> are named locations where we can store information.
+</p>
+
+<p>
+We use variables in programming as places to temporarily store data
+so that we can manipulate that data. We can have the user write to it
+via the keyboard, we can use files to write data to variables, we can
+do math operations or modify these variables, and we can print* them
+back out to the screen or a text file.
+(*Printing here meaning "display on the screen"; not to a printer.)
+</p>
+
+<p>
+When we're writing programs in C++, we need to tell our program what
+the <b>data type</b> of each variable is, and give each variable a
+<b>variable name</b> (aka identifier). When a variable is <b>declared</b>, a
+space in RAM is allocated to that variable and it can store its data
+there. That data can be manipulated or overwritten later as needed
+in the program.
+</p>
+
+<p>
+<b>Some examples of things we might store as variables:</b>
+</p>
+
+<ul class="org-ul">
+<li>A student's information:
+<ul class="org-ul">
+<li><code>string studentName</code>, the name of a student</li>
+<li><code>float studentGpa</code>, the GPA of that student</li>
+<li><code>int creditHoursCompleted</code>, the total amount of credit hours the
+student has completed</li>
+<li><code>bool activeStudent</code>, whether the student is an active student
+or not (e.g., graduated?)</li>
+</ul></li>
+<li>A store website's item listing:
+<ul class="org-ul">
+<li><code>string name</code>, the name of the product</li>
+<li><code>float price</code>, the price of the product</li>
+<li><code>int quantity</code>, how much of this product is in stock</li>
+</ul></li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orge0f4666" class="outline-2">
+<h2 id="orge0f4666"><span class="section-number-2">2.</span> <b>Data types</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+In C++, when we want to create a variable we need to tell the
+<b>compiler</b> what the <b>data type</b> of the variable is. Data types
+specify <b>what</b> is stored in the variable (whole numbers? numbers
+with decimal values? text? true/false values?). Each data type takes
+up a different amount of space in memory.
+</p>
+
+<p>
+Some of the common data types we'll use are:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left"><b>Data type</b></td>
+<td class="org-left"><b>Values</b></td>
+<td class="org-left"><b>Size</b></td>
+<td class="org-left"><b>Example code</b></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">char</td>
+<td class="org-left">single symbols - letters, numbers, anything</td>
+<td class="org-left">1 byte</td>
+<td class="org-left"><code>char currency = '$';</code></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">boolean</td>
+<td class="org-left"><code>true</code> or <code>false</code></td>
+<td class="org-left">1 byte</td>
+<td class="org-left"><code>bool savedGame = false;</code></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">integer</td>
+<td class="org-left">whole numbers</td>
+<td class="org-left">4 bytes</td>
+<td class="org-left"><code>int age = 100;</code></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">float</td>
+<td class="org-left">numbers w/ decimals</td>
+<td class="org-left">4 bytes</td>
+<td class="org-left"><code>float price = 9.95;</code></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">double</td>
+<td class="org-left">numbers w/ decimals</td>
+<td class="org-left">8 bytes</td>
+<td class="org-left"><code>double price = 1.95;</code></td>
+</tr>
+
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+
+<tr>
+<td class="org-left">string</td>
+<td class="org-left">any text, numbers, symbols, any length</td>
+<td class="org-left">4 bytes</td>
+<td class="org-left"><code>string password = "123secure";</code></td>
+</tr>
+</tbody>
+</table>
+
+<ul class="org-ul">
+<li><b>Floats</b> and <b>doubles</b> both store numbers with fractional (decimal)
+parts, but a double takes up <b>double the memory in RAM</b>, allowing
+to store more accurate fractional amounts. A <b>float</b> has 6 to 9
+digits of precision and a <b>double</b> has 15 to 18 digits of precision.
+(From <a href="https://www.learncpp.com/cpp-tutorial/floating-point-numbers/">https://www.learncpp.com/cpp-tutorial/floating-point-numbers/</a>)</li>
+<li><b>Boolean</b> data types store <b>true</b> and <b>false</b> values, but will also
+accept integer values when assigned. It will convert a value of <b>0</b>
+ to <b>false</b> and any other number to <b>true</b>.</li>
+<li><b>String</b> variables' values must be written within double quotes
+<code>"Hello!"</code></li>
+<li><b>Character</b> variables' values must be written within single quotes
+<code>'Z'</code></li>
+</ul>
+
+<p>
+<b>Additional information: Unsigned data types</b>
+</p>
+
+<p>
+Sometimes it doesn't make sense to store negative values in a
+variable - such as <i>speed</i> (which isn't directional, like velocity),
+the <i>size</i> of a list (can't have negative items), or <i>measurement</i>
+(can't have negative width). You can mark a variable as <code>unsigned</code>
+to essentially double its range (by getting rid of the negative side
+of values). For instance, a normal int can store values from
+-2,147,483,648 to 2,147,483,647, but if you mark it as unsigned,
+then your range is 0 to 4,294,967,295.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgcefb877" class="outline-2">
+<h2 id="orgcefb877"><span class="section-number-2">3.</span> <b>Declaring variables and assigning values to variables</b></h2>
+<div class="outline-text-2" id="text-3">
+</div>
+<div id="outline-container-org9d34609" class="outline-3">
+<h3 id="org9d34609"><span class="section-number-3">3.1.</span> <b>Variable declaration</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+When we're <b><b>declaring</b></b> a variable, it needs to follow one of
+these formats:
+</p>
+
+<p>
+<b>Declaration forms</b>
+</p>
+
+<ul class="org-ul">
+<li><code>DATATYPE VARIABLENAME;</code></li>
+<li><code>DATATYPE VARIABLENAME = VALUE;</code></li>
+<li><code>DATATYPE VAR1, VAR2, VAR3;</code></li>
+<li><code>DATATYPE VAR1 = VALUE1, VAR2 = VALUE2;</code></li>
+<li><code>DATATYPE VARIABLENAME{VALUE};</code> - Newer versions of C++</li>
+</ul>
+
+<p>
+The <b>data type</b> goes first, then the <b>variable name/identifier</b>, and
+if you'd like, you can also <b>assign a value</b> during the same step
+(though this is not required). Once a variable has been <b>declared</b>,
+you don't need to declare it again. This means you don't need to
+re-specify its data type when you're using it. Just address the
+variable by its name, and that's all.
+</p>
+
+<div class="LATEX" id="org10314db">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Code that uses integers to figure out how many candies
+each kid should get:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declaring variables and assigning values</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">totalCandies</span><span style="color: #8c8c8c;">{</span><span style="color: #6a5acd;">10</span><span style="color: #8c8c8c;">}</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">totalKids</span><span style="color: #8c8c8c;">{</span><span style="color: #6a5acd;">5</span><span style="color: #8c8c8c;">}</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">candiesPerKid</span><span style="color: #8c8c8c;">{</span>totalCandies / totalKids<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Reusing the same variables later on</span>
+totalCandies = <span style="color: #6a5acd;">100</span>;
+totalKids = <span style="color: #6a5acd;">10</span>;
+candiesPerKid = totalCandies / totalKids;
+</pre>
+</div>
+
+
+<div class="LATEX" id="orge8236b3">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Code to display the price plus tax to the user
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">price</span> = <span style="color: #6a5acd;">9.99</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">tax</span> = <span style="color: #6a5acd;">0.11</span>;
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Text output to the screen. Can do math within!</span>
+cout &lt;&lt; <span style="color: #ff6347;">"Please pay "</span> &lt;&lt; <span style="color: #8c8c8c;">(</span>price + price * tax<span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org971ecb4">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Additional information: Modern C++: <code>auto</code></b>
+</p>
+
+<p>
+In C++11 (from 2011) and later, you can use the keyword <code>auto</code> as the "data
+type" in your variable declaration that includes an assignment statement. When
+you use <code>auto</code>, it uses the assigned value to automatically figure out the
+variable's data type, so you don't have to explicitly define it:
+</p>
+
+<div class="LATEX" id="org1e99554">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Usage of <code>auto</code> keyword in modern C++
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">auto</span> <span style="color: #FF0779; font-weight: bold;">price</span> = <span style="color: #6a5acd;">9.99</span>;      <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">it's a double!</span>
+<span style="color: #3a81c3; font-weight: bold;">auto</span> <span style="color: #FF0779; font-weight: bold;">price2</span> = <span style="color: #6a5acd;">2.95f</span>;    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">it's a float!</span>
+<span style="color: #3a81c3; font-weight: bold;">auto</span> <span style="color: #FF0779; font-weight: bold;">player</span> = <span style="color: #ff6347;">'@'</span>;      <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">it's a char!</span>
+<span style="color: #3a81c3; font-weight: bold;">auto</span> <span style="color: #FF0779; font-weight: bold;">amount</span> = <span style="color: #6a5acd;">20</span>;       <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">it's an int!</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="org3ded467">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgc8b7713" class="outline-3">
+<h3 id="orgc8b7713"><span class="section-number-3">3.2.</span> <b>Variable assignment</b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+<b>Assignment forms</b>
+</p>
+
+<ul class="org-ul">
+<li><p>
+Stores the LITERAL value in VARIABLENAME:
+</p>
+
+<p>
+<code>VARIABLENAME = LITERAL;</code>
+</p></li>
+
+<li><p>
+Copies the value from VARIABLENAME2 to VARIABLENAME1.:
+</p>
+
+<p>
+<code>VARIABLENAME1 = VARIABLENAME2;</code>
+</p></li>
+</ul>
+
+<p>
+When assigning a <b>value</b> to a <b>variable</b>, the variable being
+assigned to always goes on the left-hand side ("LHS") of the equal
+sign =. The = sign is known here as the <b>assignment operator</b>.
+</p>
+
+<p>
+The item on the right-hand side ("RHS") will be the value stored in
+the variable specified on the LHS. This can be a <b>literal</b>
+(a hard-coded value) or it can be a different variable of the same data
+type, whose value you want to copy over.
+</p>
+
+
+
+<div class="LATEX" id="org8adea4b">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Assigning literal values to variables
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">price = <span style="color: #6a5acd;">9.99</span>;       <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">9.99 is a float literal</span>
+state = <span style="color: #ff6347;">"Kansas"</span>;   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">"Kansas" is a string literal</span>
+operation = <span style="color: #ff6347;">'+'</span>;    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">'+' is a char literal</span>
+</pre>
+</div>
+
+
+
+<div class="LATEX" id="org7d46649">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Copying student3's value to the bestStudent variable
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declare and initialize our variables</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">student1</span> = <span style="color: #ff6347;">"Hikaru"</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">student2</span> = <span style="color: #ff6347;">"Umi"</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">student3</span> = <span style="color: #ff6347;">"Fuu"</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">bestStudent</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Assignment statement</span>
+bestStudent = student3;
+</pre>
+</div>
+
+
+<div id="org4ac6d4a" class="figure">
+<p><img src="../../images/bytopic/variables/assignment.png" alt="assignment.png" />
+</p>
+</div>
+
+<div class="LATEX" id="org5d3ba5d">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgcb77c25" class="outline-3">
+<h3 id="orgcb77c25"><span class="section-number-3">3.3.</span> <b>Variable copying</b></h3>
+<div class="outline-text-3" id="text-3-3">
+<p>
+If you use two variables in an assignment statement, like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">bestStudent = myName;
+</pre>
+</div>
+
+<p>
+This will copy the value in <code>myName</code> and store that copy
+in <code>bestStudent</code>.
+</p>
+
+<div class="LATEX" id="orgba9ef3f">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org0839924" class="outline-3">
+<h3 id="org0839924"><span class="section-number-3">3.4.</span> <b>Variable initialization</b></h3>
+<div class="outline-text-3" id="text-3-4">
+<p>
+When we <b>declare a variable and give it a value in the same line</b>
+<b>of code</b>, that is called <i>initialization</i>. The equal sign <i>can</i> be
+used in this regard:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">productName</span> = <span style="color: #ff6347;">"Candybar"</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">productPrice</span> = <span style="color: #6a5acd;">3.25</span>;
+</pre>
+</div>
+
+<p>
+But with more modern C++, it's recommended that we use
+<i>braced initialization</i>:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">productName</span><span style="color: #8c8c8c;">{</span> <span style="color: #ff6347;">"Candybar"</span> <span style="color: #8c8c8c;">}</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">productPrice</span><span style="color: #8c8c8c;">{</span> <span style="color: #6a5acd;">3.25</span> <span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<p>
+You might see both of these ways used to initialize variables
+in <b>starter code</b>.
+</p>
+
+<div class="LATEX" id="org26fbd59">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org1b4b723" class="outline-3">
+<h3 id="org1b4b723"><span class="section-number-3">3.5.</span> <b>Additional information: Garbage!</b></h3>
+<div class="outline-text-3" id="text-3-5">
+<p>
+If a variable is not <i>initialized</i> with some value, it will have
+some <b>garbage value</b> assigned to it - whatever was left over in the
+memory space where it was created. This data isn't useful to us, and
+usually shows up as random large numbers (12734827), so it's good to
+make sure to <b>initialize</b> your variables!
+</p>
+
+<div class="LATEX" id="org0437228">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org6dc81d9" class="outline-3">
+<h3 id="org6dc81d9"><span class="section-number-3">3.6.</span> <b>Named constants</b></h3>
+<div class="outline-text-3" id="text-3-6">
+
+<div id="org9b9f871" class="figure">
+<p><img src="../../images/bytopic/variables/const.png" alt="const.png" />
+</p>
+</div>
+
+<p>
+Whenever you find yourself using a literal value in your assignment
+statements, you may want to think about whether you should replace it
+with a <b>named constant</b> instead.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">const CONSTNAME = LITERAL;
+</pre>
+</div>
+
+<p>
+A named constant looks like a variable when you declare it, but it
+also has the keyword const - meaning that the value can't change after
+its declaration.
+</p>
+
+<p>
+Let's say you wrote a program and hard-coded the tax rate:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Somewhere in the code...</span>
+totalPrice = cartTotal + <span style="color: #8c8c8c;">(</span> cartTotal * <span style="color: #6a5acd;">0.0948</span> <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Somewhere else in the code...</span>
+cout &lt;&lt; <span style="color: #6a5acd;">0.0948</span> &lt;&lt; <span style="color: #ff6347;">" sales tax"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+Then the tax rate changes later on. You would have to go into your
+program and search for "0.0948" and update all those places! Instead,
+it would have been easier to assign the tax rate ONCE to a named
+constant and referred to that instead:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Beginning of program somewhere...</span>
+<span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">SALES_TAX</span> = <span style="color: #6a5acd;">0.0948</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Somewhere in the code...</span>
+totalPrice = cartTotal + <span style="color: #8c8c8c;">(</span>cartTotal * SALES_TAX<span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Somewhere else in the code...</span>
+cout &lt;&lt; SALES_TAX &lt;&lt; <span style="color: #ff6347;">" sales tax"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+If you ever find yourself using the same literal multiple times in
+your program, then perhaps consider replacing it with a named constant.
+</p>
+
+<div class="LATEX" id="org9029337">
+<p>
+\newpage
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org5005005" class="outline-3">
+<h3 id="org5005005"><span class="section-number-3">3.7.</span> <b>Naming conventions</b></h3>
+<div class="outline-text-3" id="text-3-7">
+
+<div id="org6aa088d" class="figure">
+<p><img src="../../images/bytopic/variables/varnames.png" alt="varnames.png" />
+</p>
+</div>
+
+<p>
+While you can <i>generally</i> name a variable whatever you'd like, you
+still need to adhere to the syntax rules of the C++ language.
+In particular:
+</p>
+
+<ul class="org-ul">
+<li>Names can only contain <b>letters (upper- and lower-case)</b>,
+<b>numbers</b>, and <b>underscores</b>.</li>
+<li><b>Spaces are not allowed in a variable name!</b></li>
+<li>Names cannot start with a number.</li>
+<li>A name cannot be a <b>keyword</b> in C++, a name reserved for something
+else in the language, such as <code>void</code>, <code>if</code>, <code>int</code>, etc.</li>
+</ul>
+
+<p>
+There are also <b>naming conventions</b> used so that variables (and later
+on functions and structs/classes) have a consistent naming scheme:
+</p>
+
+<ul class="org-ul">
+<li>Variables:
+<ul class="org-ul">
+<li>One common style is <code>lowerFirstLetterThenUpperCase</code> for variable
+names - this is called <b>Camel Case</b>.</li>
+<li>Another style you might see in C++ code is <code>all_lower_with_underscores</code>.</li>
+<li>You might see both of these styles in my starter code or examples,
+but I try to stick to <i>one style</i> for a program.
+You should also choose one and stay consistent in each program.</li>
+</ul></li>
+<li>Named constants:
+<ul class="org-ul">
+<li>It is customary to give your named constants names in ALL CAPS,
+using underscores (<code>_</code>) to separate words.
+For example: <code>TOTAL_STUDENTS</code>, <code>OP_TAX_RATE</code>, etc.</li>
+</ul></li>
+</ul>
+
+<p>
+Everything in C++ is <b>case sensitive</b>, which means if you name a
+variable <code>username</code>, it will be a different variable from one named
+<code>userName</code> (or if you type "userName" when the variable is called
+"username," the compiler will complain at you because it doesn't know
+what you mean).
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgdfb2d25" class="outline-2">
+<h2 id="orgdfb2d25"><span class="section-number-2">4.</span> <b>Basic operations on variables</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+Now that you have variables available in your program to play with, what can
+you even do with them?
+</p>
+</div>
+<div id="outline-container-orgcd34911" class="outline-3">
+<h3 id="orgcd34911"><span class="section-number-3">4.1.</span> <b>Outputting variable values</b></h3>
+<div class="outline-text-3" id="text-4-1">
+<p>
+Using the <code>cout</code> (character-out) statement, you can display text to
+the screen with string literals:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Hello, world!"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+But you can also display the values stored within variables, simply
+by using the variable's name:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; myUsername &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+You can also chain as many literals, variables, and commands together
+as long as they have the output stream operator <code>&lt;&lt;</code> in-between.
+</p>
+
+<div class="LATEX" id="orgeafab32">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Displaying multiple string literals and variable values
+in one <code>cout</code> statement
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Student: "</span> &lt;&lt; name
+     &lt;&lt; endl &lt;&lt; <span style="color: #ff6347;">"GPA: "</span> &lt;&lt; gpa
+     &lt;&lt; endl &lt;&lt; <span style="color: #ff6347;">"Year: "</span> &lt;&lt; year &lt;&lt; endl &lt;&lt; endl;
+</pre>
+</div>
+
+
+<div class="LATEX" id="org62b8be8">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+
+<div class="LATEX" id="org636c63d">
+<p>
+vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org03818c9" class="outline-3">
+<h3 id="org03818c9"><span class="section-number-3">4.2.</span> <b>Inputting variable values</b></h3>
+<div class="outline-text-3" id="text-4-2">
+<p>
+We can use the <code>cin</code> (character-in) statement to get the user to
+enter something on the keyboard and store that data into a variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">gpa</span>;
+cin &gt;&gt; gpa;
+</pre>
+</div>
+
+<p>
+<code>cin &gt;&gt;</code> can be used on strings, but it will not read anything after
+a space. Instead, we use the <code>getline</code> function to read whole lines
+of text into <code>string</code> variables:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">oneLine</span>;
+getline<span style="color: #8c8c8c;">(</span> cin, oneLine <span style="color: #8c8c8c;">)</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">oneWord</span>;
+cin &gt;&gt; oneWord;
+</pre>
+</div>
+
+<p>
+There will be more information on input and output in a later section.
+</p>
+
+<div class="LATEX" id="org3af8f81">
+<p>
+vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org1d39628" class="outline-3">
+<h3 id="org1d39628"><span class="section-number-3">4.3.</span> <b>Math operations</b></h3>
+<div class="outline-text-3" id="text-4-3">
+
+<div id="orgca2b983" class="figure">
+<p><img src="../../images/bytopic/variables/mathoperators.png" alt="mathoperators.png" />
+</p>
+</div>
+
+<p>
+With variables with numeric data types (ints, floats, doubles), we
+can do arithmetic with the +, -, *, and / operators.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Symbol</th>
+<th scope="col" class="org-left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><code>+</code></td>
+<td class="org-left">Addition</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>-</code></td>
+<td class="org-left">Subtraction</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>*</code></td>
+<td class="org-left">Multiplication</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>/</code></td>
+<td class="org-left">Division</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+<b>Make sure to put the result somewhere!</b>
+When you do a math operation and you want to use the result elsewhere
+in the program, make sure you're storing the result in a variable via
+an assignment statement! If you just do this, nothing will happen:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">totalCats + <span style="color: #6a5acd;">1</span>;
+</pre>
+</div>
+
+<p>
+You can use an assignment statement to store the result in a new variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">newCatTotal = totalCats + <span style="color: #6a5acd;">1</span>;
+</pre>
+</div>
+
+<p>
+Or overwrite the variable you're working with:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">totalCats = totalCats + <span style="color: #6a5acd;">1</span>;
+</pre>
+</div>
+
+
+<div id="orgabc747c" class="figure">
+<p><img src="../../images/bytopic/variables/cats.png" alt="cats.png" />
+</p>
+</div>
+
+<div class="LATEX" id="org20ab234">
+<p>
+vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org4661164" class="outline-3">
+<h3 id="org4661164"><span class="section-number-3">4.4.</span> <b>Compound operations</b></h3>
+<div class="outline-text-3" id="text-4-4">
+<p>
+There are also shortcut operations you can use to quickly do some
+math and overwrite the original variable. This works with each of the
+arithmetic operations:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Long way:</span>
+totalCats = totalCats + <span style="color: #6a5acd;">5</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Compound operation:</span>
+totalCats += <span style="color: #6a5acd;">5</span>;
+</pre>
+</div>
+
+<p>
+<b>Other shorthand:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Description</th>
+<th scope="col" class="org-left">Long version</th>
+<th scope="col" class="org-left">Short 1</th>
+<th scope="col" class="org-left">Short 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Increment</td>
+<td class="org-left">x = x + 1;</td>
+<td class="org-left">x += 1;</td>
+<td class="org-left">x++; OR ++x;</td>
+</tr>
+
+<tr>
+<td class="org-left">Increment</td>
+<td class="org-left">x = x + 2;</td>
+<td class="org-left">x += 2;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">Decrement</td>
+<td class="org-left">x = x - 1;</td>
+<td class="org-left">x -= 1;</td>
+<td class="org-left">x&#x2013;; OR &#x2013;x;</td>
+</tr>
+
+<tr>
+<td class="org-left">Decrement</td>
+<td class="org-left">x = x - 2;</td>
+<td class="org-left">x -= 2;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">Multiply</td>
+<td class="org-left">x = x * 2;</td>
+<td class="org-left">x *= 2;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">Divide</td>
+<td class="org-left">x = x / 2;</td>
+<td class="org-left">x /= 2;</td>
+<td class="org-left">&#xa0;</td>
+</tr>
+</tbody>
+</table>
+
+
+<div class="LATEX" id="org738a6f1">
+<p>
+vspace{0.5cm}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org5b9b016" class="outline-3">
+<h3 id="org5b9b016"><span class="section-number-3">4.5.</span> <b>String operations</b></h3>
+<div class="outline-text-3" id="text-4-5">
+<p>
+Strings have some special operations you can do on them. You can
+also see a list of functions supported by strings here: C++ String
+Reference (We will cover more with strings in a later part).
+</p>
+
+<p>
+<b>Concatenating strings</b>
+</p>
+
+<p>
+You can use the <code>+</code> symbol to combine strings together. When used
+in this context, the + sign is called the concatenation operator.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">type</span> = <span style="color: #ff6347;">"pepperoni"</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">food</span> = <span style="color: #ff6347;">"pizza"</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Creates the string "pepperoni pizza"</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">order</span> = type + <span style="color: #ff6347;">" "</span> + food;
+</pre>
+</div>
+
+<p>
+<b>Letter-of-the-string</b>
+</p>
+
+<p>
+You can also use the subscript operator <code>[ ]</code> (more on this when we
+cover arrays) to access a letter at some position in the string.
+Note that in C++, the position starts at 0, not 1.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">food</span> = <span style="color: #ff6347;">"pizza"</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">letter1</span> = food<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Stores 'p'</span>
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">letter2</span> = food<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">1</span><span style="color: #8c8c8c;">]</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Stores 'i'</span>
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">letter3</span> = food<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">2</span><span style="color: #8c8c8c;">]</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Stores 'z'</span>
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">letter4</span> = food<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">3</span><span style="color: #8c8c8c;">]</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Stores 'z'</span>
+<span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">letter5</span> = food<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">]</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Stores 'a'</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:27</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

@@ -16,24 +16,6 @@
 #+LATEX_HEADER: \titleformat {\subsection}[display]{\bfseries\Large\itshape}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=sectionheader,linecolor=sectionheader] \thesubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 #+LATEX_HEADER: \titleformat {\subsubsection}[display]{\bfseries\normalsize}{ }{0.5em}{  \begin{mdframed}[backgroundcolor=subheader,linecolor=subheader] \thesubsubsection. \vspace{1ex} }[ \vspace{-0.5ex} \end{mdframed}  ]
 
-# --------------------------------------------------------------------
-# VARIABLES - CS 200 on Tuesdays/Thursdays
-#+LATEX_HEADER: \def\weekI{\texttt{AUG 26}}
-#+LATEX_HEADER: \def\weekII{\texttt{SEP 02}}
-#+LATEX_HEADER: \def\weekIII{\texttt{SEP 09}}
-#+LATEX_HEADER: \def\weekIV{\texttt{SEP 16}}
-#+LATEX_HEADER: \def\weekV{\texttt{SEP 23}}
-#+LATEX_HEADER: \def\weekVI{\texttt{SEP 30}}
-#+LATEX_HEADER: \def\weekVII{\texttt{OCT 07}}
-#+LATEX_HEADER: \def\weekVIII{\texttt{OCT 14}}
-#+LATEX_HEADER: \def\weekIX{\texttt{OCT 21}}
-#+LATEX_HEADER: \def\weekX{\texttt{OCT 28}}
-#+LATEX_HEADER: \def\weekXI{\texttt{NOV 04}}
-#+LATEX_HEADER: \def\weekXII{\texttt{NOV 11}}
-#+LATEX_HEADER: \def\weekXIII{\texttt{NOV 18}}
-#+LATEX_HEADER: \def\weekXIV{\texttt{NOV 25}}
-#+LATEX_HEADER: \def\weekXV{\texttt{DEC 02}}
-#+LATEX_HEADER: \def\weekXVI{\texttt{DEC 09}}
 
 # --------------------------------------------------------------------
 # STYLING
@@ -49,9 +31,6 @@
 #+LATEX_HEADER: \newcommand{\icoPRJ}{\includegraphics[width=16px]{../images/icons/project.png}\ }
 #+LATEX_HEADER: \newcommand{\icoLAB}{\includegraphics[width=16px]{../images/icons/lab.png}\ }
 #+LATEX_HEADER: \newcommand{\icoHYA}{\includegraphics[width=16px]{../images/icons/wave.png}\ }
-
-# --------------------------------------------------------------------
-# VARIABLES - CS 200 on Tuesdays/Thursdays
 
 --------------------------------------------------------------------
 # - *I will be updating this book with semester content as the semester
@@ -73,20 +52,24 @@
 #+BEGIN_LATEX
 \newpage
 #+END_LATEX
+
 * Fall 2025
 
 ** Navigating the course and this book
 #+INCLUDE: "../share/course-nav.org"
 \newpage
 
-** Tentative schedule
-#+INCLUDE: "schedule.org"
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
 
 ** Syllabus
 #+INCLUDE: "syllabus.org"
 
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
+
 ** JCCC resources for students
 #+INCLUDE: "../share/resources.org"
 
@@ -94,44 +77,517 @@
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
 # --------------------------------------------------------------------
-\newpage
-* Weekly directory
-** Week 01 (*\weekI*) \unitA
 
-\dirsection{Before class}
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+* Weekly directory
+** Week 01 (AUG 26) Unit 01: Welcome, high-level overview
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
 
 #+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
-| [[*Syllabus][Textbook jump]  | Syllabus                                                |
+| [[*Syllabus][Textbook jump]                         | Syllabus                                                |
 | [[*U01 Intro 1: Welcome to CS 200!][Textbook jump]] | U01 Intro 1 \icoNEW Welcome to CS 200! (HyFlex section) |
-| On Canvas     | U01 Discussion 1 \icoHYA Introductions!                 |
-| On Canvas     | U01 Setup \icoSET Gitlab username                       |
+| On Canvas                                           | U01 Discussion 1 \icoHYA Introductions!                 |
+| On Canvas                                           | U01 Setup \icoSET Gitlab username                       |
 
-\dirsection{Tuesday}
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
 
 #+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
 | In-class | Course overview and discussion (Syllabus)                         |
 | In-class | U01 Discussion 2 \icoTLD Study skills and course success overview |
 | In-class | U01 Intro 2 \icoNEW High-level overview                           |
 
-\dirsection{Thursday}
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
 
 #+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
 | In-class      | Looking at APIs                    |
 | In-class      | UML overview                       |
 | Textbook jump | U01 Project \icoPRJ Design (CS200) |
 
-# --------------------------------------------------------------------
-# --------------------------------------------------------------------
-# --------------------------------------------------------------------
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
+
+** Week 02 (SEP 02) Unit 02: Tools setup, programs, variables, and input/output
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 03 (SEP 08) Unit 03: Control flow - Branching and looping
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 04 (SEP 16) Unit 04: Structs
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 05 (SEP 23) Unit 05: Strings and File I/O
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 06 (SEP 30) Break week!
+I'll still be in class, but no new topics and nothing due this week.
+
+
+** Week 07 (OCT 7) Unit 06: Arrays and vectors
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 08 (OCT 14) Unit 07: Pointers and dynamic arrays
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 09 (OCT 21) Unit 08: Functions
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 10 (OCT 21) Unit 09: Classes
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 11 (OCT 28) Unit 10: Inheritance and composition
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 12 (NOV 04) Unit 11: Search and sort algorithms
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+** Week 13 (NOV 11) Unit 12: Recursion basics
+
+*Before class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Tuesday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+*Thursday class*
+
+#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
+| Links           | Item                                    |
+|-----------------+-----------------------------------------|
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+
+
+
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+# --------------------------------------------------------------------
+
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
 * Assignment documentation
+
+# ------------------------------------------------------------------ Intros
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
 
 ** Concept introductions
 
 *** U01 Intro 1: Welcome to CS 200!
 #+INCLUDE:"../share/intros/RWCourse.org"
-\newpage
 
-*** U01 Intro 2: High-level overview
-#+INCLUDE:"intros/HighLevelOverview.org"
+# *** U01 Intro 2: High-level overview
+# #+INCLUDE:"intros/HighLevelOverview.org"
+
+#+BEGIN_LATEX
 \newpage
+#+END_LATEX
+
+*** U02 Intro 1: main() - Structure of a C++ program
+#+INCLUDE: "intros/CPPBasics_1_main.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U02 Intro 2: Variables and data types
+#+INCLUDE: "intros/CPPBasics_2_Variables.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U02 Intro 3: =cout= - Displaying text out to the screen
+#+INCLUDE: "intros/CPPBasics_3_cout.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U02 Intro 4: =cin= - Getting text input from the keyboard
+#+INCLUDE: "intros/CPPBasics_3_cin.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U02 Intro 5: Program arguments
+#+INCLUDE: "intros/ProgramArguments.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U03 Intro 1: Boolean logic
+#+INCLUDE: "intros/BooleanLogic.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U03 Intro 2: If/else if/else statements
+#+INCLUDE: "intros/IfStatements.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U03 Intro 3: Switch statements
+#+INCLUDE: "intros/SwitchStatements.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U03 Intro 4: While loops
+#+INCLUDE: "intros/WhileLoops.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U03 Intro 5: For loops
+#+INCLUDE: "intros/ForLoops.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U04 Intro 1: Structs
+#+INCLUDE: "intros/Structs.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U05 Intro 1: String library
+#+INCLUDE: "intros/Strings.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U05 Intro 2: File I/O
+#+INCLUDE: "intros/FileIO.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U06 Intro 1: Traditional arrays and storing lists of data
+#+INCLUDE: "intros/TraditionalArrays.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U06 Intro 2: STL Arrays and STL Vectors
+#+INCLUDE: "intros/STLArraysVectors.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U07 Intro 1: Pointers and memory
+#+INCLUDE: "../share/intros/PointerBasics.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U07 Intro 2: Dynamic arrays
+#+INCLUDE: "intros/DynamicArrays.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U08 Intro 1: Function
+#+INCLUDE: "intros/Functions.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U09 Intro 1: Object Oriented Programming
+#+INCLUDE: "intros/OOPandUML.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U09 Intro 2: Class basics
+#+INCLUDE: "intros/Classes.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U10 Intro 1: Composition and Inheritance with classes
+#+INCLUDE: "intros/Inheritance.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U11 Intro 1: Searching algorithms
+#+INCLUDE: "intros/Search.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U11 Intro 2: Sorting algorithms
+#+INCLUDE: "intros/Sort.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+*** U12 Intro 1: Recursion basics
+#+INCLUDE: "../share/intros/RecursionBasics.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
+
+
+

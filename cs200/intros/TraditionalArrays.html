@@ -1,0 +1,1701 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:29 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9256c94">1. <b>Array basics - what are arrays?</b></a></li>
+<li><a href="#org59a33e1">2. <b>Declaring traditional (C-style) arrays</b></a>
+<ul>
+<li><a href="#org0a79565">2.1. <b>Size must be known at compile-time</b></a></li>
+<li><a href="#org73ef8a2">2.2. <b>A variable to store the # of items in the array</b></a></li>
+<li><a href="#org490676f">2.3. <b>Array data types</b></a></li>
+</ul>
+</li>
+<li><a href="#org2113763">3. <b>Accessing elements of an array</b></a>
+<ul>
+<li><a href="#org33fd6a0">3.1. <b>Valid indices</b></a></li>
+<li><a href="#org735ac65">3.2. <b>Accessing array elements via index</b></a></li>
+</ul>
+</li>
+<li><a href="#org296a521">4. <b>Arrays and memory</b></a></li>
+<li><a href="#orgdd5bc60">5. <b>Array management functionality</b></a>
+<ul>
+<li><a href="#org1f0ea4d">5.1. <b>Storing array size and item count</b></a></li>
+<li><a href="#org9633658">5.2. <b>Accessing indices with variables</b></a>
+<ul>
+<li><a href="#orge174774">5.2.1. <b>Design pattern: Asking the user to enter all elements</b></a></li>
+<li><a href="#org42a091a">5.2.2. <b>Code pattern: Displaying all items in an array</b></a></li>
+<li><a href="#org75e743c">5.2.3. <b>Clear array</b></a></li>
+</ul>
+</li>
+<li><a href="#orgb8692ae">5.3. <b>Add new element to array</b></a></li>
+</ul>
+</li>
+<li><a href="#org401b79f">6. <b>Parallel arrays</b></a></li>
+<li><a href="#orgded5f84">7. <b>Multidimensional arrays</b></a>
+<ul>
+<li><a href="#org4262820">7.1. <b>Displaying all the elements of a 2D array</b></a></li>
+<li><a href="#orgca0a051">7.2. <b>Example: Declaring a 2D and a 3D array</b></a></li>
+</ul>
+</li>
+<li><a href="#orgf61adf4">8. <b>Arrays with Functions: Arrays as arguments</b></a></li>
+</ul>
+</div>
+</div>
+<p>
+<b>Overview:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b> Index, element, array, subscript operator,
+initializer list, parallel arrays, multidimensional arrays</li>
+<li><b>Concepts:</b>
+<ul class="org-ul">
+<li>Why must an array's size be CONSTANT and known at compile-time?</li>
+<li>Minimum and maximum valid indices of an array given a size is&#x2026;</li>
+<li>With a traditional array, we need to create separate variables
+and named constants to store <b>array size</b> and
+<b>total items stored in the array</b> if we want to work with these
+numbers. Why?</li>
+<li>How do you use an integer variable to access an element of an
+array at some index?</li>
+<li>How do you use a for loop to iterate over a 1D array? A 2D array?</li>
+</ul></li>
+<li><b>New code:</b>
+<ul class="org-ul">
+<li>Declare a traditional array: <code>TYPE ARRNAME[SIZE];</code></li>
+<li>Declare an array with an initializer list: <code>TYPE ARRNAME[] = { ITEM1, ITEM2, ITEM3 };</code></li>
+<li>Access an element of the array at index 0: <code>ARRNAME[0]</code></li>
+<li>Display the item at element 2: <code>cout &lt;&lt; ARRNAME[2];</code></li>
+</ul></li>
+</ul>
+
+<hr />
+<div id="outline-container-org9256c94" class="outline-2">
+<h2 id="org9256c94"><span class="section-number-2">1.</span> <b>Array basics - what are arrays?</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+In C++, arrays are a built-in way to store a series of similar data
+all under one name.
+Before now, if we wanted to store a list of students in a class (or
+similar kind of data), we would have to declare a bunch of separate
+variables and write the same code over and over to manage it:
+</p>
+
+<p>
+<b>Example:</b> Creating separate variables for three students and
+creating 3 different prompts and inputs for each variable
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">student1</span>, <span style="color: #FF0779; font-weight: bold;">student2</span>, <span style="color: #FF0779; font-weight: bold;">student3</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter student 1 name: "</span>;
+cin &gt;&gt; student1;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter student 2 name: "</span>;
+cin &gt;&gt; student2;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter student 3 name: "</span>;
+cin &gt;&gt; student3;
+</pre>
+</div>
+
+<p>
+This would quickly become unmanageable if you were writing a program
+with tens, hundreds, or thousands of students stored in it. Instead, we can make use of
+<b>arrays</b> to store a series of related data together.
+</p>
+
+<div class="LATEX" id="orged656e0">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Creating an array and asking the user to enter a value for every
+element of the array
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">100</span><span style="color: #8c8c8c;">]</span>;
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; <span style="color: #6a5acd;">100</span>; i++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Enter student "</span> &lt;&lt; <span style="color: #93a8c6;">(</span>i+<span style="color: #6a5acd;">1</span><span style="color: #93a8c6;">)</span> &lt;&lt; <span style="color: #ff6347;">" name: "</span>;
+  cin &gt;&gt; student<span style="color: #93a8c6;">[</span>i<span style="color: #93a8c6;">]</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Arrays allow us to operate on the same name (e.g., <code>student</code>), but addressing
+different <b>elements</b> of the array with an <b>index</b> number. This way, we can
+write code to act on the data <i>once</i>, just modifying that index to work with
+different pieces of data.
+</p>
+
+<div class="LATEX" id="org7f630d9">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example: student array of size 4:</b>
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Element</b></th>
+<th scope="col" class="org-right">Rai</th>
+<th scope="col" class="org-right">Anuj</th>
+<th scope="col" class="org-right">Rebekah</th>
+<th scope="col" class="org-right">Rose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>Index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Each item in the array has a corresponding <b>index</b> marking its position in the
+list, with 0 being the first value. If an array is of size \(n\), then the valid
+indices are 0 through \(n-1\).
+</p>
+
+<p>
+An <b>element</b> is the information stored at that index position, which is
+essentially a single variable in an array of variables.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org59a33e1" class="outline-2">
+<h2 id="org59a33e1"><span class="section-number-2">2.</span> <b>Declaring traditional (C-style) arrays</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+In C++, we declare an array similarly to how we declare a variable, except
+that we need to specify an array <b>size</b> during declaration:
+</p>
+
+<div class="LATEX" id="org767a286">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Declaring an array of strings of size 100
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">An array of size 100</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">100</span><span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+Or, if we already have data to put into it, we can initialize it with an
+<b>initializer list</b>. Then the array will be sized at however many items you
+give it.
+</p>
+
+<div class="LATEX" id="org33ad38f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Declaring an array of strings, initializing the data with an
+initializer list
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">An array of size 4</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[]</span> = <span style="color: #8c8c8c;">{</span><span style="color: #ff6347;">"Rai"</span>, <span style="color: #ff6347;">"Anuj"</span>, <span style="color: #ff6347;">"Rebekah"</span>, <span style="color: #ff6347;">"Rose"</span><span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org491293f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org0a79565" class="outline-3">
+<h3 id="org0a79565"><span class="section-number-3">2.1.</span> <b>Size must be known at compile-time</b></h3>
+<div class="outline-text-3" id="text-2-1">
+<p>
+Traditional C-style arrays must have its size be defined during its declaration
+and the array <b>cannot</b> be resized during the program's execution. Because the
+array size can't change, and because we may need to know the size of the array
+throughout the program, we will generally use a <b>named constant</b> to store the
+size of the array.
+</p>
+
+<div class="LATEX" id="orgd3b3297">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Using a named constant integer and using it to define how many
+elements are in a new array
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">MAX_STUDENTS</span> = <span style="color: #6a5acd;">100</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[</span>MAX_STUDENTS<span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org7049f33">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org73ef8a2" class="outline-3">
+<h3 id="org73ef8a2"><span class="section-number-3">2.2.</span> <b>A variable to store the # of items in the array</b></h3>
+<div class="outline-text-3" id="text-2-2">
+<p>
+Because an array's size cannot be changed after its declaration, it often
+becomes necessary to <i>overshoot</i> the amount of spaces we need in the array so
+that we always have enough room for our data. Perhaps a school's classrooms
+range from 20 to 70 seats, so we would want to declare the array of the biggest
+size so that we don't run out of space. Because of this, not all spaces in the
+array may be taken up at any given time.
+</p>
+
+<p>
+C++ doesn't have a function to directly get the amount of elements in an array,
+so generally when declaring an array we need to also have an associated variable
+to track how many items we've stored in the array.
+</p>
+
+<div class="LATEX" id="org989aa4d">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Declaring an array, storing a value for the element at index 0,
+adding 1 to the item count
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">MAX_STUDENTS</span> = <span style="color: #6a5acd;">100</span>;   <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">total array size</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">studentCount</span> = <span style="color: #6a5acd;">0</span>;           <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">how many elements</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[</span>MAX_STUDENTS<span style="color: #8c8c8c;">]</span>;  <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">array declaration</span>
+
+students<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span> = <span style="color: #ff6347;">"Rai"</span>;            <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">setting up first student</span>
+studentCount++;                 <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">adding 1 to student count</span>
+</pre>
+</div>
+
+<div class="LATEX" id="orgc072cc6">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org490676f" class="outline-3">
+<h3 id="org490676f"><span class="section-number-3">2.3.</span> <b>Array data types</b></h3>
+<div class="outline-text-3" id="text-2-3">
+<p>
+Arrays can be declared with any data type. To the computer, we are just
+declaring \(n\) amount of some variable, and it takes care of putting all the
+<code>n</code> variables back-to-back in memory.
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org2113763" class="outline-2">
+<h2 id="org2113763"><span class="section-number-2">3.</span> <b>Accessing elements of an array</b></h2>
+<div class="outline-text-2" id="text-3">
+</div>
+<div id="outline-container-org33fd6a0" class="outline-3">
+<h3 id="org33fd6a0"><span class="section-number-3">3.1.</span> <b>Valid indices</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<p>
+As stated earlier, if an array is of size \(n\), then its valid indices are 0 to
+<code>n-1</code>. In most computer languages, arrays and lists start at index 0 and go up
+from there, meaning to count for items we have "0, 1, 2, 3".
+</p>
+
+<div class="hint" id="org124cc4e">
+<p>
+<b>Warning!</b>
+</p>
+
+<p>
+A common source of program crashes is <b>going outside the bounds of an array</b>!
+This happens if you try to access an invalid index, such as <code>student[-1]</code>
+or <code>student[100]</code> (for an array of size 100; valid indices are 0-99).
+</p>
+
+</div>
+
+<div class="LATEX" id="orga65865f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org735ac65" class="outline-3">
+<h3 id="org735ac65"><span class="section-number-3">3.2.</span> <b>Accessing array elements via index</b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+After we've declared an array, we can treat its <b>elements</b> like normal
+variables, storing data within it and accessing that data. Each one can be
+accessed via its <b>index</b> (position in the array) and the <b>subscript operator</b>:
+<code>[]</code>.
+</p>
+
+<p>
+In math, you might be used to these subscripts:
+</p>
+
+<p>
+\[ a_n = a_{n-1} + 2 \]
+</p>
+
+<p>
+But with C++, subscripts look like this:
+</p>
+
+<div class="org-center">
+<p>
+<code>a[n] = a[n-1] + 2</code>
+</p>
+</div>
+
+<p>
+So, declaring an array and accessing its values can look like this:
+</p>
+
+<div class="LATEX" id="orgd7dea74">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Declaring an array and storing values for each element, displaying
+the value of the element at index 0
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">courses</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">]</span>;
+courses<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span> = <span style="color: #ff6347;">"CS 134"</span>;
+courses<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">1</span><span style="color: #8c8c8c;">]</span> = <span style="color: #ff6347;">"CS 200"</span>;
+courses<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">2</span><span style="color: #8c8c8c;">]</span> = <span style="color: #ff6347;">"CS 210"</span>;
+courses<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">3</span><span style="color: #8c8c8c;">]</span> = <span style="color: #ff6347;">"ASL 120"</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"First course: "</span> &lt;&lt; courses<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+Or, with modern C++ (from 2011 and later) you can initialize an array with an
+initializer list, <code>{}</code>
+</p>
+
+<div class="LATEX" id="orgf2940a4">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Using an initializer list to initialize an array's elements
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">courses</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">]</span> = <span style="color: #8c8c8c;">{</span>
+  <span style="color: #ff6347;">"CS 134"</span>,
+  <span style="color: #ff6347;">"CS 200"</span>,
+  <span style="color: #ff6347;">"CS 210"</span>,
+  <span style="color: #ff6347;">"ASL 120"</span>
+<span style="color: #8c8c8c;">}</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"First course: "</span> &lt;&lt; courses<span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">0</span><span style="color: #8c8c8c;">]</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<div class="hint" id="org107ec35">
+<p>
+<b>Design!</b>
+</p>
+
+<p>
+It's common for <b>array names to be plural</b> - it is a structure that stores
+<i>multiple items</i> - multiple courses, multiple products, multiple grades, etc.
+So, to be clear, it is best to give your arrays <i>plural</i> names: <code>courses</code>,
+<code>products</code>, <code>grades</code>, instead of singular.
+</p>
+
+</div>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org296a521" class="outline-2">
+<h2 id="org296a521"><span class="section-number-2">4.</span> <b>Arrays and memory</b></h2>
+<div class="outline-text-2" id="text-4">
+
+<div id="org4c01103" class="figure">
+<p><img src="../../images/bytopic/arrays/addresses.png" alt="addresses.png" />
+</p>
+</div>
+
+<p>
+When we declare any variable it is assigned a memory address as it is stored
+somewhere in memory. You can think of this as it being stored in RAM (though
+the operating system abstracts this a bit more). When a program starts and
+variables are declared, space is taken up "in RAM" and then freed when the
+program closes or when the variable is destroyed. This way, other programs
+running in the operating system can utilize that space.
+</p>
+
+<p>
+A memory address is a numeric value. Computers work on binary, but we often
+write memory addresses in hexadecimal to shorten the length of the addresses.
+</p>
+
+<p>
+An example memory address is: 0x7ffd1f7ba26c.
+</p>
+
+<div class="LATEX" id="org2147e17">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Here's a simple program that creates two different variables,
+assigns values, and outputs the values and their memory addresses:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">num</span> = <span style="color: #6a5acd;">10</span>;
+    <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span> = <span style="color: #ff6347;">"Hello!"</span>;
+
+    cout &lt;&lt; <span style="color: #ff6347;">"The variable 'num' has a value of "</span> &lt;&lt; num
+         &lt;&lt; <span style="color: #ff6347;">"\n at the address "</span> &lt;&lt; &amp;num &lt;&lt; endl &lt;&lt; endl;
+    cout &lt;&lt; <span style="color: #ff6347;">"The variable 'name' has a value of "</span> &lt;&lt; name
+         &lt;&lt; <span style="color: #ff6347;">"\n at the address "</span> &lt;&lt; &amp;name &lt;&lt; endl;
+
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+When it is run, it will give output like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">The variable 'num' has a value of 10
+at the address 0x7fff28b210bc
+
+The variable 'name' has a value of "Hello!"
+at the address 0x7fff28b210c0
+</pre>
+</div>
+
+<p>
+Because we need to know the array's size at compile time (while writing the
+program, vs. run time, while the program is running), we can set the array size
+with an integer literal:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">studentNames</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">22</span><span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+Or a named constant:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">TOTAL_SEATS</span> = <span style="color: #6a5acd;">22</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">studentNames</span><span style="color: #8c8c8c;">[</span>TOTAL_SEATS<span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+But not a variable:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">totalSeats</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"Enter total seats: "</span>;
+cin &gt;&gt; totalSeats;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">studentNames</span><span style="color: #8c8c8c;">[</span>totalSeats<span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+Though down the road we will be able to create a "Dynamic Variable", which we
+can set its size during runtime with a variable - but not right now with these
+standard ol' arrays.
+</p>
+
+<p>
+Now, some compilers (especially old ones) may let you actually declare an array
+with a variable size. HOWEVER, not every compiler allows this so it should not
+be used.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgdd5bc60" class="outline-2">
+<h2 id="orgdd5bc60"><span class="section-number-2">5.</span> <b>Array management functionality</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+Since arrays require quite a bit of management to work with, you could
+implement some basic functions to do this management, instead of having to
+re-write the same code over and over.
+</p>
+</div>
+<div id="outline-container-org1f0ea4d" class="outline-3">
+<h3 id="org1f0ea4d"><span class="section-number-3">5.1.</span> <b>Storing array size and item count</b></h3>
+<div class="outline-text-3" id="text-5-1">
+
+<div id="orgfe11985" class="figure">
+<p><img src="../../images/bytopic/arrays/studentarray.png" alt="studentarray.png" />
+</p>
+</div>
+
+<p>
+Let's say we have our student array and a maximum amount of 22 seats:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">TOTAL_SEATS</span> = <span style="color: #6a5acd;">22</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[</span>TOTAL_SEATS<span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+One design consideration to think about here is that, if we iterate from i = 0
+to <code>TOTAL_SEATS</code>, we're going to iterate over seats that have students AND seats
+that are empty. What if we were writing a program and JUST wanted to display a
+list of students enrolled in the course, and not waste paper space or screen
+space drawing blank links for empty seats?
+</p>
+
+<p>
+In this case we usually need to keep a variable to track how many items we're
+actually storing in the array. For example:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">studentCount</span>;
+</pre>
+</div>
+
+<p>
+so the <code>TOTAL_SEATS</code> would be the size of the array, but the studentCount might
+be less than or equal to that number. Every time we added a student we would
+add +1 to the studentCount. That way, we could use studentCount in our for loop
+to display just active students, none of the empty seats.
+</p>
+
+
+<div id="org25b509c" class="figure">
+<p><img src="../../images/bytopic/arrays/studentarray2.png" alt="studentarray2.png" />
+</p>
+</div>
+
+<p>
+&#x2026; The <code>TOTAL_SEATS</code> remain the same, even as the <code>studentCount</code> grows from
+more students taking up space in available seats&#x2026;
+</p>
+
+
+<div id="orgf00a013" class="figure">
+<p><img src="../../images/bytopic/arrays/studentarray3.png" alt="studentarray3.png" />
+</p>
+</div>
+
+<div class="LATEX" id="org9fa610f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org9633658" class="outline-3">
+<h3 id="org9633658"><span class="section-number-3">5.2.</span> <b>Accessing indices with variables</b></h3>
+<div class="outline-text-3" id="text-5-2">
+<p>
+Since the array <b>index</b> is always an integer, we could use a variable to
+determine which item in an array to modify - such as asking the user which item
+they want to edit.
+</p>
+
+<div class="LATEX" id="org813f11e">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Asking the user to enter an index and displaying the
+element at that index
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Edit which item? (0-9): "</span>;
+cin &gt;&gt; itemIndex;
+cout &lt;&lt; <span style="color: #ff6347;">"Enter price for item: "</span>;
+cin &gt;&gt; prices<span style="color: #8c8c8c;">[</span> itemIndex <span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org4afe274">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orge174774" class="outline-4">
+<h4 id="orge174774"><span class="section-number-4">5.2.1.</span> <b>Design pattern: Asking the user to enter all elements</b></h4>
+<div class="outline-text-4" id="text-5-2-1">
+<p>
+Using for loops is the most common way to iterate over all the data in an
+array, setting data or accessing data. Have an array of size <code>n</code>? We want to
+iterate from <code>i</code> = 0 to \(n-1\), going up by 1 each time.
+</p>
+
+<p>
+We can iterate over all the items in an array and have the user enter
+information for each element by using a loop. Since the first index is 0, we
+sometimes just add +1 to the index for the user's benefit, since people
+generally aren't used to lists
+starting at 0.
+</p>
+
+<div class="LATEX" id="orgd3444aa">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Iterating over an array, asking the user to enter each
+element's value
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">TOTAL_ITEMS</span> = <span style="color: #6a5acd;">10</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">prices</span><span style="color: #8c8c8c;">[</span>TOTAL_ITEMS<span style="color: #8c8c8c;">]</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; TOTAL_ITEMS; i++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Enter price for item "</span> &lt;&lt; <span style="color: #93a8c6;">(</span>i+<span style="color: #6a5acd;">1</span><span style="color: #93a8c6;">)</span> &lt;&lt; <span style="color: #ff6347;">": "</span>;
+  cin &gt;&gt; prices<span style="color: #93a8c6;">[</span>i<span style="color: #93a8c6;">]</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org3d58f7c">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org42a091a" class="outline-4">
+<h4 id="org42a091a"><span class="section-number-4">5.2.2.</span> <b>Code pattern: Displaying all items in an array</b></h4>
+<div class="outline-text-4" id="text-5-2-2">
+<p>
+We can display all the elements of an array by using a loop as well, though we
+usually <i>don't</i> want to show <i>all elements</i> of the array - usually just the
+items we know we're storing data in. Recall that we usually will have an extra
+integer variable to count how many items have actually been stored in the
+array, which is different from the total array size.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">MAX_STUDENTS</span> = <span style="color: #6a5acd;">100</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">studentCount</span> = <span style="color: #6a5acd;">0</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">students</span><span style="color: #8c8c8c;">[</span>MAX_STUDENTS<span style="color: #8c8c8c;">]</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">(...Let's say 20 students were added here...)</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Iterate from index 0 to 19, since we have stored</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">20 students so far.</span>
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; studentCount; i++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Student "</span> &lt;&lt; <span style="color: #93a8c6;">(</span>i+<span style="color: #6a5acd;">1</span><span style="color: #93a8c6;">)</span>
+    &lt;&lt; <span style="color: #ff6347;">" is "</span> &lt;&lt; students<span style="color: #93a8c6;">[</span>i<span style="color: #93a8c6;">]</span> &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+You can also use a <b>range-based for loop</b> in versions of C++ from 2011 or later:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">auto</span> &amp; <span style="color: #FF0779; font-weight: bold;">student</span> : students <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; student &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="orge35f659">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org75e743c" class="outline-4">
+<h4 id="org75e743c"><span class="section-number-4">5.2.3.</span> <b>Clear array</b></h4>
+<div class="outline-text-4" id="text-5-2-3">
+<p>
+Sets all elements of this string array to an empty string and resets
+the <code>elementCount</code> to 0 afterwards.
+</p>
+
+<p>
+<b>Example:</b> Iterating over an array and setting each element's value to 0
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">Clear</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">arr</span><span style="color: #93a8c6;">[]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> &amp; <span style="color: #FF0779; font-weight: bold;">elementCount</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; elementCount; i++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    arr<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span> = <span style="color: #ff6347;">""</span>;
+  <span style="color: #93a8c6;">}</span>
+  elementCount = <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+
+<div class="LATEX" id="orgd8156cb">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-orgb8692ae" class="outline-3">
+<h3 id="orgb8692ae"><span class="section-number-3">5.3.</span> <b>Add new element to array</b></h3>
+<div class="outline-text-3" id="text-5-3">
+<p>
+Often in our programs we will only set up one item at a time (perhaps when
+selected from a menu). This means we need to get the data for the array and
+figure out where in the array it will go.
+</p>
+
+<p>
+<b>Example:</b> Asking the user t o enter a new value, storing it in the array at
+the first available empty space
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">AddItem</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">arr</span><span style="color: #93a8c6;">[]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> &amp; <span style="color: #FF0779; font-weight: bold;">elementCount</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Enter new element: "</span>;
+  cin &gt;&gt; arr<span style="color: #93a8c6;">[</span> elementCount <span style="color: #93a8c6;">]</span>;
+  elementCount++;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+For an array, <code>elementCount</code> starts at 0 when the array is empty. This also
+happens to be the <b>index</b> where we will insert our first element - at 0.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Element</b></th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>Index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Once we add our first element, our <code>elementCount</code> will be 1, and the next index
+to insert data at will also be 1.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Element</b></th>
+<th scope="col" class="org-right">Cats</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>Index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+</tr>
+</tbody>
+</table>
+
+
+<p>
+Then, <code>elementCount</code> will be 2, and the next index to insert at will be 2.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left"><b>Element</b></th>
+<th scope="col" class="org-right">Cats</th>
+<th scope="col" class="org-right">Dogs</th>
+<th scope="col" class="org-right">&#xa0;</th>
+<th scope="col" class="org-right">&#xa0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><b>Index</b></td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Because of this, the <code>elementCount</code> variable both tells us how many
+items have been stored in the array <i>and</i> what is the next index to
+store new information at.
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-org401b79f" class="outline-2">
+<h2 id="org401b79f"><span class="section-number-2">6.</span> <b>Parallel arrays</b></h2>
+<div class="outline-text-2" id="text-6">
+<p>
+Let's say we're writing a simple restaurant program where we need a list of
+dishes <i>and</i> their prices together. Later on, we will write our own data type
+using <b>structs and classes</b> to keep these items together. But for now, we
+would implement this relationship by keeping track of two separate arrays with
+the data we need.
+</p>
+
+<div class="LATEX" id="orgf9575bc">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Using 3 parallel arrays to store a dish's name, price, and if
+its vegetarian
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">MAX_DISHES</span> = <span style="color: #6a5acd;">20</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">dishCount</span> = <span style="color: #6a5acd;">0</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Information about a dish</span>
+<span style="color: #ba2f59; font-weight: bold;">string</span>  <span style="color: #FF0779; font-weight: bold;">dishNames</span><span style="color: #8c8c8c;">[</span>MAX_DISHES<span style="color: #8c8c8c;">]</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span>   <span style="color: #FF0779; font-weight: bold;">dishPrices</span><span style="color: #8c8c8c;">[</span>MAX_DISHES<span style="color: #8c8c8c;">]</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span>    <span style="color: #FF0779; font-weight: bold;">dishVegetarian</span><span style="color: #8c8c8c;">[</span>MAX_DISHES<span style="color: #8c8c8c;">]</span>;
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">... Let's say we created some dishes here...</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Display the menu</span>
+cout &lt;&lt; <span style="color: #ff6347;">"What would you like to order?"</span> &lt;&lt; endl;
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; dishCount; i++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  cout &lt;&lt; <span style="color: #ff6347;">"Dish #"</span> &lt;&lt; i &lt;&lt; <span style="color: #ff6347;">":"</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"* Name:   "</span> &lt;&lt; dishNames<span style="color: #93a8c6;">[</span>i<span style="color: #93a8c6;">]</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"* Price: $"</span> &lt;&lt; dishPrices<span style="color: #93a8c6;">[</span>i<span style="color: #93a8c6;">]</span> &lt;&lt; endl;
+
+  <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #93a8c6;">(</span> dishVegetarian<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span> <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"* Is vegetarian"</span> &lt;&lt; endl;
+  <span style="color: #93a8c6;">}</span>
+
+  cout &lt;&lt; endl;
+<span style="color: #8c8c8c;">}</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Get the index of dish they want</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">whichDish</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"Selection: "</span>;
+cin &gt;&gt; whichDish;
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgded5f84" class="outline-2">
+<h2 id="orgded5f84"><span class="section-number-2">7.</span> <b>Multidimensional arrays</b></h2>
+<div class="outline-text-2" id="text-7">
+<p>
+We can declare an array with two dimensions. A 1 dimensional array we can think
+of like this:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<tbody>
+<tr>
+<td class="org-left">CS134</td>
+<td class="org-left">CS200</td>
+<td class="org-left">CS210</td>
+<td class="org-left">CS211</td>
+<td class="org-left">CS235</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Whereas a 2 dimensional array we can think of like a spreadsheet with
+multiple rows and columns:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">CS134</th>
+<th scope="col" class="org-left">Spring 2022</th>
+<th scope="col" class="org-left">PW</th>
+<th scope="col" class="org-left">A</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">CS200</td>
+<td class="org-left">Summer 2022</td>
+<td class="org-left">RS</td>
+<td class="org-left">A</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">CS235</td>
+<td class="org-left">Fall 0222</td>
+<td class="org-left">RS</td>
+<td class="org-left">A</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Or even as a 2D display on a screen with an (x, y) position for pixels:
+</p>
+
+
+<div id="orgbd42e19" class="figure">
+<p><img src="../../images/bytopic/arrays/pixelarray.png" alt="pixelarray.png" />
+</p>
+</div>
+
+<p>
+Generally when talking about rows and columns, rows comes first and columns
+come second.
+</p>
+
+<p>
+Row is a horizontal grouping of information, a column is a vertical grouping of
+information. On a spreadsheet, a "cell" is a single item denoted by a row and
+a column.
+</p>
+
+
+<div id="org7609060" class="figure">
+<p><img src="../../images/bytopic/arrays/rowscols.png" alt="rowscols.png" />
+</p>
+</div>
+
+<p>
+Often, the <b>column</b> relates to a specific field of data (such as a student's
+name, age, gpa, etc.) - Think of a struct and its member variables.
+</p>
+
+<p>
+Then, each <b>row</b> corresponds to one record. So if we had an array of students,
+each row would be student 0, 1, 2, 3, etc. and then each column would be name,
+age, gpa, etc.
+</p>
+
+<div class="LATEX" id="org91cb224">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org4262820" class="outline-3">
+<h3 id="org4262820"><span class="section-number-3">7.1.</span> <b>Displaying all the elements of a 2D array</b></h3>
+<div class="outline-text-3" id="text-7-1">
+<p>
+To display the contents of a 2D array, it can be useful to have two for loops,
+one nested in the other. The outer for loop will only increment once the inner
+one finishes its cycle. I usually put the <b>rows</b> as the outer loop and the
+<b>columns</b> as the inner-loop.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">row</span> = <span style="color: #6a5acd;">0</span>; row &lt; ROWS; row++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"Row: "</span> &lt;&lt; row &lt;&lt; endl;
+    <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">col</span> = <span style="color: #6a5acd;">0</span>; col &lt; COLUMNS; col++ <span style="color: #93a8c6;">)</span>
+    <span style="color: #93a8c6;">{</span>
+        cout &lt;&lt; <span style="color: #ff6347;">"\t Col: "</span> &lt;&lt; col
+             &lt;&lt; <span style="color: #ff6347;">": "</span> &lt;&lt; arr<span style="color: #b0b1a3;">[</span>row<span style="color: #b0b1a3;">][</span>col<span style="color: #b0b1a3;">]</span>
+             &lt;&lt; endl;
+    <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org822af64">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgca0a051" class="outline-3">
+<h3 id="orgca0a051"><span class="section-number-3">7.2.</span> <b>Example: Declaring a 2D and a 3D array</b></h3>
+<div class="outline-text-3" id="text-7-2">
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">spreadsheet</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">32</span><span style="color: #8c8c8c;">][</span><span style="color: #6a5acd;">32</span><span style="color: #8c8c8c;">]</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">rows and columns</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">vertices</span><span style="color: #8c8c8c;">[</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">][</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">][</span><span style="color: #6a5acd;">4</span><span style="color: #8c8c8c;">]</span>;    <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">x, y, z</span>
+</pre>
+</div>
+
+<p>
+Let's say we wanted to turn a day planner into a program. Perhaps we
+originally stored the day plan like this:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Day</th>
+<th scope="col" class="org-right">Time</th>
+<th scope="col" class="org-left">Task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Monday</td>
+<td class="org-right">8:00</td>
+<td class="org-left">Work meeting with Bob</td>
+</tr>
+
+<tr>
+<td class="org-left">Monday</td>
+<td class="org-right">13:00</td>
+<td class="org-left">Project review</td>
+</tr>
+
+<tr>
+<td class="org-left">Tuesday</td>
+<td class="org-right">10:00</td>
+<td class="org-left">Customer meeting</td>
+</tr>
+
+<tr>
+<td class="org-left">Tuesday</td>
+<td class="org-right">12:00</td>
+<td class="org-left">Crying in car</td>
+</tr>
+
+<tr>
+<td class="org-left">Wednesady</td>
+<td class="org-right">14:00</td>
+<td class="org-left">Sprint Retrospective</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+We can convert this into a 2D array of strings (the "task"), with one dimension
+being for "day of the week" and the other dimension being for "hour of the
+day"&#x2026;
+</p>
+
+<div class="LATEX" id="org7773596">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Declaring a 2D array of strings</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">DAYS_OF_WEEK</span> = <span style="color: #6a5acd;">7</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">HOURS_IN_DAY</span> = <span style="color: #6a5acd;">24</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">todo</span><span style="color: #8c8c8c;">[</span> DAYS_OF_WEEK <span style="color: #8c8c8c;">][</span> HOURS_IN_DAY <span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+We could ask the user what day they want to set a task for, and if they type
+"Sunday" that could translate to 0, and "Saturday" could translate to 6 (or
+however you want to organize your week)&#x2026;
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-right">Sunday</th>
+<th scope="col" class="org-right">Monday</th>
+<th scope="col" class="org-right">Tuesday</th>
+<th scope="col" class="org-right">Wednesday</th>
+<th scope="col" class="org-right">Thursday</th>
+<th scope="col" class="org-right">Friday</th>
+<th scope="col" class="org-right">Saturday</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+We could ask them next for what hour the task is at, and that can map to the
+second index: "0" for midnight, "8" for 8 am, "13" for 1 pm, and so on to 23.
+</p>
+
+<p>
+With this information, we can get the user's todo task and store it at the
+appropriate indices:
+</p>
+
+<div class="LATEX" id="org697b442">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Asking the user to enter a day and hour and using those as indices</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">day</span>, <span style="color: #FF0779; font-weight: bold;">hour</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter the day:"</span> &lt;&lt; endl;
+cout &lt;&lt; <span style="color: #ff6347;">"0. Sunday    \n"</span>
+     &lt;&lt; <span style="color: #ff6347;">"1. Monday    \n"</span>
+     &lt;&lt; <span style="color: #ff6347;">"2. Tuesday   \n"</span>
+     &lt;&lt; <span style="color: #ff6347;">"3. Wednesday \n"</span>
+     &lt;&lt; <span style="color: #ff6347;">"4. Thursday  \n"</span>
+     &lt;&lt; <span style="color: #ff6347;">"5. Friday    \n"</span>
+     &lt;&lt; <span style="color: #ff6347;">"6. Saturday  \n"</span>;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Day: "</span>;
+cin &gt;&gt; day;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter the hour (0 to 23): "</span>;
+cin &gt;&gt; hour;
+
+cout &lt;&lt; <span style="color: #ff6347;">"Enter your task: "</span>;
+cin &gt;&gt; todo<span style="color: #8c8c8c;">[</span> day <span style="color: #8c8c8c;">][</span> hour <span style="color: #8c8c8c;">]</span>;
+</pre>
+</div>
+
+<p>
+With the user's week planned out, you could then display it back to the user by
+using a <b>nested for loop</b>: One loop for the day, one loop for the hour.
+</p>
+
+<div class="LATEX" id="org2b8a67f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Nested for loop to display all elements of the 2D array</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"YOUR SCHEDULE"</span> &lt;&lt; endl;
+
+<span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">day</span> = <span style="color: #6a5acd;">0</span>; day &lt; DAYS_OF_WEEK; day++ <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">hour</span> = <span style="color: #6a5acd;">0</span>; hour &lt; HOURS_IN_DAY; hour++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    cout &lt;&lt; day &lt;&lt; <span style="color: #ff6347;">", "</span>
+         &lt;&lt; hour &lt;&lt; <span style="color: #ff6347;">": "</span>
+         &lt;&lt; todo<span style="color: #b0b1a3;">[</span> day <span style="color: #b0b1a3;">][</span> hour <span style="color: #b0b1a3;">]</span> &lt;&lt; endl;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+Though you'd probably want to do some extra formatting; such as determining
+that if the day is 0, then write "Sunday" instead of the number "0".
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgf61adf4" class="outline-2">
+<h2 id="orgf61adf4"><span class="section-number-2">8.</span> <b>Arrays with Functions: Arrays as arguments</b></h2>
+<div class="outline-text-2" id="text-8">
+<p>
+they could potentially take up a lot of memory. Because of this, passing an
+array as a pass-by-value parameter would be inefficient - remember that
+pass-by-value means that the parameter is <i>copied</i> from the caller argument.
+</p>
+
+<p>
+C++ automatically passes arrays around as <b>pass-by-reference</b> instead. You
+don't have to inclue the <code>&amp;</code> symbol in your parameter list for an array, it
+just happens! But - keep in mind that any problems with pass-by-reference also
+apply to arrays. If you want to pass an array to a function but you <b>don't want
+the data changed</b>, then you would need to mark that array parameter as <b>const</b>.
+</p>
+
+<div class="LATEX" id="orgb584d80">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Creating a function to iterate over all element of an array
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">void</span> <span style="color: #ff00ff; font-weight: bold;">DisplayAllItems</span><span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">arr</span><span style="color: #93a8c6;">[]</span>, <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">size</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; size; i++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    cout &lt;&lt; arr<span style="color: #b0b1a3;">[</span>i<span style="color: #b0b1a3;">]</span> &lt;&lt; endl;
+  <span style="color: #93a8c6;">}</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+When using an array as a parameter, you don't have to hard-code a size to it.
+You can leave the square brackets empty (but you DO need square brackets to
+show that it's an array!) and then pass any array (with matching data type) to
+the function. However, you will also want to have an int parameter to pass the
+size of the array as well.
+</p>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:29</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

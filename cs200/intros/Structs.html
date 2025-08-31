@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:29 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org5c3d5ac">1. <b>Introduction to objects</b></a>
+<ul>
+<li><a href="#org3e25185">1.1. <b>What are "Objects"?</b></a></li>
+<li><a href="#orgc98b37f">1.2. <b>OOP design ideals</b></a></li>
+</ul>
+</li>
+<li><a href="#orgc1c43b4">2. <b>Making our own data type with <code>struct</code></b></a></li>
+<li><a href="#orga4da6e8">3. <b>Best practices: Multiple files in C++ programs</b></a></li>
+<li><a href="#orge4038ea">4. <b>Creating our own structs</b></a></li>
+<li><a href="#orgb840044">5. <b>Declaring object variables</b></a></li>
+<li><a href="#org488228e">6. <b>Accessing member variables</b></a></li>
+<li><a href="#orgf198e1d">7. <b>Example: Fraction struct</b></a></li>
+<li><a href="#orgf83b1dd">8. <b>Composition: Structs with other Structs as member objects</b></a></li>
+</ul>
+</div>
+</div>
+<p>
+<b>Overview:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b> File guards, objects, Object Oriented Programming,
+encapsulation, loose coupling, high cohesion, structs, members,</li>
+<li><b>New code:</b>
+<ul class="org-ul">
+<li><p>
+Creating a file guard in a .h file:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">#ifndef _LABEL
+#define _LABEL
+// code goes here
+#endif
+</pre>
+</div></li>
+<li><p>
+Declaring a struct:
+</p>
+<div class="org-src-container">
+<pre class="src src-form">struct NAME
+{
+    int MEMBERVAR1;
+    float MEMBERVAR2;
+    string MEMBERVAR3;
+};
+</pre>
+</div></li>
+<li>Declaring a variable whose data type is a struct:
+<code>STRUCTNAME STRUCTVAR;</code></li>
+<li>Accessing members of the struct:
+<ul class="org-ul">
+<li><code>STRUCTVAR.MEMBERVAR1 = 123;</code></li>
+<li><code>cout &lt;&lt; STRUCTVAR.MEMBERVAR2 &lt;&lt; endl;</code></li>
+</ul></li>
+</ul></li>
+</ul>
+
+<hr />
+<div id="outline-container-org5c3d5ac" class="outline-2">
+<h2 id="org5c3d5ac"><span class="section-number-2">1.</span> <b>Introduction to objects</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="org0a85b7d" class="figure">
+<p><img src="../../images/bytopic/structs/menuitems.png" alt="menuitems.png" />
+</p>
+</div>
+
+<p>
+Programming paradigms (pronounced "pair-uh-dimes") are ways we can classify
+different programming styles. Some programming languages support multiple
+paradigm styles and some are restricted to one style of coding. Over the
+decades different paradigms have been developed and evolved over time.
+<b>Object Oriented Programming</b> is one of the most common styles of programming
+these days, and is a big part of how C++, C#, and Java-based programs are
+designed.
+</p>
+
+<div class="LATEX" id="org8764eb0">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org3e25185" class="outline-3">
+<h3 id="org3e25185"><span class="section-number-3">1.1.</span> <b>What are "Objects"?</b></h3>
+<div class="outline-text-3" id="text-1-1">
+<p>
+Defining <b>classes</b> and <b>structs</b> in our programs are a way that we can create
+our own <b>data types</b> for our variables. When we define our own structures, we
+can create them with <b>internal variables and functions</b> available to them. The
+variables we create, whose data types come from a defined <b>class or struct</b>, is
+known as an <b>object</b>.
+</p>
+
+<p>
+Design-wise, the idea is to take real-world objects and find a way to
+<i>represent them</i> in a computer program as an <b>object</b> that has <b>attributes</b>
+(variables) and <b>functionality</b> (functions).
+</p>
+
+<div class="LATEX" id="orgc2caa06">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgc98b37f" class="outline-3">
+<h3 id="orgc98b37f"><span class="section-number-3">1.2.</span> <b>OOP design ideals</b></h3>
+<div class="outline-text-3" id="text-1-2">
+<p>
+The concept of <b>Object Oriented Programming</b> is creating a design that is easy
+to maintain over time. In particular, there are some core design goals behind
+OOP, including:
+</p>
+
+<ul class="org-ul">
+<li><b>Encapsulation:</b> Giving the user / other programmers an “interface” \ to
+interact with the objects, hiding the inner-workings within the class.
+<ul class="org-ul">
+<li>Certain functions are made <b>public</b>, which other programmers can use to
+interface with the object.</li>
+<li>The other programmers don't need to worry about the inner-workings of the
+object in order to use it.</li>
+<li>The developer of the class can modify <i>how</i> the internals work without
+breaking the public interface.</li>
+<li>Helps protect the data within the class from being accessed or modified
+by external things that shouldn't have access to it.</li>
+</ul></li>
+<li><b>Loose coupling:</b>
+Ideally, different objects in a program shouldn't have their functionality
+tied to other objects too closely; we want to reduce inter-dependence between
+objects. When objects are more <i>independent</i> from each other, we say they are
+<i>loosely coupled</i>.</li>
+<li><b>High cohesion:</b>
+When we design our objects, we shouldn't just throw everything and the
+kitchen sink into one object. To design an object with <i>high cohesion</i>
+means that everything inside the object <i>belongs</i> to that object - reduce
+the clutter.</li>
+</ul>
+
+<hr />
+</div>
+</div>
+</div>
+<div id="outline-container-orgc1c43b4" class="outline-2">
+<h2 id="orgc1c43b4"><span class="section-number-2">2.</span> <b>Making our own data type with <code>struct</code></b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+<b>Structs</b> are a way we can group related information together into one
+data type.
+</p>
+
+<p>
+For example, let's say we were writing a program for a restaurant, and an item
+on the menu would have a name, a price, a calorie count, and a "is it
+vegetarian?" signifier. We could declare these all as separate variables:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">food1_name</span>;
+<span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">food1_price</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">food1_calories</span>;
+<span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #FF0779; font-weight: bold;">food1_is_veggie</span>;
+</pre>
+</div>
+
+<p>
+But there isn't really anything in the program that says these variables are
+related, except that we as humans have given these variables similar prefixes
+in their names.
+</p>
+
+<p>
+A better design would be to create a new datatype called MenuItem (or something
+similar), and the MenuItem will contain these four variables within it. We're
+basically making a variable data type that can contain multiple variables!
+</p>
+
+<p>
+First we create the struct, which should go in its own .h file:
+</p>
+
+<div class="LATEX" id="org0340918">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> MenuItem.h
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">MenuItem</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+  <span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">price</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">calories</span>;
+  <span style="color: #ba2f59; font-weight: bold;">bool</span> <span style="color: #FF0779; font-weight: bold;">isVeggie</span>;
+<span style="color: #8c8c8c;">}</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org61c5c16">
+<p>
+\vspace{0.5cm}
+</p>
+
+</div>
+
+<p>
+And then we can declare variables of this type in our program:
+</p>
+
+<div class="LATEX" id="orgda4d2bb">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Within <code>int main()</code>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">MenuItem</span> <span style="color: #FF0779; font-weight: bold;">food1</span>;
+food1.name = <span style="color: #ff6347;">"Bean Burrito"</span>;
+food1.price = <span style="color: #6a5acd;">1.99</span>;
+food1.calories = <span style="color: #6a5acd;">350</span>;
+food1.isVeggie = <span style="color: #6a5acd;">true</span>;
+
+<span style="color: #ba2f59; font-weight: bold;">MenuItem</span> <span style="color: #FF0779; font-weight: bold;">food2</span>;
+food2.name = <span style="color: #ff6347;">"Crunchy Taco"</span>;
+food2.price = <span style="color: #6a5acd;">1.99</span>;
+food2.calories = <span style="color: #6a5acd;">170</span>;
+food2.isVeggie = <span style="color: #6a5acd;">false</span>;
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orga4da6e8" class="outline-2">
+<h2 id="orga4da6e8"><span class="section-number-2">3.</span> <b>Best practices: Multiple files in C++ programs</b></h2>
+<div class="outline-text-2" id="text-3">
+
+<div id="org7566528" class="figure">
+<p><img src="../../images/bytopic/structs/structfiles.png" alt="structfiles.png" />
+</p>
+</div>
+
+<p>
+When creating a struct, we should create a new source code file in our project.
+Usually the name of the file will be the same name as the struct, with a .h at
+the end. This is a header file and declarations for structs (and functions
+and classes later) will go in these types of files.
+</p>
+
+<p>
+Something you need to require in your .h files that isn't needed for your .cpp
+files are file guards. These prevent the compiler from reading the file more
+than once. If it reads it multiple times, it will think you're redeclaring
+things over and over again. Your .h files should always look like this:
+</p>
+
+<div class="LATEX" id="org6def9de">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Example:</b> Struct .h file
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _MYFILE_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_MYFILE_H</span>
+
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">put code here</span>
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+<p>
+Where the "<code>_MYFILE_H</code>" should be changed to something unique in each file -
+usually, the name of your file.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orge4038ea" class="outline-2">
+<h2 id="orge4038ea"><span class="section-number-2">4.</span> <b>Creating our own structs</b></h2>
+<div class="outline-text-2" id="text-4">
+<p>
+A basic struct declaration is of the form&#x2026;
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cppform">#ifndef _MYFILE_H
+#define _MYFILE_H
+
+struct STRUCTNAME
+{
+  // member variables
+  int MEMBER1;
+  string MEMBER2;
+  float MEMBER3;
+};
+
+#endif
+</pre>
+</div>
+
+<p>
+Note that the closing curly-brace <code>}</code> must end with a <code>;</code> otherwise the
+compiler will give you errors.
+</p>
+
+<p>
+You can name your struct anything you'd please but it has to abide by the
+C++ naming rules (no spaces, no keywords, can contain letters, numbers,
+and underscores).
+</p>
+
+<p>
+Any variables we declare within the struct are known as <b>member variables</b> -
+they are members of that struct.
+</p>
+
+<p>
+Any new variables you declare whose data type is this struct will have its
+own copy of each of these variables.
+</p>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgb840044" class="outline-2">
+<h2 id="orgb840044"><span class="section-number-2">5.</span> <b>Declaring object variables</b></h2>
+<div class="outline-text-2" id="text-5">
+<p>
+A object is a type of variable whose data type is a struct (or class). To
+declare a variable whose data type is a struct, it looks like any
+normal variable declaration:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cppform">DATATYPE VARIABLE;
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org488228e" class="outline-2">
+<h2 id="org488228e"><span class="section-number-2">6.</span> <b>Accessing member variables</b></h2>
+<div class="outline-text-2" id="text-6">
+<p>
+Our <b>struct object variables</b> each have their own <b>member variables</b>, which
+we access via the dot operator <code>.</code>. We can assign values to it, our read its
+value, similar to any normal variable.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">VARIABLE.MEMBER1 = <span style="color: #6a5acd;">10</span>;
+VARIABLE.MEMBER2 = <span style="color: #ff6347;">"ASDF"</span>;
+VARIABLE.MEMBER3 = <span style="color: #6a5acd;">2.99</span>;
+
+cout &lt;&lt; VARIABLE.MEMBER1 &lt;&lt; endl;
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgf198e1d" class="outline-2">
+<h2 id="orgf198e1d"><span class="section-number-2">7.</span> <b>Example: Fraction struct</b></h2>
+<div class="outline-text-2" id="text-7">
+<p>
+First we would declare our Fraction struct within <b>Fraction.h:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _FRACTION_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_FRACTION_H</span>
+
+<span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Fraction</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">num</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">denom</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+<p>
+Within <code>main()</code>, we could then create Fraction variables and work with them:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #ff6347;">"Fraction.h"</span>
+
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">Fraction</span> <span style="color: #FF0779; font-weight: bold;">frac1</span>, <span style="color: #FF0779; font-weight: bold;">frac2</span>, <span style="color: #FF0779; font-weight: bold;">frac3</span>;
+
+  cout &lt;&lt; <span style="color: #ff6347;">"FIRST FRACTION"</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"* Enter numerator: "</span>;
+  cin &gt;&gt; frac1.num;
+  cout &lt;&lt; <span style="color: #ff6347;">"* Enter denominator: "</span>;
+  cin &gt;&gt; frac1.denom;
+
+  cout &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"SECOND FRACTION"</span> &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"* Enter numerator: "</span>;
+  cin &gt;&gt; frac2.num;
+  cout &lt;&lt; <span style="color: #ff6347;">"* Enter denominator: "</span>;
+  cin &gt;&gt; frac2.denom;
+
+  frac3.num = frac1.num * frac2.num;
+  frac3.denom = frac1.denom * frac2.denom;
+  cout &lt;&lt; endl;
+  cout &lt;&lt; <span style="color: #ff6347;">"PRODUCT: "</span> &lt;&lt; frac3.num &lt;&lt; <span style="color: #ff6347;">"/"</span> &lt;&lt; frac3.denom &lt;&lt; endl;
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-orgf83b1dd" class="outline-2">
+<h2 id="orgf83b1dd"><span class="section-number-2">8.</span> <b>Composition: Structs with other Structs as member objects</b></h2>
+<div class="outline-text-2" id="text-8">
+<p>
+In addition to creating structs with normal variables, we can also
+create struct-object-variables as members of another struct.
+</p>
+
+<p>
+Let's say we have a <b>Teacher</b> struct and a <b>Course</b> struct, for each
+Course we want to store the teacher of that course&#x2026;
+</p>
+
+<div class="LATEX" id="orgc9eeaf0">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Teacher.h:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _TEACHER_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_TEACHER_H</span>
+
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Teacher</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">email</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+
+<div class="LATEX" id="org270362a">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Course.h:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#if</span><span style="color: #708090;">n</span><span style="color: #708090;">def</span> _COURSE_H
+<span style="color: #708090;">#define</span> <span style="color: #FF0779; font-weight: bold;">_COURSE_H</span>
+
+<span style="color: #708090;">#include</span> <span style="color: #ff6347;">"Teacher.h"</span>
+
+<span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">string</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+
+<span style="color: #3a81c3; font-weight: bold;">struct</span> <span style="color: #ba2f59; font-weight: bold;">Course</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">Teacher</span> <span style="color: #FF0779; font-weight: bold;">teacher</span>;
+  <span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">department</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">code</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">hours</span>;
+<span style="color: #8c8c8c;">}</span>;
+
+<span style="color: #708090;">#endif</span>
+</pre>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:29</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

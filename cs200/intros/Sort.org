@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 
 There are various sorting algorithms that are used to put data in ascending or
 descending order. Some algorithms are slow and some are fast, though the faster

@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:29 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org1b1ea94">1. <b>Linear search</b></a></li>
+<li><a href="#org37c7c51">2. <b>Binary search</b></a>
+<ul>
+<li>
+<ul>
+<li><a href="#orgcd52af4">2.0.1. <b>Example: Binary search on a sorted array</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org1b1ea94" class="outline-2">
+<h2 id="org1b1ea94"><span class="section-number-2">1.</span> <b>Linear search</b></h2>
+<div class="outline-text-2" id="text-1">
+<p>
+When we're searching for items in an <b><i>unsorted</i> linear structure</b> there's not
+much we can do to speed up the process. We can basically either start at the
+beginning and move forward, or start and the end and move backward, checking
+each item in the structure for what you're looking for.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">LinearSearch</span><span style="color: #8c8c8c;">(</span> <span style="color: #3a81c3; font-weight: bold;">const</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #93a8c6;">&gt;</span>&amp; <span style="color: #FF0779; font-weight: bold;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #FF0779; font-weight: bold;">findme</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">size</span> = arr.size<span style="color: #93a8c6;">()</span>;
+  <span style="color: #3a81c3; font-weight: bold;">for</span> <span style="color: #93a8c6;">(</span> <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">i</span> = <span style="color: #6a5acd;">0</span>; i &lt; size; i++ <span style="color: #93a8c6;">)</span>
+  <span style="color: #93a8c6;">{</span>
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> arr<span style="color: #97b098;">[</span>i<span style="color: #97b098;">]</span> == findme <span style="color: #b0b1a3;">)</span>
+    <span style="color: #b0b1a3;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">return</span> i;
+    <span style="color: #b0b1a3;">}</span>
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #6a5acd;">1</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">not found</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<ul class="org-ul">
+<li>We begin at the first index 0 and iterate until we hit the last index.
+Within the loop, if the element at index <code>i</code> matches what we're looking for,
+we return this index.</li>
+<li>If the loop completes and we haven't returned an index yet that means we've
+<b>searched the entire structure and have not found the item.</b>
+<ul class="org-ul">
+<li>In this case, it is not in the structure and we can throw an exception to \
+be dealt with elseware or return something like -1 to symbolize "no valid
+index". This search algorithm's growth rate is <code>O(n)</code> &#x2013; the more items in
+ the structure, the time linearly increases to search through it. Not much
+ we can do about that, which is why we have different types of data
+ structures that sort data as it is inserted - more on those later on.</li>
+</ul></li>
+</ul>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org37c7c51" class="outline-2">
+<h2 id="org37c7c51"><span class="section-number-2">2.</span> <b>Binary search</b></h2>
+<div class="outline-text-2" id="text-2">
+<p>
+<b>OK, but what if the structure <i>is</i> sorted?</b>
+</p>
+
+<p>
+We're going to be learning about sorting algorithms, so what if we happen to
+have a structure that <i>is</i> sorted? How can we more intelligently look for some
+<i>value</i> in the structure?
+</p>
+
+<p>
+Let's say we have a simple array like this:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Value:</th>
+<th scope="col" class="org-right">"aardvark"</th>
+<th scope="col" class="org-right">"bat"</th>
+<th scope="col" class="org-right">"cat"</th>
+<th scope="col" class="org-right">"dog"</th>
+<th scope="col" class="org-right">"elephant"</th>
+<th scope="col" class="org-right">"fox"</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+And we want to see if <b>"dog"</b> is in the array. We could investigate what the
+first item is (Hm, starts with an <b>"a"</b>) and the last item (<b>"f"</b>), and realize
+that <b>"d"</b> is about halfish way between both values. Maybe we should start in
+the middle and move left or right?
+</p>
+
+<ul class="org-ul">
+<li>Index 0 is <b>"aardvark"</b>. Index 5 is <b>"fox"</b>.
+Middle value  <b>(0+5)/2</b>  is 2.5 (or 2, for integer division).
+What is at position 2? &#x2013; <b>"cat"</b>.
+If <code>arr[2] &lt; findme</code>, move left (investigate <code>arr[1]</code> next)
+Or if <code>arr[2] &gt; findme</code>, move right (investigate <code>arr[3]</code> next).</li>
+<li><b>"d"</b> is greater than <b>"c"</b> so we'll move right&#x2026;
+Index 3 gives us <b>"dog"</b> - we've found the item! Return 3.</li>
+</ul>
+
+
+<p>
+In this case, we basically have two iterations of a loop to find "dog" and
+return its index. If we were searching linearly, we would have to go from 0 to
+1 to 2 to 3, so four iterations.
+</p>
+
+<p>
+This still isn't the most efficient way to search this array - just starting
+at the midpoint and moving left or moving right each time. However, we can
+build a better search that imitates that first step: Checking the mid-way
+point each time.
+</p>
+
+<p>
+Here is the code:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #3a81c3; font-weight: bold;">template</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #3a81c3; font-weight: bold;">typename</span> <span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">BinarySearch</span><span style="color: #8c8c8c;">(</span> <span style="color: #ba2f59; font-weight: bold;">vector</span><span style="color: #93a8c6;">&lt;</span><span style="color: #ba2f59; font-weight: bold;">T</span><span style="color: #93a8c6;">&gt;</span> <span style="color: #FF0779; font-weight: bold;">arr</span>, <span style="color: #ba2f59; font-weight: bold;">T</span> <span style="color: #FF0779; font-weight: bold;">findme</span> <span style="color: #8c8c8c;">)</span>
+<span style="color: #8c8c8c;">{</span>
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">size</span> = arr.size<span style="color: #93a8c6;">()</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">left</span> = <span style="color: #6a5acd;">0</span>;
+  <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">right</span> = size - <span style="color: #6a5acd;">1</span>;
+
+  <span style="color: #3a81c3; font-weight: bold;">while</span> <span style="color: #93a8c6;">(</span> left &lt;= right <span style="color: #93a8c6;">)</span> <span style="color: #93a8c6;">{</span>
+    <span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">mid</span> = <span style="color: #b0b1a3;">(</span> left + right <span style="color: #b0b1a3;">)</span> / <span style="color: #6a5acd;">2</span>;
+
+    <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> arr<span style="color: #97b098;">[</span>mid<span style="color: #97b098;">]</span> &lt; findme <span style="color: #b0b1a3;">)</span> <span style="color: #b0b1a3;">{</span>
+      left = mid + <span style="color: #6a5acd;">1</span>;
+    <span style="color: #b0b1a3;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> arr<span style="color: #97b098;">[</span>mid<span style="color: #97b098;">]</span> &gt; findme <span style="color: #b0b1a3;">)</span> <span style="color: #b0b1a3;">{</span>
+      right = mid - <span style="color: #6a5acd;">1</span>;
+    <span style="color: #b0b1a3;">}</span>
+    <span style="color: #3a81c3; font-weight: bold;">else</span> <span style="color: #3a81c3; font-weight: bold;">if</span> <span style="color: #b0b1a3;">(</span> arr<span style="color: #97b098;">[</span>mid<span style="color: #97b098;">]</span> == findme <span style="color: #b0b1a3;">)</span> <span style="color: #b0b1a3;">{</span>
+      <span style="color: #3a81c3; font-weight: bold;">return</span> mid;
+    <span style="color: #b0b1a3;">}</span>
+  <span style="color: #93a8c6;">}</span>
+
+  <span style="color: #3a81c3; font-weight: bold;">return</span> -<span style="color: #6a5acd;">1</span>; <span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">not found</span>
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<p>
+With the binary search we look at the left-most index, right-most index, and
+mid-point. Each iteration of the loop, we look at our search value <code>findme</code> &#x2013;
+is its value greater than the middle or less than the middle?
+</p>
+
+<div class="LATEX" id="orgc75760c">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-orgcd52af4" class="outline-4">
+<h4 id="orgcd52af4"><span class="section-number-4">2.0.1.</span> <b>Example: Binary search on a sorted array</b></h4>
+<div class="outline-text-4" id="text-2-0-1">
+<p>
+Let's say we have this array, and we are searching for 'p':
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Value:</th>
+<th scope="col" class="org-right">'a'</th>
+<th scope="col" class="org-right">'c'</th>
+<th scope="col" class="org-right">'e'</th>
+<th scope="col" class="org-right">'h'</th>
+<th scope="col" class="org-right">'i'</th>
+<th scope="col" class="org-right">'k'</th>
+<th scope="col" class="org-right">'m'</th>
+<th scope="col" class="org-right">'o'</th>
+<th scope="col" class="org-right">'p'</th>
+<th scope="col" class="org-right">'r'</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-right">9</td>
+</tr>
+</tbody>
+</table>
+
+<div class="LATEX" id="orgb29801f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Step 1:</b> <code>left</code> is at 0, <code>right</code> is at 9, <code>mid</code> is <code>(0+9)/2 = 4</code>
+(integer division).
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Value:</th>
+<th scope="col" class="org-left">'a'</th>
+<th scope="col" class="org-right">'c'</th>
+<th scope="col" class="org-right">'e'</th>
+<th scope="col" class="org-right">'h'</th>
+<th scope="col" class="org-left">'i'</th>
+<th scope="col" class="org-right">'k'</th>
+<th scope="col" class="org-right">'m'</th>
+<th scope="col" class="org-right">'o'</th>
+<th scope="col" class="org-right">'p'</th>
+<th scope="col" class="org-left">'r'</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-left">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-left">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-right">7</td>
+<td class="org-right">8</td>
+<td class="org-left">9</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-left">left</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">mid</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">right</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Next we compare <code>i</code> to <code>'p'</code>. <code>'p'</code> comes later in the alphabet (so <code>p &gt; i</code>),
+so next we're going to change the <code>left</code> value to look at <code>mid+1</code> and keep
+<code>right</code> as it is.
+</p>
+
+<div class="LATEX" id="orgcbb577f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Step 2:</b> <code>left</code> is at 5, <code>right</code> is at 9, <code>mid</code> is <code>(5+9)/2 = 7)</code>.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Value:</th>
+<th scope="col" class="org-right">'a'</th>
+<th scope="col" class="org-right">'c'</th>
+<th scope="col" class="org-right">'e'</th>
+<th scope="col" class="org-right">'h'</th>
+<th scope="col" class="org-right">'i'</th>
+<th scope="col" class="org-left">'k'</th>
+<th scope="col" class="org-right">'m'</th>
+<th scope="col" class="org-left">'o'</th>
+<th scope="col" class="org-right">'p'</th>
+<th scope="col" class="org-left">'r'</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-left">5</td>
+<td class="org-right">6</td>
+<td class="org-left">7</td>
+<td class="org-right">8</td>
+<td class="org-left">9</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">left</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">mid</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">right</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Now we compare the item at <code>arr[mid]</code> <code>'o'</code> to what we're searching for
+(<code>'p'</code>). <code>p &gt; o</code> so we adjust our left point again to our current midpoint.
+</p>
+
+<div class="LATEX" id="org84a158f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>Step 3:</b> <code>left</code> is at 7, <code>right</code> is at 9, <code>mid</code> is <code>(7+9)/2 - 8</code>.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Value:</th>
+<th scope="col" class="org-right"><code>'a'</code></th>
+<th scope="col" class="org-right"><code>'c'</code></th>
+<th scope="col" class="org-right"><code>'e'</code></th>
+<th scope="col" class="org-right"><code>'h'</code></th>
+<th scope="col" class="org-right"><code>'i'</code></th>
+<th scope="col" class="org-right"><code>'k'</code></th>
+<th scope="col" class="org-right"><code>'m'</code></th>
+<th scope="col" class="org-left"><code>'o'</code></th>
+<th scope="col" class="org-left"><code>'p'</code></th>
+<th scope="col" class="org-left"><code>'r'</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Index:</td>
+<td class="org-right">0</td>
+<td class="org-right">1</td>
+<td class="org-right">2</td>
+<td class="org-right">3</td>
+<td class="org-right">4</td>
+<td class="org-right">5</td>
+<td class="org-right">6</td>
+<td class="org-left">7</td>
+<td class="org-left">8</td>
+<td class="org-left">9</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-right">&#xa0;</td>
+<td class="org-left">left</td>
+<td class="org-left">mid</td>
+<td class="org-left">right</td>
+</tr>
+</tbody>
+</table>
+
+<p>
+Now we compare the item at <code>arr[mid]</code> (<b>'p'</b>) to what we're searching for
+(<b>'p'</b>). The values match! So the result is <code>mid</code> as the index where we found
+our item.
+</p>
+
+<p>
+Each step through the process we <b>cut out half the search area</b> by
+investigating mid and deciding to ignore everything either <i>before it</i>
+(like our example) or <i>after it</i>. We do this every iteration, cutting out
+half the search region each time, effectively giving us an efficiency of
+\(O(log(n))\) - the inverse of an exponential increase.
+</p>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:29</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

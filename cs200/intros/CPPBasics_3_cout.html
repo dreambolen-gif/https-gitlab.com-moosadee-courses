@@ -1,0 +1,916 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-08-30 Sat 21:34 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="RachelWil" />
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<link rel="stylesheet" type="text/css" href="../../css/style.css" />
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9c32cbc">1. <b>The <code>iostream</code> library</b></a></li>
+<li><a href="#org74e736d">2. <b>Outputting Information with <code>cout</code></b></a>
+<ul>
+<li><a href="#org92ad6e2">2.1. <b>Newlines with endl</b></a></li>
+<li><a href="#org99a5f2b">2.2. <b>Good user interfaces</b></a></li>
+<li><a href="#orga21d1a2">2.3. <b>Drawing a line of characters across the screen</b></a></li>
+<li><a href="#org6f99cd8">2.4. <b>Escape Sequences</b></a></li>
+<li><a href="#org0808fe1">2.5. <b>Formatting currency</b></a>
+<ul>
+<li><a href="#org5a0ac91">2.5.1. <b>Tables and columns</b></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#org6bade59">3. <b>Inputting Information with <code>cin</code></b></a>
+<ul>
+<li><a href="#org09f1f57">3.1. <b>Using <code>cin &gt;&gt;</code> for variables</b></a></li>
+<li><a href="#orgf2f0b1b">3.2. <b>Strings and <code>cin &gt;&gt;</code></b></a></li>
+<li><a href="#org7b0d8c3">3.3. <b>Using <code>getline(cin, var);</code> for Strings</b></a></li>
+<li><a href="#orgb1559e8">3.4. <b>Mixing <code>cin &gt;&gt; var;</code> and <code>getline(cin, var);</code></b></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<p>
+<b>Overview:</b>
+</p>
+
+<ul class="org-ul">
+<li><b>Terms to know:</b> output stream operator, escape sequences, tab,
+endl, cout,</li>
+<li><b>New code:</b>
+<ul class="org-ul">
+<li>Write a string literal to the screen:
+<code>cout &lt;&lt; "Hello!";</code></li>
+<li>Write a newline to the screen:
+<code>cout &lt;&lt; endl;</code></li>
+<li>Write a variable's value to the screen:
+<code>cout &lt;&lt; VARNAME;</code></li>
+<li>Chain together multiple items:
+<code>cout &lt;&lt; "Price: " &lt;&lt; VARNAME &lt;&lt; endl;</code></li>
+</ul></li>
+</ul>
+
+<hr />
+<div id="outline-container-org9c32cbc" class="outline-2">
+<h2 id="org9c32cbc"><span class="section-number-2">1.</span> <b>The <code>iostream</code> library</b></h2>
+<div class="outline-text-2" id="text-1">
+
+<div id="orgdd3aba7" class="figure">
+<p><img src="../../images/general/terminal-hi.png" alt="terminal-hi.png" />
+</p>
+</div>
+
+<p>
+A <b>library</b> is a set of prewritten code that we can use in our
+programs. C++ has a set of libraries that come with it, and third
+parties can also create libraries. But anyway, in order to be able
+to display output to the screen we will need to include one of the
+built-in C++ libraries - <code>iostream</code>.
+</p>
+
+<p>
+At the top of our source code file, we will have to add an <code>#include</code>
+statement to add this library to our program:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>
+</pre>
+</div>
+
+<p>
+This will allow us to use the <code>cout</code> and <code>endl</code> commands from the <code>std</code>
+(STandarD) library:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #6a5acd;">std</span>::cout &lt;&lt; <span style="color: #ff6347;">"HI!"</span> &lt;&lt; <span style="color: #6a5acd;">std</span>::endl;
+</pre>
+</div>
+
+<p>
+But we can also simplify our code by adding in <code>using namespace std;</code>
+beneath our library includes, so that we don't have to prefix <code>std::</code>
+on all of our iostream commands:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iostream</span><span style="color: #8c8c8c;">&gt;</span>
+<span style="color: #3a81c3; font-weight: bold;">using</span> <span style="color: #3a81c3; font-weight: bold;">namespace</span> <span style="color: #6a5acd;">std</span>;
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #ff00ff; font-weight: bold;">main</span><span style="color: #8c8c8c;">()</span>
+<span style="color: #8c8c8c;">{</span>
+    cout &lt;&lt; <span style="color: #ff6347;">"HI!"</span> &lt;&lt; endl;
+    <span style="color: #3a81c3; font-weight: bold;">return</span> <span style="color: #6a5acd;">0</span>;
+<span style="color: #8c8c8c;">}</span>
+</pre>
+</div>
+
+<hr />
+</div>
+</div>
+<div id="outline-container-org74e736d" class="outline-2">
+<h2 id="org74e736d"><span class="section-number-2">2.</span> <b>Outputting Information with <code>cout</code></b></h2>
+<div class="outline-text-2" id="text-2">
+
+<div id="org918d381" class="figure">
+<p><img src="../../images/bytopic/iostream/cout.png" alt="cout.png" />
+</p>
+</div>
+
+<p>
+The <code>cout</code> command (pronounced as <i>"c-out"</i> for "character-out") is
+used to write information to the screen. This can include outputting
+a string literal:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Hello, world!"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+or a variable's value:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; yourName &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+or stringing multiple things together:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Hello, "</span> &lt;&lt; yourName &lt;&lt; <span style="color: #ff6347;">"!"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+In C++, we use the <b>output stream operator</b> <code>&lt;&lt;</code> to string together
+multiple items for our output.
+</p>
+
+<div class="LATEX" id="org3c3022a">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org92ad6e2" class="outline-3">
+<h3 id="org92ad6e2"><span class="section-number-3">2.1.</span> <b>Newlines with endl</b></h3>
+<div class="outline-text-3" id="text-2-1">
+<p>
+The <code>endl</code> command stands for <i>"end-line"</i> and ensures there is a vertical
+space between that <code>cout</code> statement and the next one. For example, if we write
+two <code>cout</code> statements without endl like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Hello"</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"World"</span>;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">HelloWorld
+</pre>
+</div>
+
+<div class="LATEX" id="org92081c2">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+If we want to separate them on two different lines, we can write:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Hello"</span> &lt;&lt; endl;
+cout &lt;&lt; <span style="color: #ff6347;">"World"</span>;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">Hello
+World
+</pre>
+</div>
+
+<p>
+Remember that in C++, a statement ends with a semicolon ;, so you
+can split your <code>cout</code> statement across multiple lines, as long as
+you're chaining items together with <code>&lt;&lt;</code> and only adding a <code>;</code> on
+the last line:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Name:   "</span> &lt;&lt; name
+     &lt;&lt; <span style="color: #ff6347;">"Age:    "</span> &lt;&lt; age
+     &lt;&lt; <span style="color: #ff6347;">"State:  "</span> &lt;&lt; state &lt;&lt; endl;
+</pre>
+</div>
+
+
+<div class="LATEX" id="orge74b7ec">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org99a5f2b" class="outline-3">
+<h3 id="org99a5f2b"><span class="section-number-3">2.2.</span> <b>Good user interfaces</b></h3>
+<div class="outline-text-3" id="text-2-2">
+
+<div id="orgbfdd686" class="figure">
+<p><img src="../../images/bytopic/iostream/bad-output.png" alt="bad-output.png" />
+</p>
+</div>
+
+<p>
+One of the important parts of writing software is making sure users
+know how to navigate and use your program. While writing your programs,
+assume that the person running it knows nothing about this program.
+Make sure everything they need to know about the program is given to
+them as instructions, and make sure menus are easy to read.
+</p>
+
+<div class="LATEX" id="org236db28">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orga21d1a2" class="outline-3">
+<h3 id="orga21d1a2"><span class="section-number-3">2.3.</span> <b>Drawing a line of characters across the screen</b></h3>
+<div class="outline-text-3" id="text-2-3">
+<p>
+We can use the <code>string</code> library to create a line of characters with
+some width, without having to type out all those characters ourselves.
+Its form looks like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">cout &lt;&lt; string( AMOUNT, CHAR ) &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+An example of it being used is:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"MAIN MENU"</span> &lt;&lt; endl &lt;&lt; string<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">20</span>, <span style="color: #ff6347;">'-'</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">MAIN MENU
+--------------------
+</pre>
+</div>
+
+<div class="LATEX" id="org50562e4">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org6f99cd8" class="outline-3">
+<h3 id="org6f99cd8"><span class="section-number-3">2.4.</span> <b>Escape Sequences</b></h3>
+<div class="outline-text-3" id="text-2-4">
+<p>
+There are special characters, called escape sequences, that you can
+use in your <code>cout</code> statements:
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Character</th>
+<th scope="col" class="org-left">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left"><code>\n</code></td>
+<td class="org-left">newline (equivalent to <code>endl</code>)</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>\t</code></td>
+<td class="org-left">tab</td>
+</tr>
+
+<tr>
+<td class="org-left"><code>\"</code></td>
+<td class="org-left">double quote</td>
+</tr>
+</tbody>
+</table>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"\"hello\nworld\""</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">"hello
+world"
+</pre>
+</div>
+
+<div class="LATEX" id="org98752a9">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Using the tab character in outputs
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"A\tB\tC"</span> &lt;&lt; endl;
+cout &lt;&lt; <span style="color: #ff6347;">"1\t2\t3"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">A       B       C
+1       2       3
+</pre>
+</div>
+
+
+
+<div class="LATEX" id="org23f9cbe">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Displaying text with double quotes in it
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"He said \"Hi!\" to me!"</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+<b>Program output:</b>
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">He said "Hi!" to me!
+</pre>
+</div>
+
+<div class="LATEX" id="orgd6cc207">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org0808fe1" class="outline-3">
+<h3 id="org0808fe1"><span class="section-number-3">2.5.</span> <b>Formatting currency</b></h3>
+<div class="outline-text-3" id="text-2-5">
+<p>
+By default, the following code:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">float</span> <span style="color: #FF0779; font-weight: bold;">price</span> = <span style="color: #6a5acd;">10.90</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"Price: $"</span> &lt;&lt; price &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+Will give us output like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">Price: $10.9
+</pre>
+</div>
+
+<div class="LATEX" id="org1838d8f">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+To get our program to always display two numbers to the right of the
+decimal place, we need to include the iomanip (input/output
+manipulation) library:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #708090;">#include</span> <span style="color: #8c8c8c;">&lt;</span><span style="color: #ff6347;">iomanip</span><span style="color: #8c8c8c;">&gt;</span>
+</pre>
+</div>
+
+<p>
+And then add this command to our program somewhere:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; fixed &lt;&lt; setprecision<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">2</span> <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<p>
+Then, our program's output will look like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-terminal">Price: $10.90
+</pre>
+</div>
+
+<div class="LATEX" id="org2ad9cc1">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org5a0ac91" class="outline-4">
+<h4 id="org5a0ac91"><span class="section-number-4">2.5.1.</span> <b>Tables and columns</b></h4>
+<div class="outline-text-4" id="text-2-5-1">
+
+<div id="org63b7684" class="figure">
+<p><img src="../../images/bytopic/iostream/nice-output.png" alt="nice-output.png" />
+</p>
+<p><span class="figure-number">Figure 1: </span>A simple table in a command line C++ program. There are three columns: ID, Student, and GPA, with the column headers shown on top.</p>
+</div>
+
+<p>
+If we want to make a table in our program, we need to use columns
+with fixed widths. We will need to #include &lt;iomanip&gt; again.
+</p>
+
+<p>
+We can specify the width of a column for the following item being
+displayed with the setw command, like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">5</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"ID"</span>;
+</pre>
+</div>
+
+<p>
+This will give the following column a width of 5. The text "ID" takes
+up 2 spaces, so then there are 3 empty spaces left over. cout
+statements afterwards will start at the end of this column.
+</p>
+
+<p>
+For a table header, I usually write it like this:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout &lt;&lt; left
+  &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">5</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"ID"</span>
+  &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">20</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"STUDENT"</span>
+  &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">6</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"GPA"</span>
+  &lt;&lt; endl &lt;&lt; string<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">40</span>, <span style="color: #ff6347;">'-'</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+This sets the text alignment to left-aligned (default is right-aligned),
+then creates three columns: ID, Student, and GPA.
+</p>
+
+<p>
+Then, further down in the table, I can use the same setw values for
+the data:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp">cout
+  &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">5</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"2"</span>
+  &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">20</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"Usagi Tsukino"</span>
+  &lt;&lt; setw<span style="color: #8c8c8c;">(</span> <span style="color: #6a5acd;">6</span> <span style="color: #8c8c8c;">)</span> &lt;&lt; <span style="color: #ff6347;">"2.8"</span>
+  &lt;&lt; endl;
+</pre>
+</div>
+
+<p>
+This will create a nice table that is easy for the user to read.
+</p>
+
+<hr />
+</div>
+</div>
+</div>
+</div>
+<div id="outline-container-org6bade59" class="outline-2">
+<h2 id="org6bade59"><span class="section-number-2">3.</span> <b>Inputting Information with <code>cin</code></b></h2>
+<div class="outline-text-2" id="text-3">
+<p>
+When we want the user to enter a value for a variable using the
+keyboard, we use the <code>cin</code> command (pronounced as "c-in" or
+"character-in").
+</p>
+
+<p>
+For variables like int and float, you will use this format to store
+data from the keyboard into the variable:
+</p>
+
+<div class="LATEX" id="org60cb2b4">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+<div id="outline-container-org09f1f57" class="outline-3">
+<h3 id="org09f1f57"><span class="section-number-3">3.1.</span> <b>Using <code>cin &gt;&gt;</code> for variables</b></h3>
+<div class="outline-text-3" id="text-3-1">
+<div class="org-src-container">
+<pre class="src src-form">cin &gt;&gt; VARIABLENAME;
+</pre>
+</div>
+
+<p>
+You can also chain cin statements together to read multiple values
+for multiple variables:
+</p>
+
+<div class="LATEX" id="orge67d316">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+<p>
+<b>C++ source:</b> Inputting data into multiple variables at once
+(separated by spaces)
+</p>
+
+<div class="org-src-container">
+<pre class="src src-form">cin &gt;&gt; VARIABLENAME1 &gt;&gt; VARIABLENAME2 &gt;&gt; ETC;
+</pre>
+</div>
+
+<div class="LATEX" id="org57c26df">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgf2f0b1b" class="outline-3">
+<h3 id="orgf2f0b1b"><span class="section-number-3">3.2.</span> <b>Strings and <code>cin &gt;&gt;</code></b></h3>
+<div class="outline-text-3" id="text-3-2">
+<p>
+When using <code>cin &gt;&gt;</code> with a string variable, keep in mind that it
+will only read until the first whitespace character, meaning it can't
+capture spaces or tabs. For example:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+cin &gt;&gt; name;
+</pre>
+</div>
+
+<p>
+If you enter "Rachel Singh", name will contain "Rachel". To capture
+spaces, you need to use a different function.
+</p>
+
+<div class="LATEX" id="org6cba9ef">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-org7b0d8c3" class="outline-3">
+<h3 id="org7b0d8c3"><span class="section-number-3">3.3.</span> <b>Using <code>getline(cin, var);</code> for Strings</b></h3>
+<div class="outline-text-3" id="text-3-3">
+<p>
+You can use the getline function to capture an entire line of text
+as a string. This is useful when you want to capture spaces and
+multiple words. For example:
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">name</span>;
+getline<span style="color: #8c8c8c;">(</span>cin, name<span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+
+<div class="LATEX" id="org322cb37">
+<p>
+\textcolor{white}{~\\}
+</p>
+
+</div>
+</div>
+</div>
+<div id="outline-container-orgb1559e8" class="outline-3">
+<h3 id="orgb1559e8"><span class="section-number-3">3.4.</span> <b>Mixing <code>cin &gt;&gt; var;</code> and <code>getline(cin, var);</code></b></h3>
+<div class="outline-text-3" id="text-3-4">
+<p>
+If you mix <code>cin &gt;&gt; var;</code> and <code>getline(cin, var);</code>, you might encounter
+issues with the input buffer. To avoid this, use <code>cin.ignore();</code> before
+<code>getline(cin, var);</code> if you used <code>cin &gt;&gt; var;</code> before it.
+</p>
+
+<div class="org-src-container">
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">number</span>;
+<span style="color: #ba2f59; font-weight: bold;">string</span> <span style="color: #FF0779; font-weight: bold;">text</span>;
+
+cin &gt;&gt; number;
+cin.ignore<span style="color: #8c8c8c;">()</span>;
+getline<span style="color: #8c8c8c;">(</span> cin, text <span style="color: #8c8c8c;">)</span>;
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: RachelWil</p>
+<p class="date">Created: 2025-08-30 Sat 21:34</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>

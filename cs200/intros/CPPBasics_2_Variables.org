@@ -1,5 +1,7 @@
 # -*- mode: org -*-
 
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 *Overview:*
 
 - *Terms to know:* Variables, integers, floats, chars, booleans,
@@ -175,6 +177,12 @@ auto player = '@';      // it's a char!
 auto amount = 20;       // it's an int!
 #+END_SRC
 
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
+
 ** *Variable assignment*
 
 *Assignment forms*
@@ -226,6 +234,10 @@ bestStudent = student3;
 #+ATTR_LATEX: :width 0.6\textwidth
 [[file:../../images/bytopic/variables/assignment.png]]
 
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
 ** *Variable copying*
 
 If you use two variables in an assignment statement, like this:
@@ -236,6 +248,10 @@ bestStudent = myName;
 
 This will copy the value in =myName= and store that copy
 in =bestStudent=.
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
 
 ** *Variable initialization*
 
@@ -259,12 +275,20 @@ float productPrice{ 3.25 };
 You might see both of these ways used to initialize variables
 in *starter code*.
 
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
+
 ** *Additional information: Garbage!*
 If a variable is not /initialized/ with some value, it will have
 some *garbage value* assigned to it - whatever was left over in the
 memory space where it was created. This data isn't useful to us, and
 usually shows up as random large numbers (12734827), so it's good to
 make sure to *initialize* your variables!
+
+#+BEGIN_LATEX
+\vspace{0.5cm}
+#+END_LATEX
 
 ** *Named constants*
 
@@ -311,6 +335,10 @@ cout << SALES_TAX << " sales tax" << endl;
 
 If you ever find yourself using the same literal multiple times in
 your program, then perhaps consider replacing it with a named constant.
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
 
 ** *Naming conventions*
 
@@ -387,6 +415,10 @@ in one =cout= statement
 
 #+INCLUDE: "../../latex/new-paragraph.org"
 
+#+BEGIN_LATEX
+vspace{0.5cm}
+#+END_LATEX
+
 ** *Inputting variable values*
 
 We can use the =cin= (character-in) statement to get the user to
@@ -410,6 +442,10 @@ cin >> oneWord;
 #+END_SRC
 
 There will be more information on input and output in a later section.
+
+#+BEGIN_LATEX
+vspace{0.5cm}
+#+END_LATEX
 
 ** *Math operations*
 
@@ -451,6 +487,10 @@ totalCats = totalCats + 1;
 #+ATTR_LATEX: :width 0.2\textwidth
 [[file:../../images/bytopic/variables/cats.png]]
 
+#+BEGIN_LATEX
+vspace{0.5cm}
+#+END_LATEX
+
 ** *Compound operations*
 There are also shortcut operations you can use to quickly do some
 math and overwrite the original variable. This works with each of the
@@ -478,6 +518,10 @@ totalCats += 5;
 |-------------+--------------+---------+--------------|
 | Divide      | x = x / 2;   | x /= 2; |              |
 
+
+#+BEGIN_LATEX
+vspace{0.5cm}
+#+END_LATEX
 
 ** *String operations*
 

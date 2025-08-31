@@ -2,9 +2,9 @@
 
 #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
 
-[[file:../../images/bytopic/pointers/pointer.png]]
-
 * *Bits and Bytes*
+
+[[file:../../images/bytopic/pointers/pointer.png]]
 
 When we declare a variable, what we're actually doing is telling the
 computer to set aside some *memory* (in RAM) to hold some

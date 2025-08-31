@@ -66,7 +66,11 @@
 #+END_LATEX
 
 ** Syllabus
-[[https://canvas.jccc.edu/courses/81108/assignments/syllabus]]
+#+INCLUDE: "syllabus.org"
+
+#+BEGIN_LATEX
+\newpage
+#+END_LATEX
 
 ** JCCC resources for students
 #+INCLUDE: "../share/resources.org"
@@ -82,7 +86,7 @@
 
 ** Week 01 (AUG 26) Unit 01: Welcome, Unit 02: Tools setup, CS 200 review
 
-Welcome to CS 200! This "Weekly directory" section is meant to be where we come
+Welcome to CS 235! This "Weekly directory" section is meant to be where we come
 to each week to find the contents and assignments.
 The red "Canvas" text links to the website,
 the blue "Textbook" text links to locations within the book.

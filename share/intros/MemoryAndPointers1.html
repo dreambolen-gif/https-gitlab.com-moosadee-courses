@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2025-08-27 Wed 15:10 -->
+<!-- 2025-08-30 Sat 21:40 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>&lrm;</title>
@@ -233,35 +233,36 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org6a6afa4">1. <b>Bits and Bytes</b></a></li>
-<li><a href="#orgdae5efe">2. <b>Memory addresses</b></a></li>
-<li><a href="#orgf16a085">3. <b>Pointer variables</b></a>
+<li><a href="#org728b511">1. <b>Bits and Bytes</b></a></li>
+<li><a href="#org9547686">2. <b>Memory addresses</b></a></li>
+<li><a href="#orgd4d7457">3. <b>Pointer variables</b></a>
 <ul>
-<li><a href="#orgd95af72">3.1. <b>Pointer declaration</b></a></li>
-<li><a href="#org3499766">3.2. <b>Pointer assignment</b></a>
+<li><a href="#org8d130ec">3.1. <b>Pointer declaration</b></a></li>
+<li><a href="#org8b79168">3.2. <b>Pointer assignment</b></a>
 <ul>
-<li><a href="#org330743f">3.2.1. <b>Example: A variable and a pointer</b></a></li>
+<li><a href="#org1a840e1">3.2.1. <b>Example: A variable and a pointer</b></a></li>
 </ul>
 </li>
-<li><a href="#org9ed1bb0">3.3. <b>Dereferencing pointers to get values</b></a>
+<li><a href="#org75b0a40">3.3. <b>Dereferencing pointers to get values</b></a>
 <ul>
-<li><a href="#org079d28f">3.3.1. <b>Example: A variable and a pointer</b></a></li>
+<li><a href="#orgdd4fd9d">3.3.1. <b>Example: A variable and a pointer</b></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#orgfe4cb0a">4. <b>Pointer cheat sheet</b></a></li>
+<li><a href="#orgbcf59e3">4. <b>Pointer cheat sheet</b></a></li>
 </ul>
 </div>
 </div>
+<div id="outline-container-org728b511" class="outline-2">
+<h2 id="org728b511"><span class="section-number-2">1.</span> <b>Bits and Bytes</b></h2>
+<div class="outline-text-2" id="text-1">
 
-<div id="org78cf5d4" class="figure">
+<div id="orgb0ce3af" class="figure">
 <p><img src="../../images/bytopic/pointers/pointer.png" alt="pointer.png" />
 </p>
 </div>
-<div id="outline-container-org6a6afa4" class="outline-2">
-<h2 id="org6a6afa4"><span class="section-number-2">1.</span> <b>Bits and Bytes</b></h2>
-<div class="outline-text-2" id="text-1">
+
 <p>
 When we declare a variable, what we're actually doing is telling the
 computer to set aside some <b>memory</b> (in RAM) to hold some
@@ -321,7 +322,7 @@ A <b>byte</b> is a set of 8 bits. With a byte, we can store numbers from
 negatives).
 </p>
 
-<div class="LATEX" id="org61b5b99">
+<div class="LATEX" id="org0179a24">
 <p>
 \vspace{0.5cm}
 </p>
@@ -385,7 +386,7 @@ negatives).
 </tbody>
 </table>
 
-<div class="LATEX" id="org1b5c3f0">
+<div class="LATEX" id="org6958790">
 <p>
 \vspace{0.5cm}
 </p>
@@ -449,7 +450,7 @@ negatives).
 </tbody>
 </table>
 
-<div class="LATEX" id="org08cc3f8">
+<div class="LATEX" id="org22fcc2e">
 <p>
 \vspace{0.5cm}
 </p>
@@ -466,7 +467,7 @@ that an integer goes from 0 to 4,294,967,296, because we have to
 account for negative values.)
 </p>
 
-<div class="LATEX" id="org10dc25e">
+<div class="LATEX" id="orgfde55fe">
 <p>
 \vspace{1cm}
 </p>
@@ -474,8 +475,8 @@ account for negative values.)
 </div>
 </div>
 </div>
-<div id="outline-container-orgdae5efe" class="outline-2">
-<h2 id="orgdae5efe"><span class="section-number-2">2.</span> <b>Memory addresses</b></h2>
+<div id="outline-container-org9547686" class="outline-2">
+<h2 id="org9547686"><span class="section-number-2">2.</span> <b>Memory addresses</b></h2>
 <div class="outline-text-2" id="text-2">
 <p>
 Whenever a <b>variable is declared</b>, we need space to store what its
@@ -488,12 +489,12 @@ RAM.
 </p>
 
 
-<div id="org853f7ff" class="figure">
+<div id="org546e078" class="figure">
 <p><img src="../../images/bytopic/pointers/ram.png" alt="ram.png" />
 </p>
 </div>
 
-<div class="LATEX" id="orge0cea68">
+<div class="LATEX" id="orgb24f932">
 <p>
 \vspace{0.5cm}
 </p>
@@ -583,7 +584,7 @@ in <b>binary</b> (base 2) or <b>hexadecimal</b> (base 16):
 </tbody>
 </table>
 
-<div class="LATEX" id="org6e44ec8">
+<div class="LATEX" id="orgca43bc7">
 <p>
 \vspace{0.5cm}
 </p>
@@ -638,7 +639,7 @@ reference for hexadecimal is like this:
 </tbody>
 </table>
 
-<div class="LATEX" id="org3c1ebd2">
+<div class="LATEX" id="orgf3a637b">
 <p>
 \newpage
 </p>
@@ -829,7 +830,7 @@ will be used:
 </tbody>
 </table>
 
-<div class="LATEX" id="orgf4417eb">
+<div class="LATEX" id="org01866f8">
 <p>
 \vspace{0.5cm}
 </p>
@@ -849,7 +850,7 @@ In this case, declaring our variable,
 its data will be placed with its first bit at address <code>0x2</code>.
 </p>
 
-<div class="LATEX" id="org7292059">
+<div class="LATEX" id="org2c34d48">
 <p>
 \vspace{0.5cm}
 </p>
@@ -866,12 +867,12 @@ address in memory is:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-cpp">cout &lt;&lt; <span style="color: #2d9574;">"Value:   "</span> &lt;&lt; char1 &lt;&lt; <span style="color: #2d9574;">"\t"</span>;
-cout &lt;&lt; <span style="color: #2d9574;">"Address: "</span> &lt;&lt; &amp;char1 &lt;&lt; endl;
+<pre class="src src-cpp">cout &lt;&lt; <span style="color: #ff6347;">"Value:   "</span> &lt;&lt; char1 &lt;&lt; <span style="color: #ff6347;">"\t"</span>;
+cout &lt;&lt; <span style="color: #ff6347;">"Address: "</span> &lt;&lt; &amp;char1 &lt;&lt; endl;
 </pre>
 </div>
 
-<div class="LATEX" id="org823a8d5">
+<div class="LATEX" id="org04e0ee2">
 <p>
 \vspace{0.5cm}
 </p>
@@ -896,7 +897,7 @@ first bit, so the output here would be:
 (Again, keep in mind that the representation of addresses here is simplified.)
 </p>
 
-<div class="LATEX" id="org0376b10">
+<div class="LATEX" id="org70ccc82">
 <p>
 \vspace{2cm}
 </p>
@@ -917,7 +918,7 @@ Given the declaration:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #715ab1;">char1</span> = <span style="color: #2d9574;">'A'</span>;
+<pre class="src src-cpp"><span style="color: #ba2f59; font-weight: bold;">char</span> <span style="color: #FF0779; font-weight: bold;">char1</span> = <span style="color: #ff6347;">'A'</span>;
 </pre>
 </div>
 
@@ -1065,7 +1066,7 @@ that would be stored in that memory address.
 </tbody>
 </table>
 
-<div class="LATEX" id="orgaa9e64f">
+<div class="LATEX" id="org9ecd952">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1079,7 +1080,7 @@ as whether a number has its most-significant bit on the left side or
 the right side. We're not worrying about that here. :)
 </p>
 
-<div class="LATEX" id="org55a1c0e">
+<div class="LATEX" id="orga11aa6d">
 <p>
 \vspace{1cm}
 </p>
@@ -1087,8 +1088,8 @@ the right side. We're not worrying about that here. :)
 </div>
 </div>
 </div>
-<div id="outline-container-orgf16a085" class="outline-2">
-<h2 id="orgf16a085"><span class="section-number-2">3.</span> <b>Pointer variables</b></h2>
+<div id="outline-container-orgd4d7457" class="outline-2">
+<h2 id="orgd4d7457"><span class="section-number-2">3.</span> <b>Pointer variables</b></h2>
 <div class="outline-text-2" id="text-3">
 <p>
 <b>Pointer variables</b> are another type of variable, but instead of
@@ -1096,15 +1097,15 @@ storing a value like <code>"ABC"</code>, <code>'X'</code>, <code>10.35</code>, o
 <b>memory address</b> instead.
 </p>
 
-<div class="LATEX" id="orga534617">
+<div class="LATEX" id="org6c93736">
 <p>
 \vspace{0.5cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-orgd95af72" class="outline-3">
-<h3 id="orgd95af72"><span class="section-number-3">3.1.</span> <b>Pointer declaration</b></h3>
+<div id="outline-container-org8d130ec" class="outline-3">
+<h3 id="org8d130ec"><span class="section-number-3">3.1.</span> <b>Pointer declaration</b></h3>
 <div class="outline-text-3" id="text-3-1">
 <p>
 When we declare a normal variable, we have to specify its <b>data
@@ -1134,8 +1135,8 @@ keeping it with the data type.
 </p>
 </div>
 </div>
-<div id="outline-container-org3499766" class="outline-3">
-<h3 id="org3499766"><span class="section-number-3">3.2.</span> <b>Pointer assignment</b></h3>
+<div id="outline-container-org8b79168" class="outline-3">
+<h3 id="org8b79168"><span class="section-number-3">3.2.</span> <b>Pointer assignment</b></h3>
 <div class="outline-text-3" id="text-3-2">
 <p>
 Once we have a pointer, we can point it to the address of any
@@ -1167,7 +1168,7 @@ Assigning an address <i>after</i> declaration:
 </ul>
 
 
-<div class="LATEX" id="orgdb57072">
+<div class="LATEX" id="org6ccf09d">
 <p>
 \vspace{0.5cm}
 </p>
@@ -1182,25 +1183,25 @@ like if we had used <code>cout</code> to display the <i>address-of</i> that
 variable.
 </p>
 
-<div class="LATEX" id="orgce8931d">
+<div class="LATEX" id="org3d2cf1f">
 <p>
 \vspace{0.5cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org330743f" class="outline-4">
-<h4 id="org330743f"><span class="section-number-4">3.2.1.</span> <b>Example: A variable and a pointer</b></h4>
+<div id="outline-container-org1a840e1" class="outline-4">
+<h4 id="org1a840e1"><span class="section-number-4">3.2.1.</span> <b>Example: A variable and a pointer</b></h4>
 <div class="outline-text-4" id="text-3-2-1">
 <div class="org-src-container">
-<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Declare normal variable</span>
-<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">someVariable</span> = <span style="color: #4e3163;">100</span>;
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declare normal variable</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">someVariable</span> = <span style="color: #6a5acd;">100</span>;
 
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Declare pointer variable,</span>
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">point to someVariable's address</span>
-<span style="color: #ba2f59; font-weight: bold;">int</span>* <span style="color: #715ab1;">ptr</span> = &amp;someVariable;
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declare pointer variable,</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">point to someVariable's address</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span>* <span style="color: #FF0779; font-weight: bold;">ptr</span> = &amp;someVariable;
 
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Both show someVariable's address</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Both show someVariable's address</span>
 cout &lt;&lt; &amp;someVariable;
 cout &lt;&lt; ptr &lt;&lt; endl;
 </pre>
@@ -1208,15 +1209,15 @@ cout &lt;&lt; ptr &lt;&lt; endl;
 
 
 
-<div id="org9a9bd71" class="figure">
+<div id="org0e5b86b" class="figure">
 <p><img src="../../images/bytopic/pointers/pointto.png" alt="pointto.png" />
 </p>
 </div>
 </div>
 </div>
 </div>
-<div id="outline-container-org9ed1bb0" class="outline-3">
-<h3 id="org9ed1bb0"><span class="section-number-3">3.3.</span> <b>Dereferencing pointers to get values</b></h3>
+<div id="outline-container-org75b0a40" class="outline-3">
+<h3 id="org75b0a40"><span class="section-number-3">3.3.</span> <b>Dereferencing pointers to get values</b></h3>
 <div class="outline-text-3" id="text-3-3">
 <p>
 Once the pointer is pointing to the address of a variable, we can
@@ -1259,34 +1260,34 @@ Overwriting pointed-to value with user input:
 </ul>
 
 
-<div class="LATEX" id="org17bb182">
+<div class="LATEX" id="orge7c4dff">
 <p>
 \vspace{0.5cm}
 </p>
 
 </div>
 </div>
-<div id="outline-container-org079d28f" class="outline-4">
-<h4 id="org079d28f"><span class="section-number-4">3.3.1.</span> <b>Example: A variable and a pointer</b></h4>
+<div id="outline-container-orgdd4fd9d" class="outline-4">
+<h4 id="orgdd4fd9d"><span class="section-number-4">3.3.1.</span> <b>Example: A variable and a pointer</b></h4>
 <div class="outline-text-4" id="text-3-3-1">
 <div class="org-src-container">
-<pre class="src src-cpp"><span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Declare normal variable</span>
-<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #715ab1;">someVariable</span> = <span style="color: #4e3163;">100</span>;
+<pre class="src src-cpp"><span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declare normal variable</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span> <span style="color: #FF0779; font-weight: bold;">someVariable</span> = <span style="color: #6a5acd;">100</span>;
 
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Declare pointer variable,</span>
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">point to someVariable's address</span>
-<span style="color: #ba2f59; font-weight: bold;">int</span>* <span style="color: #715ab1;">ptr</span> = &amp;someVariable;
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Declare pointer variable,</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">point to someVariable's address</span>
+<span style="color: #ba2f59; font-weight: bold;">int</span>* <span style="color: #FF0779; font-weight: bold;">ptr</span> = &amp;someVariable;
 
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Both show someVariable's address</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Both show someVariable's address</span>
 cout &lt;&lt; &amp;someVariable;
 cout &lt;&lt; ptr &lt;&lt; endl;
 
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Both show someVariable's value</span>
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Both show someVariable's value</span>
 cout &lt;&lt; someVariable &lt;&lt; endl;
 cout &lt;&lt; *ptr &lt;&lt; endl;
 
-<span style="color: #2aa1ae; background-color: #ecf3ec;">// </span><span style="color: #2aa1ae; background-color: #ecf3ec;">Update the variable's value via the poitner</span>
-*ptr = <span style="color: #4e3163;">50</span>;
+<span style="color: #b25de4; font-style: italic;">// </span><span style="color: #b25de4; font-style: italic;">Update the variable's value via the poitner</span>
+*ptr = <span style="color: #6a5acd;">50</span>;
 </pre>
 </div>
 
@@ -1310,7 +1311,7 @@ should be initialized to <code>nullptr</code> (or <code>NULL</code> if you're go
 back to plain old C language :).
 </p>
 
-<div class="LATEX" id="org90a5141">
+<div class="LATEX" id="orgac8eed1">
 <p>
 \vspace{1cm}
 </p>
@@ -1320,8 +1321,8 @@ back to plain old C language :).
 </div>
 </div>
 </div>
-<div id="outline-container-orgfe4cb0a" class="outline-2">
-<h2 id="orgfe4cb0a"><span class="section-number-2">4.</span> <b>Pointer cheat sheet</b></h2>
+<div id="outline-container-orgbcf59e3" class="outline-2">
+<h2 id="orgbcf59e3"><span class="section-number-2">4.</span> <b>Pointer cheat sheet</b></h2>
 <div class="outline-text-2" id="text-4">
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
 
@@ -1393,7 +1394,7 @@ back to plain old C language :).
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: RachelWil</p>
-<p class="date">Created: 2025-08-27 Wed 15:10</p>
+<p class="date">Created: 2025-08-30 Sat 21:40</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
