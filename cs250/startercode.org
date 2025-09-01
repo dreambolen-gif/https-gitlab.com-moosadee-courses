@@ -1,6 +1,6 @@
 \scriptsize
 
-* U02 Lab: CS 200 Review
+* U02 Lab: CS 200 Review Starter Code
 
 ** U02P1
    :PROPERTIES:
@@ -127,7 +127,7 @@
 #+END_mdframed
 
 
-* U04 Lab: Templates and Friends
+* U04 Lab: Templates and Friends Starter Code
 
 ** U04P1
    :PROPERTIES:

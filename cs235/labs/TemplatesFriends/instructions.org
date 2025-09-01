@@ -11,6 +11,8 @@
   and afterwards the function will have no problem accessing
   private member variables.
 
+-------------------------------------------------------------------------------
+
 * *Practice 2: Templates*
 
 Within the Products.h file there are three structs declared:

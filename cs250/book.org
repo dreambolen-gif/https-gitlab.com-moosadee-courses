@@ -299,11 +299,8 @@ I'll still be in class, but no new topics and nothing due this week.
 
 *Opening a lab practice program:*
 
-#+ATTR_LATEX: :width 0.3\textwidth
-[[file:../images/reference/vscode/vscode_open1b.png]]
-
-#+ATTR_LATEX: :width 0.6\textwidth
-[[file:../images/reference/vscode/vscode_openfolder.png]]
+#+ATTR_LATEX: :width \textwidth
+[[file:../images/reference/vscode/vscode_openfoldercombine.png]]
 
 Use *File -> Open Folder* and go INSIDE the lab folder and OPEN a *practice*
 program folder.
@@ -317,9 +314,16 @@ program folder.
 In VS Codium/Code, open the *Terminal* by going to *View -> Terminal*.
 Use the =g++= program to compile the source code:
 
-| *Single file*         | =g++ FILE.cpp=             |
-| *Multiple files*      | =g++ *.h *.cpp=            |
-| *Set custom exe name* | =g++ BLAH.cpp -o NAME.exe= |
+#+ATTR_LATEX: :mode table :align l l p{0.3\textwidth}
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Single file*           | =g++ FILE.cpp=                    | Defaults to =a.exe= on Windows or =a.out= on Linux/Mac                                                                  |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Multiple files*        | =g++ FILE1.h FILE2.cpp FILE3.cpp= |                                                                                                                         |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Multiple files, quick* | =g++ *.h *.cpp=                   | Make sure your folder ONLY contains files for one project; you'll get errors if multiple files with =int main()= exist. |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Set custom exe name*   | =g++ BLAH.cpp -o NAME.exe=        |                                                                                                                         |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
 
 If no =-o= flag is set, the default program name will be =a.exe= (Windows) or
 =a.out= (Linux/Mac).
@@ -344,7 +348,7 @@ Run your program in the terminal with:
 *** U02 Lab: CS 200 Review
 
 Starter code:
-[[*U02 Lab: CS 200 Review][Textbook]]
+[[*U02 Lab: CS 200 Review Starter Code][Textbook]]
 / [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/CS200Review/?ref_type=heads][Web]]
 
 Instructions are in the code.
@@ -354,14 +358,16 @@ Instructions are in the code.
 *** U04 Lab: Templates and Friends
 
 Starter code:
-[[* U04 Lab: Templates and Friends][Textbook]]
+[[* U04 Lab: Templates and Friends Starter Code][Textbook]]
 / [[https://gitlab.com/moosadee/courses/-/tree/main/cs235/labs/TemplatesFriends/?ref_type=heads][Web]]
+
+#+INCLUDE: "../cs235/labs/TemplatesFriends/instructions.org"
 
 *** U06 Lab: Standard Template Library and Exceptions
 
 Starter code: Textbook / Web
 
-#+INCLUDE: "labs/STLandExceptions/instructions.org"
+# #+INCLUDE: "labs/STLandExceptions/instructions.org"
 
 *** U07 Lab: Testing
 Starter code: Textbook / Web
@@ -394,7 +400,7 @@ Starter code: Textbook / Web
 *** U14 Lab: Overloading
 Starter code: Textbook / Web
 
-#+INCLUDE: "labs/Overloading/instructions.org"
+# #+INCLUDE: "labs/Overloading/instructions.org"
 
 *** U15 Lab: Recursive, searching, and sorting algorithms
 Starter code: Textbook / Web
