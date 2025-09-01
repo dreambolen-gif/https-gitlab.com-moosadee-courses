@@ -1,3 +1,7 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../../css/style.css" />
+
 --------------------------------------------------------------------------------
 * *Reference* - Answer these questions to help you complete the lab!
    :PROPERTIES:
@@ -5,49 +9,37 @@
    :END:
 
 - How do you open the TERMINAL in VS CODE?
-  \vspace{1cm}
 - How do you build your SOURCE FILE using =g++=?
-  \vspace{1cm}
 - How do you RUN your executable file?
-  \vspace{1cm}
 - How do you RUN your executable file with ARGUMENTS?
-  \vspace{1cm}
 - What is the syntax for a VARIABLE DECLARATION?
-  \vspace{1cm}
 - How do you assign a VALUE to a VARIABLE?
-  \vspace{1cm}
 - How do you use =cout= to display text OUTPUT to the screen?
-  \vspace{1cm}
 - How do you use =cout= to display a variable's value?
-  \vspace{1cm}
 - How do you write a MATH EXPRESSION and store the result in a variable?
-  \vspace{1cm}
 - How do you use =cin= to get INPUT from the keyboard and store it
   in a variable?
-  \vspace{1cm}
 - How do you use =getline= to get a whole LINE of INPUT from the
   keyboard and store it in a string variable?
-  \vspace{1cm}
 
 --------------------------------------------------------------------------------
-\newpage
 
 * *U02 Lab Practice 1 - Greetings*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 $ ./Greet.exe
 
 -- GREETINGS PROGRAM --
 Welcome to CS 200, Semester: Summer 2025
-\end{lstlisting}
+#+END_SRC
 
 Three variables have already been declared:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 string course_name;
 string season;
 int year;
-\end{lstlisting}
+#+END_SRC
 
 1. Assign values to each of the variables:
 
@@ -57,17 +49,18 @@ int year;
    | =season=        | The current season |
    | =year=          | The year           |
 
+   #+INCLUDE: "../../../latex/new-paragraph.org"
+
 2. Next, use =cout= statements to display labels (e.g., "Welcome to ")
    followed by the variable.
 
 3. Do this for each variable.
 
-\newpage
 --------------------------------------------------------------------------------
 
 * *U02 Lab Practice 2 - Sum*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 $ ./Sum.exe
 
 -- SUM PROGRAM --
@@ -78,35 +71,35 @@ $ ./Sum.exe 3 5
 
 -- SUM PROGRAM --
 3 + 5 = 8
-\end{lstlisting}
+#+END_SRC
 
 Programs that take in arguments have a =main= function that looks
 like this:
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int main( int argCount, char* args[] )
-\end{lstlisting}
+#+END_SRC
 
 When a program has an argument, that means you run it
 and then provide additional information on the same line.
 
 *Running program without arguments:*
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 $ ./Sum.exe
-\end{lstlisting}
+#+END_SRC
 
 *Running program with arguments:*
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 $ ./Sum.exe 3 5
-\end{lstlisting}
+#+END_SRC
 
 The items given after the program name can be loaded into the
 program. They start off as strings, but we can convert them to
 integers with =stoi= or floats with =stof=.
 
-\begin{lstlisting}[style=cpp]
+#+BEGIN_SRC cpp :class cpp
 int myNumber = stoi( args[1] );
-\end{lstlisting}
+#+END_SRC
 
 When launching this program the user needs to provide two numbers.
 This program will then compute the sum of those two numbers and
@@ -119,12 +112,11 @@ storing the values passed in as arguments, as floats.
 Use an assignment statement to calculate =number1 + number2= and
 store the result in the =result= variable.
 
-\newpage
 --------------------------------------------------------------------------------
 
 * *U02 Lab Practice 3 - Order*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 $ ./Order.exe
 
 -- ORDER PROGRAM --
@@ -138,7 +130,7 @@ Food: burrito
 Price, each: $2.99
 Amount ordered: 3
 Total price: $8.97
-\end{lstlisting}
+#+END_SRC
 
 When launching this program the user needs to provide three
 arguments: 1. the name of a food (one word only), 2. the price of
@@ -157,7 +149,7 @@ Afterwards, use =cout= statements to display each of the following items:
 
 * *U02 Lab Practice 4 - Console input with >>*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 ./Recipe.exe
 
 -- RECIPE PROGRAM --
@@ -167,7 +159,7 @@ Choice: 0.5
 0.5 cups of butter
 0.25 cups of sugar
 1 cups of flour
-\end{lstlisting}
+#+END_SRC
 
 - This program has variables for the =batches= of cookies to make,
   as well as measurement amounts for different ingredients:
@@ -179,12 +171,11 @@ Choice: 0.5
 - Afterwards each ingredient will be displayed, adjusted by the
   batches amount.
 
-\newpage
 --------------------------------------------------------------------------------
 
 * *U02 Lab Practice 5 - Console input with getline*
 
-\begin{lstlisting}[style=terminal]
+#+BEGIN_SRC terminal :class terminal
 ./Address.exe
 
 -- ADDRESS PROGRAM --
@@ -197,9 +188,7 @@ Enter zipcode: 64111-1818
 4525 Oak Street
 Room 123
 Kansas City, MO 64111-1818
-\end{lstlisting}
-
-** *Instructions*
+#+END_SRC
 
 - Street address variables have already been declared:
   =street1=, =street2=, =city=, =state=, =zipcode=.

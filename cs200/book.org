@@ -86,39 +86,47 @@
 * Weekly directory
 ** Week 01 (AUG 26) Unit 01: Welcome, high-level overview
 
-*Before class*
-
-#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-| Links           | Item                                    |
-|-----------------+-----------------------------------------|
+- *Before class*
 
 #+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
-| [[*Syllabus][Textbook jump]                         | Syllabus                                                |
-| [[*U01 Intro 1: Welcome to CS 200!][Textbook jump]] | U01 Intro 1 \icoNEW Welcome to CS 200! (HyFlex section) |
-| On Canvas                                           | U01 Discussion 1 \icoHYA Introductions!                 |
-| On Canvas                                           | U01 Setup \icoSET Gitlab username                       |
+|-------------------+-----------------------------------------------------|
+| [[*Syllabus][Textbook]]          | Syllabus                                            |
+|-------------------+-----------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2094144][Canvas]] / [[*U01 Intro 1: Welcome to CS 200!][Textbook]] | U01 Intro 1 🆕 Welcome to CS 200! (HyFlex section) |
+|-------------------+-----------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2094143][Canvas]]            | U01 Discussion 1 👋 Introductions!                 |
+|-------------------+-----------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2094146][Canvas]]            | U01 Setup 🛠️ Gitlab username                       |
+|-------------------+-----------------------------------------------------|
 
-*Tuesday class*
-
-#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-| Links           | Item                                    |
-|-----------------+-----------------------------------------|
-
-#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
-| In-class | Course overview and discussion (Syllabus)                         |
-| In-class | U01 Discussion 2 \icoTLD Study skills and course success overview |
-| In-class | U01 Intro 2 \icoNEW High-level overview                           |
-
-*Thursday class*
-
-#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-| Links           | Item                                    |
-|-----------------+-----------------------------------------|
+- *Tuesday class*
 
 #+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
-| In-class      | Looking at APIs                    |
-| In-class      | UML overview                       |
-| Textbook jump | U01 Project \icoPRJ Design (CS200) |
+|----------+---------------------------------------------------------------|
+| In-class | Course overview and discussion (Syllabus)                     |
+|----------+---------------------------------------------------------------|
+| In-class | U01 Discussion 2 💬 Study skills and course success overview |
+|----------+---------------------------------------------------------------|
+| In-class | High-level overview                                           |
+|----------+---------------------------------------------------------------|
+
+- *Thursday class*
+
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+|--------------------+--------------------------------|
+| In-class           | Looking at APIs                |
+|--------------------+--------------------------------|
+| In-class           | UML overview                   |
+|--------------------+--------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2094142][Canvas]]  / [[*U01 Project: Designing objects][Textbook]] | U01 Project 💻 Design (CS200) |
+|--------------------+--------------------------------|
+
+- *Homework*
+
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+|--------+--------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2111911][Canvas]] | 🙆 Status Update: GitLab setup / starting class |
+|--------+--------------------------------------------------|
 
 #+BEGIN_LATEX
 \newpage
@@ -126,23 +134,51 @@
 
 ** Week 02 (SEP 02) Unit 02: Tools setup, programs, variables, and input/output
 
-*Before class*
+- *Before class*
 
-#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-| Links           | Item                                    |
-|-----------------+-----------------------------------------|
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+|-------------------+-------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112862][Canvas]] / [[*U02 Intro 1: main() - Structure of a C++ program][Textbook]] | U02 Intro 1 🆕 main() - Creating a C++ program |
+|-------------------+-------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112863][Canvas]] / [[*U02 Intro 2: Variables and data types][Textbook]] | U02 Intro 2 🆕 Variables and data types        |
+|-------------------+-------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112864][Canvas]] / [[*U02 Intro 3: cout - Displaying text out to the screen][Textbook]] | U02 Intro 3 🆕 cout - Character output         |
+|-------------------+-------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112865][Canvas]] / [[*U02 Intro 4: cin - Getting text input from the keyboard][Textbook]] | U02 Intro 4 🆕 cin - Character input           |
+|-------------------+-------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112866][Canvas]] / [[*U02 Intro 5: Program arguments][Textbook]] | U02 Intro 5 🆕 Program arguments               |
+|-------------------+-------------------------------------------------|
 
-*Tuesday class*
+- *Tuesday class* - We'll be setting up the programming tools together in class.
 
-#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-| Links           | Item                                    |
-|-----------------+-----------------------------------------|
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+|------------------+----------------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2111939][Canvas (Windows)]] | U02 Setup 1 - IDE, Source Control, and Dev Tools install |
+| [[https://canvas.jccc.edu/courses/85481/assignments/2111940][Canvas (Mac)]]     |                                                          |
+| [[https://canvas.jccc.edu/courses/85481/assignments/2111942][Canvas (Linux)]]   |                                                          |
+|------------------+----------------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2111944][Canvas]]           | U02 Setup 2 🛠️ Git and GitLab                           |
+|------------------+----------------------------------------------------------|
 
-*Thursday class*
+- *Thursday class*
 
-#+ATTR_LATEX: :mode table :align | p{0.2\textwidth} p{0.75\textwidth} |
-| Links           | Item                                    |
-|-----------------+-----------------------------------------|
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+|-------------------+------------------------------------|
+| In-class          | Variables, input, output           |
+|-------------------+------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112867][Canvas]] / [[*U02 Lab: Programs and variables][Textbook]] | U02 Lab 💾 Programs and variables |
+|-------------------+------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112868][Canvas]] / [[*U02 Project: Variables][Textbook]] | U02 Project 💻 Setup & variables  |
+|-------------------+------------------------------------|
+
+- *Homework*
+
+#+ATTR_LATEX: :mode table :align p{0.2\textwidth} p{0.75\textwidth}
+|--------+-------------------------------------------------------------|
+|        | Anything not finished during class this week                |
+|--------+-------------------------------------------------------------|
+| [[https://canvas.jccc.edu/courses/85481/assignments/2112869][Canvas]] | 🙆 Status Update: Week 2 - Tools setup, programming basics |
+|--------+-------------------------------------------------------------|
 
 #+BEGIN_LATEX
 \newpage
@@ -437,14 +473,14 @@ I'll still be in class, but no new topics and nothing due this week.
 \newpage
 #+END_LATEX
 
-*** U02 Intro 3: =cout= - Displaying text out to the screen
+*** U02 Intro 3: cout - Displaying text out to the screen
 #+INCLUDE: "intros/CPPBasics_3_cout.org"
 
 #+BEGIN_LATEX
 \newpage
 #+END_LATEX
 
-*** U02 Intro 4: =cin= - Getting text input from the keyboard
+*** U02 Intro 4: cin - Getting text input from the keyboard
 #+INCLUDE: "intros/CPPBasics_3_cin.org"
 
 #+BEGIN_LATEX
@@ -606,11 +642,8 @@ I'll still be in class, but no new topics and nothing due this week.
 
 *Opening a lab practice program:*
 
-#+ATTR_LATEX: :width 0.3\textwidth
-[[file:../images/reference/vscode/vscode_open1b.png]]
-
-#+ATTR_LATEX: :width 0.6\textwidth
-[[file:../images/reference/vscode/vscode_openfolder.png]]
+#+ATTR_LATEX: :width \textwidth
+[[file:../images/reference/vscode/vscode_openfoldercombine.png]]
 
 Use *File -> Open Folder* and go INSIDE the lab folder and OPEN a *practice*
 program folder.
@@ -624,9 +657,16 @@ program folder.
 In VS Codium/Code, open the *Terminal* by going to *View -> Terminal*.
 Use the =g++= program to compile the source code:
 
-| *Single file*         | =g++ FILE.cpp=             |
-| *Multiple files*      | =g++ *.h *.cpp=            |
-| *Set custom exe name* | =g++ BLAH.cpp -o NAME.exe= |
+#+ATTR_LATEX: :mode table :align l l p{0.3\textwidth}
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Single file*           | =g++ FILE.cpp=                    | Defaults to =a.exe= on Windows or =a.out= on Linux/Mac                                                                  |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Multiple files*        | =g++ FILE1.h FILE2.cpp FILE3.cpp= |                                                                                                                         |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Multiple files, quick* | =g++ *.h *.cpp=                   | Make sure your folder ONLY contains files for one project; you'll get errors if multiple files with =int main()= exist. |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
+| *Set custom exe name*   | =g++ BLAH.cpp -o NAME.exe=        |                                                                                                                         |
+|-------------------------+-----------------------------------+-------------------------------------------------------------------------------------------------------------------------|
 
 If no =-o= flag is set, the default program name will be =a.exe= (Windows) or
 =a.out= (Linux/Mac).
@@ -649,6 +689,7 @@ Run your program in the terminal with:
 #+END_LATEX
 
 *** U02 Lab: Programs and variables
+#+INCLUDE: "labs/U02_ProgramsAndVariables/instructions.org"
 
 *** U03 Lab: Control flow
 
