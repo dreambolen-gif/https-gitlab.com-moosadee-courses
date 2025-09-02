@@ -746,6 +746,7 @@ Project homepage:
 *** U01 Project: Designing objects
 
 *** U02 Project: Variables
+#+INCLUDE: "projects/milestone02.org"
 
 *** U04 Project: Structs
 

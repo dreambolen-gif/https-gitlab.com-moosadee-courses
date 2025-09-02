@@ -1,1 +1,124 @@
-asdfasdf
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+--------------------------------------------------------------------------------
+* *Cloning the repository to your computer*
+
+Our project's code is hosted on the GitLab servers. One of the
+reasons we use development tools like Git for source control is so
+that it can handle pulling files down to your computer and uploading
+them back up to the server with minimal work on your side.
+
+From the Project Repository page
+([[https://gitlab.com/rachels-courses/semester-projects/facebase-2025-08]])
+click on the blue "Code" button, then copy the URL marked as "HTTPS".
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_clonerepo_copyurl2.png]]
+
+Next, launch VS Code/VS Codium. From the front page, there will be
+an option to *"Clone Git Repository..."*
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/reference/vscode/vscode_clonerepo_clonerepositoryB.png]]
+
+After clicking this, a textbox will appear at the top of the window.
+Paste the HTTPS repository URL in here and hit ENTER.
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/reference/vscode/vscode_clonerepo_repourlB.png]]
+
+It will then pop open a window asking where to save the project
+folder. Locate a place on your harddrive, such as your class folder.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/reference/vscode/vscode_clonerepo_setdestinationB.png]]
+
+When it's cloning, it will show a status dialog in the bottom-right
+of the screen:
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/reference/vscode/vscode_clone_pending.png]]
+
+However, it might ask you to log in. On Windows, it will pop up the
+GitLab login:
+
+#+ATTR_LATEX: :width 0.4\textwidth
+[[file:../../images/reference/vscode/vscode_clone_gitlablogin.png]]
+
+On Mac and Linux, it might have the top textbar sit there and wait
+for your username then password:
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/reference/vscode/vscode_clone_username.png]]
+
+After it's done cloning, it will ask if you want to open the cloned
+repository. Click "Open" or "Open in New Window":
+
+#+ATTR_LATEX: :width 0.7\textwidth
+[[file:../../images/reference/vscode/vscode_clone_opennewwindow.png]]
+
+A popup might also show up asking *"Do you trust the authors of this
+file?"*. Click the "Yes, I trust the authors" button.
+
+#+ATTR_LATEX: :width 0.8\textwidth
+[[file:../../images/reference/vscode/vscode_trustauthors.png]]
+
+--------------------------------------------------------------------------------
+* *Navigating VS Code/VS Codium*
+
+Once the project is open, you will be able to see a list of files.
+If you double-click on a file (such as "test.cpp"), it will open up
+on the right, showing a tab up above. This is where we will be
+editing our code.
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_navigation.png]]
+
+To build our program, go to the *View* dropdown menu and select *Terminal*.
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/reference/vscode/vscode_build_viewterminalB.png]]
+
+A window will pop up at the bottom of your VS Code program, this is
+the *Terminal*, where we can enter commands.
+
+#+ATTR_LATEX: :width \textwidth
+[[file:../../images/reference/vscode/vscode_build_viewterminal2.png]]
+
+Before graphical operating systems, we would use the terminal to run
+commands on our computer, such as creating new files, installing
+programs, and so on. We're just going to use some basic commands and
+not get /too/ in-depth with it.
+
+Note that the terminal will show a *PATH* first, then either =$= or
+maybe a =>= at the end. This location is the *Prompt* where you can
+enter your command.
+
+#+ATTR_LATEX: :mode table :align p{0.3\textwidth} p{0.6\textwidth}
+|--------------------------+------------------------------------------------------------|
+| *Command*                | *What it does*                                             |
+|--------------------------+------------------------------------------------------------|
+| =ls= (Lowercase L and S) | LiSt files in the current location                         |
+|--------------------------+------------------------------------------------------------|
+| =g++ test.cpp=           | Uses the g++ compiler to build the =test.cpp= source file. |
+|                          | On Windows, it creates =a.exe=                             |
+|                          | On Linux and Mac, it creates =a.out=                       |
+|--------------------------+------------------------------------------------------------|
+| =./a.exe= or =./a.out=   | Runs the built program                                     |
+|--------------------------+------------------------------------------------------------|
+
+In my terminal, I built the program with the =g++= compiler, then I
+ran it with =./= and the program name:
+
+#+ATTR_LATEX: :width 0.5\textwidth
+[[file:../../images/reference/vscode/vscode_buildrun.png]]
+
+
+--------------------------------------------------------------------------------
+* *Working on the next part of the project*
+
+Back on GitLab, 
+
+file:../../images/reference/vscode/
