@@ -1,3 +1,7 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
 * *Practice 1: Friends*
 
   Below the =class Pet= declaration and before the =int main= function,
