@@ -1,0 +1,73 @@
+# -*- mode: org -*-
+
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../css/style.css" />
+
+-----------------------------------------------------------------------------
+
+* About
+
+- *What is GitLab?* ::
+  GitLab is a source code hosting web service. You may have also heard
+  of GitHub, which is a similar service, but GitHub is owned by
+  Microsoft (ew).
+  We are going to be using GitLab throughout this semester to store
+  code. This also gives us an easy way to share code, so if you get
+  stuck on an assignment you can save your changes to the server and I
+  can look at them on my computer with one click.
+
+- *What is Git?* ::
+  Git is a piece of software that allows you to interact with Git
+  servers easily.
+
+- *What is a repository?* ::
+  Each project (or software program) usually has its own repository.
+  For our class, each student will have 1 repository for all their
+  coding assignments, with assignments separated into folders. The
+  instructor creates the repository and folders with starter code for
+  you, and you will need to use the Git software to download it to
+  your computer.
+
+-----------------------------------------------------------------------------
+
+* Creating an account
+
+** 1. GitLab sign up
+
+- Start at the GitLab sign up page: [[https://gitlab.com/users/sign_up]].
+
+- It will let you sign in with a Google account (below), but if you do
+  this you will need to do a password reset from the GitLab Edit
+  Profile page so that you know the password - which you will enter in
+  on your computer later.
+- Sign up with a name and username. You can use your student email if
+  you'd like - you can always change it later on
+- If the sign up process asks what you're using GitLab for, you can
+  mark "Education" or "Other"
+
+** (Optional) Reset password
+
+- If you registered with an existing Google account then GitLab won't
+  know your password, but you'll need a password to use Git on the
+  desktop. You will have to reset your password in GitLab.
+
+  Once you're logged in click on your profile picture circle and
+  select "Edit profile".
+
+  Then go to the "Password" section. You'll probably have to do the "I
+  forgot my password" link in order to set up an actual password.
+
+** What's your GitLab profile?
+
+- Once you're done registering you should be able to get to your
+  GitLab profile page. Click on the profile picture circle and select
+  your username at the top (not edit profile as highlighted).
+
+  #+CAPTION: Screenshot of the gitlab dropdown menu from the profile picture.
+  [[file:../../images/reference/gitlab/editprofile1.png]]
+  
+- This should take you to your GitLab homepage, which will be
+  gitlab.com plus your username, similar to
+  https://gitlab.com/rsingh13.
+
+  #+CAPTION: Screenshot of the rsingh13 gitlab profile page.
+  [[file:../../images/reference/gitlab/profilepage.png]]
